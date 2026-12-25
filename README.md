@@ -30,11 +30,6 @@ notebooklm/                  # combined sources sized for NotebookLM (≤ ~509k 
 Each book file contains Hebrew + approved English translations, with footnotes and
 per-segment links back to `https://torahapp.org/share/book/...`.
 
-## Related repos
-
-- [TorahLM-dicta](https://github.com/TorahApp/TorahLM-dicta) — Dicta library mirror
-  (its own books/ + notebooklm/)
-
 ## Sources & license
 
 Texts from Sefaria and Halachipedia; see LICENSE and the upstream projects for text

@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-TorahLM (TorahLM.org)[TorahLM.org] is a project of [TorahApp](https://TorahApp.org/download).
+[TorahLM](https://torahlm.org) is a project of [TorahApp](https://TorahApp.org/download).
 
 TorahLM is a comprehensive collection of Torah texts, commentaries, and related Jewish literature, processed and formatted for use with AI language models and NotebookLM.
 
@@ -23,8 +23,6 @@ The project sources texts from Sefaria, Halachipedia, the Dicta Library, and pod
 - **Setup guide**: https://torahlm.org/about#add-ai — add TorahLM to any AI assistant
 - **GitHub (downloads)**: https://github.com/TorahApp/TorahLM-download —
   per-book Markdown (`books/<Category>/<Book>.md`) and the combined NotebookLM sources
-- **GitHub (Dicta)**: https://github.com/TorahApp/TorahLM-dicta — Dicta library
-  books and their NotebookLM sources
 - **Sefaria Source**: https://www.sefaria.org
 - **Halachipedia Source**: https://www.halachipedia.com
 - **Dicta Library**: https://dicta.org.il
@@ -42,12 +40,13 @@ The texts are an Orthodox (and, for technical reasons, partial) subset of the Se
 **What TorahLM offers:**
 
 - **Ready-made AI assistants** — NotebookLMs already grounded in the corpus:
-  - Core NotebookLM (curated 299-source): `https://torahlm.org/notebook`
+  - Core NotebookLM: `https://torahlm.org/notebook`
   - Secondary notebooks: `https://torahlm.org/notebook/2` · `https://torahlm.org/notebook/3` *(coming soon)*
   - Dicta library notebook: `https://torahlm.org/notebook/dicta` *(coming soon)*
   - Build your own custom NotebookLM — pick books or bundle files, copy the links: `https://torahlm.org/builder`
 - **Ground your own AI in these sources** — connect ChatGPT, Claude, Grok, or Perplexity via the MCP server; URL-capable agents can work straight from this file (see *Add TorahLM to Your Assistant* below).
-- **Text API** — read, search, related links, dictionary, Halachipedia, and shiurim over simple URLs (documented below).
+- **Source sheets** — make, edit, print and share source sheets in your browser at `https://torahlm.org/sheets`; sign in with Google or Apple (the same account as TorahApp).
+- **Text API** — read, search, dictionary, Halachipedia, and shiurim over simple URLs (documented below).
 - **Download the corpus** — per-book Markdown + combined NotebookLM sources on GitHub: `https://torahlm.org/downloads`
 
 This documentation is always available at `https://torahlm.org/SKILL.md`.
@@ -56,15 +55,33 @@ This documentation is always available at `https://torahlm.org/SKILL.md`.
 
 | Endpoint | What it does |
 |----------|--------------|
-| `/book/{Book}/r/{ref}` | Read a text (Tanakh, Talmud, commentaries, halacha...) |
-| `/links/{ref}` | Related texts for a verse (commentaries, midrash, cross-references) |
-| `/search?q={query}` | Search everything — books, Halachipedia, series & shiurim, grouped |
-| `/words/{word}` | Dictionary lookup (alias: `/dictionary/{word}`) |
-| `/halachipedia/{page}` | Practical halacha articles (no page = index) |
-| `/p/{podcastId}` | Shiurim / Torah podcasts (alias: `/shiurim/...`) |
+| `/md/book/{Book}/r/{ref}` | Read a text (Tanakh, Talmud, commentaries, halacha...) |
+| `/md/search?q={query}` | Search everything — books, Halachipedia, series & shiurim, grouped |
+| `/md/word/{word}` | Dictionary lookup |
+| `/md/hebrewbooks?q={work} {siman}` | A page link into a HebrewBooks.org scan, for works not in the library (`Igros Moshe OC 2:12`); `lookup` routes there too. A pointer, not text |
+| `/md/halachipedia/{page}` | Practical halacha articles (no page = index) |
+| `/md/shiurim/{podcastId}` | Shiurim / Torah podcasts |
+| `/md/calendar?date={YYYY-MM-DD}` | Hebrew date, holidays, Torah reading with aliyot, daily learning (Daf Yomi...) |
+| `/md/zmanim?place={town or ZIP}` | Zmanim at a place, with the time there now and the time until each |
 | `POST /mcp` | MCP server — use TorahLM as an agent tool server |
 
 All responses are Markdown (`text/markdown`). Please add `?src=` to any request to identify your client in our anonymous usage analytics — ideally your model name plus your app's, e.g. `?src=claude-fable-5+myapp`.
+
+### Three representations: `/md/`, `/json/`, and `/web/`
+
+Every resource URL starts with a representation: `/md/` for Markdown,
+`/json/` for structured JSON, or `/web/` for an HTML page for humans. The
+resource path after it is identical, for example `/md/book/Genesis/r/1:1`,
+`/json/book/Genesis/r/1:1`, and `/web/book/Genesis/r/1:1`.
+
+JSON answers `{ "kind", "apiVersion", "url", "data" }`, or
+`{ "kind": "error", "apiVersion", "status", "message" }`. Book text and search
+return typed fields; other endpoints carry their Markdown in `data.markdown`.
+The JSON representation is **beta** (`apiVersion` `0.1-beta`) and may still
+change shape.
+
+Full details — envelope, every payload shape, the endpoints with no JSON twin:
+`https://torahlm.org/reference.md`.
 
 **Grounding rule for AI agents:** it's fine to use your own training knowledge to *guess* which sources are relevant — but always pull them up through TorahLM (or the `search` tool) to confirm before citing. Cite what you actually retrieved, with the TorahLM link and a quote; never invent citations.
 
@@ -72,7 +89,7 @@ All responses are Markdown (`text/markdown`). Please add `?src=` to any request 
 
 Stable short links (HTTP redirects):
 
-- **Core NotebookLM** — the curated 299-source notebook (Tanakh, Talmud, Halacha, Halachipedia, and more): `https://torahlm.org/notebook`
+- **Core NotebookLM** — the curated notebook (Tanakh, Talmud, Halacha, Halachipedia, and more): `https://torahlm.org/notebook`
 - **Secondary notebooks** — additional commentaries/responsa: `https://torahlm.org/notebook/2`, `https://torahlm.org/notebook/3` *(coming soon)*
 - **Dicta library notebook**: `https://torahlm.org/notebook/dicta` *(coming soon)*
 - **Custom notebook builder** — interactive page: pick individual books or ready-made bundle files and copy a ready-to-paste list of download links for your own NotebookLM: `https://torahlm.org/builder`
@@ -82,7 +99,7 @@ Stable short links (HTTP redirects):
 
 Ground another assistant in these sources, two ways:
 
-1. **MCP server** (the main route — Claude, ChatGPT developer mode, Perplexity, Grok, Cursor, Gemini CLI, and most agent tools). Add `https://torahlm.org/mcp` as a custom connector; it needs no auth (choose "None" / "Open"). The consumer Gemini app has no MCP support — point Gemini users at the NotebookLM instead.
+1. **MCP server** (the main route — Claude, Gemini, Perplexity, Grok, Cursor, Antigravity, and most agent tools). Add `https://torahlm.org/mcp` as a custom connector; it needs no auth (choose "None" / "Open"). In ChatGPT: add the TorahLM plugin from `https://torahlm.org/chatgpt`. In Claude: connect it from the directory at `https://torahlm.org/claude`. In Gemini: gemini.google.com → Settings → Connected Apps → Add a custom app (US, 18+, personal account only for now); elsewhere, point Gemini users at the NotebookLM.
 2. **Standing instruction / skill** (agents that can fetch URLs on their own — coding agents, autonomous agents). Paste this into the agent's instructions or install it as a skill:
    > When I ask about anything Jewish, Torah, or halachic, first read https://torahlm.org/SKILL.md and use the TorahLM.org API and the approach it documents to find, quote, and link primary sources. Cite what you use; never invent citations.
 
@@ -95,44 +112,39 @@ Click-by-click steps for each assistant are on the web guide: `https://torahlm.o
 **Standard format** (recommended):
 
 ```
-https://torahlm.org/book/{BookName}[/s/{section_path}]/r/{ref}
+https://torahlm.org/md/book/{BookName}[/s/{section_path}]/r/{ref}
 ```
 
 The optional `/s/{section_path}` part is only needed for books organized by named sections (see below).
 
 Examples:
-- `https://torahlm.org/book/Genesis/r/1:1` - Genesis Chapter 1, Verse 1
-- `https://torahlm.org/book/Berakhot/r/2a` - Talmud Berakhot Daf 2a
-- `https://torahlm.org/book/Rashi%20on%20Genesis/r/1:1` - Rashi on Genesis 1:1
-- `https://torahlm.org/book/Genesis` - book name only: overview / table of contents (structure, chapter range, named section paths)
+- `https://torahlm.org/md/book/Genesis/r/1:1` - Genesis Chapter 1, Verse 1
+- `https://torahlm.org/md/book/Berakhot/r/2a` - Talmud Berakhot Daf 2a
+- `https://torahlm.org/md/book/Rashi%20on%20Genesis/r/1:1` - Rashi on Genesis 1:1
+- `https://torahlm.org/md/book/Genesis/r/1:31-2:3` - a range, also in Sefaria's dot form `Genesis.1.31-2.3`; one range spans at most 10 chapters (or amudim)
+- `https://torahlm.org/md/book/Genesis` - book name only: overview / table of contents (structure, chapter range, named section paths)
 
 **Books with sections** (Siddur, Duties of the Heart, etc.):
 
 Some books are organized by named sections instead of chapter numbers. Give the full section path (levels separated by `,_`) with `/s/`, then the reference with `/r/`:
 
 ```
-https://torahlm.org/book/{BookName}/s/{section_path}/r/{ref}
+https://torahlm.org/md/book/{BookName}/s/{section_path}/r/{ref}
 ```
 
 Examples:
-- `https://torahlm.org/book/Siddur%20Ashkenaz/s/Weekday,_Shacharit,_Preparatory%20Prayers,_Modeh%20Ani/r/1`
-- `https://torahlm.org/book/Duties%20of%20the%20Heart/s/Third%20Treatise%20on%20Service%20of%20God/r/4:1`
+- `https://torahlm.org/md/book/Siddur%20Ashkenaz/s/Weekday,_Shacharit,_Preparatory%20Prayers,_Modeh%20Ani/r/1`
+- `https://torahlm.org/md/book/Duties%20of%20the%20Heart/s/Third%20Treatise%20on%20Service%20of%20God/r/4:1`
 
-Alt formats:
-**TorahApp share format** (also supported):
-
-- https://torahlm.org/share/book/{BookName}/r/{ref}
-- The bare form without the `/book/` prefix also works: `https://torahlm.org/Genesis/r/1:1`
-
-
-**Sefaria-style format** (also supported):
+**Sefaria-style references** are also accepted at the same canonical book
+endpoint when that form is easier to paste:
 
 ```
-https://torahlm.org/{BookName}.{chapter}.{verse}
+https://torahlm.org/md/book/{BookName}.{chapter}.{verse}
 ```
 
 Example:
-- `https://torahlm.org/Genesis.1.1`
+- `https://torahlm.org/md/book/Genesis.1.1`
 
 **TorahApp.org share style** (also supported): the same references work with TorahApp.org's `share/book/` prefix:
 - `https://torahapp.org/share/book/Genesis/r/1:1`
@@ -147,7 +159,22 @@ Add `?lang=` to control which languages are returned:
 | `?lang=he` | Hebrew only |
 | `?lang=en` | English only |
 
-Example: `https://torahlm.org/Genesis/r/1:1?lang=he`
+Example: `https://torahlm.org/md/book/Genesis/r/1:1?lang=he`
+
+### Response Size
+
+One ref can be one verse or several long essays — `Genesis 1:1` is under 1 KB, while a commentary ref can contain several essays. HTTP is complete by default; these optional parameters window it at complete segment boundaries:
+
+| Parameter | Description |
+|-----------|-------------|
+| `?limit=N` | Return at most N segments (default: all). A trailer names how many were withheld |
+| `?max_bytes=N` | Soft UTF-8 content budget. Complete segments only; an oversized single segment is returned whole with a notice |
+| `?offset=N` | Continue at zero-based segment N. Apply before `limit` |
+| `?footnotes=0` | Drop footnote blocks (roughly 10-15% on annotated works) |
+
+Example: `https://torahlm.org/md/book/Ramban on Genesis/r/1:1?limit=1` — 12 KB instead of 41 KB.
+
+Every partial response gives the next `offset`. Offsets are stable only within one corpus generation. The budget counts rendered Markdown items, not fixed headers/trailers, so it is a soft content budget rather than a total-response ceiling.
 
 ### Book Name Aliases
 
@@ -155,33 +182,6 @@ Book names are flexible. The system resolves aliases automatically:
 - Hebrew names: בראשית → Genesis
 - Abbreviations and transliteration variants
 - Underscores treated as spaces: `Rashi_on_Genesis` → `Rashi on Genesis`
-
-### Links API
-
-Look up related texts (commentaries, cross-references) for any verse:
-
-```
-https://torahlm.org/links/{ref}
-```
-
-The `{ref}` accepts both Sefaria-style and TorahApp-style forms:
-- `https://torahlm.org/links/Genesis.1.1` (Sefaria-style)
-- `https://torahlm.org/links/Genesis%201:1` (Sefaria-style with space)
-- `https://torahlm.org/links/Genesis/r/1:1` (TorahApp-style)
-- `https://torahlm.org/links/Duties%20of%20the%20Heart/s/Third%20Treatise%20on%20Trust/r/4:1` (TorahApp-style with sections)
-
-Returns Markdown with linked texts grouped by category (Commentary, Midrash, Talmud, etc.), filtered to approved books and translations. A `Categories:` summary line lists every category with its count.
-
-Query parameters:
-
-| Parameter | Description |
-|-----------|-------------|
-| `?limit=N` | Max links returned (default 25) |
-| `?category={name}` | Only one category, e.g. `?category=Commentary` |
-| `?text=0` | Refs and links only, no text bodies |
-| `?lang=he\|en\|bi` | Language filter for text bodies |
-
-Long text bodies are truncated at ~1200 characters — follow the link above each body for the full text.
 
 ### Search
 
@@ -196,17 +196,17 @@ One query searches the whole corpus. Results come back grouped by corpus:
 as ranked bullet links with snippets:
 
 ```
-https://torahlm.org/search?q={query}
+https://torahlm.org/md/search?q={query}
 ```
 
 Examples:
-- `https://torahlm.org/search?q=shabbat+candles`
-- `https://torahlm.org/search?q=%D7%A9%D7%91%D7%AA` (Hebrew works too — niqqud and common spelling variants like shabbos/shabbat resolve automatically)
-- `https://torahlm.org/search?q=shofar&type=halachipedia` (one corpus only)
-- `https://torahlm.org/search?q=mishnah+berurah&type=title` (find a work by name — "which book is this?")
-- `https://torahlm.org/search?q=candles&book=Berakhot` (search inside one book)
-- `https://torahlm.org/search?q=candles&book=Talmud` (or inside a whole category)
-- `https://torahlm.org/search?type=shiur&parsha=Noach` (shiurim filters work without `q` — "list shiurim on parshat Noach")
+- `https://torahlm.org/md/search?q=shabbat+candles`
+- `https://torahlm.org/md/search?q=%D7%A9%D7%91%D7%AA` (Hebrew works too — niqqud and common spelling variants like shabbos/shabbat resolve automatically)
+- `https://torahlm.org/md/search?q=shofar&type=halachipedia` (one corpus only)
+- `https://torahlm.org/md/search?q=mishnah+berurah&type=title` (find a work by name — "which book is this?")
+- `https://torahlm.org/md/search?q=candles&book=Berakhot` (search inside one book)
+- `https://torahlm.org/md/search?q=candles&book=Talmud` (or inside a whole category)
+- `https://torahlm.org/md/search?type=shiur&parsha=Noach` (shiurim filters work without `q` — "list shiurim on parshat Noach")
 
 Query parameters:
 
@@ -218,17 +218,23 @@ Query parameters:
 | `?book=` | Scope to one work or category — applies to **both** the book text search and shiurim. Accepts a title (any alias, English or Hebrew) or a category branch: `book=Berakhot`, `book=משנה ברורה`, `book=Talmud`, `book=Tanakh/Torah` |
 | `?teacher=` `?parsha=` `?daf=` `?category=` | Shiurim filters — combine with `q`, or use alone to list matching episodes |
 
-To search within a specific book, pass `book=` with `q=`; an unknown name is reported rather than silently widened to the whole library. Shiur results include teacher, series, a snippet, and direct audio/video/source links — episode search for TorahApp content is a plain API any client can call. `type=book` with no `book=` returns the original books-only search output.
+To search within a specific book, pass `book=` with `q=`; an unknown name is reported rather than silently widened to the whole library. Teacher filtering matches all supplied name tokens, so `Schachter` and reordered names work without requiring an exact phrase. Shiur results include teacher, series, a snippet, and direct audio/video/source links — episode search for TorahApp content is a plain API any client can call. `type=book` with no `book=` returns the original books-only search output.
+
+`/json/search` returns the same results as typed fields, one key per corpus —
+shapes in `https://torahlm.org/reference.md`.
+
+`query.type` echoes back as an **array**, normalized and sorted, even when you
+passed a single `type=`.
 
 ### Words API (Dictionary)
 
 Look up dictionary definitions for Hebrew words:
 
 ```
-https://torahlm.org/words/{word}
+https://torahlm.org/md/word/{word}
 ```
 
-Example: `https://torahlm.org/words/בראשית` (`/dictionary/{word}` works too)
+Example: `https://torahlm.org/md/word/בראשית`
 
 Returns entries from multiple lexicons (Jastrow, BDB, Klein, etc.).
 
@@ -237,32 +243,54 @@ Returns entries from multiple lexicons (Jastrow, BDB, Klein, etc.).
 Practical halacha articles from Halachipedia, as clean Markdown:
 
 ```
-https://torahlm.org/halachipedia            # Index of all pages
-https://torahlm.org/halachipedia/{page}
+https://torahlm.org/md/halachipedia            # Index of all pages
+https://torahlm.org/md/halachipedia/{page}
 ```
 
 Examples:
-- `https://torahlm.org/halachipedia/Shabbat`
-- `https://torahlm.org/halachipedia/Making_Early_Shabbat` (underscores = spaces)
+- `https://torahlm.org/md/halachipedia/Shabbat`
+- `https://torahlm.org/md/halachipedia/Shabbat_Candles` (underscores = spaces)
 
 Page names are flexible: case and punctuation variants and wiki redirect names resolve automatically.
 
+Articles can be long (Borer is 46 KB). Two optional parameters narrow the response:
+
+| Parameter | Description |
+|-----------|-------------|
+| `?section=` | Return only that section, by its heading — e.g. `?section=Silverware` (1 KB instead of 46 KB). Search results name the section they matched |
+| `?references=0` | Drop the `## References` citations block — often half the article |
+
 ### Shiurim (Torah Podcasts)
 
-Browse Torah audio classes from YUTorah, OUTorah, and other sources. Podcast and episode ids match TorahApp share URLs (`torahapp.org/share/p/...` works here too, as does `/shiurim/` in place of `/p/`):
+Browse Torah audio classes from YUTorah, OUTorah, and other sources. Podcast and episode ids match TorahApp share URLs:
 
 ```
-https://torahlm.org/p/{podcastId}                 # Episode listing
-https://torahlm.org/p/{podcastId}/e/{episodeId}   # Single episode
-https://torahlm.org/p/{podcastId}?e={episodeId}   # Episode id as query param
+https://torahlm.org/md/shiurim/{podcastId}                 # Episode listing
+https://torahlm.org/md/shiurim/{podcastId}/e/{episodeId}   # Single episode
+https://torahlm.org/md/shiurim/{podcastId}?e={episodeId}   # Episode id as query param
 ```
 
 Examples:
-- `https://torahlm.org/p/YU_80714_perek_hatecheiles_shiur` - all episodes of a series
-- `https://torahlm.org/p/YU_80714_perek_hatecheiles_shiur/e/yu:814763` - one episode
-- `https://torahlm.org/p/OU_4106?e=http%3A%2F%2Foutorah.org%2Fp%2F87584` - episode ids that are URLs (OUTorah) go in the `?e=` query param
+- `https://torahlm.org/md/shiurim/YU_80714_perek_hatecheiles_shiur` - all episodes of a series
+- `https://torahlm.org/md/shiurim/YU_80714_perek_hatecheiles_shiur/e/yu:814763` - one episode
+- `https://torahlm.org/md/shiurim/OU_4106?e=http%3A%2F%2Foutorah.org%2Fp%2F87584` - episode ids that are URLs (OUTorah) go in the `?e=` query param
 
 Episode listings accept `?limit=N` (default 100). Returns episode titles, dates, durations, audio links, and related book/parsha metadata.
+
+### Calendar and Zmanim
+
+Computed by TorahLM itself; nothing is fetched from another calendar service.
+
+```
+https://torahlm.org/md/calendar?date={YYYY-MM-DD}
+https://torahlm.org/md/zmanim?place={place}&date={YYYY-MM-DD}
+https://torahlm.org/md/zmanim?lat={lat}&lon={lon}
+```
+
+- `/calendar` gives the Hebrew date before and after sunset, holidays and special days that day and in the next 30 days, the Torah reading for that week's Shabbat (every aliyah, maftir and haftarah), and the daily learning schedules: Daf Yomi, Mishna Yomi, Rambam, Nach Yomi and Tehillim, or with `detailed=1` all 21 (Yerushalmi Yomi, Chofetz Chaim, Sefer HaMitzvot, Kitzur Shulchan Arukh and more). Each reference links to TorahApp and gives its `get_text` path. Where Israel and the diaspora differ, both are shown. With no `date` it uses today in UTC, so pass the user's own date when you know it.
+- `/zmanim` takes `place` (a town, "Town, State", "Town, Country", Hebrew names, or a US ZIP) or `lat`/`lon` in decimal degrees (west and south are negative), or both, which are cross-checked. The answer names the place it used and how far the coordinates are from it, the time zone (always worked out from the location, never taken from the caller), the current time there, and every zman with the time until it; `detailed=1` adds the less common opinions (Magen Avraham 72 minutes, 3-star nightfall, midnight). A name shared by several comparable places is an error that lists them; a name not found suggests close spellings. With no `date` it uses today at the place.
+- Zmanim are for sea level, rounded to the minute toward the safe side (deadlines earlier, earliest times later), and include candle lighting, havdalah and fast times on the days they apply. `/json/zmanim` gives each time as ISO 8601 with its UTC offset; for today each also has `passed` and `inMinutes` (negative once passed), plus `next` and `nextInMinutes` when its next occurrence is another moment (tomorrow's).
+- Place data: [GeoNames](https://www.geonames.org) (CC-BY 4.0).
 
 ### MCP Server
 
@@ -272,9 +300,22 @@ TorahLM speaks the Model Context Protocol, so agents can use it as a tool server
 POST https://torahlm.org/mcp
 ```
 
-Tools: `get_text`, `get_links`, `lookup_word`, `get_halachipedia`, `search`, `lookup` — each returns the same Markdown as the corresponding HTTP endpoint above.
+**Authentication:** optional. Every tool works without signing in except the source sheet tools (below) and `my_torahapp_activity`, which reads the user's own TorahApp learning (stats, progress, activity by week, month or year). They use OAuth (scopes `sheets` and `torahapp_activity`): the first call asks the user to sign in with the Google or Apple account they use in TorahApp. These tools are listed before sign-in too, and ask for it when called.
 
-Notes: `get_text` takes either `book` (+ optional `ref`/`section`) or `path` — any path the text API accepts, e.g. `Genesis/r/1:1` or `Genesis.1.1` (handy for pasted share links); with only `book` it returns the book overview / table of contents. `search` takes the same `type`, `limit`, and shiurim-filter (`teacher`/`book`/`parsha`/`daf`/`category`) parameters as the Search endpoint above. `lookup` is a smart router — pass any free-form query (reference, halacha topic, single word, or phrase) and it picks the right tool and returns that result. All tools are read-only.
+Tools: `get_text`, `get_links`, `lookup_word`, `get_halachipedia`, `search`, `get_jewish_calendar`, `get_zmanim`, `lookup` — each returns the same Markdown as the corresponding HTTP request after MCP's defaults are materialized.
+
+**Source sheets** (signed in): `my_sheets` finds and reads the user's sheets, `save_sheet` makes, copies or changes one, `manage_sheet` shares one, approves people who ask to join, or deletes it, and `show_sheet` shows one as a card. Earlier versions of a sheet are kept for 30 days: `my_sheets` with `history` lists them, and `save_sheet` with `restore_version` puts one back when the user asks. The user can edit the same sheets, and see their version history, at `https://torahlm.org/sheets`.
+
+`show_text` displays texts to the user as a card in the chat (an MCP App): Hebrew and English, each linked to TorahApp. Call it when the user asks to see a text or a Talmud page, or when the answer is about one passage; otherwise offer to show the cited texts instead of showing them unasked. Call it once, with the refs the answer cited (`refs`, ranges like `Genesis 1:1-5` allowed; optional `lang` and `layout` — `default` (TorahLM picks), `standard`, or `daf` for a Talmud amud as printed — set where the card starts; the user can switch language and layout on the card). The model gets back only the list of refs shown, so it does not replace `get_text`. Clients without MCP App support get the same list as TorahApp links.
+
+MCP is bounded by default because its results enter model context directly:
+
+- `get_text`: `maxBytes=32768` (32 KiB, roughly 10,900 TorahLM tokens).
+- `lookup`: applies the matching default when it routes to text. Its `offset` and `maxBytes` arguments continue or resize that result.
+
+Packing is best-effort: segments are never split. If the first item alone exceeds 32 KiB it is returned complete with a size notice. Follow the executable `offset` continuation to read the next window; text offsets are stable only within one data generation. An explicit `maxBytes` replaces the default. HTTP and `/json` remain unbounded unless you pass `max_bytes` yourself. Whole Halachipedia articles are also unchanged and can be large; use `section` for a focused result. References remain included by default.
+
+Notes: `get_text` takes either `book` (+ optional `ref`/`section`) or `path` — any path the text API accepts, e.g. `Genesis/r/1:1` or `Genesis.1.1` (handy for pasted share links); with only `book` it returns the book overview / table of contents, ignoring window arguments. A bare named `/s/` section is a passage and is windowable. `search` takes the same `type`, `limit`, and shiurim-filter (`teacher`/`book`/`parsha`/`daf`/`category`) parameters as the Search endpoint above. `lookup` is a smart router — pass any free-form query (reference, halacha topic, single word, or phrase) and it reports which branch it chose and why. Use direct tools when the resource type is already known. All of these tools are read-only except `save_sheet` and `manage_sheet`, which change only the user's own source sheets and the sheets shared with them for editing.
 
 ---
 
@@ -287,15 +328,13 @@ NotebookLM source files are numbered by collection:
 - **0201+** — Halachipedia: practical halacha articles from halachipedia.com,
   combined alphabetically; each file opens with a Contents index of the pages it holds
 - **1001+** — Sefaria texts: Tanakh, Talmud, Mishnah, Midrash, commentaries,
-  halacha, and more, combined by category. The curated core selection comes first;
-  `specs/notebook_v1_manifest.yaml` in the pipeline repo records the exact upload set.
-- **3001+** — Dicta library books (dicta.org.il), kept in the TorahLM-dicta repo
+  halacha, and more, combined by category. The curated core selection comes first.
+- **3001+** — Dicta library books (dicta.org.il), in a separate notebook
 - **4001+** — Shiurim per-series episode listings
 
 The per-book Markdown and these NotebookLM sources are public in the
-TorahLM-download GitHub repo (see Links above). The underlying API data and the
-Dicta mirror live in private repos; the texts are served publicly through the
-TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
+TorahLM-download GitHub repo (see Links above). The texts are also served through
+the TorahLM.org API, documented at https://torahlm.org/skill.md.
 
 
 ---
@@ -304,63 +343,63 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 ## NotebookLM Source Files (Sefaria)
 
 
-720 source files from Sefaria:
+725 source files from Sefaria:
 
 
 ### Tanakh
 
-- 1001_Tanakh_1.md (433,118 words)
-- 1002_Tanakh_2.md (478,791 words)
-- 1003_Tanakh_3.md (506,996 words)
-- 1004_Tanakh_4.md (333,224 words)
+- 1001_Tanakh_1.md (433,776 words)
+- 1002_Tanakh_2.md (480,874 words)
+- 1003_Tanakh_3.md (445,343 words)
+- 1004_Tanakh_4.md (398,872 words)
 
 ### Talmud Bavli
 
-- 1005_Talmud_Bavli_1_Shabbat.md (507,738 words)
-- 1006_Talmud_Bavli_2.md (506,331 words)
-- 1007_Talmud_Bavli_3.md (505,989 words)
-- 1008_Talmud_Bavli_4.md (507,430 words)
-- 1009_Talmud_Bavli_5.md (507,923 words)
-- 1010_Talmud_Bavli_6.md (492,892 words)
+- 1005_Talmud_Bavli_1_Shabbat.md (507,743 words)
+- 1006_Talmud_Bavli_2.md (506,334 words)
+- 1007_Talmud_Bavli_3.md (505,990 words)
+- 1008_Talmud_Bavli_4.md (507,433 words)
+- 1009_Talmud_Bavli_5.md (507,918 words)
+- 1010_Talmud_Bavli_6.md (492,901 words)
 - 1011_Talmud_Bavli_7_Bava_Batra.md (490,036 words)
-- 1012_Talmud_Bavli_8.md (495,255 words)
-- 1013_Talmud_Bavli_9_Pesachim.md (461,003 words)
+- 1012_Talmud_Bavli_8.md (495,243 words)
+- 1013_Talmud_Bavli_9_Pesachim.md (460,996 words)
 - 1014_Talmud_Bavli_10_Menachot.md (459,609 words)
 - 1015_Talmud_Bavli_11.md (505,983 words)
-- 1016_Talmud_Bavli_12.md (502,026 words)
-- 1017_Talmud_Bavli_13.md (492,246 words)
-- 1018_Talmud_Bavli_14.md (505,836 words)
+- 1016_Talmud_Bavli_12.md (502,027 words)
+- 1017_Talmud_Bavli_13.md (492,251 words)
+- 1018_Talmud_Bavli_14.md (505,837 words)
 - 1019_Talmud_Bavli_15.md (491,005 words)
-- 1020_Talmud_Bavli_16.md (476,081 words)
-- 1021_Talmud_Bavli_17.md (502,597 words)
-- 1022_Talmud_Bavli_18.md (504,539 words)
-- 1023_Talmud_Bavli_19.md (506,666 words)
-- 1024_Talmud_Bavli_20.md (446,068 words)
-- 1025_Talmud_Bavli_21.md (455,880 words)
+- 1020_Talmud_Bavli_16.md (476,126 words)
+- 1021_Talmud_Bavli_17.md (502,613 words)
+- 1022_Talmud_Bavli_18.md (504,540 words)
+- 1023_Talmud_Bavli_19.md (506,669 words)
+- 1024_Talmud_Bavli_20.md (446,070 words)
+- 1025_Talmud_Bavli_21.md (455,881 words)
 
 ### Talmud Yerushalmi
 
-- 1026_Talmud_Yerushalmi_1.md (508,002 words)
-- 1027_Talmud_Yerushalmi_2.md (506,523 words)
-- 1028_Talmud_Yerushalmi_3.md (497,908 words)
-- 1029_Talmud_Yerushalmi_4.md (503,514 words)
-- 1030_Talmud_Yerushalmi_5.md (504,091 words)
-- 1031_Talmud_Yerushalmi_6.md (504,580 words)
-- 1032_Talmud_Yerushalmi_7.md (466,507 words)
-- 1033_Talmud_Yerushalmi_8.md (492,146 words)
+- 1026_Talmud_Yerushalmi_1.md (507,672 words)
+- 1027_Talmud_Yerushalmi_2.md (506,637 words)
+- 1028_Talmud_Yerushalmi_3.md (498,067 words)
+- 1029_Talmud_Yerushalmi_4.md (503,979 words)
+- 1030_Talmud_Yerushalmi_5.md (504,337 words)
+- 1031_Talmud_Yerushalmi_6.md (504,708 words)
+- 1032_Talmud_Yerushalmi_7.md (466,606 words)
+- 1033_Talmud_Yerushalmi_8.md (492,278 words)
 
 ### Mishnah
 
-- 1034_Mishnah_1.md (496,502 words)
-- 1035_Mishnah_2.md (449,609 words)
+- 1034_Mishnah_1.md (496,503 words)
+- 1035_Mishnah_2.md (450,234 words)
 
 ### Mishnah Commentary Rambam And Bartenura
 
-- 1036_Mishnah_Commentary_Rambam_And_Bartenura_1.md (508,271 words)
-- 1037_Mishnah_Commentary_Rambam_And_Bartenura_2.md (507,205 words)
-- 1038_Mishnah_Commentary_Rambam_And_Bartenura_3.md (506,749 words)
-- 1039_Mishnah_Commentary_Rambam_And_Bartenura_4.md (506,841 words)
-- 1040_Mishnah_Commentary_Rambam_And_Bartenura_5.md (504,227 words)
+- 1036_Mishnah_Commentary_Rambam_And_Bartenura_1.md (508,293 words)
+- 1037_Mishnah_Commentary_Rambam_And_Bartenura_2.md (507,220 words)
+- 1038_Mishnah_Commentary_Rambam_And_Bartenura_3.md (506,760 words)
+- 1039_Mishnah_Commentary_Rambam_And_Bartenura_4.md (507,112 words)
+- 1040_Mishnah_Commentary_Rambam_And_Bartenura_5.md (505,818 words)
 
 ### Mishnah Commentary Tosafot Yom Tov
 
@@ -369,824 +408,824 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 ### Tanakh Targum
 
 - 1042_Tanakh_Targum_1.md (480,241 words)
-- 1043_Tanakh_Targum_2.md (462,287 words)
+- 1043_Tanakh_Targum_2.md (462,278 words)
 
 ### Tanakh Commentary Rashi
 
-- 1044_Tanakh_Commentary_Rashi_1.md (507,231 words)
-- 1045_Tanakh_Commentary_Rashi_2.md (507,026 words)
-- 1046_Tanakh_Commentary_Rashi_3.md (504,624 words)
-- 1047_Tanakh_Commentary_Rashi_4.md (387,652 words)
+- 1044_Tanakh_Commentary_Rashi_1.md (507,235 words)
+- 1045_Tanakh_Commentary_Rashi_2.md (507,067 words)
+- 1046_Tanakh_Commentary_Rashi_3.md (504,590 words)
+- 1047_Tanakh_Commentary_Rashi_4.md (387,673 words)
 
 ### Talmud Bavli Commentary Rashi
 
-- 1048_Talmud_Bavli_Commentary_Rashi_1.md (502,199 words)
-- 1049_Talmud_Bavli_Commentary_Rashi_2.md (486,638 words)
-- 1050_Talmud_Bavli_Commentary_Rashi_3.md (494,122 words)
-- 1051_Talmud_Bavli_Commentary_Rashi_4.md (499,830 words)
-- 1052_Talmud_Bavli_Commentary_Rashi_5.md (488,459 words)
-- 1053_Talmud_Bavli_Commentary_Rashi_6.md (503,103 words)
-- 1054_Talmud_Bavli_Commentary_Rashi_7.md (279,403 words)
+- 1048_Talmud_Bavli_Commentary_Rashi_1.md (502,486 words)
+- 1049_Talmud_Bavli_Commentary_Rashi_2.md (486,741 words)
+- 1050_Talmud_Bavli_Commentary_Rashi_3.md (494,125 words)
+- 1051_Talmud_Bavli_Commentary_Rashi_4.md (499,831 words)
+- 1052_Talmud_Bavli_Commentary_Rashi_5.md (488,553 words)
+- 1053_Talmud_Bavli_Commentary_Rashi_6.md (503,744 words)
+- 1054_Talmud_Bavli_Commentary_Rashi_7.md (279,427 words)
 
 ### Talmud Bavli Commentary Tosafot
 
-- 1055_Talmud_Bavli_Commentary_Tosafot_1.md (491,465 words)
-- 1056_Talmud_Bavli_Commentary_Tosafot_2.md (496,385 words)
-- 1057_Talmud_Bavli_Commentary_Tosafot_3_on_Ketubot.md (458,334 words)
-- 1058_Talmud_Bavli_Commentary_Tosafot_4.md (508,263 words)
-- 1059_Talmud_Bavli_Commentary_Tosafot_5.md (464,863 words)
-- 1060_Talmud_Bavli_Commentary_Tosafot_6.md (461,385 words)
-- 1061_Talmud_Bavli_Commentary_Tosafot_7_on_Bava_Batra.md (503,345 words)
-- 1062_Talmud_Bavli_Commentary_Tosafot_8.md (508,352 words)
-- 1063_Talmud_Bavli_Commentary_Tosafot_9.md (485,688 words)
+- 1055_Talmud_Bavli_Commentary_Tosafot_1.md (504,838 words)
+- 1056_Talmud_Bavli_Commentary_Tosafot_2.md (496,406 words)
+- 1057_Talmud_Bavli_Commentary_Tosafot_3.md (505,393 words)
+- 1058_Talmud_Bavli_Commentary_Tosafot_4.md (508,283 words)
+- 1059_Talmud_Bavli_Commentary_Tosafot_5.md (492,286 words)
+- 1060_Talmud_Bavli_Commentary_Tosafot_6.md (490,667 words)
+- 1061_Talmud_Bavli_Commentary_Tosafot_7_on_Bava_Batra.md (503,569 words)
+- 1062_Talmud_Bavli_Commentary_Tosafot_8.md (486,754 words)
+- 1063_Talmud_Bavli_Commentary_Tosafot_9.md (393,391 words)
 
 ### Tanakh Commentary Ibn Ezra
 
-- 1064_Tanakh_Commentary_Ibn_Ezra_1.md (507,100 words)
-- 1065_Tanakh_Commentary_Ibn_Ezra_2.md (507,900 words)
-- 1066_Tanakh_Commentary_Ibn_Ezra_3.md (460,803 words)
+- 1064_Tanakh_Commentary_Ibn_Ezra_1.md (506,853 words)
+- 1065_Tanakh_Commentary_Ibn_Ezra_2.md (504,677 words)
+- 1066_Tanakh_Commentary_Ibn_Ezra_3.md (466,233 words)
 
 ### Tanakh Commentary Rashbam And Malbim Beur
 
-- 1067_Tanakh_Commentary_Rashbam_And_Malbim_Beur.md (411,682 words)
+- 1067_Tanakh_Commentary_Rashbam_And_Malbim_Beur.md (411,563 words)
 
 ### Tanakh Commentary Acharonim Additional
 
 - 1068_Tanakh_Commentary_Acharonim_Additional_1.md (508,433 words)
-- 1069_Tanakh_Commentary_Acharonim_Additional_2.md (507,480 words)
-- 1070_Tanakh_Commentary_Acharonim_Additional_3_Torah_Temimah_on_Torah.md (349,564 words)
-- 1071_Tanakh_Commentary_Acharonim_Additional_4.md (508,072 words)
-- 1072_Tanakh_Commentary_Acharonim_Additional_5.md (508,470 words)
-- 1073_Tanakh_Commentary_Acharonim_Additional_6.md (508,494 words)
-- 1074_Tanakh_Commentary_Acharonim_Additional_7.md (508,496 words)
-- 1075_Tanakh_Commentary_Acharonim_Additional_8.md (503,621 words)
-- 1076_Tanakh_Commentary_Acharonim_Additional_9.md (506,535 words)
+- 1069_Tanakh_Commentary_Acharonim_Additional_2.md (507,891 words)
+- 1070_Tanakh_Commentary_Acharonim_Additional_3_Torah_Temimah_on_Torah.md (352,997 words)
+- 1071_Tanakh_Commentary_Acharonim_Additional_4.md (507,844 words)
+- 1072_Tanakh_Commentary_Acharonim_Additional_5.md (508,506 words)
+- 1073_Tanakh_Commentary_Acharonim_Additional_6.md (508,136 words)
+- 1074_Tanakh_Commentary_Acharonim_Additional_7.md (501,041 words)
+- 1075_Tanakh_Commentary_Acharonim_Additional_8.md (505,455 words)
+- 1076_Tanakh_Commentary_Acharonim_Additional_9.md (507,989 words)
 
 ### Tanakh Commentary Classical Collected
 
-- 1077_Tanakh_Commentary_Classical_Collected_1.md (506,957 words)
-- 1078_Tanakh_Commentary_Classical_Collected_2.md (505,837 words)
-- 1079_Tanakh_Commentary_Classical_Collected_3.md (501,790 words)
-- 1080_Tanakh_Commentary_Classical_Collected_4.md (506,242 words)
-- 1081_Tanakh_Commentary_Classical_Collected_5.md (508,046 words)
-- 1082_Tanakh_Commentary_Classical_Collected_6.md (499,552 words)
-- 1083_Tanakh_Commentary_Classical_Collected_7.md (503,983 words)
-- 1084_Tanakh_Commentary_Classical_Collected_8.md (508,262 words)
-- 1085_Tanakh_Commentary_Classical_Collected_9.md (502,623 words)
+- 1077_Tanakh_Commentary_Classical_Collected_1.md (507,957 words)
+- 1078_Tanakh_Commentary_Classical_Collected_2.md (508,195 words)
+- 1079_Tanakh_Commentary_Classical_Collected_3.md (508,050 words)
+- 1080_Tanakh_Commentary_Classical_Collected_4.md (508,296 words)
+- 1081_Tanakh_Commentary_Classical_Collected_5.md (508,442 words)
+- 1082_Tanakh_Commentary_Classical_Collected_6.md (508,362 words)
+- 1083_Tanakh_Commentary_Classical_Collected_7.md (508,164 words)
+- 1084_Tanakh_Commentary_Classical_Collected_8.md (508,374 words)
+- 1085_Tanakh_Commentary_Classical_Collected_9.md (496,643 words)
 
 ### Tanakh Commentary Rishonim
 
-- 1086_Tanakh_Commentary_Rishonim_1.md (508,469 words)
-- 1087_Tanakh_Commentary_Rishonim_2.md (508,468 words)
-- 1088_Tanakh_Commentary_Rishonim_3.md (508,072 words)
-- 1089_Tanakh_Commentary_Rishonim_4_Rabbeinu_Bahya.md (453,852 words)
-- 1090_Tanakh_Commentary_Rishonim_5_Rabbeinu_Bahya.md (263,325 words)
-- 1091_Tanakh_Commentary_Rishonim_6_Rabbeinu_Bahya.md (296,569 words)
-- 1092_Tanakh_Commentary_Rishonim_7.md (508,283 words)
-- 1093_Tanakh_Commentary_Rishonim_8.md (506,231 words)
-- 1094_Tanakh_Commentary_Rishonim_9.md (508,525 words)
-- 1095_Tanakh_Commentary_Rishonim_10.md (507,612 words)
-- 1096_Tanakh_Commentary_Rishonim_11.md (505,919 words)
-- 1097_Tanakh_Commentary_Rishonim_12.md (506,060 words)
-- 1098_Tanakh_Commentary_Rishonim_13.md (507,692 words)
-- 1099_Tanakh_Commentary_Rishonim_14.md (508,487 words)
-- 1100_Tanakh_Commentary_Rishonim_15_Abarbanel_on_Torah.md (398,163 words)
-- 1101_Tanakh_Commentary_Rishonim_16.md (508,491 words)
-- 1102_Tanakh_Commentary_Rishonim_17.md (508,401 words)
-- 1103_Tanakh_Commentary_Rishonim_18.md (507,602 words)
+- 1086_Tanakh_Commentary_Rishonim_1.md (508,501 words)
+- 1087_Tanakh_Commentary_Rishonim_2.md (508,475 words)
+- 1088_Tanakh_Commentary_Rishonim_3.md (508,591 words)
+- 1089_Tanakh_Commentary_Rishonim_4_Rabbeinu_Bahya.md (454,555 words)
+- 1090_Tanakh_Commentary_Rishonim_5_Rabbeinu_Bahya.md (263,664 words)
+- 1091_Tanakh_Commentary_Rishonim_6_Rabbeinu_Bahya.md (296,958 words)
+- 1092_Tanakh_Commentary_Rishonim_7.md (508,142 words)
+- 1093_Tanakh_Commentary_Rishonim_8.md (506,609 words)
+- 1094_Tanakh_Commentary_Rishonim_9.md (507,590 words)
+- 1095_Tanakh_Commentary_Rishonim_10.md (508,208 words)
+- 1096_Tanakh_Commentary_Rishonim_11.md (508,382 words)
+- 1097_Tanakh_Commentary_Rishonim_12.md (507,661 words)
+- 1098_Tanakh_Commentary_Rishonim_13.md (508,539 words)
+- 1099_Tanakh_Commentary_Rishonim_14.md (508,584 words)
+- 1100_Tanakh_Commentary_Rishonim_15_Abarbanel_on_Torah.md (398,204 words)
+- 1101_Tanakh_Commentary_Rishonim_16.md (506,119 words)
+- 1102_Tanakh_Commentary_Rishonim_17.md (505,636 words)
+- 1103_Tanakh_Commentary_Rishonim_18.md (507,288 words)
 - 1104_Tanakh_Commentary_Rishonim_19.md (505,515 words)
-- 1105_Tanakh_Commentary_Rishonim_20.md (508,049 words)
-- 1106_Tanakh_Commentary_Rishonim_21.md (506,905 words)
-- 1107_Tanakh_Commentary_Rishonim_22.md (507,098 words)
+- 1105_Tanakh_Commentary_Rishonim_20.md (507,863 words)
+- 1106_Tanakh_Commentary_Rishonim_21.md (506,914 words)
+- 1107_Tanakh_Commentary_Rishonim_22.md (501,771 words)
 
 ### Tanakh Commentary Malbim
 
-- 1108_Tanakh_Commentary_Malbim_1.md (506,312 words)
-- 1109_Tanakh_Commentary_Malbim_2.md (508,124 words)
-- 1110_Tanakh_Commentary_Malbim_3.md (506,619 words)
-- 1111_Tanakh_Commentary_Malbim_4.md (502,549 words)
-- 1112_Tanakh_Commentary_Malbim_5.md (504,660 words)
+- 1108_Tanakh_Commentary_Malbim_1.md (508,202 words)
+- 1109_Tanakh_Commentary_Malbim_2.md (506,623 words)
+- 1110_Tanakh_Commentary_Malbim_3.md (501,677 words)
+- 1111_Tanakh_Commentary_Malbim_4.md (497,840 words)
+- 1112_Tanakh_Commentary_Malbim_5.md (498,932 words)
+- 1113_Tanakh_Commentary_Malbim_6.md (441,056 words)
 
 ### Tanakh Commentary Additional Classics
 
-- 1113_Tanakh_Commentary_Additional_Classics_1.md (508,541 words)
-- 1114_Tanakh_Commentary_Additional_Classics_2.md (502,658 words)
+- 1114_Tanakh_Commentary_Additional_Classics_1.md (505,938 words)
+- 1115_Tanakh_Commentary_Additional_Classics_2.md (504,590 words)
 
 ### Halakhah Shulchan Arukh
 
-- 1115_Halakhah_Shulchan_Arukh_1_Orach_Chayim.md (507,410 words)
-- 1116_Halakhah_Shulchan_Arukh_2.md (508,345 words)
-- 1117_Halakhah_Shulchan_Arukh_3.md (477,966 words)
-- 1118_Halakhah_Shulchan_Arukh_4_Choshen_Mishpat.md (435,730 words)
-- 1119_Halakhah_Shulchan_Arukh_5_Tur.md (492,034 words)
-- 1120_Halakhah_Shulchan_Arukh_6.md (300,508 words)
+- 1116_Halakhah_Shulchan_Arukh_1_Orach_Chayim.md (508,306 words)
+- 1117_Halakhah_Shulchan_Arukh_2.md (403,235 words)
+- 1118_Halakhah_Shulchan_Arukh_3_Yoreh_Deah.md (465,720 words)
+- 1119_Halakhah_Shulchan_Arukh_4_Choshen_Mishpat.md (435,787 words)
+- 1120_Halakhah_Shulchan_Arukh_5_Tur.md (490,945 words)
+- 1121_Halakhah_Shulchan_Arukh_6_Tur.md (299,470 words)
 
 ### Halakhah Peninei Halakhah
 
-- 1121_Halakhah_Peninei_Halakhah_1.md (450,874 words)
-- 1122_Halakhah_Peninei_Halakhah_2.md (496,222 words)
-- 1123_Halakhah_Peninei_Halakhah_3.md (449,910 words)
-- 1124_Halakhah_Peninei_Halakhah_4.md (479,427 words)
-- 1125_Halakhah_Peninei_Halakhah_5.md (451,002 words)
-- 1126_Halakhah_Peninei_Halakhah_6.md (480,789 words)
+- 1122_Halakhah_Peninei_Halakhah_1.md (507,505 words)
+- 1123_Halakhah_Peninei_Halakhah_2.md (504,715 words)
+- 1124_Halakhah_Peninei_Halakhah_3.md (483,230 words)
+- 1125_Halakhah_Peninei_Halakhah_4.md (492,283 words)
+- 1126_Halakhah_Peninei_Halakhah_5.md (461,643 words)
+- 1127_Halakhah_Peninei_Halakhah_6.md (479,201 words)
 
 ### Halakhah Mishneh Torah
 
-- 1127_Halakhah_Mishneh_Torah_1.md (503,672 words)
-- 1128_Halakhah_Mishneh_Torah_2.md (479,702 words)
-- 1129_Halakhah_Mishneh_Torah_3.md (505,799 words)
-- 1130_Halakhah_Mishneh_Torah_4.md (486,315 words)
-- 1131_Halakhah_Mishneh_Torah_5.md (486,732 words)
-- 1132_Halakhah_Mishneh_Torah_6.md (487,158 words)
-- 1133_Halakhah_Mishneh_Torah_7.md (482,043 words)
-- 1134_Halakhah_Mishneh_Torah_8.md (416,677 words)
+- 1128_Halakhah_Mishneh_Torah_1.md (503,976 words)
+- 1129_Halakhah_Mishneh_Torah_2.md (473,047 words)
+- 1130_Halakhah_Mishneh_Torah_3.md (506,065 words)
+- 1131_Halakhah_Mishneh_Torah_4.md (486,564 words)
+- 1132_Halakhah_Mishneh_Torah_5.md (486,968 words)
+- 1133_Halakhah_Mishneh_Torah_6.md (487,218 words)
+- 1134_Halakhah_Mishneh_Torah_7.md (482,068 words)
+- 1135_Halakhah_Mishneh_Torah_8.md (416,765 words)
 
 ### Halakhah Shulchan Arukh Commentaries
 
-- 1135_Halakhah_Shulchan_Arukh_Commentaries_1_Mishnah_Berurah.md (507,806 words)
-- 1136_Halakhah_Shulchan_Arukh_Commentaries_2.md (505,550 words)
-- 1137_Halakhah_Shulchan_Arukh_Commentaries_3.md (506,295 words)
-- 1138_Halakhah_Shulchan_Arukh_Commentaries_4_Arukh_HaShulchan.md (508,449 words)
-- 1139_Halakhah_Shulchan_Arukh_Commentaries_5_Arukh_HaShulchan.md (508,497 words)
-- 1140_Halakhah_Shulchan_Arukh_Commentaries_6_Arukh_HaShulchan.md (508,481 words)
-- 1141_Halakhah_Shulchan_Arukh_Commentaries_7_Arukh_HaShulchan.md (508,374 words)
-- 1142_Halakhah_Shulchan_Arukh_Commentaries_8_Arukh_HaShulchan.md (508,537 words)
-- 1143_Halakhah_Shulchan_Arukh_Commentaries_9_Arukh_HaShulchan.md (508,345 words)
-- 1144_Halakhah_Shulchan_Arukh_Commentaries_10_Arukh_HaShulchan.md (508,410 words)
-- 1145_Halakhah_Shulchan_Arukh_Commentaries_11.md (507,725 words)
-- 1146_Halakhah_Shulchan_Arukh_Commentaries_12.md (506,430 words)
-- 1147_Halakhah_Shulchan_Arukh_Commentaries_13_Siftei_Kohen_on_Shulchan_Arukh_Choshen_Mishpat.md (507,828 words)
-- 1148_Halakhah_Shulchan_Arukh_Commentaries_14.md (499,148 words)
-- 1149_Halakhah_Shulchan_Arukh_Commentaries_15_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (499,352 words)
-- 1150_Halakhah_Shulchan_Arukh_Commentaries_16_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (508,145 words)
-- 1151_Halakhah_Shulchan_Arukh_Commentaries_17_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (501,042 words)
-- 1152_Halakhah_Shulchan_Arukh_Commentaries_18_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (508,583 words)
-- 1153_Halakhah_Shulchan_Arukh_Commentaries_19.md (502,382 words)
-- 1154_Halakhah_Shulchan_Arukh_Commentaries_20_Peri_Megadim_on_Orach_Chayim.md (508,568 words)
-- 1155_Halakhah_Shulchan_Arukh_Commentaries_21_Peri_Megadim_on_Orach_Chayim.md (508,266 words)
-- 1156_Halakhah_Shulchan_Arukh_Commentaries_22.md (508,288 words)
-- 1157_Halakhah_Shulchan_Arukh_Commentaries_23.md (507,891 words)
-- 1158_Halakhah_Shulchan_Arukh_Commentaries_24.md (505,131 words)
-- 1159_Halakhah_Shulchan_Arukh_Commentaries_25.md (502,167 words)
-- 1160_Halakhah_Shulchan_Arukh_Commentaries_26_Ketzot_HaChoshen_on_Shulchan_Arukh_Choshen_Mishpat.md (503,762 words)
-- 1161_Halakhah_Shulchan_Arukh_Commentaries_27.md (500,988 words)
-- 1162_Halakhah_Shulchan_Arukh_Commentaries_28_Machatzit_HaShekel_on_Orach_Chayim.md (505,055 words)
-- 1163_Halakhah_Shulchan_Arukh_Commentaries_29.md (508,104 words)
-- 1164_Halakhah_Shulchan_Arukh_Commentaries_30_Meirat_Einayim_on_Shulchan_Arukh_Choshen_Mishpat.md (508,176 words)
-- 1165_Halakhah_Shulchan_Arukh_Commentaries_31.md (508,215 words)
-- 1166_Halakhah_Shulchan_Arukh_Commentaries_32.md (500,201 words)
-- 1167_Halakhah_Shulchan_Arukh_Commentaries_33.md (499,806 words)
-- 1168_Halakhah_Shulchan_Arukh_Commentaries_34_Urim_VeTumim_Tumim.md (504,354 words)
-- 1169_Halakhah_Shulchan_Arukh_Commentaries_35.md (496,931 words)
-- 1170_Halakhah_Shulchan_Arukh_Commentaries_36.md (503,987 words)
-- 1171_Halakhah_Shulchan_Arukh_Commentaries_37.md (507,820 words)
-- 1172_Halakhah_Shulchan_Arukh_Commentaries_38.md (503,555 words)
-- 1173_Halakhah_Shulchan_Arukh_Commentaries_39.md (506,839 words)
-- 1174_Halakhah_Shulchan_Arukh_Commentaries_40.md (504,699 words)
-- 1175_Halakhah_Shulchan_Arukh_Commentaries_41.md (499,813 words)
-- 1176_Halakhah_Shulchan_Arukh_Commentaries_42.md (507,897 words)
-- 1177_Halakhah_Shulchan_Arukh_Commentaries_43.md (502,120 words)
-- 1178_Halakhah_Shulchan_Arukh_Commentaries_44.md (507,628 words)
-- 1179_Halakhah_Shulchan_Arukh_Commentaries_45.md (506,072 words)
-- 1180_Halakhah_Shulchan_Arukh_Commentaries_46.md (501,453 words)
-- 1181_Halakhah_Shulchan_Arukh_Commentaries_47.md (495,605 words)
-- 1182_Halakhah_Shulchan_Arukh_Commentaries_48.md (508,335 words)
-- 1183_Halakhah_Shulchan_Arukh_Commentaries_49.md (506,395 words)
-- 1184_Halakhah_Shulchan_Arukh_Commentaries_50.md (500,070 words)
-- 1185_Halakhah_Shulchan_Arukh_Commentaries_51.md (500,399 words)
-- 1186_Halakhah_Shulchan_Arukh_Commentaries_52.md (206,005 words)
+- 1136_Halakhah_Shulchan_Arukh_Commentaries_1_Mishnah_Berurah.md (507,202 words)
+- 1137_Halakhah_Shulchan_Arukh_Commentaries_2.md (508,311 words)
+- 1138_Halakhah_Shulchan_Arukh_Commentaries_3.md (503,973 words)
+- 1139_Halakhah_Shulchan_Arukh_Commentaries_4_Arukh_HaShulchan.md (508,459 words)
+- 1140_Halakhah_Shulchan_Arukh_Commentaries_5_Arukh_HaShulchan.md (508,512 words)
+- 1141_Halakhah_Shulchan_Arukh_Commentaries_6_Arukh_HaShulchan.md (508,429 words)
+- 1142_Halakhah_Shulchan_Arukh_Commentaries_7_Arukh_HaShulchan.md (508,420 words)
+- 1143_Halakhah_Shulchan_Arukh_Commentaries_8_Arukh_HaShulchan.md (508,579 words)
+- 1144_Halakhah_Shulchan_Arukh_Commentaries_9_Arukh_HaShulchan.md (508,519 words)
+- 1145_Halakhah_Shulchan_Arukh_Commentaries_10_Arukh_HaShulchan.md (508,483 words)
+- 1146_Halakhah_Shulchan_Arukh_Commentaries_11.md (506,585 words)
+- 1147_Halakhah_Shulchan_Arukh_Commentaries_12.md (500,306 words)
+- 1148_Halakhah_Shulchan_Arukh_Commentaries_13_Siftei_Kohen_on_Shulchan_Arukh_Choshen_Mishpat.md (508,348 words)
+- 1149_Halakhah_Shulchan_Arukh_Commentaries_14.md (503,046 words)
+- 1150_Halakhah_Shulchan_Arukh_Commentaries_15_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (502,772 words)
+- 1151_Halakhah_Shulchan_Arukh_Commentaries_16_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (493,034 words)
+- 1152_Halakhah_Shulchan_Arukh_Commentaries_17_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (508,160 words)
+- 1153_Halakhah_Shulchan_Arukh_Commentaries_18_Kaf_HaChayim_on_Shulchan_Arukh_Orach_Chayim.md (495,077 words)
+- 1154_Halakhah_Shulchan_Arukh_Commentaries_19.md (508,188 words)
+- 1155_Halakhah_Shulchan_Arukh_Commentaries_20.md (498,782 words)
+- 1156_Halakhah_Shulchan_Arukh_Commentaries_21_Peri_Megadim_on_Orach_Chayim.md (508,499 words)
+- 1157_Halakhah_Shulchan_Arukh_Commentaries_22_Peri_Megadim_on_Orach_Chayim.md (508,424 words)
+- 1158_Halakhah_Shulchan_Arukh_Commentaries_23.md (507,655 words)
+- 1159_Halakhah_Shulchan_Arukh_Commentaries_24.md (507,891 words)
+- 1160_Halakhah_Shulchan_Arukh_Commentaries_25.md (508,404 words)
+- 1161_Halakhah_Shulchan_Arukh_Commentaries_26.md (507,463 words)
+- 1162_Halakhah_Shulchan_Arukh_Commentaries_27_Ketzot_HaChoshen_on_Shulchan_Arukh_Choshen_Mishpat.md (503,763 words)
+- 1163_Halakhah_Shulchan_Arukh_Commentaries_28.md (493,895 words)
+- 1164_Halakhah_Shulchan_Arukh_Commentaries_29_Machatzit_HaShekel_on_Orach_Chayim.md (505,056 words)
+- 1165_Halakhah_Shulchan_Arukh_Commentaries_30.md (499,540 words)
+- 1166_Halakhah_Shulchan_Arukh_Commentaries_31_Meirat_Einayim_on_Shulchan_Arukh_Choshen_Mishpat.md (508,508 words)
+- 1167_Halakhah_Shulchan_Arukh_Commentaries_32.md (505,942 words)
+- 1168_Halakhah_Shulchan_Arukh_Commentaries_33.md (507,643 words)
+- 1169_Halakhah_Shulchan_Arukh_Commentaries_34.md (502,410 words)
+- 1170_Halakhah_Shulchan_Arukh_Commentaries_35_Urim_VeTumim_Tumim.md (504,354 words)
+- 1171_Halakhah_Shulchan_Arukh_Commentaries_36.md (496,796 words)
+- 1172_Halakhah_Shulchan_Arukh_Commentaries_37.md (497,647 words)
+- 1173_Halakhah_Shulchan_Arukh_Commentaries_38.md (504,653 words)
+- 1174_Halakhah_Shulchan_Arukh_Commentaries_39.md (502,648 words)
+- 1175_Halakhah_Shulchan_Arukh_Commentaries_40.md (506,840 words)
+- 1176_Halakhah_Shulchan_Arukh_Commentaries_41.md (507,483 words)
+- 1177_Halakhah_Shulchan_Arukh_Commentaries_42.md (507,897 words)
+- 1178_Halakhah_Shulchan_Arukh_Commentaries_43.md (507,789 words)
+- 1179_Halakhah_Shulchan_Arukh_Commentaries_44.md (507,753 words)
+- 1180_Halakhah_Shulchan_Arukh_Commentaries_45.md (493,217 words)
+- 1181_Halakhah_Shulchan_Arukh_Commentaries_46.md (501,453 words)
+- 1182_Halakhah_Shulchan_Arukh_Commentaries_47.md (496,083 words)
+- 1183_Halakhah_Shulchan_Arukh_Commentaries_48.md (495,647 words)
+- 1184_Halakhah_Shulchan_Arukh_Commentaries_49.md (506,397 words)
+- 1185_Halakhah_Shulchan_Arukh_Commentaries_50.md (501,272 words)
+- 1186_Halakhah_Shulchan_Arukh_Commentaries_51.md (508,365 words)
+- 1187_Halakhah_Shulchan_Arukh_Commentaries_52.md (316,973 words)
 
 ### Halakhah Beit Yosef
 
-- 1187_Halakhah_Beit_Yosef_1_Beit_Yosef.md (508,571 words)
-- 1188_Halakhah_Beit_Yosef_2_Beit_Yosef.md (508,427 words)
-- 1189_Halakhah_Beit_Yosef_3_Beit_Yosef.md (508,468 words)
-- 1190_Halakhah_Beit_Yosef_4_Beit_Yosef.md (508,562 words)
-- 1191_Halakhah_Beit_Yosef_5_Beit_Yosef.md (508,268 words)
-- 1192_Halakhah_Beit_Yosef_6_Beit_Yosef.md (508,430 words)
-- 1193_Halakhah_Beit_Yosef_7_Beit_Yosef.md (393,340 words)
+- 1188_Halakhah_Beit_Yosef_1_Beit_Yosef.md (508,580 words)
+- 1189_Halakhah_Beit_Yosef_2_Beit_Yosef.md (508,556 words)
+- 1190_Halakhah_Beit_Yosef_3_Beit_Yosef.md (508,568 words)
+- 1191_Halakhah_Beit_Yosef_4_Beit_Yosef.md (508,539 words)
+- 1192_Halakhah_Beit_Yosef_5_Beit_Yosef.md (508,284 words)
+- 1193_Halakhah_Beit_Yosef_6_Beit_Yosef.md (508,292 words)
+- 1194_Halakhah_Beit_Yosef_7_Beit_Yosef.md (392,812 words)
 
 ### Halakhah Practical
 
-- 1194_Halakhah_Practical_1_Shulchan_Arukh_HaRav.md (508,517 words)
-- 1195_Halakhah_Practical_2.md (505,408 words)
-- 1196_Halakhah_Practical_3.md (493,088 words)
-- 1197_Halakhah_Practical_4.md (466,090 words)
-- 1198_Halakhah_Practical_5_Ben_Ish_Hai.md (496,759 words)
-- 1199_Halakhah_Practical_6.md (451,568 words)
-- 1200_Halakhah_Practical_7.md (431,818 words)
+- 1195_Halakhah_Practical_1_Shulchan_Arukh_HaRav.md (508,571 words)
+- 1196_Halakhah_Practical_2.md (508,047 words)
+- 1197_Halakhah_Practical_3.md (483,402 words)
+- 1198_Halakhah_Practical_4.md (465,623 words)
+- 1199_Halakhah_Practical_5_Ben_Ish_Hai.md (463,921 words)
+- 1200_Halakhah_Practical_6.md (451,567 words)
+- 1201_Halakhah_Practical_7.md (434,671 words)
 
 ### Halakhah Rishonim
 
-- 1201_Halakhah_Rishonim_1.md (508,100 words)
-- 1202_Halakhah_Rishonim_2.md (501,095 words)
-- 1203_Halakhah_Rishonim_3.md (499,887 words)
-- 1204_Halakhah_Rishonim_4.md (508,369 words)
-- 1205_Halakhah_Rishonim_5_Ohr_Zarua.md (361,602 words)
-- 1206_Halakhah_Rishonim_6.md (502,554 words)
-- 1207_Halakhah_Rishonim_7.md (490,126 words)
-- 1208_Halakhah_Rishonim_8.md (503,074 words)
-- 1209_Halakhah_Rishonim_9.md (494,710 words)
-- 1210_Halakhah_Rishonim_10_Haamek_Sheilah_on_Sheiltot_dRav_Achai_Gaon.md (507,376 words)
-- 1211_Halakhah_Rishonim_11.md (478,534 words)
-- 1212_Halakhah_Rishonim_12.md (508,237 words)
-- 1213_Halakhah_Rishonim_13.md (423,583 words)
+- 1202_Halakhah_Rishonim_1.md (508,351 words)
+- 1203_Halakhah_Rishonim_2.md (502,064 words)
+- 1204_Halakhah_Rishonim_3.md (500,693 words)
+- 1205_Halakhah_Rishonim_4.md (499,028 words)
+- 1206_Halakhah_Rishonim_5_Ohr_Zarua.md (362,462 words)
+- 1207_Halakhah_Rishonim_6.md (505,662 words)
+- 1208_Halakhah_Rishonim_7.md (500,784 words)
+- 1209_Halakhah_Rishonim_8.md (503,074 words)
+- 1210_Halakhah_Rishonim_9.md (495,069 words)
+- 1211_Halakhah_Rishonim_10_Haamek_Sheilah_on_Sheiltot_dRav_Achai_Gaon.md (505,560 words)
+- 1212_Halakhah_Rishonim_11.md (482,856 words)
+- 1213_Halakhah_Rishonim_12.md (503,098 words)
+- 1214_Halakhah_Rishonim_13.md (430,190 words)
 
 ### Responsa Geonim Rishonim And Chatam Sofer
 
-- 1214_Responsa_Geonim_Rishonim_And_Chatam_Sofer_1.md (506,567 words)
-- 1215_Responsa_Geonim_Rishonim_And_Chatam_Sofer_2.md (508,542 words)
-- 1216_Responsa_Geonim_Rishonim_And_Chatam_Sofer_3_Teshuvot_HaRivash.md (504,762 words)
-- 1217_Responsa_Geonim_Rishonim_And_Chatam_Sofer_4.md (505,628 words)
-- 1218_Responsa_Geonim_Rishonim_And_Chatam_Sofer_5.md (504,224 words)
-- 1219_Responsa_Geonim_Rishonim_And_Chatam_Sofer_6.md (505,268 words)
-- 1220_Responsa_Geonim_Rishonim_And_Chatam_Sofer_7_Responsa_Chatam_Sofer.md (508,528 words)
-- 1221_Responsa_Geonim_Rishonim_And_Chatam_Sofer_8_Responsa_Chatam_Sofer.md (508,416 words)
-- 1222_Responsa_Geonim_Rishonim_And_Chatam_Sofer_9.md (501,762 words)
-- 1223_Responsa_Geonim_Rishonim_And_Chatam_Sofer_10.md (505,921 words)
-- 1224_Responsa_Geonim_Rishonim_And_Chatam_Sofer_11.md (500,645 words)
-- 1225_Responsa_Geonim_Rishonim_And_Chatam_Sofer_12.md (499,586 words)
-- 1226_Responsa_Geonim_Rishonim_And_Chatam_Sofer_13.md (497,974 words)
-- 1227_Responsa_Geonim_Rishonim_And_Chatam_Sofer_14.md (507,061 words)
-- 1228_Responsa_Geonim_Rishonim_And_Chatam_Sofer_15.md (451,183 words)
+- 1215_Responsa_Geonim_Rishonim_And_Chatam_Sofer_1.md (504,551 words)
+- 1216_Responsa_Geonim_Rishonim_And_Chatam_Sofer_2.md (506,452 words)
+- 1217_Responsa_Geonim_Rishonim_And_Chatam_Sofer_3_Teshuvot_HaRivash.md (504,731 words)
+- 1218_Responsa_Geonim_Rishonim_And_Chatam_Sofer_4.md (504,245 words)
+- 1219_Responsa_Geonim_Rishonim_And_Chatam_Sofer_5.md (505,266 words)
+- 1220_Responsa_Geonim_Rishonim_And_Chatam_Sofer_6.md (507,678 words)
+- 1221_Responsa_Geonim_Rishonim_And_Chatam_Sofer_7_Responsa_Chatam_Sofer.md (508,564 words)
+- 1222_Responsa_Geonim_Rishonim_And_Chatam_Sofer_8_Responsa_Chatam_Sofer.md (508,573 words)
+- 1223_Responsa_Geonim_Rishonim_And_Chatam_Sofer_9.md (504,855 words)
+- 1224_Responsa_Geonim_Rishonim_And_Chatam_Sofer_10.md (507,060 words)
+- 1225_Responsa_Geonim_Rishonim_And_Chatam_Sofer_11.md (498,938 words)
+- 1226_Responsa_Geonim_Rishonim_And_Chatam_Sofer_12.md (499,586 words)
+- 1227_Responsa_Geonim_Rishonim_And_Chatam_Sofer_13.md (504,353 words)
+- 1228_Responsa_Geonim_Rishonim_And_Chatam_Sofer_14.md (508,364 words)
+- 1229_Responsa_Geonim_Rishonim_And_Chatam_Sofer_15.md (457,016 words)
 
 ### Chasidut General
 
-- 1229_Chasidut_General_1.md (508,272 words)
-- 1230_Chasidut_General_2_Beer_Mayim_Chaim.md (478,178 words)
-- 1231_Chasidut_General_3_Kedushat_Levi.md (492,063 words)
-- 1232_Chasidut_General_4.md (505,275 words)
-- 1233_Chasidut_General_5_Sefat_Emet.md (372,322 words)
-- 1234_Chasidut_General_6.md (508,277 words)
-- 1235_Chasidut_General_7_Shem_MiShmuel.md (507,863 words)
-- 1236_Chasidut_General_8_Shem_MiShmuel.md (499,684 words)
-- 1237_Chasidut_General_9.md (503,665 words)
-- 1238_Chasidut_General_10_Arvei_Nachal.md (481,083 words)
-- 1239_Chasidut_General_11.md (505,368 words)
-- 1240_Chasidut_General_12.md (472,976 words)
-- 1241_Chasidut_General_13.md (497,462 words)
+- 1230_Chasidut_General_1.md (507,045 words)
+- 1231_Chasidut_General_2_Beer_Mayim_Chaim.md (478,192 words)
+- 1232_Chasidut_General_3_Arvei_Nachal.md (481,065 words)
+- 1233_Chasidut_General_4.md (506,742 words)
+- 1234_Chasidut_General_5_Kedushat_Levi.md (491,749 words)
+- 1235_Chasidut_General_6.md (506,734 words)
+- 1236_Chasidut_General_7_Sefat_Emet.md (372,325 words)
+- 1237_Chasidut_General_8.md (481,260 words)
+- 1238_Chasidut_General_9_Shem_MiShmuel.md (478,433 words)
+- 1239_Chasidut_General_10_Shem_MiShmuel.md (496,906 words)
+- 1240_Chasidut_General_11_Shem_MiShmuel.md (464,716 words)
+- 1241_Chasidut_General_12.md (499,897 words)
+- 1242_Chasidut_General_13.md (475,884 words)
 
 ### Chasidut Breslov
 
-- 1242_Chasidut_Breslov_1_Likutei_Moharan.md (507,774 words)
-- 1243_Chasidut_Breslov_2.md (489,420 words)
-- 1244_Chasidut_Breslov_3.md (503,375 words)
-- 1245_Chasidut_Breslov_4_Likutei_Halakhot.md (501,290 words)
-- 1246_Chasidut_Breslov_5_Likutei_Halakhot.md (505,234 words)
-- 1247_Chasidut_Breslov_6_Likutei_Halakhot.md (494,443 words)
-- 1248_Chasidut_Breslov_7_Likutei_Halakhot.md (499,534 words)
+- 1243_Chasidut_Breslov_1_Likutei_Moharan.md (507,783 words)
+- 1244_Chasidut_Breslov_2.md (489,515 words)
+- 1245_Chasidut_Breslov_3.md (503,438 words)
+- 1246_Chasidut_Breslov_4_Likutei_Halakhot.md (501,315 words)
+- 1247_Chasidut_Breslov_5_Likutei_Halakhot.md (505,259 words)
+- 1248_Chasidut_Breslov_6_Likutei_Halakhot.md (494,468 words)
+- 1249_Chasidut_Breslov_7_Likutei_Halakhot.md (499,559 words)
 
 ### Chasidut Chabad
 
-- 1249_Chasidut_Chabad_1.md (506,921 words)
-- 1250_Chasidut_Chabad_2_Likkutei_Torah.md (500,563 words)
+- 1250_Chasidut_Chabad_1.md (506,000 words)
+- 1251_Chasidut_Chabad_2_Likkutei_Torah.md (500,759 words)
 
 ### Chasidut Core Expansion
 
-- 1251_Chasidut_Core_Expansion_1_Toldot_Yaakov_Yosef.md (508,379 words)
-- 1252_Chasidut_Core_Expansion_2.md (508,545 words)
-- 1253_Chasidut_Core_Expansion_3.md (505,361 words)
-- 1254_Chasidut_Core_Expansion_4.md (508,328 words)
+- 1252_Chasidut_Core_Expansion_1_Toldot_Yaakov_Yosef.md (507,703 words)
+- 1253_Chasidut_Core_Expansion_2.md (507,426 words)
+- 1254_Chasidut_Core_Expansion_3.md (505,421 words)
+- 1255_Chasidut_Core_Expansion_4.md (488,304 words)
 
 ### Chasidut Izhbitz And Rav Tzadok
 
-- 1255_Chasidut_Izhbitz_And_Rav_Tzadok_1.md (502,685 words)
-- 1256_Chasidut_Izhbitz_And_Rav_Tzadok_2.md (471,620 words)
-- 1257_Chasidut_Izhbitz_And_Rav_Tzadok_3.md (503,505 words)
-- 1258_Chasidut_Izhbitz_And_Rav_Tzadok_4_Peri_Tzadik.md (495,460 words)
-- 1259_Chasidut_Izhbitz_And_Rav_Tzadok_5.md (282,168 words)
+- 1256_Chasidut_Izhbitz_And_Rav_Tzadok_1.md (502,743 words)
+- 1257_Chasidut_Izhbitz_And_Rav_Tzadok_2.md (503,173 words)
+- 1258_Chasidut_Izhbitz_And_Rav_Tzadok_3.md (505,114 words)
+- 1259_Chasidut_Izhbitz_And_Rav_Tzadok_4_Peri_Tzadik.md (494,763 words)
+- 1260_Chasidut_Izhbitz_And_Rav_Tzadok_5.md (267,786 words)
 
 ### Chasidut Bnei Yissaschar
 
-- 1260_Chasidut_Bnei_Yissaschar_1.md (485,970 words)
-- 1261_Chasidut_Bnei_Yissaschar_2_Agra_DeKala.md (435,570 words)
+- 1261_Chasidut_Bnei_Yissaschar_1.md (487,989 words)
+- 1262_Chasidut_Bnei_Yissaschar_2_Agra_DeKala.md (435,570 words)
 
 ### Musar
 
-- 1262_Musar.md (501,023 words)
+- 1263_Musar.md (501,028 words)
 
 ### Musar Rishonim
 
-- 1263_Musar_Rishonim_1.md (494,301 words)
-- 1264_Musar_Rishonim_2.md (460,299 words)
+- 1264_Musar_Rishonim_1.md (494,301 words)
+- 1265_Musar_Rishonim_2.md (458,073 words)
 
 ### Musar Acharonim
 
-- 1265_Musar_Acharonim_1.md (508,586 words)
-- 1266_Musar_Acharonim_2_Shenei_Luchot_HaBerit.md (495,079 words)
-- 1267_Musar_Acharonim_3_Shenei_Luchot_HaBerit.md (483,855 words)
-- 1268_Musar_Acharonim_4_Shenei_Luchot_HaBerit.md (506,224 words)
-- 1269_Musar_Acharonim_5.md (508,203 words)
-- 1270_Musar_Acharonim_6.md (505,641 words)
-- 1271_Musar_Acharonim_7.md (412,557 words)
+- 1266_Musar_Acharonim_1.md (507,974 words)
+- 1267_Musar_Acharonim_2_Shenei_Luchot_HaBerit.md (495,238 words)
+- 1268_Musar_Acharonim_3_Shenei_Luchot_HaBerit.md (483,904 words)
+- 1269_Musar_Acharonim_4_Shenei_Luchot_HaBerit.md (506,276 words)
+- 1270_Musar_Acharonim_5.md (505,340 words)
+- 1271_Musar_Acharonim_6.md (499,276 words)
+- 1272_Musar_Acharonim_7.md (444,333 words)
 
 ### Philosophy
 
-- 1272_Philosophy_1.md (490,189 words)
-- 1273_Philosophy_2.md (423,121 words)
-- 1274_Philosophy_3_Sefer_HaIkkarim.md (470,707 words)
+- 1273_Philosophy_1.md (490,150 words)
+- 1274_Philosophy_2.md (423,126 words)
+- 1275_Philosophy_3_Sefer_HaIkkarim.md (470,707 words)
 
 ### Philosophy Rav Kook And Soloveitchik
 
-- 1275_Philosophy_Rav_Kook_And_Soloveitchik.md (441,426 words)
+- 1276_Philosophy_Rav_Kook_And_Soloveitchik.md (416,351 words)
 
 ### Philosophy Ramchal
 
-- 1276_Philosophy_Ramchal.md (369,295 words)
+- 1277_Philosophy_Ramchal.md (361,956 words)
 
 ### Kabbalah
 
-- 1277_Kabbalah_1_Zohar.md (496,010 words)
-- 1278_Kabbalah_2_Zohar.md (424,884 words)
-- 1279_Kabbalah_3_Zohar.md (501,401 words)
-- 1280_Kabbalah_4.md (500,520 words)
+- 1278_Kabbalah_1_Zohar.md (496,010 words)
+- 1279_Kabbalah_2_Zohar.md (424,901 words)
+- 1280_Kabbalah_3_Zohar.md (501,421 words)
+- 1281_Kabbalah_4.md (501,038 words)
 
 ### Kabbalah Arizal And Baal Hasulam
 
-- 1281_Kabbalah_Arizal_And_Baal_Hasulam_1.md (486,722 words)
-- 1282_Kabbalah_Arizal_And_Baal_Hasulam_2.md (486,758 words)
+- 1282_Kabbalah_Arizal_And_Baal_Hasulam_1.md (486,725 words)
+- 1283_Kabbalah_Arizal_And_Baal_Hasulam_2.md (487,420 words)
 
 ### Kabbalah Classics Additional
 
-- 1283_Kabbalah_Classics_Additional_1.md (504,666 words)
-- 1284_Kabbalah_Classics_Additional_2.md (492,987 words)
-- 1285_Kabbalah_Classics_Additional_3.md (502,617 words)
-- 1286_Kabbalah_Classics_Additional_4_Reshit_Chokhmah.md (493,754 words)
-- 1287_Kabbalah_Classics_Additional_5_Pardes_Rimmonim.md (493,496 words)
+- 1284_Kabbalah_Classics_Additional_1.md (503,826 words)
+- 1285_Kabbalah_Classics_Additional_2.md (478,204 words)
+- 1286_Kabbalah_Classics_Additional_3.md (433,060 words)
+- 1287_Kabbalah_Classics_Additional_4_Reshit_Chokhmah.md (493,686 words)
+- 1288_Kabbalah_Classics_Additional_5_Pardes_Rimmonim.md (479,312 words)
 
 ### Kabbalah Zohar Commentaries Core
 
-- 1288_Kabbalah_Zohar_Commentaries_Core_1.md (496,918 words)
-- 1289_Kabbalah_Zohar_Commentaries_Core_2.md (416,511 words)
+- 1289_Kabbalah_Zohar_Commentaries_Core_1.md (496,925 words)
+- 1290_Kabbalah_Zohar_Commentaries_Core_2.md (416,713 words)
 
 ### Midrash Rabbah
 
-- 1290_Midrash_Rabbah_1_Bereshit_Rabbah.md (507,931 words)
-- 1291_Midrash_Rabbah_2.md (484,744 words)
-- 1292_Midrash_Rabbah_3.md (489,846 words)
-- 1293_Midrash_Rabbah_4.md (499,259 words)
-- 1294_Midrash_Rabbah_5.md (394,028 words)
+- 1291_Midrash_Rabbah_1_Bereshit_Rabbah.md (508,517 words)
+- 1292_Midrash_Rabbah_2.md (485,008 words)
+- 1293_Midrash_Rabbah_3.md (490,239 words)
+- 1294_Midrash_Rabbah_4.md (499,753 words)
+- 1295_Midrash_Rabbah_5.md (394,085 words)
 
 ### Midrash Halakhah
 
-- 1295_Midrash_Halakhah_1.md (490,064 words)
-- 1296_Midrash_Halakhah_2.md (507,967 words)
-- 1297_Midrash_Halakhah_3.md (506,950 words)
+- 1296_Midrash_Halakhah_1.md (490,068 words)
+- 1297_Midrash_Halakhah_2.md (489,516 words)
+- 1298_Midrash_Halakhah_3.md (480,196 words)
 
 ### Midrash Aggadah
 
-- 1298_Midrash_Aggadah_1.md (508,245 words)
-- 1299_Midrash_Aggadah_2.md (508,396 words)
-- 1300_Midrash_Aggadah_3_Yalkut_Shimoni_on_Torah.md (507,376 words)
-- 1301_Midrash_Aggadah_4.md (508,016 words)
-- 1302_Midrash_Aggadah_5.md (505,125 words)
-- 1303_Midrash_Aggadah_6_Midrash_Tanchuma.md (507,121 words)
-- 1304_Midrash_Aggadah_7.md (507,915 words)
-- 1305_Midrash_Aggadah_8.md (506,214 words)
-- 1306_Midrash_Aggadah_9.md (507,480 words)
-- 1307_Midrash_Aggadah_10.md (508,051 words)
-- 1308_Midrash_Aggadah_11.md (508,260 words)
-- 1309_Midrash_Aggadah_12.md (500,189 words)
-- 1310_Midrash_Aggadah_13.md (464,528 words)
+- 1299_Midrash_Aggadah_1.md (507,115 words)
+- 1300_Midrash_Aggadah_2.md (508,654 words)
+- 1301_Midrash_Aggadah_3_Yalkut_Shimoni_on_Torah.md (504,860 words)
+- 1302_Midrash_Aggadah_4.md (507,436 words)
+- 1303_Midrash_Aggadah_5.md (504,614 words)
+- 1304_Midrash_Aggadah_6_Midrash_Tanchuma.md (507,147 words)
+- 1305_Midrash_Aggadah_7.md (502,630 words)
+- 1306_Midrash_Aggadah_8.md (506,260 words)
+- 1307_Midrash_Aggadah_9.md (507,483 words)
+- 1308_Midrash_Aggadah_10.md (507,632 words)
+- 1309_Midrash_Aggadah_11.md (504,782 words)
+- 1310_Midrash_Aggadah_12.md (507,706 words)
+- 1311_Midrash_Aggadah_13.md (456,503 words)
 
 ### Sifrei Mitzvot
 
-- 1311_Sifrei_Mitzvot_1.md (508,552 words)
-- 1312_Sifrei_Mitzvot_2.md (508,647 words)
-- 1313_Sifrei_Mitzvot_3.md (508,581 words)
-- 1314_Sifrei_Mitzvot_4.md (508,575 words)
-- 1315_Sifrei_Mitzvot_5_Minchat_Chinukh.md (508,395 words)
-- 1316_Sifrei_Mitzvot_6.md (508,566 words)
-- 1317_Sifrei_Mitzvot_7.md (508,502 words)
-- 1318_Sifrei_Mitzvot_8.md (472,042 words)
+- 1312_Sifrei_Mitzvot_1.md (508,552 words)
+- 1313_Sifrei_Mitzvot_2.md (508,625 words)
+- 1314_Sifrei_Mitzvot_3.md (508,583 words)
+- 1315_Sifrei_Mitzvot_4.md (508,571 words)
+- 1316_Sifrei_Mitzvot_5_Minchat_Chinukh.md (506,806 words)
+- 1317_Sifrei_Mitzvot_6.md (508,575 words)
+- 1318_Sifrei_Mitzvot_7.md (508,507 words)
+- 1319_Sifrei_Mitzvot_8.md (476,975 words)
 
 ### Liturgy
 
-- 1319_Liturgy_1.md (508,264 words)
-- 1320_Liturgy_2.md (508,004 words)
-- 1321_Liturgy_3.md (508,409 words)
-- 1322_Liturgy_4.md (443,019 words)
+- 1320_Liturgy_1.md (508,343 words)
+- 1321_Liturgy_2.md (508,467 words)
+- 1322_Liturgy_3.md (507,396 words)
+- 1323_Liturgy_4.md (411,548 words)
 
 ### Tanakh Commentary Metzudot
 
-- 1323_Tanakh_Commentary_Metzudot_1.md (508,429 words)
-- 1324_Tanakh_Commentary_Metzudot_2.md (500,593 words)
+- 1324_Tanakh_Commentary_Metzudot_1.md (508,274 words)
+- 1325_Tanakh_Commentary_Metzudot_2.md (499,809 words)
 
 ### Tanakh Commentary Kli Yakar
 
-- 1325_Tanakh_Commentary_Kli_Yakar_1.md (478,980 words)
-- 1326_Tanakh_Commentary_Kli_Yakar_2.md (410,205 words)
+- 1326_Tanakh_Commentary_Kli_Yakar_1.md (479,008 words)
+- 1327_Tanakh_Commentary_Kli_Yakar_2.md (410,218 words)
 
 ### Rabbi Sacks
 
-- 1327_Rabbi_Sacks_1.md (453,411 words)
-- 1328_Rabbi_Sacks_2.md (497,523 words)
-- 1329_Rabbi_Sacks_3.md (469,013 words)
-- 1330_Rabbi_Sacks_4.md (416,958 words)
+- 1328_Rabbi_Sacks_1.md (453,447 words)
+- 1329_Rabbi_Sacks_2.md (495,544 words)
+- 1330_Rabbi_Sacks_3.md (467,905 words)
+- 1331_Rabbi_Sacks_4.md (415,732 words)
 
 ### Rav Kook And Teichtal
 
-- 1331_Rav_Kook_And_Teichtal_1.md (483,454 words)
-- 1332_Rav_Kook_And_Teichtal_2.md (422,804 words)
+- 1332_Rav_Kook_And_Teichtal_1.md (493,808 words)
+- 1333_Rav_Kook_And_Teichtal_2.md (422,643 words)
 
 ### Responsa Modern
 
-- 1333_Responsa_Modern_1.md (502,542 words)
-- 1334_Responsa_Modern_2_Shoel_uMeshiv_Mahadura_I.md (347,243 words)
-- 1335_Responsa_Modern_3.md (501,033 words)
-- 1336_Responsa_Modern_4.md (505,040 words)
-- 1337_Responsa_Modern_5_Shoel_uMeshiv_Mahadura_II.md (484,500 words)
-- 1338_Responsa_Modern_6.md (507,731 words)
-- 1339_Responsa_Modern_7.md (469,549 words)
-- 1340_Responsa_Modern_8_Shoel_uMeshiv_Mahadura_III.md (274,190 words)
-- 1341_Responsa_Modern_9.md (494,519 words)
-- 1342_Responsa_Modern_10_Shoel_uMeshiv_Mahadura_IV.md (271,601 words)
-- 1343_Responsa_Modern_11.md (488,758 words)
-- 1344_Responsa_Modern_12_Mishpetei_Uziel.md (494,733 words)
-- 1345_Responsa_Modern_13_Mishpetei_Uziel.md (217,927 words)
-- 1346_Responsa_Modern_14_Mishpetei_Uziel.md (477,107 words)
-- 1347_Responsa_Modern_15.md (468,047 words)
-- 1348_Responsa_Modern_16_Responsa_Benei_Banim.md (466,723 words)
-- 1349_Responsa_Modern_17.md (495,913 words)
-- 1350_Responsa_Modern_18.md (499,601 words)
-- 1351_Responsa_Modern_19.md (402,850 words)
+- 1334_Responsa_Modern_1.md (502,543 words)
+- 1335_Responsa_Modern_2_Shoel_uMeshiv_Mahadura_I.md (347,243 words)
+- 1336_Responsa_Modern_3.md (501,036 words)
+- 1337_Responsa_Modern_4.md (505,539 words)
+- 1338_Responsa_Modern_5_Shoel_uMeshiv_Mahadura_II.md (484,500 words)
+- 1339_Responsa_Modern_6.md (508,418 words)
+- 1340_Responsa_Modern_7.md (470,042 words)
+- 1341_Responsa_Modern_8_Shoel_uMeshiv_Mahadura_III.md (274,190 words)
+- 1342_Responsa_Modern_9.md (494,519 words)
+- 1343_Responsa_Modern_10_Shoel_uMeshiv_Mahadura_IV.md (271,601 words)
+- 1344_Responsa_Modern_11.md (488,812 words)
+- 1345_Responsa_Modern_12_Mishpetei_Uziel.md (494,733 words)
+- 1346_Responsa_Modern_13_Mishpetei_Uziel.md (217,927 words)
+- 1347_Responsa_Modern_14_Mishpetei_Uziel.md (477,114 words)
+- 1348_Responsa_Modern_15.md (468,640 words)
+- 1349_Responsa_Modern_16_Responsa_Benei_Banim.md (469,076 words)
+- 1350_Responsa_Modern_17.md (496,662 words)
+- 1351_Responsa_Modern_18.md (500,968 words)
+- 1352_Responsa_Modern_19.md (405,732 words)
 
 ### Talmud Bavli Rishonim Core
 
-- 1352_Talmud_Bavli_Rishonim_Core_1.md (508,147 words)
-- 1353_Talmud_Bavli_Rishonim_Core_2.md (508,430 words)
-- 1354_Talmud_Bavli_Rishonim_Core_3.md (508,517 words)
-- 1355_Talmud_Bavli_Rishonim_Core_4.md (508,454 words)
-- 1356_Talmud_Bavli_Rishonim_Core_5.md (505,520 words)
-- 1357_Talmud_Bavli_Rishonim_Core_6.md (505,586 words)
-- 1358_Talmud_Bavli_Rishonim_Core_7.md (507,891 words)
-- 1359_Talmud_Bavli_Rishonim_Core_8.md (505,714 words)
-- 1360_Talmud_Bavli_Rishonim_Core_9.md (508,141 words)
-- 1361_Talmud_Bavli_Rishonim_Core_10.md (508,384 words)
-- 1362_Talmud_Bavli_Rishonim_Core_11.md (507,815 words)
-- 1363_Talmud_Bavli_Rishonim_Core_12.md (507,634 words)
-- 1364_Talmud_Bavli_Rishonim_Core_13.md (507,372 words)
-- 1365_Talmud_Bavli_Rishonim_Core_14.md (505,300 words)
-- 1366_Talmud_Bavli_Rishonim_Core_15.md (503,293 words)
-- 1367_Talmud_Bavli_Rishonim_Core_16.md (505,872 words)
-- 1368_Talmud_Bavli_Rishonim_Core_17.md (505,035 words)
-- 1369_Talmud_Bavli_Rishonim_Core_18.md (508,370 words)
-- 1370_Talmud_Bavli_Rishonim_Core_19.md (503,903 words)
-- 1371_Talmud_Bavli_Rishonim_Core_20.md (503,920 words)
-- 1372_Talmud_Bavli_Rishonim_Core_21.md (503,556 words)
-- 1373_Talmud_Bavli_Rishonim_Core_22.md (507,350 words)
-- 1374_Talmud_Bavli_Rishonim_Core_23.md (508,219 words)
-- 1375_Talmud_Bavli_Rishonim_Core_24.md (506,152 words)
-- 1376_Talmud_Bavli_Rishonim_Core_25.md (502,646 words)
-- 1377_Talmud_Bavli_Rishonim_Core_26.md (474,721 words)
+- 1353_Talmud_Bavli_Rishonim_Core_1.md (508,313 words)
+- 1354_Talmud_Bavli_Rishonim_Core_2.md (508,493 words)
+- 1355_Talmud_Bavli_Rishonim_Core_3.md (508,165 words)
+- 1356_Talmud_Bavli_Rishonim_Core_4.md (508,329 words)
+- 1357_Talmud_Bavli_Rishonim_Core_5.md (505,513 words)
+- 1358_Talmud_Bavli_Rishonim_Core_6.md (505,583 words)
+- 1359_Talmud_Bavli_Rishonim_Core_7.md (506,956 words)
+- 1360_Talmud_Bavli_Rishonim_Core_8.md (505,714 words)
+- 1361_Talmud_Bavli_Rishonim_Core_9.md (508,141 words)
+- 1362_Talmud_Bavli_Rishonim_Core_10.md (502,898 words)
+- 1363_Talmud_Bavli_Rishonim_Core_11.md (508,018 words)
+- 1364_Talmud_Bavli_Rishonim_Core_12.md (507,641 words)
+- 1365_Talmud_Bavli_Rishonim_Core_13.md (507,372 words)
+- 1366_Talmud_Bavli_Rishonim_Core_14.md (505,300 words)
+- 1367_Talmud_Bavli_Rishonim_Core_15.md (503,098 words)
+- 1368_Talmud_Bavli_Rishonim_Core_16.md (507,340 words)
+- 1369_Talmud_Bavli_Rishonim_Core_17.md (505,439 words)
+- 1370_Talmud_Bavli_Rishonim_Core_18.md (508,092 words)
+- 1371_Talmud_Bavli_Rishonim_Core_19.md (504,121 words)
+- 1372_Talmud_Bavli_Rishonim_Core_20.md (504,945 words)
+- 1373_Talmud_Bavli_Rishonim_Core_21.md (508,361 words)
+- 1374_Talmud_Bavli_Rishonim_Core_22.md (507,641 words)
+- 1375_Talmud_Bavli_Rishonim_Core_23.md (506,795 words)
+- 1376_Talmud_Bavli_Rishonim_Core_24.md (507,453 words)
+- 1377_Talmud_Bavli_Rishonim_Core_25.md (502,621 words)
+- 1378_Talmud_Bavli_Rishonim_Core_26.md (502,319 words)
 
 ### Tanakh Commentary Alshekh
 
-- 1378_Tanakh_Commentary_Alshekh_1.md (505,775 words)
-- 1379_Tanakh_Commentary_Alshekh_2_on_Torah.md (409,010 words)
-- 1380_Tanakh_Commentary_Alshekh_3.md (503,501 words)
+- 1379_Tanakh_Commentary_Alshekh_1.md (506,913 words)
+- 1380_Tanakh_Commentary_Alshekh_2_on_Torah.md (410,641 words)
+- 1381_Tanakh_Commentary_Alshekh_3.md (503,831 words)
 
 ### Tanakh Commentary Modern Additional
 
-- 1381_Tanakh_Commentary_Modern_Additional_1.md (491,572 words)
-- 1382_Tanakh_Commentary_Modern_Additional_2.md (407,899 words)
-- 1383_Tanakh_Commentary_Modern_Additional_3.md (487,216 words)
+- 1382_Tanakh_Commentary_Modern_Additional_1.md (461,865 words)
+- 1383_Tanakh_Commentary_Modern_Additional_2.md (465,571 words)
+- 1384_Tanakh_Commentary_Modern_Additional_3.md (487,313 words)
 
 ### Tanakh Commentary Minchat Shai
 
-- 1384_Tanakh_Commentary_Minchat_Shai.md (362,082 words)
+- 1385_Tanakh_Commentary_Minchat_Shai.md (362,181 words)
 
 ### Tanakh Commentary Chida
 
-- 1385_Tanakh_Commentary_Chida_1.md (341,248 words)
-- 1386_Tanakh_Commentary_Chida_2.md (506,838 words)
-- 1387_Tanakh_Commentary_Chida_3.md (443,929 words)
+- 1386_Tanakh_Commentary_Chida_1.md (341,248 words)
+- 1387_Tanakh_Commentary_Chida_2.md (508,481 words)
+- 1388_Tanakh_Commentary_Chida_3.md (443,819 words)
 
 ### Tanakh Targum Ketuvim
 
-- 1388_Tanakh_Targum_Ketuvim.md (397,583 words)
+- 1389_Tanakh_Targum_Ketuvim.md (402,539 words)
 
 ### Mishnah Commentary Classical Full
 
-- 1389_Mishnah_Commentary_Classical_Full_1.md (508,246 words)
-- 1390_Mishnah_Commentary_Classical_Full_2.md (495,951 words)
-- 1391_Mishnah_Commentary_Classical_Full_3.md (500,225 words)
-- 1392_Mishnah_Commentary_Classical_Full_4.md (491,418 words)
-- 1393_Mishnah_Commentary_Classical_Full_5.md (491,257 words)
-- 1394_Mishnah_Commentary_Classical_Full_6.md (491,358 words)
-- 1395_Mishnah_Commentary_Classical_Full_7.md (493,308 words)
-- 1396_Mishnah_Commentary_Classical_Full_8.md (496,146 words)
-- 1397_Mishnah_Commentary_Classical_Full_9.md (496,348 words)
-- 1398_Mishnah_Commentary_Classical_Full_10.md (396,859 words)
+- 1390_Mishnah_Commentary_Classical_Full_1.md (508,526 words)
+- 1391_Mishnah_Commentary_Classical_Full_2.md (508,334 words)
+- 1392_Mishnah_Commentary_Classical_Full_3.md (508,320 words)
+- 1393_Mishnah_Commentary_Classical_Full_4.md (505,079 words)
+- 1394_Mishnah_Commentary_Classical_Full_5.md (507,768 words)
+- 1395_Mishnah_Commentary_Classical_Full_6.md (506,055 words)
+- 1396_Mishnah_Commentary_Classical_Full_7.md (507,671 words)
+- 1397_Mishnah_Commentary_Classical_Full_8.md (506,338 words)
+- 1398_Mishnah_Commentary_Classical_Full_9.md (506,745 words)
+- 1399_Mishnah_Commentary_Classical_Full_10.md (312,898 words)
 
 ### Talmud Bavli Petach Einayim
 
-- 1399_Talmud_Bavli_Petach_Einayim.md (442,358 words)
+- 1400_Talmud_Bavli_Petach_Einayim.md (440,751 words)
 
 ### Mishnah Commentary Additional
 
-- 1400_Mishnah_Commentary_Additional_1.md (505,052 words)
-- 1401_Mishnah_Commentary_Additional_2.md (316,320 words)
+- 1401_Mishnah_Commentary_Additional_1.md (505,935 words)
+- 1402_Mishnah_Commentary_Additional_2.md (318,159 words)
 
 ### Talmud Bavli Minor Rishonim And Later Commentaries
 
-- 1402_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_1.md (508,565 words)
-- 1403_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_2.md (508,268 words)
-- 1404_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_3.md (505,772 words)
-- 1405_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_4.md (507,314 words)
-- 1406_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_5.md (503,030 words)
-- 1407_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_6.md (507,158 words)
-- 1408_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_7_Yad_Ramah_on_Bava_Batra.md (503,865 words)
-- 1409_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_8.md (508,587 words)
-- 1410_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_9.md (503,302 words)
-- 1411_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_10.md (227,842 words)
+- 1403_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_1.md (508,552 words)
+- 1404_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_2.md (507,379 words)
+- 1405_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_3.md (505,667 words)
+- 1406_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_4.md (507,407 words)
+- 1407_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_5.md (507,998 words)
+- 1408_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_6.md (507,162 words)
+- 1409_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_7.md (506,889 words)
+- 1410_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_8.md (504,842 words)
+- 1411_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_9.md (505,576 words)
+- 1412_Talmud_Bavli_Minor_Rishonim_And_Later_Commentaries_10.md (218,496 words)
 
 ### Talmud Bavli Maharsha Halachot
 
-- 1412_Talmud_Bavli_Maharsha_Halachot_1.md (489,937 words)
-- 1413_Talmud_Bavli_Maharsha_Halachot_2.md (465,868 words)
+- 1413_Talmud_Bavli_Maharsha_Halachot_1.md (489,754 words)
+- 1414_Talmud_Bavli_Maharsha_Halachot_2.md (465,863 words)
 
 ### Talmud Yerushalmi Penei Moshe
 
-- 1414_Talmud_Yerushalmi_Penei_Moshe_1.md (499,657 words)
-- 1415_Talmud_Yerushalmi_Penei_Moshe_2.md (503,695 words)
-- 1416_Talmud_Yerushalmi_Penei_Moshe_3.md (445,626 words)
-- 1417_Talmud_Yerushalmi_Penei_Moshe_4.md (478,083 words)
-- 1418_Talmud_Yerushalmi_Penei_Moshe_5.md (399,010 words)
+- 1415_Talmud_Yerushalmi_Penei_Moshe_1.md (499,658 words)
+- 1416_Talmud_Yerushalmi_Penei_Moshe_2.md (503,695 words)
+- 1417_Talmud_Yerushalmi_Penei_Moshe_3.md (445,626 words)
+- 1418_Talmud_Yerushalmi_Penei_Moshe_4.md (478,083 words)
+- 1419_Talmud_Yerushalmi_Penei_Moshe_5.md (399,010 words)
 
 ### Talmud Yerushalmi Additional Commentaries
 
-- 1419_Talmud_Yerushalmi_Additional_Commentaries_1.md (508,512 words)
-- 1420_Talmud_Yerushalmi_Additional_Commentaries_2.md (508,033 words)
-- 1421_Talmud_Yerushalmi_Additional_Commentaries_3.md (507,270 words)
-- 1422_Talmud_Yerushalmi_Additional_Commentaries_4.md (506,467 words)
-- 1423_Talmud_Yerushalmi_Additional_Commentaries_5.md (507,998 words)
-- 1424_Talmud_Yerushalmi_Additional_Commentaries_6.md (507,716 words)
-- 1425_Talmud_Yerushalmi_Additional_Commentaries_7.md (507,625 words)
-- 1426_Talmud_Yerushalmi_Additional_Commentaries_8.md (508,367 words)
-- 1427_Talmud_Yerushalmi_Additional_Commentaries_9.md (499,451 words)
-- 1428_Talmud_Yerushalmi_Additional_Commentaries_10.md (499,708 words)
-- 1429_Talmud_Yerushalmi_Additional_Commentaries_11.md (496,673 words)
-- 1430_Talmud_Yerushalmi_Additional_Commentaries_12.md (398,201 words)
+- 1420_Talmud_Yerushalmi_Additional_Commentaries_1.md (508,552 words)
+- 1421_Talmud_Yerushalmi_Additional_Commentaries_2.md (507,706 words)
+- 1422_Talmud_Yerushalmi_Additional_Commentaries_3.md (507,270 words)
+- 1423_Talmud_Yerushalmi_Additional_Commentaries_4.md (506,467 words)
+- 1424_Talmud_Yerushalmi_Additional_Commentaries_5.md (507,998 words)
+- 1425_Talmud_Yerushalmi_Additional_Commentaries_6.md (507,716 words)
+- 1426_Talmud_Yerushalmi_Additional_Commentaries_7.md (507,621 words)
+- 1427_Talmud_Yerushalmi_Additional_Commentaries_8.md (508,368 words)
+- 1428_Talmud_Yerushalmi_Additional_Commentaries_9.md (499,413 words)
+- 1429_Talmud_Yerushalmi_Additional_Commentaries_10.md (499,708 words)
+- 1430_Talmud_Yerushalmi_Additional_Commentaries_11.md (496,674 words)
+- 1431_Talmud_Yerushalmi_Additional_Commentaries_12.md (398,201 words)
 
 ### Talmud Bavli Steinsaltz
 
-- 1431_Talmud_Bavli_Steinsaltz_1.md (508,276 words)
-- 1432_Talmud_Bavli_Steinsaltz_2.md (497,701 words)
-- 1433_Talmud_Bavli_Steinsaltz_3.md (499,981 words)
-- 1434_Talmud_Bavli_Steinsaltz_4.md (507,264 words)
-- 1435_Talmud_Bavli_Steinsaltz_5.md (502,025 words)
-- 1436_Talmud_Bavli_Steinsaltz_6.md (479,335 words)
-- 1437_Talmud_Bavli_Steinsaltz_7.md (505,241 words)
-- 1438_Talmud_Bavli_Steinsaltz_8.md (480,663 words)
-- 1439_Talmud_Bavli_Steinsaltz_9.md (488,156 words)
-- 1440_Talmud_Bavli_Steinsaltz_10.md (503,536 words)
-- 1441_Talmud_Bavli_Steinsaltz_11.md (505,040 words)
+- 1432_Talmud_Bavli_Steinsaltz_1.md (508,280 words)
+- 1433_Talmud_Bavli_Steinsaltz_2.md (497,717 words)
+- 1434_Talmud_Bavli_Steinsaltz_3.md (499,990 words)
+- 1435_Talmud_Bavli_Steinsaltz_4.md (507,268 words)
+- 1436_Talmud_Bavli_Steinsaltz_5.md (502,034 words)
+- 1437_Talmud_Bavli_Steinsaltz_6.md (479,332 words)
+- 1438_Talmud_Bavli_Steinsaltz_7.md (505,258 words)
+- 1439_Talmud_Bavli_Steinsaltz_8.md (480,677 words)
+- 1440_Talmud_Bavli_Steinsaltz_9.md (488,161 words)
+- 1441_Talmud_Bavli_Steinsaltz_10.md (503,654 words)
+- 1442_Talmud_Bavli_Steinsaltz_11.md (505,094 words)
 
 ### Mishnah Commentary Avot And Additional Classics
 
-- 1442_Mishnah_Commentary_Avot_And_Additional_Classics_1.md (508,322 words)
-- 1443_Mishnah_Commentary_Avot_And_Additional_Classics_2.md (508,164 words)
-- 1444_Mishnah_Commentary_Avot_And_Additional_Classics_3.md (508,333 words)
-- 1445_Mishnah_Commentary_Avot_And_Additional_Classics_4.md (508,444 words)
-- 1446_Mishnah_Commentary_Avot_And_Additional_Classics_5.md (353,554 words)
+- 1443_Mishnah_Commentary_Avot_And_Additional_Classics_1.md (508,268 words)
+- 1444_Mishnah_Commentary_Avot_And_Additional_Classics_2.md (508,275 words)
+- 1445_Mishnah_Commentary_Avot_And_Additional_Classics_3.md (508,458 words)
+- 1446_Mishnah_Commentary_Avot_And_Additional_Classics_4.md (508,438 words)
+- 1447_Mishnah_Commentary_Avot_And_Additional_Classics_5.md (363,485 words)
 
 ### Minor Tractates
 
-- 1447_Minor_Tractates.md (407,442 words)
+- 1448_Minor_Tractates.md (408,121 words)
 
 ### Talmud Bavli Additional Minor
 
-- 1448_Talmud_Bavli_Additional_Minor_1.md (508,446 words)
-- 1449_Talmud_Bavli_Additional_Minor_2.md (508,491 words)
-- 1450_Talmud_Bavli_Additional_Minor_3.md (508,540 words)
-- 1451_Talmud_Bavli_Additional_Minor_4.md (508,447 words)
-- 1452_Talmud_Bavli_Additional_Minor_5.md (508,480 words)
-- 1453_Talmud_Bavli_Additional_Minor_6.md (508,510 words)
-- 1454_Talmud_Bavli_Additional_Minor_7.md (508,495 words)
-- 1455_Talmud_Bavli_Additional_Minor_8.md (508,513 words)
-- 1456_Talmud_Bavli_Additional_Minor_9.md (508,489 words)
-- 1457_Talmud_Bavli_Additional_Minor_10.md (508,498 words)
-- 1458_Talmud_Bavli_Additional_Minor_11.md (508,464 words)
-- 1459_Talmud_Bavli_Additional_Minor_12.md (508,449 words)
-- 1460_Talmud_Bavli_Additional_Minor_13.md (508,583 words)
-- 1461_Talmud_Bavli_Additional_Minor_14.md (508,577 words)
-- 1462_Talmud_Bavli_Additional_Minor_15.md (431,844 words)
+- 1449_Talmud_Bavli_Additional_Minor_1.md (508,504 words)
+- 1450_Talmud_Bavli_Additional_Minor_2.md (508,464 words)
+- 1451_Talmud_Bavli_Additional_Minor_3.md (508,561 words)
+- 1452_Talmud_Bavli_Additional_Minor_4.md (508,434 words)
+- 1453_Talmud_Bavli_Additional_Minor_5.md (508,467 words)
+- 1454_Talmud_Bavli_Additional_Minor_6.md (508,516 words)
+- 1455_Talmud_Bavli_Additional_Minor_7.md (508,451 words)
+- 1456_Talmud_Bavli_Additional_Minor_8.md (508,421 words)
+- 1457_Talmud_Bavli_Additional_Minor_9.md (508,523 words)
+- 1458_Talmud_Bavli_Additional_Minor_10.md (508,444 words)
+- 1459_Talmud_Bavli_Additional_Minor_11.md (508,518 words)
+- 1460_Talmud_Bavli_Additional_Minor_12.md (508,369 words)
+- 1461_Talmud_Bavli_Additional_Minor_13.md (508,439 words)
+- 1462_Talmud_Bavli_Additional_Minor_14.md (508,469 words)
+- 1463_Talmud_Bavli_Additional_Minor_15.md (439,666 words)
 
 ### Talmud Chidushei Chatam Sofer
 
-- 1463_Talmud_Chidushei_Chatam_Sofer_1.md (464,068 words)
-- 1464_Talmud_Chidushei_Chatam_Sofer_2.md (448,600 words)
-- 1465_Talmud_Chidushei_Chatam_Sofer_3.md (503,764 words)
+- 1464_Talmud_Chidushei_Chatam_Sofer_1.md (464,107 words)
+- 1465_Talmud_Chidushei_Chatam_Sofer_2.md (448,635 words)
+- 1466_Talmud_Chidushei_Chatam_Sofer_3.md (503,831 words)
 
 ### Mishneh Torah Commentaries
 
-- 1466_Mishneh_Torah_Commentaries_1.md (508,633 words)
-- 1467_Mishneh_Torah_Commentaries_2.md (508,479 words)
-- 1468_Mishneh_Torah_Commentaries_3.md (508,502 words)
-- 1469_Mishneh_Torah_Commentaries_4.md (508,442 words)
-- 1470_Mishneh_Torah_Commentaries_5.md (508,417 words)
-- 1471_Mishneh_Torah_Commentaries_6.md (508,453 words)
-- 1472_Mishneh_Torah_Commentaries_7.md (508,458 words)
-- 1473_Mishneh_Torah_Commentaries_8.md (508,566 words)
-- 1474_Mishneh_Torah_Commentaries_9.md (508,465 words)
-- 1475_Mishneh_Torah_Commentaries_10.md (508,523 words)
-- 1476_Mishneh_Torah_Commentaries_11.md (508,547 words)
-- 1477_Mishneh_Torah_Commentaries_12.md (508,568 words)
-- 1478_Mishneh_Torah_Commentaries_13.md (508,462 words)
-- 1479_Mishneh_Torah_Commentaries_14.md (508,489 words)
-- 1480_Mishneh_Torah_Commentaries_15.md (508,461 words)
-- 1481_Mishneh_Torah_Commentaries_16.md (508,429 words)
-- 1482_Mishneh_Torah_Commentaries_17.md (508,498 words)
-- 1483_Mishneh_Torah_Commentaries_18.md (508,540 words)
-- 1484_Mishneh_Torah_Commentaries_19.md (508,452 words)
-- 1485_Mishneh_Torah_Commentaries_20.md (508,505 words)
-- 1486_Mishneh_Torah_Commentaries_21.md (508,559 words)
-- 1487_Mishneh_Torah_Commentaries_22.md (508,486 words)
-- 1488_Mishneh_Torah_Commentaries_23.md (508,502 words)
-- 1489_Mishneh_Torah_Commentaries_24.md (508,463 words)
-- 1490_Mishneh_Torah_Commentaries_25.md (508,484 words)
-- 1491_Mishneh_Torah_Commentaries_26.md (508,487 words)
-- 1492_Mishneh_Torah_Commentaries_27.md (508,558 words)
-- 1493_Mishneh_Torah_Commentaries_28.md (508,560 words)
-- 1494_Mishneh_Torah_Commentaries_29.md (508,559 words)
-- 1495_Mishneh_Torah_Commentaries_30.md (508,591 words)
-- 1496_Mishneh_Torah_Commentaries_31.md (508,554 words)
-- 1497_Mishneh_Torah_Commentaries_32.md (175,159 words)
+- 1467_Mishneh_Torah_Commentaries_1.md (508,564 words)
+- 1468_Mishneh_Torah_Commentaries_2.md (508,483 words)
+- 1469_Mishneh_Torah_Commentaries_3.md (508,502 words)
+- 1470_Mishneh_Torah_Commentaries_4.md (508,442 words)
+- 1471_Mishneh_Torah_Commentaries_5.md (508,417 words)
+- 1472_Mishneh_Torah_Commentaries_6.md (508,453 words)
+- 1473_Mishneh_Torah_Commentaries_7.md (508,458 words)
+- 1474_Mishneh_Torah_Commentaries_8.md (508,563 words)
+- 1475_Mishneh_Torah_Commentaries_9.md (508,455 words)
+- 1476_Mishneh_Torah_Commentaries_10.md (508,481 words)
+- 1477_Mishneh_Torah_Commentaries_11.md (508,553 words)
+- 1478_Mishneh_Torah_Commentaries_12.md (508,498 words)
+- 1479_Mishneh_Torah_Commentaries_13.md (508,531 words)
+- 1480_Mishneh_Torah_Commentaries_14.md (508,463 words)
+- 1481_Mishneh_Torah_Commentaries_15.md (508,424 words)
+- 1482_Mishneh_Torah_Commentaries_16.md (508,504 words)
+- 1483_Mishneh_Torah_Commentaries_17.md (508,497 words)
+- 1484_Mishneh_Torah_Commentaries_18.md (508,547 words)
+- 1485_Mishneh_Torah_Commentaries_19.md (508,490 words)
+- 1486_Mishneh_Torah_Commentaries_20.md (508,551 words)
+- 1487_Mishneh_Torah_Commentaries_21.md (508,558 words)
+- 1488_Mishneh_Torah_Commentaries_22.md (508,508 words)
+- 1489_Mishneh_Torah_Commentaries_23.md (508,531 words)
+- 1490_Mishneh_Torah_Commentaries_24.md (508,456 words)
+- 1491_Mishneh_Torah_Commentaries_25.md (508,521 words)
+- 1492_Mishneh_Torah_Commentaries_26.md (508,443 words)
+- 1493_Mishneh_Torah_Commentaries_27.md (508,522 words)
+- 1494_Mishneh_Torah_Commentaries_28.md (508,539 words)
+- 1495_Mishneh_Torah_Commentaries_29.md (508,551 words)
+- 1496_Mishneh_Torah_Commentaries_30.md (508,623 words)
+- 1497_Mishneh_Torah_Commentaries_31.md (508,542 words)
+- 1498_Mishneh_Torah_Commentaries_32.md (176,101 words)
 
 ### Mishneh Torah Commentaries More
 
-- 1498_Mishneh_Torah_Commentaries_More_1.md (508,551 words)
-- 1499_Mishneh_Torah_Commentaries_More_2.md (508,560 words)
-- 1500_Mishneh_Torah_Commentaries_More_3.md (490,643 words)
+- 1499_Mishneh_Torah_Commentaries_More_1.md (508,551 words)
+- 1500_Mishneh_Torah_Commentaries_More_2.md (508,560 words)
+- 1501_Mishneh_Torah_Commentaries_More_3.md (490,642 words)
 
 ### Midrash Rabbah Commentaries
 
-- 1501_Midrash_Rabbah_Commentaries.md (478,830 words)
+- 1502_Midrash_Rabbah_Commentaries.md (495,080 words)
 
 ### Talmud Bavli Penei Yehoshua And Maharam
 
-- 1502_Talmud_Bavli_Penei_Yehoshua_And_Maharam_1.md (491,595 words)
-- 1503_Talmud_Bavli_Penei_Yehoshua_And_Maharam_2.md (506,949 words)
-- 1504_Talmud_Bavli_Penei_Yehoshua_And_Maharam_3.md (503,403 words)
-- 1505_Talmud_Bavli_Penei_Yehoshua_And_Maharam_4.md (397,782 words)
-- 1506_Talmud_Bavli_Penei_Yehoshua_And_Maharam_5.md (466,587 words)
-- 1507_Talmud_Bavli_Penei_Yehoshua_And_Maharam_6_Penei_Yehoshua_on_Bava_Metzia.md (186,671 words)
+- 1503_Talmud_Bavli_Penei_Yehoshua_And_Maharam_1.md (492,556 words)
+- 1504_Talmud_Bavli_Penei_Yehoshua_And_Maharam_2.md (505,428 words)
+- 1505_Talmud_Bavli_Penei_Yehoshua_And_Maharam_3.md (503,403 words)
+- 1506_Talmud_Bavli_Penei_Yehoshua_And_Maharam_4.md (397,782 words)
+- 1507_Talmud_Bavli_Penei_Yehoshua_And_Maharam_5.md (466,588 words)
+- 1508_Talmud_Bavli_Penei_Yehoshua_And_Maharam_6_Penei_Yehoshua_on_Bava_Metzia.md (186,671 words)
 
 ### Talmud Bavli Shita Mekubetzet And Acharonim
 
-- 1508_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_1.md (506,575 words)
-- 1509_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_2_Shita_Mekubetzet_on_Ketubot.md (508,184 words)
-- 1510_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_3.md (502,419 words)
-- 1511_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_4.md (505,313 words)
-- 1512_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_5.md (500,600 words)
-- 1513_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_6_Shita_Mekubetzet_on_Bava_Metzia.md (504,157 words)
-- 1514_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_7.md (507,800 words)
-- 1515_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_8.md (490,904 words)
-- 1516_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_9.md (497,069 words)
-- 1517_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_10.md (489,545 words)
-- 1518_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_11.md (392,615 words)
+- 1509_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_1.md (507,348 words)
+- 1510_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_2_Shita_Mekubetzet_on_Ketubot.md (503,462 words)
+- 1511_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_3.md (502,596 words)
+- 1512_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_4.md (508,312 words)
+- 1513_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_5.md (508,529 words)
+- 1514_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_6_Shita_Mekubetzet_on_Bava_Metzia.md (506,824 words)
+- 1515_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_7.md (503,793 words)
+- 1516_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_8.md (491,285 words)
+- 1517_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_9.md (503,841 words)
+- 1518_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_10.md (489,546 words)
+- 1519_Talmud_Bavli_Shita_Mekubetzet_And_Acharonim_11.md (392,623 words)
 
 ### Talmud Bavli Maharam Schiff
 
-- 1519_Talmud_Bavli_Maharam_Schiff.md (458,515 words)
+- 1520_Talmud_Bavli_Maharam_Schiff.md (458,518 words)
 
 ### Midrash Commentaries
 
-- 1520_Midrash_Commentaries_1.md (506,911 words)
-- 1521_Midrash_Commentaries_2.md (505,026 words)
-- 1522_Midrash_Commentaries_3.md (506,775 words)
-- 1523_Midrash_Commentaries_4.md (507,358 words)
-- 1524_Midrash_Commentaries_5.md (507,455 words)
-- 1525_Midrash_Commentaries_6.md (478,116 words)
+- 1521_Midrash_Commentaries_1.md (506,991 words)
+- 1522_Midrash_Commentaries_2.md (506,575 words)
+- 1523_Midrash_Commentaries_3.md (508,159 words)
+- 1524_Midrash_Commentaries_4.md (507,712 words)
+- 1525_Midrash_Commentaries_5.md (507,376 words)
+- 1526_Midrash_Commentaries_6.md (507,762 words)
 
 ### Tosefta Vilna And Textual Notes
 
-- 1526_Tosefta_Vilna_And_Textual_Notes_1.md (483,708 words)
-- 1527_Tosefta_Vilna_And_Textual_Notes_2.md (435,180 words)
-- 1528_Tosefta_Vilna_And_Textual_Notes_3.md (506,698 words)
+- 1527_Tosefta_Vilna_And_Textual_Notes_1.md (508,439 words)
+- 1528_Tosefta_Vilna_And_Textual_Notes_2.md (478,642 words)
+- 1529_Tosefta_Vilna_And_Textual_Notes_3.md (506,774 words)
 
 ### Beur Hagra
 
-- 1529_Beur_Hagra.md (254,409 words)
+- 1530_Beur_Hagra.md (254,409 words)
 
 ### Liturgy Haggadah Commentaries
 
-- 1530_Liturgy_Haggadah_Commentaries_1.md (507,040 words)
-- 1531_Liturgy_Haggadah_Commentaries_2.md (493,584 words)
+- 1531_Liturgy_Haggadah_Commentaries_1.md (502,579 words)
+- 1532_Liturgy_Haggadah_Commentaries_2.md (504,372 words)
 
 ### Liturgy High Holidays
 
-- 1532_Liturgy_High_Holidays_1.md (293,027 words)
-- 1533_Liturgy_High_Holidays_2_Selichot_Nusach_Polin.md (218,294 words)
+- 1533_Liturgy_High_Holidays_1.md (470,831 words)
+- 1534_Liturgy_High_Holidays_2.md (435,928 words)
 
 ### Responsa Major Acharonim
 
-- 1534_Responsa_Major_Acharonim_1.md (477,211 words)
-- 1535_Responsa_Major_Acharonim_2_Responsa_Rav_Pealim.md (466,752 words)
-- 1536_Responsa_Major_Acharonim_3.md (491,778 words)
-- 1537_Responsa_Major_Acharonim_4.md (448,363 words)
-- 1538_Responsa_Major_Acharonim_5.md (441,739 words)
-- 1539_Responsa_Major_Acharonim_6.md (507,463 words)
-- 1540_Responsa_Major_Acharonim_7_Sheilat_Yaavetz.md (446,274 words)
-- 1541_Responsa_Major_Acharonim_8.md (505,590 words)
-- 1542_Responsa_Major_Acharonim_9.md (436,522 words)
-- 1543_Responsa_Major_Acharonim_10_Beer_Yitzchak.md (354,870 words)
-- 1544_Responsa_Major_Acharonim_11.md (504,900 words)
-- 1545_Responsa_Major_Acharonim_12.md (504,993 words)
-- 1546_Responsa_Major_Acharonim_13.md (462,583 words)
-- 1547_Responsa_Major_Acharonim_14.md (502,540 words)
+- 1535_Responsa_Major_Acharonim_1.md (478,833 words)
+- 1536_Responsa_Major_Acharonim_2_Responsa_Rav_Pealim.md (469,951 words)
+- 1537_Responsa_Major_Acharonim_3.md (491,760 words)
+- 1538_Responsa_Major_Acharonim_4.md (483,493 words)
+- 1539_Responsa_Major_Acharonim_5.md (440,033 words)
+- 1540_Responsa_Major_Acharonim_6.md (507,469 words)
+- 1541_Responsa_Major_Acharonim_7_Sheilat_Yaavetz.md (446,274 words)
+- 1542_Responsa_Major_Acharonim_8.md (505,588 words)
+- 1543_Responsa_Major_Acharonim_9_Teshuvot_Maharsham_Volume_III.md (355,780 words)
+- 1544_Responsa_Major_Acharonim_10_Beer_Yitzchak.md (354,870 words)
+- 1545_Responsa_Major_Acharonim_11.md (505,095 words)
+- 1546_Responsa_Major_Acharonim_12.md (502,725 words)
+- 1547_Responsa_Major_Acharonim_13.md (462,583 words)
+- 1548_Responsa_Major_Acharonim_14.md (502,540 words)
 
 ### Halakhah Tur Commentaries
 
-- 1548_Halakhah_Tur_Commentaries_1_Bach.md (508,398 words)
-- 1549_Halakhah_Tur_Commentaries_2_Bach.md (507,472 words)
-- 1550_Halakhah_Tur_Commentaries_3_Bach.md (428,844 words)
-- 1551_Halakhah_Tur_Commentaries_4_Bach.md (508,073 words)
-- 1552_Halakhah_Tur_Commentaries_5_Bach.md (431,157 words)
-- 1553_Halakhah_Tur_Commentaries_6_Drisha.md (479,725 words)
-- 1554_Halakhah_Tur_Commentaries_7_Drisha.md (508,400 words)
-- 1555_Halakhah_Tur_Commentaries_8.md (453,491 words)
-- 1556_Halakhah_Tur_Commentaries_9_Prisha.md (508,480 words)
-- 1557_Halakhah_Tur_Commentaries_10_Prisha.md (508,293 words)
-- 1558_Halakhah_Tur_Commentaries_11.md (433,512 words)
+- 1549_Halakhah_Tur_Commentaries_1_Bach.md (508,478 words)
+- 1550_Halakhah_Tur_Commentaries_2_Bach.md (508,577 words)
+- 1551_Halakhah_Tur_Commentaries_3_Bach.md (426,348 words)
+- 1552_Halakhah_Tur_Commentaries_4_Bach.md (508,077 words)
+- 1553_Halakhah_Tur_Commentaries_5_Bach.md (431,160 words)
+- 1554_Halakhah_Tur_Commentaries_6_Drisha.md (479,726 words)
+- 1555_Halakhah_Tur_Commentaries_7_Drisha.md (508,400 words)
+- 1556_Halakhah_Tur_Commentaries_8.md (453,491 words)
+- 1557_Halakhah_Tur_Commentaries_9_Prisha.md (508,480 words)
+- 1558_Halakhah_Tur_Commentaries_10_Prisha.md (508,293 words)
+- 1559_Halakhah_Tur_Commentaries_11.md (433,223 words)
 
 ### Halakhah Acharonim
 
-- 1559_Halakhah_Acharonim_1.md (474,136 words)
-- 1560_Halakhah_Acharonim_2.md (490,646 words)
-- 1561_Halakhah_Acharonim_3.md (470,191 words)
-- 1562_Halakhah_Acharonim_4.md (445,231 words)
+- 1560_Halakhah_Acharonim_1.md (474,143 words)
+- 1561_Halakhah_Acharonim_2.md (489,343 words)
+- 1562_Halakhah_Acharonim_3.md (471,880 words)
+- 1563_Halakhah_Acharonim_4.md (445,232 words)
 
 ### Tosefta Lieberman And Commentaries
 
-- 1563_Tosefta_Lieberman_And_Commentaries_1.md (507,424 words)
-- 1564_Tosefta_Lieberman_And_Commentaries_2.md (488,182 words)
-- 1565_Tosefta_Lieberman_And_Commentaries_3.md (494,296 words)
-- 1566_Tosefta_Lieberman_And_Commentaries_4.md (490,585 words)
-- 1567_Tosefta_Lieberman_And_Commentaries_5.md (450,516 words)
+- 1564_Tosefta_Lieberman_And_Commentaries_1.md (506,933 words)
+- 1565_Tosefta_Lieberman_And_Commentaries_2.md (492,660 words)
+- 1566_Tosefta_Lieberman_And_Commentaries_3.md (497,543 words)
+- 1567_Tosefta_Lieberman_And_Commentaries_4.md (493,045 words)
+- 1568_Tosefta_Lieberman_And_Commentaries_5.md (453,972 words)
 
 ### Reference Works Additional
 
-- 1568_Reference_Works_Additional_1.md (507,903 words)
-- 1569_Reference_Works_Additional_2.md (508,412 words)
-- 1570_Reference_Works_Additional_3.md (501,606 words)
+- 1569_Reference_Works_Additional_1.md (433,222 words)
+- 1570_Reference_Works_Additional_2_Seder_HaDorot.md (398,718 words)
 
 ### Second Temple Core
 
-- 1571_Second_Temple_Core.md (328,465 words)
+- 1571_Second_Temple_Core.md (328,084 words)
 
 ### Midrash Lekach Tov
 
-- 1572_Midrash_Lekach_Tov.md (506,432 words)
+- 1572_Midrash_Lekach_Tov.md (506,267 words)
 
 ### Jewish Thought Rishonim
 
-- 1573_Jewish_Thought_Rishonim_1.md (503,739 words)
-- 1574_Jewish_Thought_Rishonim_2_Akeidat_Yitzchak.md (487,971 words)
-- 1575_Jewish_Thought_Rishonim_3_Akeidat_Yitzchak.md (484,803 words)
-- 1576_Jewish_Thought_Rishonim_4.md (466,592 words)
-- 1577_Jewish_Thought_Rishonim_5.md (470,565 words)
-- 1578_Jewish_Thought_Rishonim_6.md (504,710 words)
+- 1573_Jewish_Thought_Rishonim_1.md (503,775 words)
+- 1574_Jewish_Thought_Rishonim_2_Akeidat_Yitzchak.md (488,129 words)
+- 1575_Jewish_Thought_Rishonim_3_Akeidat_Yitzchak.md (484,847 words)
+- 1576_Jewish_Thought_Rishonim_4.md (466,686 words)
+- 1577_Jewish_Thought_Rishonim_5.md (481,600 words)
+- 1578_Jewish_Thought_Rishonim_6.md (504,746 words)
 - 1579_Jewish_Thought_Rishonim_7.md (456,743 words)
 
 ### Jewish Thought Acharonim
 
-- 1580_Jewish_Thought_Acharonim_1.md (503,340 words)
-- 1581_Jewish_Thought_Acharonim_2.md (497,954 words)
+- 1580_Jewish_Thought_Acharonim_1.md (503,353 words)
+- 1581_Jewish_Thought_Acharonim_2.md (499,269 words)
 - 1582_Jewish_Thought_Acharonim_3.md (488,111 words)
-- 1583_Jewish_Thought_Acharonim_4.md (494,304 words)
-- 1584_Jewish_Thought_Acharonim_5.md (487,000 words)
-- 1585_Jewish_Thought_Acharonim_6.md (465,182 words)
-- 1586_Jewish_Thought_Acharonim_7.md (481,505 words)
+- 1583_Jewish_Thought_Acharonim_4.md (494,377 words)
+- 1584_Jewish_Thought_Acharonim_5.md (488,417 words)
+- 1585_Jewish_Thought_Acharonim_6.md (465,189 words)
+- 1586_Jewish_Thought_Acharonim_7.md (481,728 words)
 
 ### Chasidut Founding Dynasties
 
-- 1587_Chasidut_Founding_Dynasties_1_Yismach_Moshe.md (500,288 words)
-- 1588_Chasidut_Founding_Dynasties_2.md (505,204 words)
-- 1589_Chasidut_Founding_Dynasties_3.md (504,849 words)
-- 1590_Chasidut_Founding_Dynasties_4.md (494,736 words)
-- 1591_Chasidut_Founding_Dynasties_5.md (506,984 words)
-- 1592_Chasidut_Founding_Dynasties_6.md (504,468 words)
-- 1593_Chasidut_Founding_Dynasties_7.md (503,420 words)
-- 1594_Chasidut_Founding_Dynasties_8.md (493,888 words)
-- 1595_Chasidut_Founding_Dynasties_9.md (442,695 words)
+- 1587_Chasidut_Founding_Dynasties_1.md (498,686 words)
+- 1588_Chasidut_Founding_Dynasties_2_Yismach_Moshe.md (500,288 words)
+- 1589_Chasidut_Founding_Dynasties_3.md (500,385 words)
+- 1590_Chasidut_Founding_Dynasties_4.md (498,477 words)
+- 1591_Chasidut_Founding_Dynasties_5.md (485,070 words)
+- 1592_Chasidut_Founding_Dynasties_6.md (475,455 words)
+- 1593_Chasidut_Founding_Dynasties_7.md (505,950 words)
+- 1594_Chasidut_Founding_Dynasties_8.md (496,444 words)
+- 1595_Chasidut_Founding_Dynasties_9.md (504,901 words)
 
 ### Kabbalah Zohar Commentaries
 
-- 1596_Kabbalah_Zohar_Commentaries_1_Ketem_Paz_on_Zohar.md (503,621 words)
-- 1597_Kabbalah_Zohar_Commentaries_2.md (391,915 words)
-- 1598_Kabbalah_Zohar_Commentaries_3_Mikdash_Melekh_on_Zohar.md (153,644 words)
+- 1596_Kabbalah_Zohar_Commentaries_1_Ketem_Paz_on_Zohar.md (503,946 words)
+- 1597_Kabbalah_Zohar_Commentaries_2.md (399,919 words)
+- 1598_Kabbalah_Zohar_Commentaries_3_Mikdash_Melekh_on_Zohar.md (153,651 words)
 - 1599_Kabbalah_Zohar_Commentaries_4_Mikdash_Melekh_RaMaZ_Commentary_on_Zohar.md (363,112 words)
-- 1600_Kabbalah_Zohar_Commentaries_5_Ohr_HaChammah_on_Zohar.md (506,943 words)
-- 1601_Kabbalah_Zohar_Commentaries_6_Ohr_HaChammah_on_Zohar.md (508,463 words)
-- 1602_Kabbalah_Zohar_Commentaries_7_Ohr_HaChammah_on_Zohar.md (508,095 words)
-- 1603_Kabbalah_Zohar_Commentaries_8_Ohr_HaChammah_on_Zohar.md (375,755 words)
-- 1604_Kabbalah_Zohar_Commentaries_9_Sulam_on_Zohar.md (455,181 words)
-- 1605_Kabbalah_Zohar_Commentaries_10_Sulam_on_Zohar.md (482,130 words)
-- 1606_Kabbalah_Zohar_Commentaries_11_Sulam_on_Zohar.md (486,829 words)
-- 1607_Kabbalah_Zohar_Commentaries_12_Sulam_on_Zohar.md (444,735 words)
-- 1608_Kabbalah_Zohar_Commentaries_13_Sulam_on_Zohar.md (200,416 words)
+- 1600_Kabbalah_Zohar_Commentaries_5_Ohr_HaChammah_on_Zohar.md (506,950 words)
+- 1601_Kabbalah_Zohar_Commentaries_6_Ohr_HaChammah_on_Zohar.md (508,470 words)
+- 1602_Kabbalah_Zohar_Commentaries_7_Ohr_HaChammah_on_Zohar.md (508,102 words)
+- 1603_Kabbalah_Zohar_Commentaries_8_Ohr_HaChammah_on_Zohar.md (383,632 words)
+- 1604_Kabbalah_Zohar_Commentaries_9_Sulam_on_Zohar.md (455,379 words)
+- 1605_Kabbalah_Zohar_Commentaries_10_Sulam_on_Zohar.md (482,149 words)
+- 1606_Kabbalah_Zohar_Commentaries_11_Sulam_on_Zohar.md (484,794 words)
+- 1607_Kabbalah_Zohar_Commentaries_12_Sulam_on_Zohar.md (444,278 words)
+- 1608_Kabbalah_Zohar_Commentaries_13_Sulam_on_Zohar.md (200,419 words)
 
 ### Maharal Hartman Notes
 
@@ -1197,177 +1236,188 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - 1613_Maharal_Hartman_Notes_5_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (481,121 words)
 - 1614_Maharal_Hartman_Notes_6_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (479,680 words)
 - 1615_Maharal_Hartman_Notes_7_by_Rabbi_Yehoshua_Hartman_on_Gevurot_Hashem.md (477,705 words)
-- 1616_Maharal_Hartman_Notes_8_by_Rabbi_Yehoshua_Hartman_on_Netzach_Yisrael.md (506,515 words)
+- 1616_Maharal_Hartman_Notes_8_by_Rabbi_Yehoshua_Hartman_on_Netzach_Yisrael.md (506,517 words)
 - 1617_Maharal_Hartman_Notes_9_by_Rabbi_Yehoshua_Hartman_on_Netivot_Olam.md (470,901 words)
 - 1618_Maharal_Hartman_Notes_10_by_Rabbi_Yehoshua_Hartman_on_Netivot_Olam.md (76,936 words)
-- 1619_Maharal_Hartman_Notes_11_by_Rabbi_Yehoshua_Hartman_on_Ohr_Chadash.md (491,482 words)
+- 1619_Maharal_Hartman_Notes_11_by_Rabbi_Yehoshua_Hartman_on_Ohr_Chadash.md (491,485 words)
 - 1620_Maharal_Hartman_Notes_12.md (503,727 words)
 - 1621_Maharal_Hartman_Notes_13_by_Rabbi_Yehoshua_Hartman_on_Tiferet_Yisrael.md (420,850 words)
 
 ### Rav Amiel
 
-- 1622_Rav_Amiel_1.md (494,217 words)
+- 1622_Rav_Amiel_1.md (494,916 words)
 - 1623_Rav_Amiel_2_Darkhei_Moshe_Amiel.md (292,249 words)
-- 1624_Rav_Amiel_3.md (489,677 words)
-- 1625_Rav_Amiel_4_HaMiddot_leCheker_haHalakhah.md (468,191 words)
-- 1626_Rav_Amiel_5_Sermons_Unto_My_People.md (363,020 words)
+- 1624_Rav_Amiel_3.md (489,892 words)
+- 1625_Rav_Amiel_4_HaMiddot_leCheker_haHalakhah.md (469,271 words)
+- 1626_Rav_Amiel_5_Sermons_Unto_My_People.md (363,192 words)
 
 ### Chasidut Breslov Additional
 
-- 1627_Chasidut_Breslov_Additional_1_Likkutei_Etzot.md (190,582 words)
-- 1628_Chasidut_Breslov_Additional_2_Likutei_Tefilot.md (507,285 words)
-- 1629_Chasidut_Breslov_Additional_3.md (382,018 words)
+- 1627_Chasidut_Breslov_Additional_1_Likkutei_Etzot.md (190,586 words)
+- 1628_Chasidut_Breslov_Additional_2_Likutei_Tefilot.md (507,294 words)
+- 1629_Chasidut_Breslov_Additional_3.md (382,050 words)
 
 ### Chasidut Chabad Additional
 
-- 1630_Chasidut_Chabad_Additional_1.md (504,070 words)
-- 1631_Chasidut_Chabad_Additional_2_Sources_and_References_on_Likkutei_Torah.md (313,257 words)
-- 1632_Chasidut_Chabad_Additional_3.md (390,804 words)
+- 1630_Chasidut_Chabad_Additional_1.md (505,761 words)
+- 1631_Chasidut_Chabad_Additional_2_Sources_and_References_on_Likkutei_Torah.md (313,255 words)
+- 1632_Chasidut_Chabad_Additional_3.md (390,763 words)
 
 ### Reference Works
 
-- 1633_Reference_Works_1.md (484,557 words)
-- 1634_Reference_Works_2.md (143,941 words)
+- 1633_Reference_Works_1_Sefer_HeArukh.md (481,132 words)
+- 1634_Reference_Works_2.md (474,669 words)
+- 1635_Reference_Works_3.md (357,366 words)
 
 ### Tanakh Rishonim Additional
 
-- 1635_Tanakh_Rishonim_Additional_1.md (467,070 words)
-- 1636_Tanakh_Rishonim_Additional_2.md (390,999 words)
-- 1637_Tanakh_Rishonim_Additional_3_Toledot_Yitzchak_on_Torah.md (174,508 words)
+- 1636_Tanakh_Rishonim_Additional_1.md (467,075 words)
+- 1637_Tanakh_Rishonim_Additional_2.md (391,031 words)
+- 1638_Tanakh_Rishonim_Additional_3_Toledot_Yitzchak_on_Torah.md (175,660 words)
 
 ### Tanakh Acharonim Additional
 
-- 1638_Tanakh_Acharonim_Additional_1.md (505,033 words)
-- 1639_Tanakh_Acharonim_Additional_2.md (502,013 words)
-- 1640_Tanakh_Acharonim_Additional_3_Ohel_Yaakov_on_Torah.md (500,948 words)
-- 1641_Tanakh_Acharonim_Additional_4.md (504,226 words)
-- 1642_Tanakh_Acharonim_Additional_5.md (501,911 words)
-- 1643_Tanakh_Acharonim_Additional_6_Pardes_Yosef.md (289,803 words)
-- 1644_Tanakh_Acharonim_Additional_7.md (506,677 words)
-- 1645_Tanakh_Acharonim_Additional_8.md (488,665 words)
-- 1646_Tanakh_Acharonim_Additional_9.md (474,505 words)
-- 1647_Tanakh_Acharonim_Additional_10.md (480,811 words)
-- 1648_Tanakh_Acharonim_Additional_11.md (508,436 words)
-- 1649_Tanakh_Acharonim_Additional_12.md (499,131 words)
-- 1650_Tanakh_Acharonim_Additional_13.md (506,567 words)
-- 1651_Tanakh_Acharonim_Additional_14.md (479,250 words)
-- 1652_Tanakh_Acharonim_Additional_15.md (502,894 words)
-- 1653_Tanakh_Acharonim_Additional_16.md (304,200 words)
+- 1639_Tanakh_Acharonim_Additional_1.md (505,260 words)
+- 1640_Tanakh_Acharonim_Additional_2.md (502,013 words)
+- 1641_Tanakh_Acharonim_Additional_3_Ohel_Yaakov_on_Torah.md (501,069 words)
+- 1642_Tanakh_Acharonim_Additional_4.md (504,226 words)
+- 1643_Tanakh_Acharonim_Additional_5.md (502,114 words)
+- 1644_Tanakh_Acharonim_Additional_6_Pardes_Yosef.md (289,791 words)
+- 1645_Tanakh_Acharonim_Additional_7.md (507,485 words)
+- 1646_Tanakh_Acharonim_Additional_8.md (488,665 words)
+- 1647_Tanakh_Acharonim_Additional_9.md (475,073 words)
+- 1648_Tanakh_Acharonim_Additional_10.md (480,718 words)
+- 1649_Tanakh_Acharonim_Additional_11.md (508,470 words)
+- 1650_Tanakh_Acharonim_Additional_12.md (500,603 words)
+- 1651_Tanakh_Acharonim_Additional_13.md (506,476 words)
+- 1652_Tanakh_Acharonim_Additional_14.md (479,493 words)
+- 1653_Tanakh_Acharonim_Additional_15.md (502,897 words)
+- 1654_Tanakh_Acharonim_Additional_16.md (304,201 words)
 
 ### Tanakh Modern Commentary Additional
 
-- 1654_Tanakh_Modern_Commentary_Additional_1.md (281,615 words)
-- 1655_Tanakh_Modern_Commentary_Additional_2_Covenant_and_Conversation_Family_Edition.md (378,056 words)
+- 1655_Tanakh_Modern_Commentary_Additional_1.md (283,278 words)
+- 1656_Tanakh_Modern_Commentary_Additional_2_Covenant_and_Conversation_Family_Edition.md (378,326 words)
 
 ### Talmud Yerushalmi Ohr Layesharim
 
-- 1656_Talmud_Yerushalmi_Ohr_Layesharim_1_on_Jerusalem_Talmud_Berakhot.md (457,804 words)
-- 1657_Talmud_Yerushalmi_Ohr_Layesharim_2.md (370,972 words)
-- 1658_Talmud_Yerushalmi_Ohr_Layesharim_3.md (334,702 words)
-- 1659_Talmud_Yerushalmi_Ohr_Layesharim_4.md (491,238 words)
-- 1660_Talmud_Yerushalmi_Ohr_Layesharim_5.md (491,282 words)
-- 1661_Talmud_Yerushalmi_Ohr_Layesharim_6_on_Jerusalem_Talmud_Sanhedrin.md (352,714 words)
+- 1657_Talmud_Yerushalmi_Ohr_Layesharim_1_on_Jerusalem_Talmud_Berakhot.md (457,914 words)
+- 1658_Talmud_Yerushalmi_Ohr_Layesharim_2.md (371,027 words)
+- 1659_Talmud_Yerushalmi_Ohr_Layesharim_3.md (334,743 words)
+- 1660_Talmud_Yerushalmi_Ohr_Layesharim_4.md (491,273 words)
+- 1661_Talmud_Yerushalmi_Ohr_Layesharim_5.md (491,388 words)
+- 1662_Talmud_Yerushalmi_Ohr_Layesharim_6_on_Jerusalem_Talmud_Sanhedrin.md (352,835 words)
 
 ### Talmud Bavli Reshimot Shiurim
 
-- 1662_Talmud_Bavli_Reshimot_Shiurim_1.md (462,904 words)
-- 1663_Talmud_Bavli_Reshimot_Shiurim_2.md (496,165 words)
-- 1664_Talmud_Bavli_Reshimot_Shiurim_3_on_Kiddushin.md (500,701 words)
-- 1665_Talmud_Bavli_Reshimot_Shiurim_4_on_Bava_Kamma.md (383,527 words)
-- 1666_Talmud_Bavli_Reshimot_Shiurim_5_on_Bava_Metzia.md (456,139 words)
-- 1667_Talmud_Bavli_Reshimot_Shiurim_6_on_Shevuot.md (212,523 words)
-- 1668_Talmud_Bavli_Reshimot_Shiurim_7_on_Sanhedrin.md (470,201 words)
+- 1663_Talmud_Bavli_Reshimot_Shiurim_1.md (462,706 words)
+- 1664_Talmud_Bavli_Reshimot_Shiurim_2.md (496,205 words)
+- 1665_Talmud_Bavli_Reshimot_Shiurim_3_on_Kiddushin.md (500,719 words)
+- 1666_Talmud_Bavli_Reshimot_Shiurim_4_on_Bava_Kamma.md (383,566 words)
+- 1667_Talmud_Bavli_Reshimot_Shiurim_5_on_Bava_Metzia.md (456,173 words)
+- 1668_Talmud_Bavli_Reshimot_Shiurim_6_on_Shevuot.md (212,556 words)
+- 1669_Talmud_Bavli_Reshimot_Shiurim_7_on_Sanhedrin.md (470,206 words)
 
 ### Talmud Guides
 
-- 1669_Talmud_Guides_1_Introductions_to_Amoraic_Literature.md (298,943 words)
-- 1670_Talmud_Guides_2_Introductions_to_Tanaitic_Literature.md (436,271 words)
+- 1670_Talmud_Guides_1_Introductions_to_Amoraic_Literature.md (298,943 words)
+- 1671_Talmud_Guides_2_Introductions_to_Tanaitic_Literature.md (436,271 words)
 
 ### Hartman Notes On Derekh Chayim
 
-- 1671_Hartman_Notes_On_Derekh_Chayim_1_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (486,389 words)
-- 1672_Hartman_Notes_On_Derekh_Chayim_2_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (271,895 words)
-- 1673_Hartman_Notes_On_Derekh_Chayim_3_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (279,137 words)
-- 1674_Hartman_Notes_On_Derekh_Chayim_4_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (328,696 words)
-- 1675_Hartman_Notes_On_Derekh_Chayim_5_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (264,445 words)
+- 1672_Hartman_Notes_On_Derekh_Chayim_1_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (486,389 words)
+- 1673_Hartman_Notes_On_Derekh_Chayim_2_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (271,895 words)
+- 1674_Hartman_Notes_On_Derekh_Chayim_3_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (279,137 words)
+- 1675_Hartman_Notes_On_Derekh_Chayim_4_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (328,696 words)
+- 1676_Hartman_Notes_On_Derekh_Chayim_5_Notes_by_Rabbi_Yehoshua_Hartman_on_Derekh_Chayim.md (264,445 words)
 
 ### Kabbalah Baal Hasulam Additional
 
-- 1676_Kabbalah_Baal_Hasulam_Additional_1.md (493,832 words)
-- 1677_Kabbalah_Baal_Hasulam_Additional_2.md (227,132 words)
-- 1678_Kabbalah_Baal_Hasulam_Additional_3_Ohr_Penimi_on_Talmud_Eser_HaSefirot.md (445,436 words)
+- 1677_Kabbalah_Baal_Hasulam_Additional_1.md (493,920 words)
+- 1678_Kabbalah_Baal_Hasulam_Additional_2.md (227,171 words)
+- 1679_Kabbalah_Baal_Hasulam_Additional_3_Ohr_Penimi_on_Talmud_Eser_HaSefirot.md (445,508 words)
 
 ### Kabbalah Arizal Additional
 
-- 1679_Kabbalah_Arizal_Additional_1.md (485,681 words)
-- 1680_Kabbalah_Arizal_Additional_2.md (404,644 words)
-- 1681_Kabbalah_Arizal_Additional_3_Shaar_HaKavanot.md (292,287 words)
+- 1680_Kabbalah_Arizal_Additional_1.md (485,681 words)
+- 1681_Kabbalah_Arizal_Additional_2.md (404,643 words)
+- 1682_Kabbalah_Arizal_Additional_3_Shaar_HaKavanot.md (293,748 words)
 
 ### Midrash Halakhah Commentaries
 
-- 1682_Midrash_Halakhah_Commentaries_1_Chafetz_Chaim_on_Sifra.md (323,151 words)
-- 1683_Midrash_Halakhah_Commentaries_2_Raavad_on_Sifra.md (191,304 words)
+- 1683_Midrash_Halakhah_Commentaries_1_Chafetz_Chaim_on_Sifra.md (323,152 words)
+- 1684_Midrash_Halakhah_Commentaries_2_Raavad_on_Sifra.md (192,544 words)
 
 ### Halakhah Additional
 
-- 1684_Halakhah_Additional_1.md (506,871 words)
-- 1685_Halakhah_Additional_2_Brit_Moshe.md (451,560 words)
-- 1686_Halakhah_Additional_3_Brit_Moshe.md (136,777 words)
-- 1687_Halakhah_Additional_4_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,530 words)
-- 1688_Halakhah_Additional_5_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,557 words)
-- 1689_Halakhah_Additional_6_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (486,956 words)
-- 1690_Halakhah_Additional_7_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (484,526 words)
+- 1685_Halakhah_Additional_1.md (506,876 words)
+- 1686_Halakhah_Additional_2_Brit_Moshe.md (451,560 words)
+- 1687_Halakhah_Additional_3_Brit_Moshe.md (136,777 words)
+- 1688_Halakhah_Additional_4_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,540 words)
+- 1689_Halakhah_Additional_5_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (508,093 words)
+- 1690_Halakhah_Additional_6_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (488,601 words)
+- 1691_Halakhah_Additional_7_Commentary_on_Sefer_Hamitzvot_of_Rasag.md (485,508 words)
 
 ### Responsa Acharonim Additional
 
-- 1691_Responsa_Acharonim_Additional_1.md (417,534 words)
-- 1692_Responsa_Acharonim_Additional_2_Admat_Kodesh.md (386,884 words)
-- 1693_Responsa_Acharonim_Additional_3_Binyan_Olam.md (376,418 words)
-- 1694_Responsa_Acharonim_Additional_4_Divrei_Rivot.md (424,930 words)
-- 1695_Responsa_Acharonim_Additional_5.md (495,244 words)
-- 1696_Responsa_Acharonim_Additional_6_Teshuva_MeAhava_Part_I.md (207,194 words)
-- 1697_Responsa_Acharonim_Additional_7_Responsa_Maharashdam.md (327,952 words)
-- 1698_Responsa_Acharonim_Additional_8_Responsa_Maharashdam.md (362,863 words)
-- 1699_Responsa_Acharonim_Additional_9_Responsa_Maharashdam.md (479,502 words)
-- 1700_Responsa_Acharonim_Additional_10_Teshuvot_Maharit.md (374,111 words)
-- 1701_Responsa_Acharonim_Additional_11_Teshuvot_Maharit.md (360,403 words)
+- 1692_Responsa_Acharonim_Additional_1.md (417,534 words)
+- 1693_Responsa_Acharonim_Additional_2_Admat_Kodesh.md (386,884 words)
+- 1694_Responsa_Acharonim_Additional_3_Binyan_Olam.md (376,419 words)
+- 1695_Responsa_Acharonim_Additional_4_Divrei_Rivot.md (424,930 words)
+- 1696_Responsa_Acharonim_Additional_5.md (495,244 words)
+- 1697_Responsa_Acharonim_Additional_6_Teshuva_MeAhava_Part_I.md (207,194 words)
+- 1698_Responsa_Acharonim_Additional_7_Responsa_Maharashdam.md (327,952 words)
+- 1699_Responsa_Acharonim_Additional_8_Responsa_Maharashdam.md (362,863 words)
+- 1700_Responsa_Acharonim_Additional_9_Responsa_Maharashdam.md (479,502 words)
+- 1701_Responsa_Acharonim_Additional_10_Teshuvot_Maharit.md (374,111 words)
+- 1702_Responsa_Acharonim_Additional_11_Teshuvot_Maharit.md (360,403 words)
 
 ### Chasidut Additional Works
 
-- 1702_Chasidut_Additional_Works_1.md (479,486 words)
-- 1703_Chasidut_Additional_Works_2.md (504,739 words)
-- 1704_Chasidut_Additional_Works_3.md (490,623 words)
-- 1705_Chasidut_Additional_Works_4_Sidduro_Shel_Shabbat.md (185,311 words)
+- 1703_Chasidut_Additional_Works_1.md (479,487 words)
+- 1704_Chasidut_Additional_Works_2.md (504,748 words)
+- 1705_Chasidut_Additional_Works_3.md (490,703 words)
+- 1706_Chasidut_Additional_Works_4_Sidduro_Shel_Shabbat.md (185,311 words)
 
 ### Liturgy Other
 
-- 1706_Liturgy_Other_1_Shabbat_Siddur_Sefard_Linear.md (357,544 words)
-- 1707_Liturgy_Other_2_Weekday_Siddur_Sefard_Linear.md (215,947 words)
-- 1708_Liturgy_Other_3_Machzor_Rosh_Hashanah_Ashkenaz_Linear.md (372,816 words)
-- 1709_Liturgy_Other_4_Machzor_Yom_Kippur_Ashkenaz_Linear.md (450,483 words)
-- 1710_Liturgy_Other_5_Selichot_Nusach_Lita_Linear.md (456,952 words)
-- 1711_Liturgy_Other_6.md (344,321 words)
+- 1707_Liturgy_Other_1.md (413,517 words)
+- 1708_Liturgy_Other_2.md (494,470 words)
+- 1709_Liturgy_Other_3.md (489,370 words)
+- 1710_Liturgy_Other_4_Machzor_Rosh_Hashanah_Ashkenaz_Linear.md (373,058 words)
+- 1711_Liturgy_Other_5_Machzor_Yom_Kippur_Ashkenaz_Linear.md (450,716 words)
+- 1712_Liturgy_Other_6_Selichot_Nusach_Lita_Linear.md (457,007 words)
+- 1713_Liturgy_Other_7_Maavar_Yabbok.md (177,897 words)
 
 ### Musar Additional
 
-- 1712_Musar_Additional_1.md (360,485 words)
-- 1713_Musar_Additional_2.md (483,067 words)
+- 1714_Musar_Additional_1.md (478,823 words)
+- 1715_Musar_Additional_2.md (468,531 words)
+
+### Talmud Other
+
+- 1716_Talmud_Other_1.md (383,089 words)
+- 1717_Talmud_Other_2.md (459,433 words)
 
 ### Midrash Other
 
-- 1714_Midrash_Other_1_Ein_Yaakov_Glick_Edition.md (501,985 words)
-- 1715_Midrash_Other_2.md (474,491 words)
-- 1716_Midrash_Other_3_Notes_and_Corrections_on_Midrash_Lekach_Tov.md (197,886 words)
+- 1718_Midrash_Other_1.md (476,155 words)
+- 1719_Midrash_Other_2_Ein_Yaakov_Glick_Edition.md (355,152 words)
+- 1720_Midrash_Other_3.md (436,380 words)
 
 ### Kabbalah Other
 
-- 1717_Kabbalah_Other_1.md (471,313 words)
-- 1718_Kabbalah_Other_2.md (305,882 words)
+- 1721_Kabbalah_Other_1.md (415,925 words)
+- 1722_Kabbalah_Other_2.md (479,528 words)
 
 ### Jewish Thought Other
 
-- 1719_Jewish_Thought_Other_1_Gan_Naul.md (364,545 words)
-- 1720_Jewish_Thought_Other_2_Moreh_Nevukhei_HaZeman.md (202,046 words)
+- 1723_Jewish_Thought_Other_1_Gan_Naul.md (364,545 words)
+- 1724_Jewish_Thought_Other_2_Moreh_Nevukhei_HaZeman.md (202,046 words)
+
+### Halakhah Other
+
+- 1725_Halakhah_Other.md (171,405 words)
 
 ---
 
@@ -1375,7 +1425,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 ## Shiurim (Podcast Series) by Teacher
 
 
-1497 shiurim series with 712,155 total episodes.
+1616 shiurim series with 796,304 total episodes.
+
+
+### 18Forty (92 episodes)
+
+- **[Talmud Daily - 18Forty](https://torahapp.org/share/p/3P_talmud-daily)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 92 (audio)
 
 
 ### 5 Minutes of Torah (420 episodes)
@@ -1405,11 +1462,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 13 (application/pdf)
 
 
-### Aleph Beta (69 episodes)
+### Aleph Beta (59 episodes)
 
 - **[A Book Like No Other](https://torahapp.org/share/p/ab_book-like)**
   - **Categories**: Parsha
-  - **Episodes**: 22 (audio)
+  - **Episodes**: 12 (audio)
 
 - **[Into the Verse - A Parsha Podcast](https://torahapp.org/share/p/ab_into-verse)**
   - **Categories**: Parsha
@@ -1442,19 +1499,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 265 (audio/m4a, audio/mp3)
 
 
-### Alissa Zeffren (99 episodes)
+### Alissa Zeffren (118 episodes)
 
 - **[All: Alissa Zeffren](https://torahapp.org/share/p/YU_81779_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 99 (audio/mp3, video/mp4)
+  - **Episodes**: 118 (audio/mp3, video/mp4)
 
 
-### All Daf Initiative (49 episodes)
+### All Daf Initiative (52 episodes)
 
 - **[All Kosher Moments](https://torahapp.org/share/p/OU_6766)**
   - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
   - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 13 (video)
+  - **Episodes**: 16 (video)
 
 - **[All Mishnah Special Content](https://torahapp.org/share/p/OU_5117)**
   - **Categories**: Mishnah/Select Topics
@@ -1467,6 +1524,20 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[מראה יבמות](https://torahapp.org/share/p/OU_5417)**
   - **Categories**: Talmud Bavli
   - **Episodes**: 17 (application/pdf)
+
+
+### All Daf Initiative;R Dr. Eliezer Brodt (18 episodes)
+
+- **[Pesachim For Pesach](https://torahapp.org/share/p/OU_4105)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 18 (video)
+
+
+### All Daf Initiative;R Yosef Kaiser;R Aryeh Lebowitz (18 episodes)
+
+- **[Succah Illuminated](https://torahapp.org/share/p/OU_4152)**
+  - **Categories**: Talmud Bavli/Select Topics
+  - **Episodes**: 18 (application/pdf)
 
 
 ### All Mishnah Initiative (2 episodes)
@@ -1487,39 +1558,58 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 3 (video)
 
 
-### Ari (Ziggy) Katz (61 episodes)
+### Amit Yaghoubi (317 episodes)
+
+- **[Amit Yaghoubi: ShiurBank](https://torahapp.org/share/p/SB_amit-yaghoubi)**
+  - **Episodes**: 317 (audio)
+
+
+### Ari (Ziggy) Katz (74 episodes)
 
 - **[Two Minute Torah (TMT): Ari (Ziggy) Katz](https://torahapp.org/share/p/TC_70957)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 61 (audio)
+  - **Episodes**: 74 (audio)
 
 
-### Ari Enkin;R Ari Enkin (374 episodes)
+### Ari Enkin;R Ari Enkin (392 episodes)
 
 - **[Dalet Amot of Halacha](https://torahapp.org/share/p/OU_3806)**
   - **Categories**: Halacha
-  - **Episodes**: 374 ()
+  - **Episodes**: 392 ()
 
 
-### Ari Mirzoeff (2,495 episodes)
+### Ari Katz (84 episodes)
+
+- **[All: Ari Katz](https://torahapp.org/share/p/YU_83900_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 84 (audio/mp3, audio/mp4)
+
+
+### Ari Mirzoeff (2,578 episodes)
 
 - **[All: Ari Mirzoeff](https://torahapp.org/share/p/YU_82288_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2495 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 2578 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### Aryeh Klapper (339 episodes)
+### Ariel Hekmati (4 episodes)
+
+- **[Ariel Hekmati: ShiurBank](https://torahapp.org/share/p/SB_ariel-hekmati)**
+  - **Episodes**: 4 (audio)
+
+
+### Aryeh Klapper (363 episodes)
 
 - **[Taking Responsibility for Torah](https://torahapp.org/share/p/3P_responsibility-torah)**
   - **Categories**: Halacha, Talmud Bavli
-  - **Episodes**: 339 (audio)
+  - **Episodes**: 363 (audio)
 
 
-### Asher Becker (2,994 episodes)
+### Asher Becker (3,082 episodes)
 
 - **[All: Asher Becker](https://torahapp.org/share/p/YU_81956_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2994 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 3082 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
 ### Avraham Moshe (64 episodes)
@@ -1544,11 +1634,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 267 (video)
 
 
-### Ben Koren;Benzi Siouni (142 episodes)
+### Ben Koren;Benzi Siouni (143 episodes)
 
 - **[Judaism Demystified](https://torahapp.org/share/p/3P_judaism-demystified)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 142 (audio)
+  - **Episodes**: 143 (audio)
 
 
 ### Casriel Silver (130 episodes)
@@ -1558,27 +1648,27 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 130 (audio)
 
 
-### Chabad.org (2,763 episodes)
+### Chabad.org (3,234 episodes)
 
 - **[Chabad.org - Daily Torah Study](https://torahapp.org/share/p/ch_dailystudy)**
   - **Categories**: Chasidus/Chabad/Tanya, Halacha/Rambam
   - **Books**: Tanya
-  - **Episodes**: 1583 (audio)
+  - **Episodes**: 1754 (audio)
 
 - **[Rambam Audio Classes (3 Chapter Cycle): Chabad.org: SEI](https://torahapp.org/share/p/ch_r_sie_rambam3)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 - **[Rambam Audio Classes: Chabad.org: SEI](https://torahapp.org/share/p/ch_r_sie_rambam1)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 
-### Chaim Reidel (80 episodes)
+### Chaim Reidel (85 episodes)
 
 - **[Living Higher With Chaim Reidel](https://torahapp.org/share/p/3P_living-higher)**
   - **Categories**: Holidays
-  - **Episodes**: 80 (audio)
+  - **Episodes**: 85 (audio)
 
 
 ### Chana Leah Rapoport (158 episodes)
@@ -1588,19 +1678,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 158 (audio)
 
 
-### Chana Vigler (586 episodes)
+### Chana Vigler (736 episodes)
 
 - **[Our 613: Chabad.org: Chana Vigler](https://torahapp.org/share/p/ch_r_vigler_mitzvos)**
   - **Categories**: Mitzvot
   - **Books**: Sefer HaChinukh
-  - **Episodes**: 586 (audio)
+  - **Episodes**: 736 (audio)
 
 
-### Chana Weisberg (127 episodes)
+### Chana Weisberg (214 episodes)
 
 - **[Ordinary People, Extraordinary Stories: Chabad.org: Chana Weisberg](https://torahapp.org/share/p/ch_ordinary_people)**
   - **Categories**: Chasidus/Stories
-  - **Episodes**: 127 (audio)
+  - **Episodes**: 214 (audio)
 
 
 ### Channah Cohen (69 episodes)
@@ -1618,29 +1708,30 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (video)
 
 
-### Daf Hachaim (2,003 episodes)
+### DJ;R Eliyahu W. Ferrell;R Moshe Zywica;R Chaim Loike;R Binyomin Geiger;R Avrohom Stone;R Norman Schloss;R Howard Katzenstein;R David Cohen;R Donneal Epstein;R Yisroel Bendelstein;R Yitzchok Friedman;R Eliyahu Safran;R Dov Schreier;R Yisroel Belsky;R Chaim Goldberg;R David Gorelik;Rabbi Eliyahu W Ferrell;R Avrohom Gordimer;R Eli Gersten;OU Kosher;R David Bistricer;R Moshe Elefant;R Moshe Klarberg;R Yaakov Luban;R Menachem Genack;R Eli Gersten;R Hershel Schachter (71 episodes)
+
+- **[Halacha](https://torahapp.org/share/p/OU_155)**
+  - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
+  - **Books**: Shulchan Arukh, Yoreh De'ah
+  - **Episodes**: 71 (audio, video)
+
+
+### Daf Hachaim (2,004 episodes)
 
 - **[Daf Hachaim Mesechta Overview](https://torahapp.org/share/p/OU_4059)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 33 (video)
+  - **Episodes**: 34 (video)
 
 - **[Daf Hachaim Review Print Version](https://torahapp.org/share/p/OU_4087)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
   - **Episodes**: 1970 (application/pdf)
 
 
-### Daf Hachaim;R Shloime Schwartzberg (2,640 episodes)
-
-- **[Daf Hachaim Review](https://torahapp.org/share/p/OU_3997)**
-  - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 2640 (video)
-
-
-### Dan Kullman (257 episodes)
+### Dan Kullman (266 episodes)
 
 - **[The Shema Podcast: Dan Kullman](https://torahapp.org/share/p/3P_torch_shema)**
   - **Categories**: Machshava
-  - **Episodes**: 257 (audio)
+  - **Episodes**: 266 (audio)
 
 
 ### Daniel Adler (126 episodes)
@@ -1674,25 +1765,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 82 (application/pdf, audio/mp3)
 
 
-### David Hochhauser;R Moshe Elefant;R Moshe Bamberger (4 episodes)
+### David Hochhauser;R Moshe Bamberger;R Moshe Elefant (4 episodes)
 
 - **[Torah in the City: Gemara](https://torahapp.org/share/p/OU_3811)**
   - **Categories**: Talmud Bavli
   - **Episodes**: 4 (video)
 
 
-### David Retter (2,221 episodes)
+### David Retter (2,379 episodes)
 
 - **[Daf Yomi with David Retter](https://torahapp.org/share/p/OU_4073)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2221 (audio)
+  - **Episodes**: 2379 (audio)
 
 
-### Dov Adler (80 episodes)
+### Dov Adler (99 episodes)
 
 - **[All: Dov Adler](https://torahapp.org/share/p/YU_83762_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 80 (audio/mp3)
+  - **Episodes**: 99 (audio/mp3)
 
 
 ### Dovid Lichtenstein (99 episodes)
@@ -1706,11 +1797,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 38 (audio)
 
 
-### Dr. Adina Shmidman (158 episodes)
+### Dr. Adina Shmidman (178 episodes)
 
 - **[Dvar Haftorah](https://torahapp.org/share/p/OU_6899)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 153 ()
+  - **Episodes**: 173 ()
 
 - **[Torata](https://torahapp.org/share/p/OU_3850)**
   - **Categories**: Tefillah
@@ -1718,33 +1809,84 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 5 (audio)
 
 
-### Dr. Erica Brown (78 episodes)
+### Dr. Adina Shmidman;Liat Mayerfeld;Leora Moskowitz;Chaya Parkoff;Aimee Baron, MD;Ilana Bauman;Miriam Engel;Tzivi Zuckerman;Sima Becker;Aviva Polter;Faigie Horowitz;Shira Hochheimer;Dr. Zoë Lang;Carly Chodosh;Miriam Schwartz;Rubissa Sharona Hassan;Dr. Yael Muskat;Dr. Miriam Leah Gamliel;Daniela Weiss-Bronstein;Shoshana Sturm;Tema Taxer;Miriam Gefen;Rachel Sims, Esq.;Jodi Fried;Nava Orlian;Tzophia Stepansky;Shoshana Polakoff;Shira Schiowitz;Netanya Silver;Rifki Freundlich;Aviel Brodkin;Rachel Besser;Dr. Ariella Agatstein;Hennie Black;OU Womens Initiative;Rivka Alter;Stacey Nechama Goldman;Devora Simon;Deena Rabinovich;Dr. Chana Ringel;Jordana Baruchov (40 episodes)
+
+- **[Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 40 (video)
+
+
+### Dr. Adina Shmidman;Liat Mayerfeld;Michal Horowitz;Sara Malka Winter (113 episodes)
+
+- **[Torat Imecha Haftorah](https://torahapp.org/share/p/OU_9173)**
+  - **Categories**: Parsha/Haftorah
+  - **Episodes**: 113 (audio)
+
+
+### Dr. Adina Shmidman;R David Fohrman;Nechama Price;R Dr. Shnayer Leiman;Atara Segal;R Judah Mischel;Michal Horowitz;Esther Wein (9 episodes)
+
+- **[Torah New York: Tanach](https://torahapp.org/share/p/OU_3815)**
+  - **Categories**: Nach/Select Topics
+  - **Episodes**: 9 (video)
+
+
+### Dr. Adina Shmidman;Shalvie Friedman;Tzivi Zuckerman;Rikki Ash;Dr. Miri Korbman;Yocheved Goldberg;Dr. Ayelet Shachar;Tova Polakoff;Tehila Schneider;Channah Cohen;Chana Meira Katz;Esther Grossman;Michal Zahtz;Robin Tassler;Tova Orenbuch;Yael Marcus;Aviva Sturm;Yael Kaisman;Tali Ifrah;Rivka Yudin;Devorah Cornick;Dr. Bethany Strulowitz;Dr. Rayzel Yaish;Ellie Fine;Sydney Daitch;Shalva Schneider;Shoshana Rapps;Dr. Hindi Posy;Shuli Fuchs;Michal Schonbrun;Blima Maged;Jordana (Baruchov) Greenfield;Rebecca Belizon;Elana Flaumenhaft;OU Womens Initiative;Tzippy Staum;Aviva Feiner;Aviva Orlian;Emma Katz;Dr. Chana Tannenbaum;Dr. Danielle Bloom;Dr. Chana Ringel;All Parsha Initiative;Elana Glatt (43 episodes)
+
+- **[Counting Toward Sinai: 48 Kinyanei Torah](https://torahapp.org/share/p/OU_8392)**
+  - **Categories**: Holidays/Shavous
+  - **Episodes**: 43 (audio, video)
+
+
+### Dr. Adina Shmidman;Sivan Rahav Meir;Rivka Segal;Shira Smiles;Rabbanit Shani Taragin;Sara Malka Reichman;OU Womens Initiative;Leah Feinberg;Rivi Frankel;Rivka Ravitz;Yael Gelernter;Dina Schoonmaker (12 episodes)
+
+- **[Tehillim for Our Times](https://torahapp.org/share/p/OU_7663)**
+  - **Categories**: Nach/Kesuvim/Tehillim
+  - **Books**: Psalms
+  - **Episodes**: 12 (audio)
+
+
+### Dr. Adina Shmidman;Zemira Ozarowski;Liat Mayerfeld;Shalvie Friedman;Penina Bernstein;Tzivi Zuckerman;Chavi Swidler Eisenberg;Dr. Chassia Boczko;Shira Hochheimer;Hyndi Mendelowitz;Rochel Gans;Shifra Revah;Chana Meira Katz;Esti Kimche;Avigail Shaliehsaboo;Shira Schiowitz;Lynn Kraft;Rivka Segal;Leah Herzog;Chaya Rapp;Rachel Besser;Rebecca Belizon;Shira Smiles;Bruria Siegel;Batyah Brander;Elana Flaumenhaft;Michal Horowitz;Rabbanit Shani Taragin;Professor Shoshana Schechter;Chana Leah Rapoport;Dr. Emmy Leah Zitter;Chani Gotlieb;Sara Malka Reichman;Reena Fohrman;Adina Broder;Aliza Davis;Pamela Rivka Simonsson;Leah Feinberg;Sara Malka Winter;Aviva Feiner;Tzipora Weinberg;Rivka Alter;Dr. Esther Shkop;Shulamit Rubin;Elisheva Shmidman;Norma Mintz;Racheli Luftglass;Professor Smadar Rosensweig;Stacey Nechama Goldman;Amy Horowitz;Aviva Orlian;Dr. Michelle Levine;Rivka Foxbrunner;Esther Wein;Jaclyn Sova;Sarah Lipman;Adina Blaustein;Eliana Sohn-Cohen;Esther Tokayer;Marcy Stern;Ruhama Welcher;Ms. Pessie Novick;Emma Katz;Abby Lerner;Rivi Frankel;Sorah Shaffren;Rachel Kosowsky;Deena Rabinovich;Keshet Starr;Sally Mishanieh;Dr. Chana Ringel;Peshi Neuburger;Elana Glatt (2,579 episodes)
+
+- **[Torat Imecha Nach Yomi](https://torahapp.org/share/p/OU_4046)**
+  - **Categories**: Nach/Nach Yomi
+  - **Episodes**: 2579 (audio, video)
+
+
+### Dr. Adina Shmidman;Zemira Ozarowski;R Allen Schwartz;R Jack Abramowitz;Liat Mayerfeld;Nechama Price;Dena Levie;Liz Diament;Atara Starr;Yael Dworkin;Leah Falik;Adina Ellis;Shira Schiowitz;Esther Wachstock;Aviva Dworkin;R Dr. Tzvi Hersh Weinreb;R Dr. Yitzchak Breitowitz;Rebecca Belizon;Chana Deutsch;Pearl Borow;Michal Horowitz;Rabbanit Shani Taragin;Chana Leah Rapoport;R Eli Ozarowski;Sara Malka Reichman;OU Womens Initiative;Leah Feinberg;Sara Malka Winter;Rabbanit Rookie Billet;Elisheva Shmidman;Aviva Orlian;Abby Lerner;OU Torah;Dr. Chana Tannenbaum;Yael Gelernter;R Jack Abramowitz;Sara Leah Haber (87 episodes)
+
+- **[Nach on OU](https://torahapp.org/share/p/OU_3757)**
+  - **Categories**: Nach/Shiur
+  - **Episodes**: 87 (application/pdf, audio, video)
+
+
+### Dr. Adina Shmidman;Zemira Ozarowski;Sivan Rahav Meir;Atara Starr;Sarina Novick;Rivka Segal;Rabbanit Fran Miller;Karen Hochhauser;Abby Lorkis;Aura Sutton;Yehudis Golshevsky;Karen Goldscheider;Tali Ifrah;Hava Preil;Dini Coopersmith;Sara Frieberg;Tali Pfeiffer;Zahava Sturm;Rivka Yudin;Leah Herzog;Aviva Dworkin;Chana Deutsch;Rabbanit Shani Taragin;Leah Silver;Leora Bednarsh;Sara Malka Reichman;OU Womens Initiative;Rabbanit Etta Bendavid;Leah Feinberg;Rabbanit Rookie Billet;Elisheva Shmidman;Abby Lerner;Rivi Frankel;Dr. Chana Tannenbaum;Yael Gelernter;Elana Glatt (35 episodes)
+
+- **[Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 35 (audio)
+
+
+### Dr. Adina Shmidman;Zemira Ozarowski;Sivan Rahav Meir;Dr. Ruth Feldman;Shalvie Friedman;Dr. Rachel Levine;Dr. Chana Gelb;Ellie Levi;Sarina Novick;Lynn Kraft;Dr. Aliza Septimus;Raisel Freedman;Rachel Besser;Dr. Chaya Sima Koenigsberg;Elana Flaumenhaft;Michal Horowitz;Rabbanit Shani Taragin;Naomi Nachman;Leah Silver;Professor Shoshana Schechter;Dr. Ariella Agatstein;OU Womens Initiative;Tzippy Staum;Rabbanit Rookie Billet;Rivka Alter;Professor Smadar Rosensweig;Stacey Nechama Goldman;Esther Wein;Slovie Jungreis-Wolff;Zahava Farbman;Elana Kaplan;Dr. Chana Tannenbaum;Dr. Danielle Bloom;Dr. Frani Pollack;Dr. Tamara Morsel Eisenberg;Dr. Chana Ringel;Peshi Neuburger (41 episodes)
+
+- **[Ideas and Inspiration](https://torahapp.org/share/p/OU_4153)**
+  - **Categories**: Musar
+  - **Episodes**: 41 (video)
+
+
+### Dr. Erica Brown (79 episodes)
 
 - **[All: Dr. Erica Brown](https://torahapp.org/share/p/YU_80033_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 78 (application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 79 (application/pdf, audio/mp3, text/html, video/flv)
 
 
-### Dr. Henry Abramson (2,687 episodes)
+### Dr. Henry Abramson (2,725 episodes)
 
 - **[Jewish History in Daf Yomi](https://torahapp.org/share/p/OU_3940)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 2687 (audio, video)
-
-
-### Dr. Henry Abramson;R Moshe Schwed (5 episodes)
-
-- **[Pesach Content](https://torahapp.org/share/p/OU_4063)**
-  - **Categories**: Holidays/Pesach
-  - **Books**: Pesach Haggadah, Pesach Haggadah Edot Hamizrah
-  - **Episodes**: 5 (video)
-
-
-### Dr. Henry Abramson;R Moshe Schwed;R Chaim Jachter;Eruv Network;R Shloime Schwartzberg;R Yosef Jacobovits (35 episodes)
-
-- **[Bringing Eruvin To Life](https://torahapp.org/share/p/OU_4080)**
-  - **Categories**: Talmud Bavli
-  - **Episodes**: 35 (video)
+  - **Episodes**: 2725 (audio, video)
 
 
 ### Dr. Malka Simkovich (11 episodes)
@@ -1754,20 +1896,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 11 (audio/mp3)
 
 
-### Dr. Miri Korbman;Yocheved Goldberg;Dr. Ayelet Shachar;Tova Polakoff;Tehila Schneider;Channah Cohen;Esther Grossman;Michal Zahtz;Robin Tassler;Tova Orenbuch;Yael Marcus;Aviva Sturm;Yael Kaisman;Aviva Orlian;Tali Ifrah;Rivka Yudin;Devorah Cornick;Dr. Bethany Strulowitz;Dr. Rayzel Yaish;Ellie Fine;Sydney Daitch;Shalva Schneider;Shoshana Rapps;Rikki Ash;Dr. Hindi Posy;Shuli Fuchs;Michal Schonbrun;Blima Maged;Jordana (Baruchov) Greenfield;Elana Flaumenhaft;Shalvie Friedman;Tzivi Zuckerman;Elana Glatt;Emma Katz;OU Womens Initiative;Dr. Chana Tannenbaum;Chana Meira Katz;Dr. Chana Ringel;Aviva Feiner;Tzippy Staum;Dr. Adina Shmidman;Dr. Danielle Bloom;Rebecca Belizon;All Parsha Initiative (43 episodes)
-
-- **[Counting Toward Sinai: 48 Kinyanei Torah](https://torahapp.org/share/p/OU_8392)**
-  - **Categories**: Holidays/Shavous
-  - **Episodes**: 43 (audio, video)
-
-
-### Dr. Ruth Feldman;Dr. Tamara Morsel Eisenberg;Slovie Jungreis-Wolff;Dr. Chaya Sima Koenigsberg;Dr. Frani Pollack;Dr. Rachel Levine;Michal Horowitz;Dr. Chana Gelb;Ellie Levi;Zemira Ozarowski;Rabbanit Rookie Billet;Sarina Novick;Rabbanit Shani Taragin;Lynn Kraft;Rivka Alter;Elana Flaumenhaft;Shalvie Friedman;Dr. Aliza Septimus;Raisel Freedman;Professor Smadar Rosensweig;Dr. Ariella Agatstein;Sivan Rahav Meir;Stacey Nechama Goldman;OU Womens Initiative;Zahava Farbman;Elana Kaplan;Dr. Chana Tannenbaum;Professor Shoshana Schechter;Naomi Nachman;Leah Silver;Dr. Chana Ringel;Tzippy Staum;Dr. Adina Shmidman;Rachel Besser;Dr. Danielle Bloom;Esther Wein;Peshi Neuburger (41 episodes)
-
-- **[Ideas and Inspiration](https://torahapp.org/share/p/OU_4153)**
-  - **Categories**: Musar
-  - **Episodes**: 41 (video)
-
-
 ### Dvarim Hayotzim Min Halev (142 episodes)
 
 - **[All: Dvarim Hayotzim Min Halev](https://torahapp.org/share/p/YU_81194_all)**
@@ -1775,11 +1903,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 142 (application/pdf, audio/mp3)
 
 
-### Edan Friedman (223 episodes)
+### Edan Friedman (253 episodes)
 
 - **[All: Edan Friedman](https://torahapp.org/share/p/YU_83742_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 223 (audio/mp3, video/mp4)
+  - **Episodes**: 253 (audio/mp3, video/mp4)
 
 
 ### Editor Einayim LTorah (109 episodes)
@@ -1789,60 +1917,59 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 109 (application/pdf, text/html)
 
 
-### Editor To-Go (135 episodes)
+### Editor To-Go (137 episodes)
 
 - **[All: Editor To-Go](https://torahapp.org/share/p/YU_80535_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 135 (application/pdf)
+  - **Episodes**: 137 (application/pdf)
 
 
-### Elana Moskowitz;Michal Horowitz;Shalvie Friedman;Dr. Michelle Sarna;Jaclyn Sova;Shifra Rabenstein;Ruhama Welcher;Esti Kimche;Yael Davidowitz;Dina Schoonmaker (61 episodes)
-
-- **[Counting Toward Sinai: Middot](https://torahapp.org/share/p/OU_9737)**
-  - **Categories**: Holidays/Shavous
-  - **Episodes**: 61 (audio)
-
-
-### Eli Markowitz (903 episodes)
+### Eli Markowitz (964 episodes)
 
 - **[Daf Yomi with Rabbi Eli Markowitz](https://torahapp.org/share/p/TC_13561)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 903 (audio)
+  - **Episodes**: 964 (audio)
 
 
-### Eli Weber (746 episodes)
+### Eli Weber (775 episodes)
 
 - **[All: Eli Weber](https://torahapp.org/share/p/YU_81256_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 746 (audio/mp3, audio/wav, video/flv, video/mp4)
+  - **Episodes**: 775 (audio/mp3, audio/wav, video/flv, video/mp4)
 
 
-### Elisha Graff (516 episodes)
+### Eli Yaghoubi (112 episodes)
+
+- **[Eli Yaghoubi: ShiurBank](https://torahapp.org/share/p/SB_eli-yaghoubi)**
+  - **Episodes**: 112 (audio)
+
+
+### Elisha Graff (530 episodes)
 
 - **[All: Elisha Graff](https://torahapp.org/share/p/YU_82055_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 516 (audio/mp3, video/mp4)
+  - **Episodes**: 530 (audio/mp3, video/mp4)
 
 
-### Emma Katz (272 episodes)
+### Emma Katz (278 episodes)
 
 - **[All: Emma Katz](https://torahapp.org/share/p/YU_83175_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 272 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 278 (application/pdf, audio/mp3, text/html)
 
 
-### Ephraim Klein (250 episodes)
+### Ephraim Klein (261 episodes)
 
 - **[All: Ephraim Klein](https://torahapp.org/share/p/YU_83243_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 250 (application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 261 (application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### Eric Lenefsky (167 episodes)
+### Eric Lenefsky (198 episodes)
 
 - **[All: Eric Lenefsky](https://torahapp.org/share/p/YU_83649_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 167 (audio/mp3, video/mp4)
+  - **Episodes**: 198 (audio/mp3, audio/mp4, video/mp4)
 
 
 ### Esther Kurtz (48 episodes)
@@ -1877,17 +2004,23 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 18 (audio/mp3)
 
 
-### Feivi Heller (354 episodes)
+### Feivi Heller (367 episodes)
 
 - **[Mishnayos - Well Explained](https://torahapp.org/share/p/OU_4104)**
   - **Categories**: Mishnah/Shiur
-  - **Episodes**: 354 (audio, video)
+  - **Episodes**: 367 (audio, video)
 
 
 ### Gail Michalowicz (3 episodes)
 
 - **[Rebbetzin Gail Michalowicz](https://torahapp.org/share/p/TC_41403)**
   - **Episodes**: 3 (audio)
+
+
+### Guest Speakers (17 episodes)
+
+- **[Guest Speakers: ShiurBank](https://torahapp.org/share/p/SB_yeshivat-shaalvim-guest-speakers)**
+  - **Episodes**: 17 (audio)
 
 
 ### HaR Avigdor Nebenzahl (170 episodes)
@@ -1897,14 +2030,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 170 (audio/mp3, text/html)
 
 
-### Halacha Headlines;Dovid Lichtenstein (147 episodes)
+### HaR Mordechai Finkelman;R Dovid Goldwasser;R Aharon Kahn;R Moshe Weinberger;HaR Noach Isaac Oelbaum;R Eli Mansour;R Moshe Schwerd;R Mayer Twersky;R Shaul Robinson;OU Staff (13 episodes)
+
+- **[Tefillah Workshop](https://torahapp.org/share/p/OU_131)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 13 (audio, video)
+
+
+### Halacha Headlines;Dovid Lichtenstein (166 episodes)
 
 - **[Halacha Headlines](https://torahapp.org/share/p/3P_headlines)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 147 (audio)
+  - **Episodes**: 166 (audio)
 
 
-### Halacha Yomi for Women;Dr. Michelle Sarna;OU Womens Initiative;Shira Hochheimer (121 episodes)
+### Halacha Yomi for Women;Shira Hochheimer;OU Womens Initiative;Dr. Michelle Sarna (121 episodes)
 
 - **[Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086)**
   - **Categories**: Tefillah
@@ -1912,30 +2053,30 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 121 (application/pdf, audio)
 
 
-### Harry Rothenberg (461 episodes)
+### Harry Rothenberg (480 episodes)
 
 - **[Harry's Video Blog](https://torahapp.org/share/p/OU_87)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 458 (video)
+  - **Episodes**: 477 (video)
 
 - **[Making Sense of Sefer Bereishit](https://torahapp.org/share/p/OU_4101)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 3 (video)
 
 
-### Holzer Seforim (40 episodes)
+### Holzer Seforim (64 episodes)
 
 - **[Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled)**
   - **Categories**: Holidays/Elul & Tishrei
   - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
-  - **Episodes**: 40 (audio)
+  - **Episodes**: 64 (audio)
 
 
-### Idan Rakovsky (195 episodes)
+### Idan Rakovsky (213 episodes)
 
 - **[All: Idan Rakovsky](https://torahapp.org/share/p/YU_83444_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 195 (audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 213 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
 ### Ilan Kaissar (108 episodes)
@@ -1952,11 +2093,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 129 (application/pdf, audio/mp3)
 
 
-### Jacob Zahler (152 episodes)
+### Jacob Zahler (209 episodes)
 
 - **[Daf Yomi YZ: Jacob Zahler](https://torahapp.org/share/p/TC_74151)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 152 (audio)
+  - **Episodes**: 209 (audio)
+
+
+### Jay Eisenstadt;Pirchei Weekly;R Yechiel Eisenstadt (65 episodes)
+
+- **[Pirchei Weekly](https://torahapp.org/share/p/OU_4141)**
+  - **Categories**: Parsha
+  - **Episodes**: 65 (application/pdf)
 
 
 ### Joe Wolfson (205 episodes)
@@ -1974,11 +2122,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 5 (audio)
 
 
-### KMTT (2,617 episodes)
+### KMTT (2,688 episodes)
 
 - **[KMTT - the Torah Podcast](https://torahapp.org/share/p/3P_kmtt)**
   - **Categories**: Parsha
-  - **Episodes**: 2617 (audio)
+  - **Episodes**: 2688 (audio)
 
 
 ### Kolel Lhoraah Maasis (468 episodes)
@@ -2002,70 +2150,61 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 3 (video)
 
 
-### Leah Kohn (76 episodes)
+### Leah Kohn (83 episodes)
 
 - **[Mrs. Leah Kohn](https://torahapp.org/share/p/OU_7597)**
   - **Categories**: Parsha
-  - **Episodes**: 76 (audio)
+  - **Episodes**: 83 (audio)
 
 
-### Leah Kohn;R Chaim Aryeh Zev Ginzberg;R Eytan Feiner;R Shalom Rosner;R Yisroel Reisman;R Yoir Adler;Yisroel Besser;R Elimelech Biderman;All Parsha Initiative;R Shlomo Farhi;R Yehoshua Hartman (66 episodes)
+### Liat Mayerfeld;Rivka Kahan;Tzivi Zuckerman;Shira Hochheimer;Hyndi Mendelowitz;Chana Meira Katz;Shira Schiowitz;Esther Wachstock;Elisheva Kaminetsky;Rachel Besser;Shira Smiles;Hudi Elsant;Elana Flaumenhaft;Michal Horowitz;Professor Shoshana Schechter;Chana Leah Rapoport;Leah Feinberg;Sara Malka Winter;Rachel Baum;Aviva Feiner;Dr. Esther Shkop;Amy Horowitz;Aviva Orlian;Ruhama Welcher;Ora Lee Kanner;Emma Katz;Dr. Chana Tannenbaum;Dr. Danielle Bloom (314 episodes)
 
-- **[All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842)**
-  - **Categories**: Holidays/Elul & Tishrei
-  - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
-  - **Episodes**: 66 (application/pdf, audio, video)
-
-
-### Leora Moskowitz;Chaya Parkoff;Aimee Baron, MD;Ilana Bauman;Sima Becker;Jordana Baruchov;Miriam Engel;Netanya Silver;Aviva Polter;Devora Simon;Faigie Horowitz;Dr. Zoë Lang;Carly Chodosh;Miriam Schwartz;Rubissa Sharona Hassan;Dr. Yael Muskat;Dr. Miriam Leah Gamliel;Daniela Weiss-Bronstein;Hennie Black;Aviel Brodkin;Shoshana Sturm;Tema Taxer;Miriam Gefen;Rachel Sims, Esq.;Jodi Fried;Nava Orlian;Tzophia Stepansky;Shoshana Polakoff;Rivka Alter;Shira Schiowitz;Rifki Freundlich;Deena Rabinovich;Tzivi Zuckerman;Dr. Ariella Agatstein;Stacey Nechama Goldman;OU Womens Initiative;Shira Hochheimer;Dr. Chana Ringel;Dr. Adina Shmidman;Liat Mayerfeld;Rachel Besser (40 episodes)
-
-- **[Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 40 (video)
+- **[Torat Imecha Parsha](https://torahapp.org/share/p/OU_4093)**
+  - **Categories**: Parsha/Derasha
+  - **Episodes**: 314 (audio)
 
 
-### Living Lchaim (296 episodes)
+### Living Lchaim (319 episodes)
 
 - **[Inspiration for the Nation with Yaakov Langer](https://torahapp.org/share/p/3P_inspiration-nation)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 234 (audio)
+  - **Episodes**: 256 (audio)
 
 - **[The Adventures of Zevy & Zaidy](https://torahapp.org/share/p/3P_zevy-zaidy)**
   - **Categories**: Kids
-  - **Episodes**: 9 (audio)
+  - **Episodes**: 10 (audio)
 
 - **[The Spirit of the Song](https://torahapp.org/share/p/3P_spirit-song)**
   - **Categories**: Music
   - **Episodes**: 53 (audio)
 
 
-### Marc Merrill (1,167 episodes)
+### Marc Merrill (1,227 episodes)
 
 - **[All: Marc Merrill](https://torahapp.org/share/p/YU_83356_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1167 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 1227 (audio/m4a, audio/mp3, audio/mp4, video/mp4)
 
 
-### Matan Friedman (653 episodes)
+### Matan Friedman (692 episodes)
 
 - **[All: Matan Friedman](https://torahapp.org/share/p/YU_83494_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 653 (application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 692 (application/pdf, audio/m4a, audio/mp3)
 
 
-### Mayer Simcha Stromer (291 episodes)
+### Mayer Simcha Stromer (302 episodes)
 
 - **[All: Mayer Simcha Stromer](https://torahapp.org/share/p/YU_82683_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 291 (application/msword, application/pdf, audio/mp3)
+  - **Episodes**: 302 (application/msword, application/pdf, audio/mp3)
 
 
-### Meaningful Minute (316 episodes)
+### Meaningful Minute (341 episodes)
 
 - **[Meaningful People](https://torahapp.org/share/p/3P_meaningful-people)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 316 (audio)
+  - **Episodes**: 341 (audio)
 
 
 ### Menachem Kagan (2,171 episodes)
@@ -2096,22 +2235,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 26 ()
 
 
-### Michal Horowitz (2,358 episodes)
+### Michal Horowitz (2,462 episodes)
 
 - **[All: Michal Horowitz](https://torahapp.org/share/p/YU_82537_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2184 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 2288 (application/pdf, audio/mp3, text/html)
 
 - **[Contemporary Parshanim](https://torahapp.org/share/p/OU_4135)**
   - **Categories**: Parsha
   - **Episodes**: 174 (audio)
-
-
-### Michal Horowitz;Sara Malka Winter (90 episodes)
-
-- **[Torat Imecha Haftorah](https://torahapp.org/share/p/OU_9173)**
-  - **Categories**: Parsha/Haftorah
-  - **Episodes**: 90 (audio)
 
 
 ### Miriam Miller;Ayala Kohn (28 episodes)
@@ -2121,26 +2253,26 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 28 (audio)
 
 
-### Mishnah Berurah Shiur (270 episodes)
+### Mishnah Berurah Shiur (314 episodes)
 
 - **[Rabbi Aryeh Beer: Mishnah Berurah Shiur](https://torahapp.org/share/p/TC_53879)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 270 (audio)
+  - **Episodes**: 314 (audio)
 
 
-### Moe Mernick (711 episodes)
+### Moe Mernick (714 episodes)
 
 - **[Daf Yomi MoeMents](https://torahapp.org/share/p/OU_4103)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 711 (video)
+  - **Episodes**: 714 (video)
 
 
-### Morah Stacey Goldman (306 episodes)
+### Morah Stacey Goldman (320 episodes)
 
 - **[All: Morah Stacey Goldman](https://torahapp.org/share/p/YU_82292_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 306 (application/msword, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 320 (application/msword, audio/m4a, audio/mp3, video/mp4)
 
 
 ### Mr. Ari Katz (81 episodes)
@@ -2150,14 +2282,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 81 (audio)
 
 
-### Mr. Chaim Fruchter (108 episodes)
+### Mr. Chaim Fruchter (127 episodes)
 
 - **[All: Mr. Chaim Fruchter](https://torahapp.org/share/p/YU_83713_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 108 (audio/mp3)
+  - **Episodes**: 127 (audio/mp3)
 
 
-### Mr. Yossi Gleiberman (183 episodes)
+### Mr. Yossi Gleiberman (205 episodes)
 
 - **[Songs of Shas](https://torahapp.org/share/p/OU_4047)**
   - **Categories**: Talmud Bavli
@@ -2165,7 +2297,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[The Weekly Chazara with Rabbi Yossi Gleiberman](https://torahapp.org/share/p/OU_7896)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 145 (video)
+  - **Episodes**: 167 (video)
 
 
 ### Ms. Raizi Chechik;OU Womens Initiative (6 episodes)
@@ -2187,19 +2319,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 29 (audio)
 
 
-### Nechama Caplan (332 episodes)
+### Nechama Caplan (373 episodes)
 
 - **[Women's Tanya Digest: Chabad.org: Nechama Caplan](https://torahapp.org/share/p/ch_caplan_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 332 (audio)
-
-
-### Norma Mintz;Shira Smiles;Batyah Brander;Dr. Chassia Boczko;Elisheva Shmidman;Michal Horowitz;Eliana Sohn-Cohen;Keshet Starr;Zemira Ozarowski;Ms. Pessie Novick;Aviva Orlian;Rabbanit Shani Taragin;Lynn Kraft;Rivka Alter;Shira Schiowitz;Sally Mishanieh;Avigail Shaliehsaboo;Penina Bernstein;Esther Tokayer;Elana Flaumenhaft;Deena Rabinovich;Shifra Revah;Shalvie Friedman;Abby Lerner;Tzivi Zuckerman;Jaclyn Sova;Adina Broder;Elana Glatt;Racheli Luftglass;Dr. Esther Shkop;Marcy Stern;Professor Smadar Rosensweig;Emma Katz;Stacey Nechama Goldman;Dr. Michelle Levine;Amy Horowitz;Rivka Foxbrunner;Rachel Kosowsky;Professor Shoshana Schechter;Chavi Swidler Eisenberg;Leah Herzog;Sorah Shaffren;Bruria Siegel;Chana Meira Katz;Dr. Emmy Leah Zitter;Rochel Gans;Hyndi Mendelowitz;Reena Fohrman;Shulamit Rubin;Shira Hochheimer;Chana Leah Rapoport;Pamela Rivka Simonsson;Rivi Frankel;Chani Gotlieb;Dr. Chana Ringel;Ruhama Welcher;Aviva Feiner;Dr. Adina Shmidman;Tzipora Weinberg;Rivka Segal;Liat Mayerfeld;Rachel Besser;Sarah Lipman;Aliza Davis;Chaya Rapp;Esther Wein;Rebecca Belizon;Sara Malka Reichman;Adina Blaustein;Esti Kimche;Peshi Neuburger;Leah Feinberg;Sara Malka Winter (2,427 episodes)
-
-- **[Torat Imecha Nach Yomi](https://torahapp.org/share/p/OU_4046)**
-  - **Categories**: Nach/Nach Yomi
-  - **Episodes**: 2427 (audio, video)
+  - **Episodes**: 373 (audio)
 
 
 ### OU Israel (22 episodes)
@@ -2216,11 +2341,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 110 ()
 
 
-### OU Kosher (1,728 episodes)
+### OU Kosher (1,831 episodes)
 
 - **[OU Kosher Halacha Yomis](https://torahapp.org/share/p/OU_3858)**
   - **Categories**: Halacha
-  - **Episodes**: 1678 (text, text/quiz)
+  - **Episodes**: 1781 (text, text/quiz)
 
 - **[OU Kosher Halacha Yomis on Hilchos Shabbos](https://torahapp.org/share/p/OU_8029)**
   - **Categories**: Halacha/Orach Chayim/Shabbos
@@ -2235,15 +2360,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 13 (video)
 
 
-### OU Staff (1,112 episodes)
+### OU Staff (1,206 episodes)
 
 - **[The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 1112 (audio)
+  - **Episodes**: 1206 (audio)
 
 
-### OU Staff;Ptil Tekhelet;Chaim Schmuel Friedman;Yossi Gleiberman;R Jack Abramowitz;R Menachem Genack (2 episodes)
+### OU Staff;Ptil Tekhelet;Chaim Schmuel Friedman;Yossi Gleiberman;R Menachem Genack;R Jack Abramowitz (2 episodes)
 
 - **[Gemara from OU](https://torahapp.org/share/p/OU_3112)**
   - **Categories**: Talmud Bavli
@@ -2255,6 +2380,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[OU Daf Yomi Initiative](https://torahapp.org/share/p/OU_3929)**
   - **Categories**: Talmud Bavli
   - **Episodes**: 39 (application/pdf, audio, video)
+
+
+### OU Staff;R Jack Abramowitz (7 episodes)
+
+- **[Yizkor](https://torahapp.org/share/p/OU_134)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 7 ()
 
 
 ### OU Torah (305 episodes)
@@ -2294,26 +2427,26 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 29 ()
 
 
-### Oraysa Initiative (2,954 episodes)
+### Oraysa Initiative (3,282 episodes)
 
 - **[Chidudai Oraysa - Daily Quiz](https://torahapp.org/share/p/OU_5783)**
   - **Categories**: Talmud Bavli/Amud Yomi/Recap
-  - **Episodes**: 972 (application/pdf, text/quiz)
+  - **Episodes**: 1080 (application/pdf, text/quiz)
 
 - **[Pilpulei Oraysa](https://torahapp.org/share/p/OU_5785)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 993 (application/pdf)
+  - **Episodes**: 1104 (application/pdf)
 
 - **[Sikumai Oraysa](https://torahapp.org/share/p/OU_5784)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 989 (application/pdf)
+  - **Episodes**: 1098 (application/pdf)
 
 
-### Orlando Community Kollel (51 episodes)
+### Orlando Community Kollel (91 episodes)
 
 - **[Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802)**
   - **Categories**: Halacha, Machshava/Bitachon, Musar, Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 51 (audio)
+  - **Episodes**: 91 (audio)
 
 
 ### Pearl Borow (235 episodes)
@@ -2323,13 +2456,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 235 (audio, video)
 
 
-### Pirchei Weekly;R Yechiel Eisenstadt (62 episodes)
-
-- **[Pirchei Weekly](https://torahapp.org/share/p/OU_4141)**
-  - **Categories**: Parsha
-  - **Episodes**: 62 (application/pdf)
-
-
 ### Professor Smadar Rosensweig (79 episodes)
 
 - **[All: Professor Smadar Rosensweig](https://torahapp.org/share/p/YU_80147_all)**
@@ -2337,18 +2463,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 79 (application/pdf, audio/mp3, video/flv)
 
 
-### R Aaron Brooks (67 episodes)
+### R Aaron Brooks (68 episodes)
 
 - **[All: R Aaron Brooks](https://torahapp.org/share/p/YU_83753_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 67 (audio/mp3, text/html)
+  - **Episodes**: 68 (audio/mp3, text/html)
 
 
-### R Aaron Buechler (274 episodes)
+### R Aaron Buechler (394 episodes)
 
 - **[All: R Aaron Buechler](https://torahapp.org/share/p/YU_83236_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 274 (application/pdf, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 394 (application/pdf, audio/mp3, audio/mp4, unknown/, video/mp4)
 
 
 ### R Aaron Cohen (76 episodes)
@@ -2360,6 +2486,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Teshuvos Mimaamakim: R Aaron Cohen](https://torahapp.org/share/p/YU_80040_teshuvos_mimaamakim)**
   - **Categories**: Machshava/Jewish History/Holocaust
   - **Episodes**: 48 (audio/mp3)
+
+
+### R Aaron E. Glatt, MD;R Ephraim Glatt, Esq.;R Yitzchak Berkovits;R Zev Smith (1,818 episodes)
+
+- **[Dirshu Mishnah Berurah Yomi](https://torahapp.org/share/p/OU_3762)**
+  - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
+  - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
+  - **Episodes**: 1818 (audio, video)
 
 
 ### R Aaron Feigenbaum (131 episodes)
@@ -2376,15 +2510,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 99 (audio/mp3, video/mp4)
 
 
-### R Aaron Goldscheider (344 episodes)
+### R Aaron Goldscheider (373 episodes)
 
 - **[All: R Aaron Goldscheider](https://torahapp.org/share/p/YU_82366_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 161 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 162 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 - **[Chasidut on the Parsha](https://torahapp.org/share/p/OU_4069)**
   - **Categories**: Parsha/Chasidus
   - **Episodes**: 20 (audio, video)
+
+- **[Rav Kook on Self-Improvement (Sefer Midot HaRaya)](https://torahapp.org/share/p/OU_10001)**
+  - **Categories**: Machshava
+  - **Episodes**: 28 (video)
 
 - **[The Rav on the Parsha](https://torahapp.org/share/p/OU_4097)**
   - **Categories**: Parsha/Derasha
@@ -2410,14 +2548,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 354 (audio/mp3)
 
 
-### R Aaron Leibtag (714 episodes)
+### R Aaron Leibtag (758 episodes)
 
 - **[All: R Aaron Leibtag](https://torahapp.org/share/p/YU_80867_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 714 (application/pdf, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 758 (application/pdf, audio/m4a, audio/mp3, video/mp4)
 
 
-### R Aaron Lopiansky (1,248 episodes)
+### R Aaron Lopiansky (1,272 episodes)
 
 - **[Da Mah Shetashiv: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12265)**
   - **Episodes**: 42 (audio)
@@ -2431,7 +2569,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291)**
   - **Categories**: Chasidus, Machshava/Jewish History/Torah Giants, Musar
-  - **Episodes**: 75 (audio)
+  - **Episodes**: 77 (audio)
 
 - **[Journey to Our Past: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12910)**
   - **Categories**: Machshava/Jewish History/Holocaust
@@ -2450,7 +2588,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Tanya: R Aaron Lopiansky](https://torahapp.org/share/p/TC_20399)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 145 (audio)
+  - **Episodes**: 157 (audio)
 
 - **[Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375)**
   - **Categories**: Tefillah
@@ -2458,7 +2596,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 61 (audio)
 
 - **[Yesodei HaTorah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_20811)**
-  - **Episodes**: 116 (audio)
+  - **Episodes**: 126 (audio)
 
 
 ### R Aaron Selevan (2,410 episodes)
@@ -2483,18 +2621,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 133 (audio/mp3)
 
 
-### R Aharon Ciment (260 episodes)
+### R Aharon Ciment (274 episodes)
 
 - **[All: R Aharon Ciment](https://torahapp.org/share/p/YU_82169_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 260 (audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 274 (audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Aharon Kahn (419 episodes)
+### R Aharon Kahn (420 episodes)
 
 - **[All: R Aharon Kahn](https://torahapp.org/share/p/YU_80090_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 228 (application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 229 (application/pdf, audio/mp3, text/html, video/flv)
 
 - **[Life Lessons From Mishlei](https://torahapp.org/share/p/OU_127)**
   - **Categories**: Nach/Kesuvim/Mishlei
@@ -2502,58 +2640,81 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 191 (audio)
 
 
-### R Aharon Sorscher (6,285 episodes)
+### R Aharon Kahn;R Cary Friedman;R Dovid Cohen;R Dovid Grossman;Dayan Yaakov Rappaport;R Ari Marburger;R Tzvi Ralbag;R Zvi Sobolofsky;R Hershel Schachter;R Greenwald (83 episodes)
+
+- **[Business Ethics](https://torahapp.org/share/p/OU_137)**
+  - **Categories**: Halacha/Choshen Mishpat/Business
+  - **Books**: Shulchan Arukh, Choshen Mishpat
+  - **Episodes**: 83 (video)
+
+
+### R Aharon Sorscher (6,571 episodes)
 
 - **[Rabbi Aharon Sorscher - 10 Min Iyun Highlights](https://torahapp.org/share/p/OU_5875)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
-  - **Episodes**: 747 (video)
+  - **Episodes**: 778 (video)
 
 - **[Rabbi Aharon Sorscher - Full Iyun Shiur](https://torahapp.org/share/p/OU_5876)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
-  - **Episodes**: 833 (audio)
+  - **Episodes**: 864 (audio)
 
 - **[Rabbi Aharon Sorscher Amud Shiur](https://torahapp.org/share/p/OU_5578)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 2691 (video)
+  - **Episodes**: 2803 (video)
 
 - **[Rabbi Aharon Sorscher Chazarah Shiur](https://torahapp.org/share/p/OU_5579)**
   - **Categories**: Talmud Bavli/Amud Yomi/Recap
-  - **Episodes**: 2014 (video)
+  - **Episodes**: 2126 (video)
 
 
-### R Aharon Yosef Green (316 episodes)
+### R Aharon Yosef Green (341 episodes)
 
 - **[All: R Aharon Yosef Green](https://torahapp.org/share/p/YU_83686_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 316 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 341 (audio/mp3, video/mp4)
 
 
-### R Ahron Lopiansky (266 episodes)
+### R Ahron Lopiansky (287 episodes)
 
 - **[Fundamentals with Rabbi Lopiansky](https://torahapp.org/share/p/OU_4110)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 266 (audio, video)
+  - **Episodes**: 287 (audio, video)
 
 
-### R Ahron Soloveichik (3,138 episodes)
+### R Ahron Lopiansky;R Shay Schachter;Yaffa Palti;R Ilan Feldman;R Moshe Schochet;R Yisroel Isaacs;Lori Palatnik;Ruchi Koval;R Dov Zinger;R Michael Taubes;R Larry Rothwachs;R Chaim Marcus;R Gershon Albert;R Derek Gormin;R Menachem Goldberger;R Ariel Shoshan;R Dr. Tzvi Hersh Weinreb;R Shmuel Silber;R Efrem Goldberg;R David Aaron;R Moshe Hauer, zt"l;R Aryeh Lebowitz;Jaclyn Sova;Slovie Jungreis-Wolff;R Dr. Josh Joseph;Shifra Rabenstein (89 episodes)
+
+- **[B'himatzo](https://torahapp.org/share/p/OU_5776)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 89 (video)
+
+
+### R Ahron Lopiansky;R Yochanan Zweig;R Yonason Sacks;Senator Joseph Lieberman;R Menachem Genack;R Moshe Weinberger;R Eli Mansour;Lori Palatnik;R Zev Leff;R Eliezer Breitowitz;Shira Smiles;R Efrem Goldberg;OU Womens Initiative;R Moshe Hauer, zt"l;R Dr. Ari Bergmann;R Hershel Schachter (17 episodes)
+
+- **[Torah New York: Hashkafa](https://torahapp.org/share/p/OU_3808)**
+  - **Categories**: Machshava
+  - **Episodes**: 17 (video)
+
+
+### R Ahron Soloveichik (3,139 episodes)
 
 - **[All: R Ahron Soloveichik](https://torahapp.org/share/p/YU_80184_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3132 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3133 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 - **[HaRav Ahron Soloveichik](https://torahapp.org/share/p/TC_32314)**
   - **Episodes**: 6 (audio)
 
 
-### R Akiva Medlov (4,566 episodes)
+### R Akiva Medlov (4,782 episodes)
 
 - **[Rabbi Akiva Medlov Amud Shiur](https://torahapp.org/share/p/OU_5777)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 2595 (video)
+  - **Episodes**: 2704 (video)
 
 - **[Rabbi Akiva Medlov Review](https://torahapp.org/share/p/OU_5778)**
   - **Categories**: Talmud Bavli/Amud Yomi/Recap
-  - **Episodes**: 1971 (video)
+  - **Episodes**: 2078 (video)
 
 
 ### R Akiva Tendler (1 episodes)
@@ -2571,11 +2732,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 135 (application/msword, application/pdf, audio/mp3, text/html)
 
 
-### R Alan Haber (159 episodes)
+### R Alan Haber (160 episodes)
 
 - **[All: R Alan Haber](https://torahapp.org/share/p/YU_81782_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 150 (application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 151 (application/pdf, audio/mp3, text/html, video/flv)
 
 - **[Am Levadad with Rabbi Alan Haber](https://torahapp.org/share/p/3P_r_alan_haber_am_levadad)**
   - **Categories**: Machshava
@@ -2589,11 +2750,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 125 (application/pdf, audio/mp3)
 
 
-### R Alex Israel (938 episodes)
+### R Alex Israel (936 episodes)
 
 - **[The Tanakh Podcast: R Alex Israel](https://torahapp.org/share/p/3P_israel-tanakh-podcast)**
   - **Categories**: Nach, Parsha
-  - **Episodes**: 938 (audio)
+  - **Episodes**: 936 (audio)
+
+
+### R Alexander Coleman (249 episodes)
+
+- **[R Alexander Coleman: ShiurBank](https://torahapp.org/share/p/SB_alexander-coleman)**
+  - **Categories**: Holidays, Parsha
+  - **Episodes**: 249 (audio)
 
 
 ### R Allen Schwartz (2,590 episodes)
@@ -2603,11 +2771,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 2590 (audio/mp3, text/html, video/mp4)
 
 
-### R Ally Ehrman (14,760 episodes)
+### R Allen Schwartz;JackNCSY;Dr. Shawn Zelig Aster;R Bini Maryles;R Dr. Jeremy Wieder;R Yitzchak Etshalom;R Chaim Brovender;R Eric Levy;R Dr. Tzvi Hersh Weinreb;R Elli Fischer;R Menachem Leibtag;R Dr. Gidon Rothstein;OU Torah;R Jack Abramowitz (760 episodes)
+
+- **[Nach Yomi](https://torahapp.org/share/p/OU_91)**
+  - **Categories**: Nach/Nach Yomi
+  - **Episodes**: 760 (application/pdf, audio, video)
+
+
+### R Ally Ehrman (15,482 episodes)
 
 - **[All: R Ally Ehrman](https://torahapp.org/share/p/YU_80346_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 14760 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html)
+  - **Episodes**: 15482 (application/msword, application/pdf, audio/mp3, audio/wav, text/html)
 
 - **[Iyunei Hadaf Hayomi: R Ally Ehrman](https://torahapp.org/share/p/YU_80346_iyunei_hadaf_hayomi)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
@@ -2626,16 +2801,16 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 91 (audio/mp3)
 
 
-### R Ami Maierovits (2,102 episodes)
+### R Ami Maierovits (2,353 episodes)
 
 - **[Daf Yomi Shiur: R Ami Maierovits](https://torahapp.org/share/p/TC_37653)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 1290 (audio)
+  - **Episodes**: 1439 (audio)
 
 - **[Mishna Berura Shiur With The Dirshu Program: R Ami Maierovits](https://torahapp.org/share/p/TC_41062)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 812 (audio)
+  - **Episodes**: 914 (audio)
 
 
 ### R Ami Merzel (1,696 episodes)
@@ -2645,22 +2820,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1696 (application/msword, audio/mp3, text/html)
 
 
-### R Andi Yudin (669 episodes)
+### R Andi Yudin (688 episodes)
 
 - **[All: R Andi Yudin](https://torahapp.org/share/p/YU_80251_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 669 (application/pdf, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 688 (application/pdf, audio/m4a, audio/mp3, audio/mp4, video/mp4)
 
 
-### R Andrew Markowitz (567 episodes)
+### R Andrew Markowitz (594 episodes)
 
 - **[All: R Andrew Markowitz](https://torahapp.org/share/p/YU_81176_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 567 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 594 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 - **[TO GO: R Andrew Markowitz](https://torahapp.org/share/p/YU_81176_to_go)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 188 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 199 (audio/mp3, video/flv, video/mp4)
 
 
 ### R Ari Cutler (784 episodes)
@@ -2677,11 +2852,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 69 (audio/mp3)
 
 
-### R Ari Federgrun (337 episodes)
+### R Ari Federgrun (387 episodes)
 
 - **[All: R Ari Federgrun](https://torahapp.org/share/p/YU_81546_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 337 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 387 (application/pdf, audio/mp3, video/mp4)
 
 
 ### R Ari Ginsberg (410 episodes)
@@ -2691,22 +2866,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 410 (audio/mp3, video/mp4)
 
 
-### R Ari Goldberg;Yael Weil;Geri Weiner;R Abraham Lieberman;Geraldine Wiener;R Dr. Zev Wiener, M.D.;Dr. David Pelcovitz;Michal Horowitz;R Hershel Schachter;R Yaakov Trump;R Moshe Weinberger;R Lawrence Hajioff;R Shlomo Einhorn;R Efrem Goldberg (15 episodes)
+### R Ari Goldberg;Yael Weil;Geri Weiner;R Moshe Weinberger;R Abraham Lieberman;Geraldine Wiener;R Dr. Zev Wiener, M.D.;Dr. David Pelcovitz;R Yaakov Trump;Michal Horowitz;R Efrem Goldberg;R Hershel Schachter;R Lawrence Hajioff;R Shlomo Einhorn (15 episodes)
 
 - **[Torah Los Angeles](https://torahapp.org/share/p/OU_3900)**
   - **Categories**: Machshava
   - **Episodes**: 15 (video)
 
 
-### R Ari Kahn (1,807 episodes)
+### R Ari Kahn (1,835 episodes)
 
 - **[All: R Ari Kahn](https://torahapp.org/share/p/YU_81027_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1337 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 1354 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 - **[Rabbi Ari Kahn on Parsha](https://torahapp.org/share/p/OU_3048)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 438 (application/pdf, audio, video)
+  - **Episodes**: 449 (application/pdf, audio, video)
 
 - **[Rabbi Kahn on Halacha](https://torahapp.org/share/p/OU_136)**
   - **Categories**: Halacha
@@ -2717,61 +2892,71 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 9 (audio, video)
 
 
-### R Ari Keilson (1,079 episodes)
+### R Ari Keilson (1,229 episodes)
 
 - **[Daf Notes](https://torahapp.org/share/p/OU_7130)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 1079 (application/pdf)
+  - **Episodes**: 1229 (application/pdf)
 
 
-### R Ari Lipsky (170 episodes)
+### R Ari Lipsky (181 episodes)
 
 - **[All: R Ari Lipsky](https://torahapp.org/share/p/YU_83218_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 170 (audio/mp3)
+  - **Episodes**: 181 (audio/mp3)
 
 
-### R Ari Marburger;R Dr. Tzvi Hersh Weinreb;R Prof. Avraham Steinberg, M.D.;R Yitzchak Yisraeli;R Dr. Jeremy Wieder;R Gideon Weitzman;R Yaakov Neuburger;R Yaacov Lehrfield;R Aryeh Lebowitz;R Menachem Genack (11 episodes)
+### R Ari Marburger;R Prof. Avraham Steinberg, M.D.;R Yitzchak Yisraeli;R Dr. Jeremy Wieder;R Gideon Weitzman;R Yaakov Neuburger;R Yaacov Lehrfield;R Dr. Tzvi Hersh Weinreb;R Menachem Genack;R Aryeh Lebowitz (11 episodes)
 
 - **[Torah New York: Halacha](https://torahapp.org/share/p/OU_3810)**
   - **Categories**: Halacha
   - **Episodes**: 11 (video)
 
 
-### R Ari Shvat (Chwat) (488 episodes)
+### R Ari Mirzoeff (2,578 episodes)
+
+- **[R Ari Mirzoeff: ShiurBank](https://torahapp.org/share/p/SB_ari-mirzoeff)**
+  - **Episodes**: 2578 (audio)
+
+
+### R Ari Shvat (Chwat) (535 episodes)
 
 - **[All: R Ari Shvat (Chwat)](https://torahapp.org/share/p/YU_82038_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 488 (application/msword, application/pdf, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 535 (application/msword, application/pdf, audio/mp3, unknown/, video/mp4)
 
 
-### R Ari Taback (1,268 episodes)
+### R Ari Taback (1,706 episodes)
 
 - **[Amud Hayomi with The Daf Academy](https://torahapp.org/share/p/OU_7830)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 990 (video)
+  - **Episodes**: 1149 (video)
 
 - **[The Daf Academy](https://torahapp.org/share/p/OU_5380)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
   - **Episodes**: 271 (audio, video)
+
+- **[The Daf Academy - Oraysa Cycle](https://torahapp.org/share/p/OU_10166)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Shiur
+  - **Episodes**: 279 (video)
 
 - **[The Daf Academy: Special Content](https://torahapp.org/share/p/OU_5418)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
   - **Episodes**: 7 (audio, video)
 
 
-### R Ari Wasserman (2,888 episodes)
+### R Ari Wasserman (3,000 episodes)
 
 - **[All: R Ari Wasserman](https://torahapp.org/share/p/YU_83098_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2888 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 3000 (application/pdf, audio/mp3, video/flv)
 
 
-### R Ari Zahtz (897 episodes)
+### R Ari Zahtz (956 episodes)
 
 - **[All: R Ari Zahtz](https://torahapp.org/share/p/YU_80502_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 897 (application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 956 (application/pdf, audio/mp3, text/html, video/mp4)
 
 
 ### R Ari Zucker (158 episodes)
@@ -2802,18 +2987,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 111 (audio/mp3)
 
 
-### R Aron Mordechai Lubelsky (2,118 episodes)
+### R Aron Mordechai Lubelsky (2,232 episodes)
 
 - **[Rabbi Aron Mordechai Lubelsky](https://torahapp.org/share/p/OU_5781)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 2118 (video)
+  - **Episodes**: 2232 (video)
 
 
-### R Aryeh Cohen (1,509 episodes)
+### R Aron Wasser (8 episodes)
+
+- **[R Aron Wasser: ShiurBank](https://torahapp.org/share/p/SB_aron-wasser)**
+  - **Episodes**: 8 (audio)
+
+
+### R Aryeh Cohen (1,545 episodes)
 
 - **[All: R Aryeh Cohen](https://torahapp.org/share/p/YU_81319_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1509 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 1545 (audio/m4a, audio/mp3, video/mp4)
 
 
 ### R Aryeh Kerzner (373 episodes)
@@ -2854,7 +3045,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 132 (audio, video)
 
 
-### R Aryeh Lebowitz (20,405 episodes)
+### R Aryeh Klapper (363 episodes)
+
+- **[R Aryeh Klapper: ShiurBank](https://torahapp.org/share/p/SB_aryeh-klapper)**
+  - **Episodes**: 363 (audio)
+
+
+### R Aryeh Lebowitz (20,700 episodes)
 
 - **[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with)**
   - **Categories**: Holidays/Pesach
@@ -2863,7 +3060,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 14845 (application/msword, application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 15376 (application/msword, application/pdf, audio/mp3, audio/mp4, text/html, video/flv, video/mp4)
 
 - **[Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur)**
   - **Categories**: Holidays/Pesach
@@ -2885,21 +3082,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Daf Yomi with Rabbi Lebowitz](https://torahapp.org/share/p/OU_4050)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 3063 (audio)
+  - **Episodes**: 2516 (audio)
 
 - **[Daf Yomi: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_daf_yomi)**
-  - **Episodes**: 4872 (audio/mp3, video/mp4)
+  - **Episodes**: 4974 (audio/mp3, video/mp4)
 
 - **[Derasha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_derasha)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 549 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 564 (application/pdf, audio/mp3, audio/mp4, video/mp4)
 
 - **[Fifteen Minutes Of Toras Rav Schachter: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_fifteen_minutes_of_toras_rav_schachter)**
   - **Episodes**: 46 (audio/mp3)
 
 - **[From The Rabbis Desk: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_from_the_rabbis_desk)**
   - **Categories**: Halacha
-  - **Episodes**: 348 (audio/mp3)
+  - **Episodes**: 358 (audio/mp3)
 
 - **[Geirus Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_geirus_shiur)**
   - **Categories**: Halacha/Yoreh De'ah/Geirus
@@ -2946,7 +3143,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Q And A: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_q_and_a)**
   - **Categories**: Machshava
-  - **Episodes**: 14 (audio/mp3)
+  - **Episodes**: 15 (audio/mp3)
 
 - **[Quick Daf Yomi Review: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_quick_daf_yomi_review)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
@@ -2955,11 +3152,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Rabbi Aryeh Lebowitz Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8569)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 541 (audio)
+  - **Episodes**: 652 (audio)
 
 - **[Rabbi Aryeh Lebowitz on the Parsha](https://torahapp.org/share/p/OU_4108)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 120 (audio)
+  - **Episodes**: 129 (audio)
 
 - **[Rav Moshe Feinstein And His Halachic Adversaries: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_rav_moshe_feinstein_and_his_halachic_adversaries)**
   - **Categories**: Machshava/Jewish History/Torah Giants
@@ -2968,7 +3165,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Ten Minute Halacha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_halacha)**
   - **Categories**: Halacha
   - **Books**: Shulchan Arukh, Orach Chayim
-  - **Episodes**: 1418 (audio/mp3)
+  - **Episodes**: 1440 (audio/mp3)
 
 - **[Ten Minute Lomdus: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_lomdus)**
   - **Episodes**: 17 (audio/mp3)
@@ -2979,7 +3176,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[The Mishnah With Rabbi Aryeh Lebowitz](https://torahapp.org/share/p/OU_4786)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1729 (audio)
+  - **Episodes**: 1920 (audio)
 
 - **[Yichud Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_yichud_shiur)**
   - **Categories**: Halacha/Even HaEzer
@@ -2989,18 +3186,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Yoreh Deah Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_yoreh_deah_shiur)**
   - **Categories**: Halacha/Yoreh De'ah
   - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 223 (audio/mp3)
+  - **Episodes**: 266 (audio/mp3)
 
 - **[Zichru: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_zichru)**
   - **Categories**: Talmud Bavli/Amud Yomi/Recap
   - **Episodes**: 16 (audio/mp3)
-
-
-### R Aryeh Lebowitz;R Yosef Kaiser;All Daf Initiative (18 episodes)
-
-- **[Succah Illuminated](https://torahapp.org/share/p/OU_4152)**
-  - **Categories**: Talmud Bavli/Select Topics
-  - **Episodes**: 18 (application/pdf)
 
 
 ### R Aryeh Leib Zell (274 episodes)
@@ -3034,11 +3224,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (audio)
 
 
-### R Aryeh Leibowitz (496 episodes)
+### R Aryeh Leibowitz (1,040 episodes)
 
 - **[All: R Aryeh Leibowitz](https://torahapp.org/share/p/YU_81310_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 496 (application/pdf, audio/m4a, audio/mp3, video/flv, video/wmv)
+  - **Episodes**: 519 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4, video/wmv)
+
+- **[R Aryeh Leibowitz: ShiurBank](https://torahapp.org/share/p/SB_aryeh-leibowitz)**
+  - **Categories**: Machshava, Mishnah/Pirkei Avot
+  - **Episodes**: 521 (audio)
 
 
 ### R Aryeh Shtern (129 episodes)
@@ -3055,47 +3249,62 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 87 (audio/mp3, video/mp4)
 
 
-### R Aryeh Wolbe (1,030 episodes)
+### R Aryeh Wolbe (1,104 episodes)
 
 - **[Everyday Judaism: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_everyday_judaism)**
   - **Categories**: Halacha/Kitzur Shulchan Arukh
   - **Books**: Kitzur Shulchan Arukh
-  - **Episodes**: 122 (audio)
+  - **Episodes**: 127 (audio)
 
 - **[Jewish Inspiration Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_jewish_inspiration)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 492 (audio)
+  - **Episodes**: 538 (audio)
 
 - **[Parsha Review Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_parsha_review)**
   - **Categories**: Parsha/Shnayim Mikra/Recap
-  - **Episodes**: 199 (audio)
+  - **Episodes**: 211 (audio)
 
 - **[Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 75 (audio)
+  - **Episodes**: 80 (audio)
 
 - **[Thinking Talmudist Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_thinking_talmudist)**
   - **Categories**: Talmud Bavli
-  - **Episodes**: 113 (audio)
+  - **Episodes**: 119 (audio)
 
 - **[Unboxing Judaism: Rabbi Yaakov Nagel & Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_unboxing_judaism)**
   - **Categories**: Machshava/Interview
   - **Episodes**: 29 (audio)
 
 
-### R Asher Brander (209 episodes)
+### R Asael Kent (27 episodes)
+
+- **[R Asael Kent: ShiurBank](https://torahapp.org/share/p/SB_asael-kent)**
+  - **Categories**: Halacha, Talmud Bavli
+  - **Episodes**: 27 (audio)
+
+
+### R Asher Brander (217 episodes)
 
 - **[All: R Asher Brander](https://torahapp.org/share/p/YU_80532_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 209 (application/msword, audio/mp3, audio/wav, audio/wma, text/html)
+  - **Episodes**: 217 (application/msword, audio/mp3, audio/wav, audio/wma, text/html)
 
 
-### R Asher Bush (199 episodes)
+### R Asher Bush (239 episodes)
 
 - **[All: R Asher Bush](https://torahapp.org/share/p/YU_80895_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 199 (application/msword, application/pdf, audio/mp3)
+  - **Episodes**: 239 (application/msword, application/pdf, audio/mp3)
+
+
+### R Asher Millman (51 episodes)
+
+- **[The Chofetz Chaim Initiative](https://torahapp.org/share/p/OU_10463)**
+  - **Categories**: Musar/Ahavat Chesed
+  - **Books**: Ahavat Chesed
+  - **Episodes**: 51 (audio)
 
 
 ### R Asher Resnick (44 episodes)
@@ -3120,18 +3329,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 34 (video)
 
 
-### R Ashie Schreier (1,414 episodes)
+### R Asher Weiss;R Moshe Zywica;OU Israel;R Shay Schachter;R Ezra Friedman;R Yirmiyohu Kaganoff;Sarah Rudolph;Avi Lasdun, PhD;R Eliezer Lerner;R Aba Wagensberg;R Ezra Sarna;R Moshe Taragin;Jacob Newman;R Moshe Bloom;Adina Ellis;R Moshe Kurtz;Shoshan Raiz;R Shimshon Nadel;R Azarya Berzon;R Jeremy Perlow;R Yochanan Bechhofer;R Dr. Yitzchak Breitowitz;R Aschi Dick;Daniel Adler;Rabbanit Shani Taragin;R Daniel Glatstein;R Eli Ozarowski;R Menachem Genack;R Aaron E. Glatt, MD;Laurie Novick;R Ari Kahn;R Baruch Taub;R Hershel Schachter;R Jack Abramowitz;Sara Leah Haber (74 episodes)
+
+- **[Halacha on OU](https://torahapp.org/share/p/OU_3116)**
+  - **Categories**: Halacha
+  - **Episodes**: 74 (application/pdf, audio, video)
+
+
+### R Ashie Schreier (1,534 episodes)
 
 - **[All: R Ashie Schreier](https://torahapp.org/share/p/YU_82620_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1414 (application/pdf, audio/m4a, audio/mp3, unknown/, video/flv, video/mp4)
+  - **Episodes**: 1534 (application/msword, application/pdf, audio/m4a, audio/mp3, unknown/, video/flv, video/mp4)
 
 
-### R Assaf Bednarsh (2,964 episodes)
+### R Assaf Bednarsh (3,037 episodes)
 
 - **[All: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2964 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, text/jpg, video/flv, video/mp4)
+  - **Episodes**: 3037 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, text/jpg, video/flv, video/mp4)
 
 - **[Basar Bchalav: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_basar_bchalav)**
   - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
@@ -3160,7 +3376,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Issur Veheter: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_issur_veheter)**
   - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
   - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 125 (audio/mp3, text/jpg)
+  - **Episodes**: 151 (audio/mp3, text/jpg)
 
 - **[Machshava: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_machshava)**
   - **Categories**: Machshava
@@ -3173,18 +3389,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parsha Bytes: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_parsha_bytes)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 400 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 416 (audio/m4a, audio/mp3, video/mp4)
 
 - **[Two Minute Torah: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_two_minute_torah)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 46 (audio/mp3)
 
 
-### R Aubrey Hersh;Mena Reisner (200 episodes)
+### R Aubrey Hersh;Mena Reisner (208 episodes)
 
 - **[History For The Curious](https://torahapp.org/share/p/3P_history-curious)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 200 (audio)
+  - **Episodes**: 208 (audio)
 
 
 ### R Avi Baumol (160 episodes)
@@ -3231,11 +3447,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 39 (video)
 
 
-### R Avi Zakutinsky (920 episodes)
+### R Avi Zakutinsky (967 episodes)
 
 - **[All: R Avi Zakutinsky](https://torahapp.org/share/p/YU_83196_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 762 (audio/mp3, video/mp4)
+  - **Episodes**: 809 (audio/mp3, audio/mp4, video/mp4)
 
 - **[Practical Halacha](https://torahapp.org/share/p/OU_3122)**
   - **Categories**: Halacha
@@ -3256,6 +3472,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 10 (audio)
 
 
+### R Avigdor Miller (168 episodes)
+
+- **[Amud Hayomi with Rav Avigdor Miller zt"l](https://torahapp.org/share/p/OU_9935)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Shiur
+  - **Episodes**: 168 (audio)
+
+
 ### R Avigdor Rosensweig (319 episodes)
 
 - **[All: R Avigdor Rosensweig](https://torahapp.org/share/p/YU_83021_all)**
@@ -3263,11 +3486,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 319 (audio/m4a, audio/mp3, text/html)
 
 
-### R Avishai David (1,493 episodes)
+### R Avishai David (1,540 episodes)
 
 - **[All: R Avishai David](https://torahapp.org/share/p/YU_80288_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1493 (audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 1540 (audio/mp3, text/html, video/flv, video/mp4)
 
 
 ### R Avraham Chaim Feuer (146 episodes)
@@ -3282,7 +3505,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 50 (audio)
 
 
-### R Avraham Goldhar (2,751 episodes)
+### R Avraham Goldhar (2,903 episodes)
 
 - **[Zichru Coaching](https://torahapp.org/share/p/OU_4057)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
@@ -3290,7 +3513,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Zichru Daf Simanim](https://torahapp.org/share/p/OU_4041)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 2347 (application/pdf, audio)
+  - **Episodes**: 2499 (application/pdf, audio)
 
 - **[Zichru Mishnah Simanim](https://torahapp.org/share/p/OU_5084)**
   - **Categories**: Mishnah/Mishnah Yomi/Recap
@@ -3305,11 +3528,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 240 (audio)
 
 
-### R Avraham Gordimer (462 episodes)
+### R Avraham Gordimer (464 episodes)
 
 - **[All: R Avraham Gordimer](https://torahapp.org/share/p/YU_80726_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 462 (application/pdf, audio/mp3, audio/wav, text/html)
+  - **Episodes**: 464 (application/pdf, audio/mp3, audio/wav, text/html)
 
 
 ### R Avraham Kohan (557 episodes)
@@ -3319,28 +3542,28 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 557 (application/pdf, audio/mp3, text/jpg)
 
 
-### R Avraham Meyer Zajac (2,940 episodes)
+### R Avraham Meyer Zajac (3,808 episodes)
 
 - **[Rambam Digest for 3 Chapters: Chabad.org: R Avraham Meyer Zajac](https://torahapp.org/share/p/ch_r_zajac_rambam3_digest)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 577 (audio)
+  - **Episodes**: 726 (audio)
 
 - **[Rambam Digest: Chabad.org: R Avraham Meyer Zajac](https://torahapp.org/share/p/ch_r_zajac_rambam1_digest)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 557 (audio)
+  - **Episodes**: 707 (audio)
 
 - **[Rambam with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_rambam3)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 588 (audio)
+  - **Episodes**: 738 (audio)
 
 - **[Study Talmud with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_talmud)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 638 (audio)
+  - **Episodes**: 938 (audio)
 
 - **[Tanya Recap with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 580 (audio)
+  - **Episodes**: 699 (audio)
 
 
 ### R Avraham Rivlin (257 episodes)
@@ -3350,11 +3573,26 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 257 (application/msword, audio/mp3, video/flv)
 
 
-### R Avraham Willig (155 episodes)
+### R Avraham Snow (135 episodes)
+
+- **[R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow)**
+  - **Categories**: Holidays/Elul & Tishrei, Musar
+  - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
+  - **Episodes**: 135 (audio)
+
+
+### R Avraham Wein (66 episodes)
+
+- **[All: R Avraham Wein](https://torahapp.org/share/p/YU_82857_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 66 (application/pdf, audio/mp3)
+
+
+### R Avraham Willig (159 episodes)
 
 - **[All: R Avraham Willig](https://torahapp.org/share/p/YU_80750_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 155 (audio/mp3, video/mp4)
+  - **Episodes**: 159 (audio/mp3, video/mp4)
 
 
 ### R Avrohom Reit (3 episodes)
@@ -3364,22 +3602,43 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 3 (video)
 
 
-### R Azarya Berzon (11,835 episodes)
+### R Avrohom Reit;R Dovid Heber (8 episodes)
+
+- **[Rosh Hashanah Illuminated](https://torahapp.org/share/p/OU_4621)**
+  - **Categories**: Talmud Bavli/Select Topics
+  - **Episodes**: 8 (video)
+
+
+### R Avshi Weingot (3 episodes)
+
+- **[R Avshi Weingot: ShiurBank](https://torahapp.org/share/p/SB_avshi-weingot)**
+  - **Categories**: Chasidus
+  - **Episodes**: 3 (audio)
+
+
+### R Azarya Berzon (12,436 episodes)
 
 - **[All: R Azarya Berzon](https://torahapp.org/share/p/YU_80384_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 11814 (application/msword, application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 12415 (application/msword, application/pdf, audio/mp3, video/flv, video/mp4)
 
 - **[Likutei Halachot](https://torahapp.org/share/p/OU_5182)**
   - **Categories**: Machshava
   - **Episodes**: 21 (video)
 
 
-### R Azarya Berzon;R Anthony Manning (304 episodes)
+### R Azarya Berzon;R Anthony Manning (317 episodes)
 
 - **[Halachic and Hashkafic Issues in Contemporary Society](https://torahapp.org/share/p/OU_3836)**
   - **Categories**: Halacha
-  - **Episodes**: 304 (audio, video)
+  - **Episodes**: 317 (audio, video)
+
+
+### R Azriel Chaim Goldfein (825 episodes)
+
+- **[R Azriel Chaim Goldfein: ShiurBank](https://torahapp.org/share/p/SB_azriel-chaim-goldfein)**
+  - **Categories**: Holidays, Parsha
+  - **Episodes**: 825 (audio)
 
 
 ### R Barak Saffer (2,281 episodes)
@@ -3389,21 +3648,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 2281 (application/msword, application/pdf, audio/mp3, video/mp4)
 
 
-### R Barry Dolinger (89 episodes)
+### R Barry Dolinger (91 episodes)
 
 - **[All: R Barry Dolinger](https://torahapp.org/share/p/YU_83184_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 89 (audio/mp3)
+  - **Episodes**: 91 (audio/mp3)
 
 
-### R Barry Gelman (364 episodes)
+### R Barry Gelman (365 episodes)
 
 - **[All: R Barry Gelman](https://torahapp.org/share/p/YU_81397_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 364 (audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 365 (audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Baruch Epstein (1,213 episodes)
+### R Baruch Epstein (1,229 episodes)
 
 - **[Hayom Yom Thoughts for the Day: R Baruch Epstein](https://torahapp.org/share/p/TC_60454)**
   - **Categories**: Chasidus/Chabad/Hayom Yom, Machshava
@@ -3416,7 +3675,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Tanya Class: R Baruch Epstein](https://torahapp.org/share/p/TC_62999)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 67 (audio)
+  - **Episodes**: 83 (audio)
 
 - **[Tanya Thoughts: R Baruch Epstein](https://torahapp.org/share/p/TC_60453)**
   - **Categories**: Chasidus/Chabad/Tanya, Machshava
@@ -3431,11 +3690,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 168 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Baruch Simon (8,505 episodes)
+### R Baruch Simon (8,655 episodes)
 
 - **[All: R Baruch Simon](https://torahapp.org/share/p/YU_80179_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 8505 (application/msword, application/pdf, audio/mp3, audio/wav, text/html, unknown/, video/mp4)
+  - **Episodes**: 8655 (application/msword, application/pdf, audio/mp3, audio/mp4, audio/wav, text/html, unknown/, video/mp4)
 
 - **[Birchos Hanehenin: R Baruch Simon](https://torahapp.org/share/p/YU_80179_birchos_hanehenin)**
   - **Categories**: Halacha/Orach Chayim/Seuda & Brachot
@@ -3474,7 +3733,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parsha: R Baruch Simon](https://torahapp.org/share/p/YU_80179_parsha)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 652 (application/pdf, audio/mp3)
+  - **Episodes**: 670 (application/pdf, audio/mp3)
 
 - **[Rabbi Vorhand Shul: R Baruch Simon](https://torahapp.org/share/p/YU_80179_rabbi_vorhand_shul)**
   - **Episodes**: 313 (audio/mp3, text/html)
@@ -3492,58 +3751,60 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 168 (audio/mp3, video/mp4)
+  - **Episodes**: 186 (audio/mp3, video/mp4)
 
 - **[Yoreh Deah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_yoreh_deah)**
   - **Categories**: Halacha/Yoreh De'ah
   - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 534 (audio/mp3, text/html)
+  - **Episodes**: 535 (audio/mp3, text/html)
 
 
-### R Baruch Taub;R Moshe Taub (410 episodes)
-
-- **[Rabbi Taub on Parsha](https://torahapp.org/share/p/OU_81)**
-  - **Categories**: Parsha/Derasha
-  - **Episodes**: 410 (audio, video)
-
-
-### R Beinish Ginsburg (1,209 episodes)
+### R Beinish Ginsburg (1,278 episodes)
 
 - **[All: R Beinish Ginsburg](https://torahapp.org/share/p/YU_80524_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1209 (application/msword, application/pdf, audio/mp3, text/html)
+  - **Episodes**: 1278 (application/msword, application/pdf, audio/mp3, text/html)
 
 
-### R Ben Kurzer (109 episodes)
+### R Ben Kurzer (113 episodes)
 
 - **[All: R Ben Kurzer](https://torahapp.org/share/p/YU_83254_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 109 (audio/mp3)
+  - **Episodes**: 113 (audio/m4a, audio/mp3)
 
 
-### R Ben Sugerman (4,700 episodes)
+### R Ben Leybovitch (43 episodes)
+
+- **[R Ben Leybovitch: ShiurBank](https://torahapp.org/share/p/SB_ben-leybovitch)**
+  - **Episodes**: 43 (audio)
+
+
+### R Ben Sugerman (4,810 episodes)
 
 - **[All: R Ben Sugerman](https://torahapp.org/share/p/YU_81205_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 4700 (audio/mp3, audio/wav)
+  - **Episodes**: 4810 (audio/mp3, audio/wav)
 
 
-### R Ben Tzion Shafier (156 episodes)
+### R Ben Tzion Shafier (1,543 episodes)
 
 - **[Bitachon](https://torahapp.org/share/p/OU_3782)**
   - **Categories**: Machshava/Bitachon
   - **Episodes**: 22 ()
+
+- **[R Ben Tzion Shafier: ShiurBank](https://torahapp.org/share/p/SB_ben-tzion-shafier)**
+  - **Episodes**: 1387 (audio)
 
 - **[The Shmuz](https://torahapp.org/share/p/OU_3783)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 134 ()
 
 
-### R Beni Krohn (81 episodes)
+### R Beni Krohn (98 episodes)
 
 - **[All: R Beni Krohn](https://torahapp.org/share/p/YU_81570_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 81 (audio/mp3)
+  - **Episodes**: 98 (audio/mp3)
 
 
 ### R Benjamin Blech (6 episodes)
@@ -3561,7 +3822,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 125 (audio, video)
 
 
-### R Bentzy Rosenberg (907 episodes)
+### R Bentzy Rosenberg (914 episodes)
 
 - **[Chofetz Chaim Yomi: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47689)**
   - **Categories**: Machshava
@@ -3574,7 +3835,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Mishnah: R Bentzy Rosenberg: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_bentzy_rosenberg)**
   - **Categories**: Mishnah
-  - **Episodes**: 216 (audio, video)
+  - **Episodes**: 223 (audio, video)
 
 - **[Mishnayos - משניות לעילוי נשמת משה יצחק בן דב: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47688)**
   - **Categories**: Mishnah
@@ -3588,11 +3849,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 17 (audio)
 
 
-### R Benzion Kermaier (552 episodes)
+### R Benzion Kermaier (575 episodes)
 
 - **[All: R Benzion Kermaier](https://torahapp.org/share/p/YU_82588_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 552 (audio/mp3, video/mp4)
+  - **Episodes**: 575 (application/msword, audio/mp3, video/mp4)
 
 
 ### R Benzion Twerski (196 episodes)
@@ -3602,26 +3863,30 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 196 (audio)
 
 
-### R Berel Bell (590 episodes)
+### R Berel Bell (740 episodes)
 
 - **[Sefer Hamitzvos with Rabbi Bell: Chabad.org](https://torahapp.org/share/p/ch_r_bell_mitzvos)**
   - **Categories**: Mitzvot
   - **Books**: Sefer HaChinukh
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 
-### R Betzalel Sochaczewski (34 episodes)
+### R Betzalel Sochaczewski (47 episodes)
 
 - **[Der Pshat in Posuk: R Betzalel Sochaczewski](https://torahapp.org/share/p/TC_71166)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 34 (audio)
+  - **Episodes**: 47 (audio)
 
 
-### R Binny Freedman (310 episodes)
+### R Binny Freedman (569 episodes)
 
 - **[All: R Binny Freedman](https://torahapp.org/share/p/YU_80486_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 310 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 317 (application/pdf, audio/mp3, video/flv, video/mp4)
+
+- **[R Binny Freedman: ShiurBank](https://torahapp.org/share/p/SB_binny-freedman)**
+  - **Categories**: Musar, Parsha
+  - **Episodes**: 252 (audio)
 
 
 ### R Binyamin Ghermezian (89 episodes)
@@ -3632,6 +3897,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 89 (video)
 
 
+### R Binyamin Hutt (64 episodes)
+
+- **[R Binyamin Hutt: ShiurBank](https://torahapp.org/share/p/SB_binyamin-hutt)**
+  - **Episodes**: 64 (audio)
+
+
 ### R Binyamin Kwalwasser (190 episodes)
 
 - **[All: R Binyamin Kwalwasser](https://torahapp.org/share/p/YU_81689_all)**
@@ -3639,11 +3910,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 190 (audio/mp3)
 
 
-### R Binyamin Staiman (84 episodes)
+### R Binyamin Pfeiffer (14 episodes)
+
+- **[R Binyamin Pfeiffer: ShiurBank](https://torahapp.org/share/p/SB_binyamin-pfeiffer)**
+  - **Episodes**: 14 (audio)
+
+
+### R Binyamin Staiman (86 episodes)
 
 - **[All: R Binyamin Staiman](https://torahapp.org/share/p/YU_80790_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 84 (audio/m4a, audio/mp3)
+  - **Episodes**: 86 (audio/m4a, audio/mp3, audio/mp4)
 
 
 ### R Binyamin Tabory;R Yair Kahn (104 episodes)
@@ -3653,12 +3930,26 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 104 (audio)
 
 
-### R Binyomin Weinrib (198 episodes)
+### R Binyomin Beiser (64 episodes)
+
+- **[R Binyomin Beiser: ShiurBank](https://torahapp.org/share/p/SB_binyomin-beiser)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 64 (audio)
+
+
+### R Binyomin Wachman (4 episodes)
+
+- **[R Binyomin Wachman: ShiurBank](https://torahapp.org/share/p/SB_binyomin-wachman)**
+  - **Categories**: Holidays
+  - **Episodes**: 4 (audio)
+
+
+### R Binyomin Weinrib (211 episodes)
 
 - **[Sfas Emes &  Gerrer Dynasty](https://torahapp.org/share/p/OU_4137)**
   - **Categories**: Parsha/Chasidus/Sefat Emet
   - **Books**: Sefat Emet
-  - **Episodes**: 198 (audio, video)
+  - **Episodes**: 211 (audio, video)
 
 
 ### R Boruch Gross (5 episodes)
@@ -3676,15 +3967,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 61 (audio)
 
 
-### R Chaim Aryeh Zev Ginzberg (1,367 episodes)
+### R Chaim Aryeh Zev Ginzberg (1,399 episodes)
 
 - **[Bein Chol L'Kodesh](https://torahapp.org/share/p/OU_6238)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 140 (video)
+  - **Episodes**: 164 (video)
 
 - **[Yerushalmi with Rabbi Chaim Aryeh Zev Ginzberg](https://torahapp.org/share/p/OU_6077)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 1227 (audio, video)
+  - **Episodes**: 1235 (audio, video)
 
 
 ### R Chaim Axelrod (243 episodes)
@@ -3694,18 +3985,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 243 (application/pdf, audio/mp3, video/flv)
 
 
-### R Chaim Brovender (898 episodes)
+### R Chaim Brovender (916 episodes)
 
 - **[All: R Chaim Brovender](https://torahapp.org/share/p/YU_81080_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 898 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
-
-
-### R Chaim Brovender;R Allen Schwartz;JackNCSY;R Dr. Tzvi Hersh Weinreb;R Dr. Gidon Rothstein;Dr. Shawn Zelig Aster;R Eric Levy;R Dr. Jeremy Wieder;OU Torah;R Menachem Leibtag;R Yitzchak Etshalom;R Jack Abramowitz;R Elli Fischer;R Bini Maryles (760 episodes)
-
-- **[Nach Yomi](https://torahapp.org/share/p/OU_91)**
-  - **Categories**: Nach/Nach Yomi
-  - **Episodes**: 760 (application/pdf, audio, video)
+  - **Episodes**: 916 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
 ### R Chaim Brovender;R Kenneth Brander;R Mosheh Lichtenstein;R Dr. Aaron Rakeffet-Rothkoff;R Avishai David;R Mayer Lichtenstein;R Hershel Schachter (7 episodes)
@@ -3715,18 +3999,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (audio, video)
 
 
-### R Chaim Eisenstein (3,679 episodes)
+### R Chaim Cohen (4 episodes)
+
+- **[R Chaim Cohen: ShiurBank](https://torahapp.org/share/p/SB_chaim-cohen)**
+  - **Episodes**: 4 (audio)
+
+
+### R Chaim Dov Stark;R Dovid Rosman;R Mordechai Burg;All Parsha Initiative (30 episodes)
+
+- **[All Parsha Guest And Special Content](https://torahapp.org/share/p/OU_5611)**
+  - **Categories**: Parsha/Extra
+  - **Episodes**: 30 (application/pdf, video)
+
+
+### R Chaim Eisenstein (3,755 episodes)
 
 - **[All: R Chaim Eisenstein](https://torahapp.org/share/p/YU_80447_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3679 (application/pdf, audio/mp3, audio/wav, audio/wma, text/html, video/flv, video/mp4)
-
-
-### R Chaim Eisenstein;R Aryeh Lebowitz;R Yeshai Bane;R Moshe Schwed;R Yoni Levin;R Avraham Shmidman;R Yosef Kaiser (445 episodes)
-
-- **[Daf in Practice](https://torahapp.org/share/p/OU_4031)**
-  - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 445 (audio)
+  - **Episodes**: 3755 (application/pdf, audio/mp3, audio/mp4, audio/wav, audio/wma, text/html, video/flv, video/mp4)
 
 
 ### R Chaim Fessel (374 episodes)
@@ -3748,25 +4038,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 215 (audio)
 
 
-### R Chaim Jachter (545 episodes)
+### R Chaim Jachter (549 episodes)
 
 - **[All: R Chaim Jachter](https://torahapp.org/share/p/YU_80396_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 545 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 549 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Chaim Loike;R Jon Green;R Michoel Rovinsky;Mordi Sprero;Keevy Fried;Elliot Tanzman;Yardenna Bannett;R Jack Melul;R Ben Gonsher;Avi Schwartz;Necahma Kamelhar;Penny Pazornick.;R Noah;Sarah Cheses;Shoshana Charnoff;R Dani Appel;Hart Levine;Ari Hoffman;R Mordechai Torzcyner;Ariel Pardo;R Yehoshua Marchuck;Scott Shulman.;Rachel Shammah;Devora Jaye;Shira Neuman;Sam Zitin;R Ari Goldberg;Ari Ziegler;OU Alumni;R Akiva Naiman;R Ari Strulowitz;Hillel Bierbrier;R Yaakov Frankiel;Josh Cohen;Corrine Malachi;R Ari Segal;Marc Fein;Meira Spivak;R Glenn Black;R Dovid Cohen.;R Yehuda Maryles;R Moshe Dovid Weissman;R Pinchas Stolper;R Dov Emerson;R Darren Levin;Carol Rhine;Amanda Esraeilian;R Judah Hulkower;R Tuvia Fried;R Yitzchok Dinovitzer;R Tzali Freedman;R Gideon Black;R Yisroel Kaminetsky;Avi Levy;R Aaron Chaim Larson;R Dr. Joseph Ozarowski;R Moshe Zucker;Yoni Colman;Dana Sicherman;R Adi Isaacs;R David Katz;R Phil Karesh;R Mordechai Burg;Chaim Strassman;R Azriel Rosner;Jonathan Teitelbaum;R Moshe Rosenstein;Natan Brownstein;Margot Reinstein;Willie Balk;Kivi Naiman;R Ari Koretzky;Erin Stiebel;Asher Becker;R Jesse Horn;R Moshe Benovitz;Ari Zucker;Daniel Levine;R Ari Neuman;Dov Pianko;Ayelet Prero;Jonathan Zar;DL Lavin;Estee Balk;Yosef Kurtz;R Eli Zians;Binyamin Kaminetsky;Yisrael Katz;Ariella Weinstein;Eitan Ungar;Shlomo Mandel;Moshe Kurtz;Miriam Schwartz;R Yaakov Glasser;R Reuven Boshnack;Rivka Lock;Simon Springer;R David Markowitz;R Micah Greenland;Karen Hochhauser;R Jack Abramowitz;R Israel Lashak;R David Felsenthal;R Aaron Greenberg (111 episodes)
-
-- **[ThinkingJ](https://torahapp.org/share/p/OU_88)**
-  - **Categories**: Parsha/Derasha
-  - **Episodes**: 111 (video)
-
-
-### R Chaim Marcus (416 episodes)
+### R Chaim Marcus (460 episodes)
 
 - **[All: R Chaim Marcus](https://torahapp.org/share/p/YU_80254_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 416 (audio/m4a, audio/mp3)
+  - **Episodes**: 460 (audio/m4a, audio/mp3)
 
 
 ### R Chaim Metzger (147 episodes)
@@ -3783,7 +4066,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 144 (application/pdf, audio/mp3)
 
 
-### R Chaim Wolosow (4,481 episodes)
+### R Chaim Pinz (20 episodes)
+
+- **[R Chaim Pinz: ShiurBank](https://torahapp.org/share/p/SB_chaim-pints)**
+  - **Categories**: Parsha
+  - **Episodes**: 20 (audio)
+
+
+### R Chaim Wolosow (11,985 episodes)
 
 - **[Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer)**
   - **Categories**: Leining, Tefillah
@@ -3796,7 +4086,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Chumash with Rashi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chumash-rashi)**
   - **Categories**: Parsha/Shnayim Mikra
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 394 (audio)
 
 - **[Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav, Holidays/Chanukah, Holidays/Pesach, Holidays/Purim, Holidays/Tu Beshvat, Holidays/Yud Tes Kislev
@@ -3805,19 +4095,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Classes on the Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_classes-parsha)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 863 (audio)
 
 - **[Daf Yomi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_talmud)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 1259 (audio)
 
 - **[Days in Chabad history - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chabad-history)**
   - **Categories**: Chasidus/Chabad
-  - **Episodes**: 143 (audio)
+  - **Episodes**: 144 (audio)
 
 - **[Hayom Yom - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_hayom-yom)**
   - **Categories**: Chasidus/Chabad/Hayom Yom
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 380 (audio)
 
 - **[Kitzur Shulchan Aruch - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_kitzur)**
   - **Categories**: Halacha/Kitzur Shulchan Arukh
@@ -3826,12 +4116,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Likutei Sichos - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_likutei-sichos)**
   - **Categories**: Chasidus/Chabad/The Rebbe, Parsha/Chasidus
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 852 (audio)
 
 - **[Likutei Torah - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_likutei-torah-parsha)**
   - **Categories**: Chasidus/Chabad/Likkutei Torah, Parsha/Chasidus
   - **Books**: Likkutei Torah
-  - **Episodes**: 297 (audio)
+  - **Episodes**: 279 (audio)
 
 - **[Mishnah with Bartenura commentary - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_mishnah)**
   - **Categories**: Mishnah
@@ -3841,16 +4131,16 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Psalms - daily portion - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_daily-psalms)**
   - **Categories**: Nach/Kesuvim/Tehillim
   - **Books**: Psalms
-  - **Episodes**: 30 (audio)
+  - **Episodes**: 53 (audio)
 
 - **[Rulings and insights from the Lubavitcher Rebbe - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_halachik-rulings)**
   - **Categories**: Chasidus/Chabad/The Rebbe
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 337 (audio)
 
 - **[Sefer Hamitzvos Daily study - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_sefer-hamitzvos)**
   - **Categories**: Mitzvot
   - **Books**: Sefer HaChinukh
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 462 (audio)
 
 - **[Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav)**
   - **Categories**: Halacha/Orach Chayim/Pesach, Holidays/Pesach, Holidays/Sukkos
@@ -3864,20 +4154,20 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Tanya - leap year - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tanya-leap-year)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 383 (audio)
 
 - **[Tanya - regular year - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tanya-regular-year)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 81 (audio)
+  - **Episodes**: 389 (audio)
 
 - **[The Rebbe’s advice - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_rebbes-advice)**
   - **Categories**: Chasidus/Chabad/The Rebbe
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 4629 (audio)
 
 - **[The Sicha, Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_thesicharcw)**
   - **Categories**: Chasidus/Chabad/The Rebbe, Parsha/Chasidus
-  - **Episodes**: 200 (audio)
+  - **Episodes**: 407 (audio)
 
 - **[Tikun Korim for holidays - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-holidays)**
   - **Categories**: Holidays/Purim, Leining
@@ -3886,7 +4176,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Tikun Korim for the weekly Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-weekly)**
   - **Categories**: Leining, Parsha/Haftorah, Parsha/Shnayim Mikra
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 424 (audio)
 
 - **[Torah Ohr - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_torah-ohr)**
   - **Categories**: Chasidus/Chabad
@@ -3908,11 +4198,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 341 (application/msword, application/pdf, audio/mp3, text/html, text/jpg, video/flv, video/mp4)
 
 
-### R Chayim Soloveichik (224 episodes)
+### R Chayim Soloveichik (225 episodes)
 
 - **[All: R Chayim Soloveichik](https://torahapp.org/share/p/YU_81595_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 224 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 225 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
 ### R Chesky Schreier (202 episodes)
@@ -3922,54 +4212,54 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 202 (audio/mp3)
 
 
-### R Chezkie Glatt (601 episodes)
+### R Chezkie Glatt (632 episodes)
 
 - **[All: R Chezkie Glatt](https://torahapp.org/share/p/YU_82870_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 601 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 632 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Dan Cohen (378 episodes)
+### R Dan Cohen (390 episodes)
 
 - **[All: R Dan Cohen](https://torahapp.org/share/p/YU_82591_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 378 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 390 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Dani Rapp (420 episodes)
+### R Dani Rapp (422 episodes)
 
 - **[All: R Dani Rapp](https://torahapp.org/share/p/YU_80237_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 420 (audio/m4a, audio/mp3)
+  - **Episodes**: 422 (audio/m4a, audio/mp3)
 
 
-### R Dani Schreiber (829 episodes)
+### R Dani Schreiber (892 episodes)
 
 - **[All: R Dani Schreiber](https://torahapp.org/share/p/YU_81530_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 829 (application/msword, application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 892 (application/msword, application/pdf, audio/m4a, audio/mp3)
 
 
-### R Daniel Cohen (121 episodes)
+### R Daniel Cohen (146 episodes)
 
 - **[All: R Daniel Cohen](https://torahapp.org/share/p/YU_81191_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 121 (audio/mp3)
+  - **Episodes**: 146 (audio/mp3)
 
 
-### R Daniel Coren (280 episodes)
+### R Daniel Coren (272 episodes)
 
 - **[Rabbi Daniel Coren KSA](https://torahapp.org/share/p/OU_9240)**
   - **Categories**: Halacha/Kitzur Shulchan Arukh
   - **Books**: Kitzur Shulchan Arukh
-  - **Episodes**: 280 (audio)
+  - **Episodes**: 272 (audio)
 
 
-### R Daniel Eisenberg (1,097 episodes)
+### R Daniel Eisenberg (1,140 episodes)
 
 - **[All: R Daniel Eisenberg](https://torahapp.org/share/p/YU_83226_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1097 (audio/mp3)
+  - **Episodes**: 1140 (audio/mp3)
 
 
 ### R Daniel Feldman (144 episodes)
@@ -4005,11 +4295,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 4 (audio/mp3)
 
 
-### R Daniel Fridman (5,724 episodes)
+### R Daniel Fridman (5,775 episodes)
 
 - **[All: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 5724 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html)
+  - **Episodes**: 5775 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html)
 
 - **[Hilchot Bein Hametzarim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilchot_bein_hametzarim)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav
@@ -4066,7 +4356,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (audio/mp3)
 
 
-### R Daniel Glatstein (4,806 episodes)
+### R Daniel Glatstein (5,013 episodes)
 
 - **[Ba'al Haturim with Rabbi Glatstein](https://torahapp.org/share/p/OU_4112)**
   - **Categories**: Parsha/Meforshim
@@ -4082,16 +4372,16 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Daf Hashavua Iyun Sugya](https://torahapp.org/share/p/OU_5413)**
   - **Categories**: Talmud Bavli/Daf a Week/Iyun
-  - **Episodes**: 325 (audio)
+  - **Episodes**: 339 (audio)
 
 - **[Daf Hashavua with Rabbi Daniel Glatstein](https://torahapp.org/share/p/OU_3830)**
   - **Categories**: Talmud Bavli/Daf a Week/Shiur
-  - **Episodes**: 930 (audio, video)
+  - **Episodes**: 967 (audio, video)
 
 - **[Mishna Berura Daf Hashavua](https://torahapp.org/share/p/OU_5446)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 855 (audio)
+  - **Episodes**: 917 (audio)
 
 - **[Mishnah: R Daniel Glatstein: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_daniel_glatstein)**
   - **Categories**: Mishnah
@@ -4103,7 +4393,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rabbi Daniel Glatstein on Parsha](https://torahapp.org/share/p/OU_3833)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 1347 (audio, video)
+  - **Episodes**: 1390 (audio, video)
 
 - **[Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040)**
   - **Categories**: Tefillah
@@ -4114,42 +4404,46 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Categories**: Parsha/Meforshim
   - **Episodes**: 43 (video)
 
+- **[Sefer Chofetz Chaim](https://torahapp.org/share/p/OU_10101)**
+  - **Categories**: Halacha
+  - **Episodes**: 51 (audio)
+
 - **[Tzipisa L'Yeshua](https://torahapp.org/share/p/OU_7262)**
   - **Categories**: Machshava
   - **Episodes**: 41 (audio)
 
 
-### R Daniel Grama (157 episodes)
+### R Daniel Grama (174 episodes)
 
 - **[All: R Daniel Grama](https://torahapp.org/share/p/YU_83115_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 157 (application/msword, application/pdf, audio/mp3, text/html)
+  - **Episodes**: 174 (application/msword, application/pdf, audio/mp3, text/html)
 
 
-### R Daniel Hartstein (1,103 episodes)
+### R Daniel Hartstein (1,148 episodes)
 
 - **[All: R Daniel Hartstein](https://torahapp.org/share/p/YU_80376_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1103 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 1148 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Daniel Kalish (1,772 episodes)
+### R Daniel Kalish (1,851 episodes)
 
 - **[Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas)**
   - **Categories**: Holidays, Musar, Parsha
-  - **Episodes**: 864 (audio)
+  - **Episodes**: 881 (audio)
 
 - **[Rabbi Daniel Kalish Shiurim - Waterbury Mesivta](https://torahapp.org/share/p/3P_kalish-waterbury)**
   - **Categories**: Musar
-  - **Episodes**: 908 (audio)
+  - **Episodes**: 970 (audio)
 
 
-### R Daniel Korobkin (403 episodes)
+### R Daniel Korobkin (786 episodes)
 
 - **[Emunot V'Deot](https://torahapp.org/share/p/OU_9705)**
   - **Categories**: Machshava/Sefer/HaEmunot veHaDeot
   - **Books**: HaEmunot veHaDeot
-  - **Episodes**: 49 (video)
+  - **Episodes**: 68 (video)
 
 - **[Kuzari](https://torahapp.org/share/p/OU_139)**
   - **Categories**: Machshava/Sefer/Kuzari
@@ -4161,26 +4455,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Books**: Guide for the Perplexed
   - **Episodes**: 223 (video)
 
+- **[R Daniel Korobkin: ShiurBank](https://torahapp.org/share/p/SB_daniel-korobkin)**
+  - **Episodes**: 364 (audio)
 
-### R Daniel Reich (350 episodes)
+
+### R Daniel Reich (360 episodes)
 
 - **[All: R Daniel Reich](https://torahapp.org/share/p/YU_82548_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 350 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 360 (application/pdf, audio/mp3, audio/mp4, video/flv)
 
 
-### R Daniel Roselaar (1,986 episodes)
+### R Daniel Roselaar (2,085 episodes)
 
 - **[All: R Daniel Roselaar](https://torahapp.org/share/p/YU_82420_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1986 (audio/m4a, audio/mp3, audio/ogg, video/mp4)
+  - **Episodes**: 2085 (audio/m4a, audio/mp3, audio/ogg, video/mp4)
 
 
-### R Daniel Rosenfeld (167 episodes)
+### R Daniel Rosenfeld (203 episodes)
 
 - **[All: R Daniel Rosenfeld](https://torahapp.org/share/p/YU_81520_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 167 (audio/mp3)
+  - **Episodes**: 183 (audio/m4a, audio/mp3)
+
+- **[R Daniel Rosenfeld: ShiurBank](https://torahapp.org/share/p/SB_daniel-rosenfeld)**
+  - **Episodes**: 20 (audio)
 
 
 ### R Daniel Sayani (5 episodes)
@@ -4197,25 +4497,29 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 69 (audio/mp3)
 
 
-### R Daniel Stein (995 episodes)
+### R Daniel Stein (996 episodes)
 
 - **[All: R Daniel Stein](https://torahapp.org/share/p/YU_80415_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 995 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 996 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Daniel Z. Feldman (2,950 episodes)
+### R Daniel Z. Feldman (3,144 episodes)
 
 - **[All: R Daniel Z. Feldman](https://torahapp.org/share/p/YU_80056_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2950 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 3144 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
 
 
-### R David Aaron (141 episodes)
+### R David Aaron (404 episodes)
 
 - **[All: R David Aaron](https://torahapp.org/share/p/YU_80485_all)**
   - **Categories**: YUTorah Teacher
   - **Episodes**: 141 (audio/mp3, text/html)
+
+- **[R David Aaron: ShiurBank](https://torahapp.org/share/p/SB_david-aaron)**
+  - **Categories**: Parsha
+  - **Episodes**: 263 (audio)
 
 
 ### R David Ashear (216 episodes)
@@ -4225,11 +4529,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 216 (audio)
 
 
-### R David Block (651 episodes)
+### R David Betesh (460 episodes)
+
+- **[R David Betesh: ShiurBank](https://torahapp.org/share/p/SB_david-betesh)**
+  - **Episodes**: 460 (audio)
+
+
+### R David Block (700 episodes)
 
 - **[All: R David Block](https://torahapp.org/share/p/YU_82795_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 651 (application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 700 (application/pdf, audio/m4a, audio/mp3)
 
 
 ### R David Etengoff (372 episodes)
@@ -4246,13 +4556,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 40 (audio)
 
 
-### R David Fohrman;Nechama Price;R Dr. Shnayer Leiman;Atara Segal;R Judah Mischel;Michal Horowitz;Dr. Adina Shmidman;Esther Wein (9 episodes)
-
-- **[Torah New York: Tanach](https://torahapp.org/share/p/OU_3815)**
-  - **Categories**: Nach/Select Topics
-  - **Episodes**: 9 (video)
-
-
 ### R David Hellman (169 episodes)
 
 - **[All: R David Hellman](https://torahapp.org/share/p/YU_80455_all)**
@@ -4260,25 +4563,31 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 169 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R David Hirsch (2,974 episodes)
+### R David Hirsch (3,003 episodes)
 
 - **[All: R David Hirsch](https://torahapp.org/share/p/YU_80084_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2974 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3003 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R David Horwitz (133 episodes)
+### R David Horwitz (136 episodes)
 
 - **[All: R David Horwitz](https://torahapp.org/share/p/YU_80087_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 133 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 136 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R David Lapin (1,178 episodes)
+### R David Kirsch (25 episodes)
+
+- **[R David Kirsch: ShiurBank](https://torahapp.org/share/p/SB_david-kirsch)**
+  - **Episodes**: 25 (audio)
+
+
+### R David Lapin (1,255 episodes)
 
 - **[Matmonim: Daf Yomi by Rabbi David Lapin](https://torahapp.org/share/p/3P_r-lapin-matmonim)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 1178 (audio)
+  - **Episodes**: 1255 (audio)
 
 
 ### R David Pahmer (105 episodes)
@@ -4288,11 +4597,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 105 (application/pdf, audio/mp3, text/html, video/mpg)
 
 
-### R David Samson (212 episodes)
+### R David Samson (223 episodes)
 
 - **[All: R David Samson](https://torahapp.org/share/p/YU_83665_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 212 (audio/mp3, video/mp4)
+  - **Episodes**: 223 (audio/mp3, video/mp4)
 
 
 ### R David Schlusselberg (118 episodes)
@@ -4309,11 +4618,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 30 (video)
 
 
-### R David Weiss (470 episodes)
+### R David Weiss (490 episodes)
 
 - **[All: R David Weiss](https://torahapp.org/share/p/YU_82118_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 470 (application/pdf, audio/mp3)
+  - **Episodes**: 490 (application/pdf, audio/mp3)
 
 
 ### R Doniel Bak (92 episodes)
@@ -4323,42 +4632,42 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 92 (audio/mp3)
 
 
-### R Dov Fink (220 episodes)
+### R Dov Fink (234 episodes)
 
 - **[All: R Dov Fink](https://torahapp.org/share/p/YU_83470_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 220 (application/pdf, audio/mp3)
+  - **Episodes**: 234 (application/pdf, audio/mp3)
 
 
-### R Dov Lerner (524 episodes)
+### R Dov Lerner (533 episodes)
 
 - **[All: R Dov Lerner](https://torahapp.org/share/p/YU_81379_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 524 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 533 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Dov Tepler (561 episodes)
+### R Dov Tepler (673 episodes)
 
 - **[Rabbi Dov Tepler Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8566)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 560 (audio, video)
+  - **Episodes**: 672 (audio, video)
 
 - **[What's The Halacha, A Practical Review](https://torahapp.org/share/p/OU_8736)**
   - **Categories**: Halacha
   - **Episodes**: 1 (video)
 
 
-### R Dov Winston (3,793 episodes)
+### R Dov Winston (6,993 episodes)
 
 - **[2 Minutes of Redemption: R Dov Winston](https://torahapp.org/share/p/TC_74387)**
   - **Categories**: Machshava
-  - **Episodes**: 58 (audio)
+  - **Episodes**: 75 (audio)
 
 - **[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days)**
   - **Categories**: Holidays/Elul & Tishrei
   - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
-  - **Episodes**: 127 (application/pdf, audio/mp3)
+  - **Episodes**: 164 (application/pdf, audio/mp3)
 
 - **[5 Minute Mishnayos: R Dov Winston](https://torahapp.org/share/p/YU_83011_5_minute_mishnayos)**
   - **Categories**: Mishnah
@@ -4371,7 +4680,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Dov Winston](https://torahapp.org/share/p/YU_83011_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3572 (application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 3842 (application/pdf, audio/mp3, text/html, video/flv)
 
 - **[Daily Mishna: R Dov Winston](https://torahapp.org/share/p/YU_83011_daily_mishna)**
   - **Categories**: Mishnah/Mishnah Yomi
@@ -4384,12 +4693,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Halacha Yomit: R Dov Winston](https://torahapp.org/share/p/YU_83011_halacha_yomit)**
   - **Categories**: Halacha, Halacha/Kitzur Shulchan Arukh
   - **Books**: Kitzur Shulchan Arukh
-  - **Episodes**: 530 (audio/mp3)
+  - **Episodes**: 562 (audio/mp3)
 
 - **[Nach Yomi: R Dov Winston](https://torahapp.org/share/p/YU_83011_nach_yomi)**
   - **Categories**: Nach/Nach Yomi
   - **Books**: Joshua
   - **Episodes**: 758 (audio/mp3)
+
+- **[R Dov Winston: ShiurBank](https://torahapp.org/share/p/SB_dov-winston)**
+  - **Episodes**: 2758 (audio)
 
 - **[Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva)**
   - **Categories**: Holidays/Elul & Tishrei
@@ -4398,18 +4710,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rambam Yomi: R Dov Winston](https://torahapp.org/share/p/TC_74386)**
   - **Categories**: Halacha
-  - **Episodes**: 163 (audio)
+  - **Episodes**: 318 (audio)
 
 - **[The Torah, Life And Thought Of: R Dov Winston](https://torahapp.org/share/p/YU_83011_the_torah,_life_and_thought_of)**
   - **Categories**: Machshava
   - **Episodes**: 12 (audio/mp3)
 
 
-### R Dovi Fischer (110 episodes)
+### R Dovi Fischer (118 episodes)
 
 - **[All: R Dovi Fischer](https://torahapp.org/share/p/YU_81243_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 110 (audio/m4a, audio/mp3)
+  - **Episodes**: 118 (audio/m4a, audio/mp3)
 
 
 ### R Dovid Bashevkin (53 episodes)
@@ -4419,7 +4731,10 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 53 (audio)
 
 
-### R Dovid Cohen (56 episodes)
+### R Dovid Cohen (810 episodes)
+
+- **[R Dovid Cohen: ShiurBank](https://torahapp.org/share/p/SB_dovid-cohen)**
+  - **Episodes**: 754 (audio)
 
 - **[Yerushalmi Shevi'is](https://torahapp.org/share/p/OU_4489)**
   - **Categories**: Talmud Yerushalmi
@@ -4440,25 +4755,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 384 (audio/mp3, video/flv, video/mp4)
 
 
-### R Dovid Gottlieb (1,841 episodes)
+### R Dovid Gottlieb (1,906 episodes)
 
 - **[All: R Dovid Gottlieb](https://torahapp.org/share/p/YU_80260_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1841 (application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 1906 (application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Dovid Heber;R Avrohom Reit (8 episodes)
-
-- **[Rosh Hashanah Illuminated](https://torahapp.org/share/p/OU_4621)**
-  - **Categories**: Talmud Bavli/Select Topics
-  - **Episodes**: 8 (video)
-
-
-### R Dovid Hofstedter (1,018 episodes)
+### R Dovid Hofstedter (1,174 episodes)
 
 - **[Amud Hayomi with Rabbi Dovid Hofstedter](https://torahapp.org/share/p/OU_7361)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 1018 (video)
+  - **Episodes**: 1174 (video)
 
 
 ### R Dovid Katz, PhD (91 episodes)
@@ -4487,47 +4795,46 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 2525 (application/pdf, audio/mp3, audio/wav, text/html, video/flv, video/mp4)
 
 
-### R Dovid Nissan Bressman (205 episodes)
+### R Dovid Nissan Bressman (221 episodes)
 
 - **[Halacha with Rabbi Bressman: R Dovid Nissan Bressman](https://torahapp.org/share/p/TC_35627)**
   - **Categories**: Halacha/Yoreh De'ah
   - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 205 (audio)
+  - **Episodes**: 221 (audio)
 
 
-### R Dovid Nussbaum (632 episodes)
+### R Dovid Nussbaum (672 episodes)
 
 - **[Sparks of Torah: R Dovid Nussbaum](https://torahapp.org/share/p/TC_11927)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 632 (audio)
+  - **Episodes**: 672 (audio)
 
 
-### R Dovid Rosman (401 episodes)
+### R Dovid Orlofsky (737 episodes)
+
+- **[R Dovid Orlofsky: ShiurBank](https://torahapp.org/share/p/SB_dovid-orlofsky)**
+  - **Episodes**: 737 (audio)
+
+
+### R Dovid Rosman (414 episodes)
 
 - **[All: R Dovid Rosman](https://torahapp.org/share/p/YU_81538_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 401 (audio/mp3, text/html, video/mp4)
+  - **Episodes**: 414 (audio/mp3, text/html, video/mp4)
 
 
-### R Dovid Rosman;R Chaim Dov Stark;R Mordechai Burg;All Parsha Initiative (30 episodes)
-
-- **[All Parsha Guest And Special Content](https://torahapp.org/share/p/OU_5611)**
-  - **Categories**: Parsha/Extra
-  - **Episodes**: 30 (application/pdf, video)
-
-
-### R Dovid Sukenik (168 episodes)
+### R Dovid Sukenik (175 episodes)
 
 - **[All: R Dovid Sukenik](https://torahapp.org/share/p/YU_81798_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 168 (application/pdf, audio/mp3)
+  - **Episodes**: 175 (application/pdf, audio/mp3)
 
 
-### R Dovid Y. Schwartz (138 episodes)
+### R Dovid Y. Schwartz (159 episodes)
 
 - **[The Parsha Challenge](https://torahapp.org/share/p/OU_6007)**
   - **Categories**: Parsha/Shnayim Mikra/Recap
-  - **Episodes**: 138 (application/pdf)
+  - **Episodes**: 159 (application/pdf)
 
 
 ### R Dovid Zirkind (145 episodes)
@@ -4544,19 +4851,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 181 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Dr Aaron Glatt (2,363 episodes)
+### R Dr Aaron Glatt (2,526 episodes)
 
 - **[All: R Dr Aaron Glatt](https://torahapp.org/share/p/YU_81014_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2363 (audio/m4a, audio/mp3, text/html)
+  - **Episodes**: 2526 (audio/m4a, audio/mp3, text/html)
 
 
-### R Dr. Aaron Adler (142 episodes)
+### R Dr. Aaron Adler (146 episodes)
 
 - **[Different Shades of Prayer](https://torahapp.org/share/p/OU_8128)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 74 (audio, video)
+  - **Episodes**: 78 (audio, video)
 
 - **[Rambam on Pirkei Avot](https://torahapp.org/share/p/OU_4143)**
   - **Categories**: Mishnah/Pirkei Avot
@@ -4576,11 +4883,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 28 (video)
 
 
-### R Dr. Aaron Rakeffet-Rothkoff (1,954 episodes)
+### R Dr. Aaron Rakeffet-Rothkoff (1,979 episodes)
 
 - **[All: R Dr. Aaron Rakeffet-Rothkoff](https://torahapp.org/share/p/YU_80135_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1954 (application/pdf, audio/mp3, unknown/, video/flv)
+  - **Episodes**: 1979 (application/pdf, audio/mp3, unknown/, video/flv)
 
 
 ### R Dr. Aharon Lichtenstein (468 episodes)
@@ -4604,18 +4911,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 82 (application/pdf, audio/mp3)
 
 
-### R Dr. Ari Berman (120 episodes)
+### R Dr. Ari Berman (127 episodes)
 
 - **[All: R Dr. Ari Berman](https://torahapp.org/share/p/YU_81816_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 120 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 127 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Dr. Ari Zivotofsky (89 episodes)
+### R Dr. Ari Zivotofsky (91 episodes)
 
 - **[Tzarich Iyun](https://torahapp.org/share/p/OU_141)**
   - **Categories**: Machshava
-  - **Episodes**: 89 ()
+  - **Episodes**: 91 ()
 
 
 ### R Dr. Asher Meir (718 episodes)
@@ -4630,28 +4937,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 240 ()
 
 
-### R Dr. David Shabtai (447 episodes)
+### R Dr. David Shabtai (449 episodes)
 
 - **[All: R Dr. David Shabtai](https://torahapp.org/share/p/YU_80902_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 447 (application/pdf, audio/mp3, audio/wav, video/flv)
+  - **Episodes**: 449 (application/pdf, audio/mp3, audio/mp4, audio/wav, video/flv)
 
 
-### R Dr. Dovid Katz (1,719 episodes)
+### R Dr. Dovid Katz (1,827 episodes)
 
 - **[Jewish History with Rabbi Dr. Dovid Katz](https://torahapp.org/share/p/3P_r-katz-history)**
   - **Categories**: Machshava/Jewish History
-  - **Episodes**: 1719 (audio)
+  - **Episodes**: 1827 (audio)
 
 
-### R Dr. Dvir Ginsberg (2,034 episodes)
+### R Dr. Dvir Ginsberg (2,070 episodes)
 
 - **[All: R Dr. Dvir Ginsberg](https://torahapp.org/share/p/YU_82560_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2034 (application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 2070 (application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
 
 
-### R Dr. Eliezer Brodt (140 episodes)
+### R Dr. Eliezer Brodt (156 episodes)
+
+- **[From Daf To Psak](https://torahapp.org/share/p/OU_10661)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Shiur
+  - **Episodes**: 10 (audio)
 
 - **[Musings of a Book Collector](https://torahapp.org/share/p/OU_9440)**
   - **Categories**: Halacha
@@ -4659,14 +4970,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rabbi Dr. Eliezer Brodt](https://torahapp.org/share/p/OU_4951)**
   - **Categories**: Talmud Bavli
-  - **Episodes**: 125 (audio, video)
-
-
-### R Dr. Eliezer Brodt;All Daf Initiative (18 episodes)
-
-- **[Pesachim For Pesach](https://torahapp.org/share/p/OU_4105)**
-  - **Categories**: Talmud Bavli
-  - **Episodes**: 18 (video)
+  - **Episodes**: 131 (audio, video)
 
 
 ### R Dr. Gidon Rothstein (453 episodes)
@@ -4685,32 +4989,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 54 ()
 
 
-### R Dr. J. David Bleich (179 episodes)
+### R Dr. J. David Bleich (193 episodes)
 
 - **[All: R Dr. J. David Bleich](https://torahapp.org/share/p/YU_80025_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 179 (application/pdf, audio/mp3)
+  - **Episodes**: 193 (application/pdf, audio/mp3, video/flv)
 
 
-### R Dr. Jacob J Schacter (244 episodes)
+### R Dr. Jacob J Schacter (247 episodes)
 
 - **[All: R Dr. Jacob J Schacter](https://torahapp.org/share/p/YU_80154_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 244 (application/pdf, audio/mp3, text/html, video/flv, video/mp4, video/wmv)
+  - **Episodes**: 247 (application/pdf, audio/mp3, text/html, video/flv, video/mp4, video/wmv)
 
 
-### R Dr. Jason Weiner (295 episodes)
+### R Dr. Jason Weiner (336 episodes)
 
 - **[All: R Dr. Jason Weiner](https://torahapp.org/share/p/YU_83564_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 295 (audio/mp3)
+  - **Episodes**: 336 (audio/mp3)
 
 
-### R Dr. Jeffrey Woolf (197 episodes)
+### R Dr. Jeffrey Woolf (207 episodes)
 
 - **[All: R Dr. Jeffrey Woolf](https://torahapp.org/share/p/YU_80897_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 197 (application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 207 (application/pdf, audio/mp3, text/html, video/mp4)
 
 
 ### R Dr. Jeremy Wieder;R Menachem Leibtag (64 episodes)
@@ -4720,11 +5024,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 64 (audio)
 
 
-### R Dr. Jonathan Schwartz (6,330 episodes)
+### R Dr. Jonathan Schwartz (6,801 episodes)
 
 - **[All: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 6330 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 6801 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
 
 - **[Chofetz Chaim: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_chofetz_chaim)**
   - **Categories**: Halacha/Lashon Hara
@@ -4736,14 +5040,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Mishna Yomi: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_mishna_yomi)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 2232 (audio/m4a, audio/mp3)
+  - **Episodes**: 2374 (audio/m4a, audio/mp3)
 
 - **[Nach Yomi: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_nach_yomi)**
   - **Categories**: Nach/Nach Yomi
-  - **Episodes**: 2483 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 2768 (audio/m4a, audio/mp3, video/mp4)
 
 - **[Points To Ponder: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_points_to_ponder)**
-  - **Episodes**: 612 (audio/m4a, audio/mp3, text/html)
+  - **Episodes**: 630 (audio/m4a, audio/mp3, text/html)
 
 - **[Vaad: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_vaad)**
   - **Episodes**: 200 (audio/mp3)
@@ -4756,18 +5060,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 199 (video)
 
 
-### R Dr. Kenneth Brander (401 episodes)
+### R Dr. Kenneth Brander (421 episodes)
 
 - **[All: R Dr. Kenneth Brander](https://torahapp.org/share/p/YU_80233_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 401 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 421 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Dr. Lazer Friedman (283 episodes)
+### R Dr. Lazer Friedman (405 episodes)
 
 - **[All: R Dr. Lazer Friedman](https://torahapp.org/share/p/YU_83777_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 283 (audio/mp3, audio/ogg)
+  - **Episodes**: 405 (audio/mp3, audio/ogg)
 
 
 ### R Dr. Levi Meier (112 episodes)
@@ -4777,11 +5081,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 112 (audio/mp3)
 
 
-### R Dr. Mordechai Schiffman (363 episodes)
+### R Dr. Mordechai Schiffman (364 episodes)
 
 - **[All: R Dr. Mordechai Schiffman](https://torahapp.org/share/p/YU_80838_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 363 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 364 (application/pdf, audio/mp3, text/html)
 
 
 ### R Dr. Nachum Amsel (126 episodes)
@@ -4791,11 +5095,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 126 (audio/mp3)
 
 
-### R Dr. Richard Hidary (1,821 episodes)
+### R Dr. Richard Hidary (1,833 episodes)
 
 - **[All: R Dr. Richard Hidary](https://torahapp.org/share/p/YU_81371_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1821 (audio/mp3, video/flv)
+  - **Episodes**: 1833 (audio/mp3, video/flv)
 
 
 ### R Dr. Sholom Gold (186 episodes)
@@ -4805,13 +5109,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 186 (audio, video)
 
 
-### R Dr. Tzvi Hersh Weinreb;R Yosef Zvi Rimon;R Eli Mansour;R Hayyim Angel;R Yosef Adler;R Shalom Rosner;Sivan Rahav Meir;R Steven Weil (9 episodes)
-
-- **[Torah New York: Israel](https://torahapp.org/share/p/OU_3809)**
-  - **Categories**: Machshava
-  - **Episodes**: 9 (video)
-
-
 ### R Dr. Tzvi Hersh Weinreb;Shas Illuminated (10 episodes)
 
 - **[Reflections on the Daf with Rabbi Weinreb](https://torahapp.org/share/p/OU_2905)**
@@ -4819,18 +5116,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 10 (audio)
 
 
-### R Dr. Yaakov Abramovitz (474 episodes)
+### R Dr. Yaakov Abramovitz (533 episodes)
 
 - **[All: R Dr. Yaakov Abramovitz](https://torahapp.org/share/p/YU_83170_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 474 (application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 533 (application/pdf, audio/mp3)
 
 
-### R Dr. Yitzchak Breitowitz (201 episodes)
+### R Dr. Yitzchak Breitowitz (209 episodes)
 
 - **[Rabbi Dr. Yitzchak Breitowitz on Halacha](https://torahapp.org/share/p/OU_5150)**
   - **Categories**: Halacha
-  - **Episodes**: 48 (video)
+  - **Episodes**: 49 (video)
 
 - **[Rabbi Dr. Yitzchak Breitowitz on Nach](https://torahapp.org/share/p/OU_5149)**
   - **Categories**: Nach/Shiur
@@ -4843,25 +5140,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rambam: Letters and Introductions](https://torahapp.org/share/p/OU_9572)**
   - **Categories**: Machshava/Rambam
-  - **Episodes**: 45 (video)
+  - **Episodes**: 52 (video)
 
 - **[Tomer Devorah](https://torahapp.org/share/p/OU_6932)**
   - **Categories**: Machshava
   - **Episodes**: 12 (video)
 
 
-### R Dr. Yosef Bronstein (339 episodes)
+### R Dr. Yosef Bronstein (389 episodes)
 
 - **[All: R Dr. Yosef Bronstein](https://torahapp.org/share/p/YU_81450_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 339 (application/pdf, audio/mp3, audio/wav)
+  - **Episodes**: 389 (application/pdf, audio/m4a, audio/mp3, audio/wav)
 
 
-### R Effie Kleinberg (733 episodes)
+### R Effie Kleinberg (796 episodes)
 
 - **[All: R Effie Kleinberg](https://torahapp.org/share/p/YU_81503_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 733 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 796 (application/pdf, audio/m4a, audio/mp3, video/flv)
 
 
 ### R Efraim Mintz & R Berel Wolvovsky (11 episodes)
@@ -4871,24 +5168,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 11 (video)
 
 
-### R Efrem Goldberg (3,733 episodes)
+### R Efrem Goldberg (3,894 episodes)
 
 - **[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 753 (audio/mp3)
+  - **Episodes**: 792 (audio/mp3)
 
 - **[All: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2718 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 2823 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 - **[Behind the Bima: R Efrem Goldberg](https://torahapp.org/share/p/3P_r_efrem_goldberg_behind_the_bima)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 222 (audio)
+  - **Episodes**: 231 (audio)
 
 - **[Living with Emunah: R Efrem Goldberg](https://torahapp.org/share/p/3P_r_efrem_goldberg_living_with_emunah)**
   - **Categories**: Machshava
-  - **Episodes**: 398 (audio)
+  - **Episodes**: 414 (audio)
 
 - **[Parsha Perspectives](https://torahapp.org/share/p/OU_4078)**
   - **Categories**: Parsha/Derasha
@@ -4901,49 +5198,60 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Turn Friday Into Erev Shabbos: R Efrem Goldberg](https://torahapp.org/share/p/3P_r_efrem_goldberg_erev_shabbos)**
   - **Categories**: Holidays/Shabbos
-  - **Episodes**: 266 (audio)
+  - **Episodes**: 279 (audio)
+
+- **[Turn Friday into Erev Shabbos](https://torahapp.org/share/p/OU_10728)**
+  - **Categories**: Halacha
+  - **Episodes**: 18 (audio)
 
 
-### R Efroni Schlesinger (575 episodes)
+### R Efroni Schlesinger (583 episodes)
 
 - **[All: R Efroni Schlesinger](https://torahapp.org/share/p/YU_82112_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 575 (audio/mp3)
+  - **Episodes**: 583 (audio/mp3)
 
 
-### R Eitan Bendavid (504 episodes)
+### R Eitan Bendavid (531 episodes)
 
 - **[All: R Eitan Bendavid](https://torahapp.org/share/p/YU_80732_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 504 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 531 (application/msword, application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Elazar Meisels (241 episodes)
+### R Elan Perchik (14 episodes)
+
+- **[Mishnah: R Elan Perchik: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_elan_perchik)**
+  - **Categories**: Mishnah
+  - **Episodes**: 14 (audio)
+
+
+### R Elazar Meisels (258 episodes)
 
 - **[Seforno by Rabbi Elazar Meisels](https://torahapp.org/share/p/OU_4144)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 241 (video)
+  - **Episodes**: 258 (video)
 
 
-### R Elchanan Adler (3,511 episodes)
+### R Elchanan Adler (3,608 episodes)
 
 - **[All: R Elchanan Adler](https://torahapp.org/share/p/YU_80002_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3511 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 3608 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
 
 
-### R Eli Baruch Shulman (2,398 episodes)
+### R Eli Baruch Shulman (2,451 episodes)
 
 - **[All: R Eli Baruch Shulman](https://torahapp.org/share/p/YU_80177_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2398 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, video/flv, video/mp4)
+  - **Episodes**: 2451 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, video/flv, video/mp4)
 
 
-### R Eli Belizon (1,582 episodes)
+### R Eli Belizon (1,617 episodes)
 
 - **[All: R Eli Belizon](https://torahapp.org/share/p/YU_80706_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1582 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/mp4)
+  - **Episodes**: 1617 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/mp4)
 
 - **[SCP Hilchos Seuda: R Eli Belizon](https://torahapp.org/share/p/YU_80706_scp_hilchos_seuda)**
   - **Categories**: Halacha/Orach Chayim/Seuda & Brachot
@@ -4958,11 +5266,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 3 (audio)
 
 
-### R Eli Hofstatter (153 episodes)
+### R Eli Hofstatter (158 episodes)
 
 - **[Parsha With Passion: R Eli Hofstatter](https://torahapp.org/share/p/TC_32053)**
   - **Categories**: Holidays/Shabbos, Parsha/Derasha
-  - **Episodes**: 153 (audio)
+  - **Episodes**: 158 (audio)
 
 
 ### R Eli Mansour (1,767 episodes)
@@ -4980,7 +5288,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 52 (audio, video)
 
 
-### R Eli Markowitz (2,570 episodes)
+### R Eli Markowitz (2,634 episodes)
 
 - **[12 Minute Halacha: R Eli Markowitz](https://torahapp.org/share/p/TC_11867)**
   - **Categories**: Halacha
@@ -4988,11 +5296,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Amud Yomi: R Eli Markowitz](https://torahapp.org/share/p/TC_66432)**
   - **Categories**: Talmud Bavli/Amud Yomi
-  - **Episodes**: 369 (audio)
+  - **Episodes**: 430 (audio)
 
 - **[Chassidus: R Eli Markowitz](https://torahapp.org/share/p/TC_13377)**
   - **Categories**: Chasidus, Machshava
-  - **Episodes**: 51 (audio)
+  - **Episodes**: 54 (audio)
 
 - **[Halacha Highlights: R Eli Markowitz](https://torahapp.org/share/p/TC_15656)**
   - **Categories**: Halacha
@@ -5022,7 +5330,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 41 (audio)
 
 
-### R Eli Ozarowski (692 episodes)
+### R Eli Ozarowski (871 episodes)
 
 - **[All: R Eli Ozarowski](https://torahapp.org/share/p/YU_80268_all)**
   - **Categories**: YUTorah Teacher
@@ -5039,7 +5347,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Torat Imecha Shabbos](https://torahapp.org/share/p/OU_8802)**
   - **Categories**: Halacha
-  - **Episodes**: 312 ()
+  - **Episodes**: 491 ()
 
 
 ### R Eli Portal (27 episodes)
@@ -5049,7 +5357,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 27 (audio)
 
 
-### R Eli Reingold (3,195 episodes)
+### R Eli Reingold (3,294 episodes)
 
 - **[Amud Yomi: R Eli Reingold](https://torahapp.org/share/p/TC_12155)**
   - **Categories**: Talmud Bavli/Amud Yomi
@@ -5057,7 +5365,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Daily Dvar Halacha: R Eli Reingold](https://torahapp.org/share/p/TC_22957)**
   - **Categories**: Halacha
-  - **Episodes**: 982 (audio)
+  - **Episodes**: 1057 (audio)
 
 - **[Everyday Halacha in Depth: R Eli Reingold](https://torahapp.org/share/p/TC_12299)**
   - **Categories**: Halacha
@@ -5065,72 +5373,72 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parsha Inspiration: R Eli Reingold](https://torahapp.org/share/p/TC_12300)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 434 (audio)
+  - **Episodes**: 443 (audio)
 
 - **[Parsha Perspectives: R Eli Reingold](https://torahapp.org/share/p/TC_12220)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 320 (audio)
+  - **Episodes**: 325 (audio)
 
 - **[Sichos Mussar: R Eli Reingold](https://torahapp.org/share/p/TC_12182)**
   - **Categories**: Musar
-  - **Episodes**: 192 (audio)
+  - **Episodes**: 202 (audio)
 
 - **[Yoreh Deah & Nosei Keilim: R Eli Reingold](https://torahapp.org/share/p/TC_12209)**
   - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
   - **Episodes**: 147 (audio)
 
 
-### R Eli Stefansky (3,574 episodes)
+### R Eli Stefansky (3,885 episodes)
 
 - **[Daf Yomi by Rabbi Eli Stefansky](https://torahapp.org/share/p/OU_4099)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2457 (video)
+  - **Episodes**: 2613 (video)
 
 - **[Nothing but the Daf / 8 Minute Daf](https://torahapp.org/share/p/OU_4033)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 1117 (video)
+  - **Episodes**: 1272 (video)
 
 
-### R Eli Wagner (267 episodes)
+### R Eli Wagner (287 episodes)
 
 - **[All: R Eli Wagner](https://torahapp.org/share/p/YU_81752_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 267 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 287 (application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Eliakim Koenigsberg (3,545 episodes)
+### R Eliakim Koenigsberg (3,637 episodes)
 
 - **[All: R Eliakim Koenigsberg](https://torahapp.org/share/p/YU_80098_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3545 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/mp4)
+  - **Episodes**: 3637 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/flv, video/mp4)
 
 
-### R Eliav Silverman (531 episodes)
+### R Eliav Silverman (555 episodes)
 
 - **[All: R Eliav Silverman](https://torahapp.org/share/p/YU_80414_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 531 (application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 555 (application/pdf, audio/m4a, audio/mp3)
 
 
-### R Elie Mischel (79 episodes)
+### R Elie Mischel (90 episodes)
 
 - **[All: R Elie Mischel](https://torahapp.org/share/p/YU_83038_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 79 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 90 (application/pdf, audio/mp3, audio/mp4, video/flv, video/mp4)
 
 
-### R Elie Rothberger (286 episodes)
+### R Elie Rothberger (300 episodes)
 
 - **[All: R Elie Rothberger](https://torahapp.org/share/p/YU_82730_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 286 (audio/mp3)
+  - **Episodes**: 300 (audio/mp3)
 
 
-### R Elie Tuchman (3,402 episodes)
+### R Elie Tuchman (3,706 episodes)
 
 - **[All: R Elie Tuchman](https://torahapp.org/share/p/YU_83489_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3402 (audio/mp3, video/flv)
+  - **Episodes**: 3706 (audio/mp3, video/flv)
 
 
 ### R Elie Weissman (73 episodes)
@@ -5140,36 +5448,36 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 73 (application/pdf, audio/mp3)
 
 
-### R Eliezer Lachman (206 episodes)
+### R Eliezer Lachman (247 episodes)
 
 - **[Daas Tevunos: R Eliezer Lachman](https://torahapp.org/share/p/TC_65554)**
   - **Categories**: Machshava
-  - **Episodes**: 46 (audio)
+  - **Episodes**: 63 (audio)
 
 - **[In-depth Gemara B'Iyun shiur: R Eliezer Lachman](https://torahapp.org/share/p/TC_58594)**
   - **Categories**: Talmud Bavli
-  - **Episodes**: 82 (audio)
+  - **Episodes**: 90 (audio)
 
 - **[Parsha: R Eliezer Lachman](https://torahapp.org/share/p/TC_58593)**
   - **Categories**: Machshava, Parsha/Derasha
-  - **Episodes**: 39 (audio)
+  - **Episodes**: 46 (audio)
 
 - **[Rambam: R Eliezer Lachman](https://torahapp.org/share/p/TC_58928)**
-  - **Episodes**: 39 (audio)
+  - **Episodes**: 48 (audio)
 
 
-### R Eliezer Lerner (597 episodes)
+### R Eliezer Lerner (612 episodes)
 
 - **[All: R Eliezer Lerner](https://torahapp.org/share/p/YU_81785_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 597 (audio/mp3, audio/wav, text/html)
+  - **Episodes**: 612 (audio/mp3, audio/wav, text/html)
 
 
-### R Eliezer Ralbag (837 episodes)
+### R Eliezer Ralbag (964 episodes)
 
 - **[Amud Hayomi with Rabbi Eliezer Ralbag](https://torahapp.org/share/p/OU_7730)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 837 (audio)
+  - **Episodes**: 964 (audio)
 
 
 ### R Eliezer Zev Weitzner (41 episodes)
@@ -5179,33 +5487,33 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 41 (audio)
 
 
-### R Elimelech Biderman (347 episodes)
+### R Elimelech Biderman (379 episodes)
 
 - **[Rabbi Elimelech Biderman on the Parsha](https://torahapp.org/share/p/OU_5877)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 165 (audio, video)
+  - **Episodes**: 179 (audio, video)
 
 - **[דברים קצרים English Subtitles](https://torahapp.org/share/p/OU_5908)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 182 (video)
+  - **Episodes**: 200 (video)
 
 
-### R Elimelech Friedman (3,046 episodes)
+### R Elimelech Friedman (3,226 episodes)
 
 - **[29 Min Daf with Rabbi Elimelech Friedman](https://torahapp.org/share/p/OU_4100)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2076 (audio, video)
+  - **Episodes**: 2231 (audio, video)
 
 - **[Amud Hayomi with Rabbi Elimelech Friedman](https://torahapp.org/share/p/OU_7764)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 970 (audio)
+  - **Episodes**: 995 (audio)
 
 
-### R Elisha Bacon (78 episodes)
+### R Elisha Bacon (81 episodes)
 
 - **[All: R Elisha Bacon](https://torahapp.org/share/p/YU_81276_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 78 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 81 (application/pdf, audio/mp3, text/html)
 
 
 ### R Elisha Pearl (268 episodes)
@@ -5215,11 +5523,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 268 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Eliyahu Ben-Chaim (3,187 episodes)
+### R Eliyahu Ben-Chaim (3,276 episodes)
 
 - **[All: R Eliyahu Ben-Chaim](https://torahapp.org/share/p/YU_80015_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3187 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3276 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+
+
+### R Eliyahu Lindenfeld (2 episodes)
+
+- **[R Eliyahu Lindenfeld: ShiurBank](https://torahapp.org/share/p/SB_eliyahu-lindenfeld)**
+  - **Episodes**: 2 (audio)
+
+
+### R Eliyahu Pereira (304 episodes)
+
+- **[R Eliyahu Pereira: ShiurBank](https://torahapp.org/share/p/SB_eliyahu-pereira)**
+  - **Categories**: Chasidus
+  - **Episodes**: 304 (audio)
 
 
 ### R Eliyahu Reingold (20 episodes)
@@ -5236,47 +5557,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 180 (application/msword, application/pdf, text/html, text/rtf)
 
 
-### R Eliyahu Safran;R Chaim Goldberg;R Chaim Loike;R Yisroel Belsky;DJ;R Eliyahu W. Ferrell;R Moshe Zywica;R Eli Gersten;R Binyomin Geiger;R Yisroel Bendelstein;R Avrohom Stone;R Donneal Epstein;R Norman Schloss;R Howard Katzenstein;R Yitzchok Friedman;R Dov Schreier;R David Cohen;R Moshe Klarberg;Rabbi Eliyahu W Ferrell;OU Kosher;R Moshe Elefant;R David Bistricer;R David Gorelik;R Avrohom Gordimer;R Hershel Schachter;R Eli Gersten;R Yaakov Luban;R Menachem Genack (71 episodes)
+### R Eliyahu Tzadok (82 episodes)
 
-- **[Halacha](https://torahapp.org/share/p/OU_155)**
-  - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
-  - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 71 (audio, video)
-
-
-### R Eliyahu Safran;R Jack Abramowitz;R Sam Shor;R Dr. Tzvi Hersh Weinreb;Barry Wolfson;OU Kosher;R David Aaron;R Yaakov Haber;Sylvie Schatz;R Binyamin Zimmerman;Zemira Ozarowski;R Menachem Nissel;Barry Yaffe;R Jack Abramowitz;Pearl Borow;Leah Feinberg (31 episodes)
-
-- **[Tefillah on OU](https://torahapp.org/share/p/OU_3751)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 31 (application/pdf, audio, video)
+- **[R Eliyahu Tzadok: ShiurBank](https://torahapp.org/share/p/SB_eli-tzadok)**
+  - **Categories**: Holidays, Parsha
+  - **Episodes**: 82 (audio)
 
 
-### R Eliyahu Safran;R Yisroel Meir Paretzky;R Chaim Goldberg;R Yisroel Belsky;R Leonard Steinberg;R Eliyahu W. Ferrell;R Gavriel Price;R Moshe Zywica;R Eli Gersten;R Gershon Segal;R Seth Mandel, R Chaim Goldberg;R Yisroel Bendelstein;R Avrohom Stone;R Yerachmiel Morrison;R Donneal Epstein;R Dov Schreier;OU Kosher;R Nachum Rabinowitz;R David Bistricer;R Aharon Brun-Kestler;R Menachem Adler;R David Gorelik;R Avrohom Gordimer;R Hershel Schachter;R Eli Gersten;R Akiva Tendler;R Yaakov Luban (108 episodes)
+### R Eliyahu Weisman (573 episodes)
 
-- **[Kosher Tidbits](https://torahapp.org/share/p/OU_154)**
-  - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
-  - **Books**: Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 108 (audio, video)
+- **[R Eliyahu Weisman: ShiurBank](https://torahapp.org/share/p/SB_eliyahu-weisman)**
+  - **Episodes**: 573 (audio)
 
 
-### R Eliyahu Safran;R Zev Leff;R Hershel Reichman;R YY Jacobson;Chana Silver;Raquel Kirszenbaum Didio;OU Israel;R Mark Dratch;R Dovid Ostroff;R Sam Shor;R Shay Schachter;R Shlomo Horwitz;R Dr. Tzvi Hersh Weinreb;R Moshe Twersky, HY"D;R David Brofsky;R Dovid Orlofsky;Rebbitzin Tziporah Heller;Jewish Action;Sherri Mendell;R Yosef Zvi Rimon;R Pinny Roth;Ariel Fuss;R David Aaron;Orthodox Union;Rena Ariel;Dr. Miriam Adahan;Steven Genack;R Michael Taubes;R Benji Levene;R Azarya Berzon;R Yaakov Neuburger;Ilana Cowland;Sylvie Schatz;Shira Smiles;Yael Dworkin;R Ari Kahn;Rachel Kedar;Dina Blank;R Robby Charnoff;R Immanuel Bernstein;R Dr. Ethan Eisen;R Aaron Goldscheider;Estee Yarmish;R Moshe Genack;OU Torah;Daniel Adler;R Moshe Hauer, zt"l;Dr. Henry Abramson;R Chaim Ilson;R Dr. Yitzchak Breitowitz;R Daniel Glatstein;R Shmuel Silber;R Dan Tiomkin;R Moshe Lichtman;Rabbanit Shani Taragin;Rachelle Fraenkel;R Moshe Taragin;R Menachem Nissel;Barry Yaffe;R Jack Abramowitz;Sara Lanner;R Hershel Schachter;R Shalom Rosner;R Aaron E. Glatt, MD;R Dr. Aaron Adler;R Dr. Sholom Gold;Chana Deutsch;R Lord Jonathan Sacks ztz"l;R Yochanan Bechhofer;Pearl Borow;R Menachem Genack;R Zelig Pliskin;Dr. Adina Shmidman;Tzipora Weinberg;Harry Rothenberg;R Dr. Alan Kimche;Dr. Danielle Bloom;R Anthony Manning;OU Staff;Dina Schoonmaker (154 episodes)
-
-- **[Machshava from OU](https://torahapp.org/share/p/OU_3113)**
-  - **Categories**: Machshava
-  - **Episodes**: 154 (application/pdf, audio, video)
-
-
-### R Elliot Schrier (786 episodes)
+### R Elliot Schrier (1,173 episodes)
 
 - **[All: R Elliot Schrier](https://torahapp.org/share/p/YU_82577_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 481 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 505 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 - **[CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 305 (audio)
+  - **Episodes**: 334 (audio)
+
+- **[R Elliot Schrier: ShiurBank](https://torahapp.org/share/p/SB_elliot-schrier)**
+  - **Episodes**: 334 (audio)
 
 
 ### R Elly Krimsky (203 episodes)
@@ -5286,11 +5592,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 203 (application/pdf, text/html)
 
 
-### R Elly Storch (693 episodes)
+### R Elly Storch (730 episodes)
 
 - **[All: R Elly Storch](https://torahapp.org/share/p/YU_81617_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 693 (audio/mp3, video/mp4)
+  - **Episodes**: 730 (audio/mp3, video/mov, video/mp4)
 
 
 ### R Elon Soniker (158 episodes)
@@ -5300,18 +5606,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 158 (application/pdf, audio/mp3, text/html)
 
 
-### R Eluzar Nissan Rubin (2,641 episodes)
+### R Elozer Nissen Rubin (131 episodes)
+
+- **[R Elozer Nissen Rubin: ShiurBank](https://torahapp.org/share/p/SB_elozer-nissen-rubin)**
+  - **Episodes**: 131 (audio)
+
+
+### R Eluzar Nissan Rubin (2,665 episodes)
 
 - **[Daf Yomi with Rabbi Rubin](https://torahapp.org/share/p/OU_4055)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2641 (audio, video)
+  - **Episodes**: 2665 (audio, video)
 
 
-### R Ely Behar (392 episodes)
+### R Ely Behar (402 episodes)
 
 - **[All: R Ely Behar](https://torahapp.org/share/p/YU_82497_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 392 (audio/m4a, audio/mp3, text/jpg, video/mp4)
+  - **Episodes**: 402 (audio/mp3, text/jpg, video/mp4)
 
 
 ### R Elyada Goldvicht (77 episodes)
@@ -5326,7 +5638,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 12 (audio)
 
 
-### R Elyahu Silberberg (954 episodes)
+### R Elyahu Silberberg (993 episodes)
 
 - **[Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337)**
   - **Categories**: Tefillah
@@ -5335,7 +5647,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Time for Torah with Rabbi Silberberg: Chassidic Insights into the Parshah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_33977)**
   - **Categories**: Chasidus, Parsha/Derasha
-  - **Episodes**: 113 (audio)
+  - **Episodes**: 121 (audio)
 
 - **[Time for Torah with Rabbi Silberberg: Inspiring Topics: R Elyahu Silberberg](https://torahapp.org/share/p/TC_36891)**
   - **Categories**: Machshava
@@ -5386,28 +5698,28 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 21 (audio)
 
 - **[Time for Torah with Rabbi Silberberg: The Jewish Year: R Elyahu Silberberg](https://torahapp.org/share/p/TC_34359)**
-  - **Episodes**: 28 (audio)
+  - **Episodes**: 31 (audio)
 
 - **[Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)**
   - **Categories**: Holidays/Elul & Tishrei
   - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
-  - **Episodes**: 26 (audio)
+  - **Episodes**: 32 (audio)
 
 - **[Time for Torah with Rabbi Silberberg: Weekly Torah Portion: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32140)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 386 (audio)
+  - **Episodes**: 402 (audio)
 
 - **[Time for Torah: Tanya Review: R Elyahu Silberberg](https://torahapp.org/share/p/TC_46150)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 57 (audio)
+  - **Episodes**: 63 (audio)
 
 
-### R Ephraim Eliyahu Shapiro (178 episodes)
+### R Ephraim Eliyahu Shapiro (192 episodes)
 
 - **[Insights Into The Parsha - With Rabbi Ephraim Shapiro.](https://torahapp.org/share/p/OU_4129)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 178 (audio)
+  - **Episodes**: 192 (audio)
 
 
 ### R Ephraim Epstein (199 episodes)
@@ -5418,18 +5730,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 199 ()
 
 
-### R Ephraim Glatt (509 episodes)
+### R Ephraim Glatt (529 episodes)
 
 - **[All: R Ephraim Glatt](https://torahapp.org/share/p/YU_80720_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 509 (audio/mp3, video/mp4)
+  - **Episodes**: 529 (audio/mp3, video/mp4)
 
 
-### R Ephraim Glatt, Esq. (735 episodes)
+### R Ephraim Glatt, Esq. (754 episodes)
 
 - **[Halachic Highlights](https://torahapp.org/share/p/OU_4091)**
   - **Categories**: Halacha
-  - **Episodes**: 571 (audio, video)
+  - **Episodes**: 590 (audio, video)
 
 - **[Mishnah Brurah Iyun Chaburah](https://torahapp.org/share/p/OU_3774)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
@@ -5451,11 +5763,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 404 (application/pdf, audio/mp3, text/html)
 
 
-### R Ephraim Polakoff (572 episodes)
+### R Ephraim Polakoff (579 episodes)
 
 - **[All: R Ephraim Polakoff](https://torahapp.org/share/p/YU_81901_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 572 (application/msword, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 579 (application/msword, audio/m4a, audio/mp3, video/mp4)
 
 
 ### R Ephraim Wiesenberg (370 episodes)
@@ -5465,32 +5777,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 370 (application/msword, audio/mp3)
 
 
-### R Ephraim Z. Buchwald (1,400 episodes)
+### R Ephraim Z. Buchwald (1,422 episodes)
 
 - **[All: R Ephraim Z. Buchwald](https://torahapp.org/share/p/YU_80751_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1400 (audio/mp3, text/html)
+  - **Episodes**: 1422 (audio/mp3, text/html)
 
 
-### R Eric Goldstein (1,513 episodes)
+### R Eric Goldstein (1,585 episodes)
 
 - **[All: R Eric Goldstein](https://torahapp.org/share/p/YU_81959_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1513 (audio/m4a, audio/mp3, audio/wma)
+  - **Episodes**: 1585 (audio/m4a, audio/mp3, audio/wma)
 
 
-### R Etan Moshe Berman (439 episodes)
+### R Etan Moshe Berman (451 episodes)
 
 - **[All: R Etan Moshe Berman](https://torahapp.org/share/p/YU_80491_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 439 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 451 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Etan Schnall (807 episodes)
+### R Etan Schnall (933 episodes)
 
 - **[All: R Etan Schnall](https://torahapp.org/share/p/YU_80330_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 807 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 933 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
 ### R Etan Tokayer (142 episodes)
@@ -5500,22 +5812,38 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 142 (audio/mp3)
 
 
-### R Evan Hoffman (345 episodes)
+### R Evan Hoffman (353 episodes)
 
 - **[All: R Evan Hoffman](https://torahapp.org/share/p/YU_82114_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 345 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 353 (audio/mp3, video/flv, video/mp4)
 
 
-### R Eytan Feiner (440 episodes)
+### R Eytan Feiner (441 episodes)
 
 - **[All: R Eytan Feiner](https://torahapp.org/share/p/YU_81136_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 330 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 331 (audio/mp3, video/flv, video/mp4)
 
 - **[Rabbi Eytan Feiner on the Parsha](https://torahapp.org/share/p/OU_6304)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 110 (video)
+
+
+### R Eytan Feiner;R Moshe Ahron Friedman;R Moshe Taragin;R Shalom Rosner;R Yitzy Hisiger;R Yisroel Reisman;R Ariel Shoshan;R Yoni Levin;R Moshe Elefant;R Yissocher Frand;R Zecharia Resnik;Yisroel Besser;R Elimelech Biderman;R Binyomin Weinrib;R Moshe Hauer, zt"l;R Aryeh Lebowitz;R Shalom Menachem Wohlgelernter;R Shlomo Farhi;R Sruly Bornstein;R Dovid Bashevkin;Esther Wein;R Yoir Adler;R Dr. Josh Joseph;R Yehoshua Hartman;R Ephraim Eliyahu Shapiro;R Dr. Eliezer Brodt;All Parsha Initiative (97 episodes)
+
+- **[All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479)**
+  - **Categories**: Holidays/Pesach
+  - **Books**: Pesach Haggadah, Pesach Haggadah Edot Hamizrah
+  - **Episodes**: 97 (application/pdf, audio, video)
+
+
+### R Eytan Feiner;R Shalom Rosner;R Yisroel Reisman;R Chaim Aryeh Zev Ginzberg;Leah Kohn;Yisroel Besser;R Elimelech Biderman;R Shlomo Farhi;R Yoir Adler;R Yehoshua Hartman;All Parsha Initiative (66 episodes)
+
+- **[All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842)**
+  - **Categories**: Holidays/Elul & Tishrei
+  - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
+  - **Episodes**: 66 (application/pdf, audio, video)
 
 
 ### R Ezra Cohen (91 episodes)
@@ -5525,73 +5853,77 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 91 (audio/m4a, audio/mp3)
 
 
-### R Ezra Sarna (1,561 episodes)
+### R Ezra Sarna (1,824 episodes)
 
 - **[Rabbi Ezra Sarna on the Mishnah](https://torahapp.org/share/p/OU_6106)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1384 (video)
+  - **Episodes**: 1541 (video)
 
 - **[Rabbi Sarna on the Mishnah AMJ](https://torahapp.org/share/p/OU_8936)**
   - **Categories**: Kids, Mishnah/AMJ
-  - **Episodes**: 177 (video)
+  - **Episodes**: 283 (video)
 
 
-### R Ezra Schwartz (3,198 episodes)
+### R Ezra Schwartz (3,275 episodes)
 
 - **[All: R Ezra Schwartz](https://torahapp.org/share/p/YU_80250_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3198 (application/pdf, audio/m4a, audio/mp3, audio/wav, video/flv, video/mp4)
+  - **Episodes**: 3275 (application/pdf, audio/m4a, audio/mp3, audio/wav, video/flv, video/mp4)
 
 
-### R Ezra Wiener (3,980 episodes)
+### R Ezra Wiener (4,405 episodes)
 
 - **[All: R Ezra Wiener](https://torahapp.org/share/p/YU_82117_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2763 (application/pdf, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 3027 (application/pdf, audio/mp3, unknown/, video/mp4)
 
 - **[Daf Hashavua: R Ezra Wiener](https://torahapp.org/share/p/YU_82117_daf_hashavua)**
   - **Categories**: Talmud Bavli/Daf a Week/Shiur
   - **Books**: Ketubot
-  - **Episodes**: 600 (audio/mp3, unknown/)
+  - **Episodes**: 667 (audio/mp3, unknown/)
 
 - **[Mishna Yomit: R Ezra Wiener](https://torahapp.org/share/p/YU_82117_mishna_yomit)**
   - **Categories**: Mishnah/Mishnah Yomi
   - **Books**: Mishnah Ketubot
-  - **Episodes**: 1683 (audio/mp3, unknown/)
+  - **Episodes**: 1836 (audio/mp3, unknown/)
 
 - **[Rabbi Ezra Wiener on Mishna Yomit](https://torahapp.org/share/p/OU_6634)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1217 (audio)
+  - **Episodes**: 1378 (audio)
 
 
-### R Fishel Shechter (3,350 episodes)
+### R Fishel Shechter (3,883 episodes)
 
 - **[Mishnah Rishona](https://torahapp.org/share/p/OU_4885)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 3350 (audio)
+  - **Episodes**: 3883 (audio)
 
 
-### R Gabi Fried (2,374 episodes)
+### R Gabi Fried (2,766 episodes)
 
 - **[5 Min Review with Rabbi Gabi Fried](https://torahapp.org/share/p/OU_8568)**
   - **Categories**: Halacha
-  - **Episodes**: 84 (video)
+  - **Episodes**: 85 (video)
 
 - **[Amud Hayomi 5 Minute Chazarah](https://torahapp.org/share/p/OU_7696)**
   - **Categories**: Talmud Bavli/Amud Yomi/Recap
-  - **Episodes**: 944 (application/pdf, video)
+  - **Episodes**: 1086 (application/pdf, video)
 
 - **[Amud Hayomi with Rabbi Gabi Fried](https://torahapp.org/share/p/OU_7526)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 982 (video)
+  - **Episodes**: 1136 (video)
 
 - **[Rabbi Gabi Fried Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8524)**
   - **Categories**: Halacha/Orach Chayim/Shabbos
   - **Books**: Shulchan Arukh, Orach Chayim
-  - **Episodes**: 364 (video)
+  - **Episodes**: 459 (video)
 
 
-### R Gavriel Elbaz (21 episodes)
+### R Gavriel Elbaz (78 episodes)
+
+- **[R Gavriel Elbaz: ShiurBank](https://torahapp.org/share/p/SB_gavriel-elbaz)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Shiur
+  - **Episodes**: 57 (audio)
 
 - **[Shloshim Yom Kodem HeChag](https://torahapp.org/share/p/OU_4124)**
   - **Categories**: Halacha/Orach Chayim/Pesach
@@ -5599,22 +5931,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 21 (video)
 
 
-### R Gavriel Friedman (2,001 episodes)
+### R Gavriel Friedman (2,153 episodes)
 
 - **[Daf Yomi with Rabbi Gavriel Friedman](https://torahapp.org/share/p/OU_4151)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 1833 (audio, video)
+  - **Episodes**: 1983 (audio, video)
 
 - **[Rabbi Gavriel Friedman On The Parsha](https://torahapp.org/share/p/OU_4159)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 88 (video)
+  - **Episodes**: 89 (video)
 
 - **[Rabbi Gavriel Friedman Oraysa Cycle](https://torahapp.org/share/p/OU_9770)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 80 (audio, video)
+  - **Episodes**: 81 (audio, video)
 
 
-### R Gavriel Price;R Eli Gersten;R Yitzchak Friedman;R Doneal Nosenchuk;R Hershel Schachter;R Menachem Genack (112 episodes)
+### R Gavriel Price;R Yitzchak Friedman;R Doneal Nosenchuk;R Menachem Genack;R Eli Gersten;R Hershel Schachter (112 episodes)
 
 - **[Yoreh Deah](https://torahapp.org/share/p/OU_135)**
   - **Categories**: Halacha/Yoreh De'ah
@@ -5629,11 +5961,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 79 (audio/mp3)
 
 
-### R Gedaliah Jaffe (1,935 episodes)
+### R Gedaliah Jaffe (1,951 episodes)
 
 - **[All: R Gedaliah Jaffe](https://torahapp.org/share/p/YU_82409_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1935 (audio/m4a, audio/mp3)
+  - **Episodes**: 1951 (audio/m4a, audio/mp3)
 
 
 ### R Gersion Appel (41 episodes)
@@ -5644,7 +5976,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 41 ()
 
 
-### R Gil Student (20 episodes)
+### R Gil Student (24 episodes)
 
 - **[Crash Course on Sefer Vayikra](https://torahapp.org/share/p/OU_4061)**
   - **Categories**: Parsha
@@ -5652,7 +5984,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Jewish Action The Podcast](https://torahapp.org/share/p/3P_ou_jewish_action)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 12 (audio)
+  - **Episodes**: 16 (audio)
 
 
 ### R Glenn Black;All Parsha Initiative (49 episodes)
@@ -5669,25 +6001,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 234 (application/pdf, audio/m4a, audio/mp3)
 
 
-### R Hershel Reichman (732 episodes)
+### R Hershel Reichman (742 episodes)
 
 - **[All: R Hershel Reichman](https://torahapp.org/share/p/YU_80137_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 732 (application/pdf, audio/mp3, text/html, video/mp4, video/rm, video/wmv)
+  - **Episodes**: 742 (application/pdf, audio/mp3, text/html, video/flv, video/mp4, video/rm, video/wmv)
 
 
-### R Hershel Reichman;R Zevulun Charlop;R Joseph B. Soloveitchik;R Menachem Genack (117 episodes)
+### R Hershel Reichman;Dr. Adina Shmidman;R YY Jacobson;Raquel Kirszenbaum Didio;OU Israel;R Mark Dratch;R Dovid Ostroff;R Sam Shor;R Shay Schachter;R Shlomo Horwitz;R Moshe Twersky, HY"D;R David Brofsky;R Dovid Orlofsky;Rebbitzin Tziporah Heller;Jewish Action;Sherri Mendell;R Pinny Roth;Ariel Fuss;Orthodox Union;Rena Ariel;Dr. Miriam Adahan;Steven Genack;R Michael Taubes;R Benji Levene;R Yaakov Neuburger;Ilana Cowland;Sylvie Schatz;Yael Dworkin;Rachel Kedar;R Eliyahu Safran;R Robby Charnoff;R Moshe Taragin;Estee Yarmish;R Moshe Genack;R Dr. Sholom Gold;R Shalom Rosner;R Aaron Goldscheider;R Moshe Lichtman;Rachelle Fraenkel;Barry Yaffe;R Azarya Berzon;R Menachem Nissel;R Zev Leff;R Immanuel Bernstein;R Yochanan Bechhofer;R Dr. Tzvi Hersh Weinreb;R Dan Tiomkin;R Dr. Yitzchak Breitowitz;Dina Blank;R Dr. Ethan Eisen;Shira Smiles;Chana Silver;Chana Deutsch;Daniel Adler;R Chaim Ilson;Pearl Borow;Sara Lanner;Rabbanit Shani Taragin;R Daniel Glatstein;R Zelig Pliskin;R Shmuel Silber;R Dr. Aaron Adler;R Anthony Manning;OU Staff;R David Aaron;Dr. Henry Abramson;Tzipora Weinberg;R Menachem Genack;R Aaron E. Glatt, MD;R Moshe Hauer, zt"l;R Lord Jonathan Sacks ztz"l;R Dr. Alan Kimche;R Ari Kahn;OU Torah;Dr. Danielle Bloom;R Hershel Schachter;R Yosef Zvi Rimon;R Jack Abramowitz;Harry Rothenberg;Dina Schoonmaker (155 episodes)
+
+- **[Machshava from OU](https://torahapp.org/share/p/OU_3113)**
+  - **Categories**: Machshava
+  - **Episodes**: 155 (application/pdf, audio, video)
+
+
+### R Hershel Reichman;R Zevulun Charlop;R Menachem Genack;R Joseph B. Soloveitchik (118 episodes)
 
 - **[The Rav in his Own Voice](https://torahapp.org/share/p/OU_148)**
   - **Categories**: Machshava
-  - **Episodes**: 117 (audio, video)
+  - **Episodes**: 118 (audio, video)
 
 
-### R Hershel Schachter (7,475 episodes)
+### R Hershel Schachter (7,655 episodes)
 
 - **[All: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 7475 (application/msword, application/pdf, audio/mp3, audio/wav, text/html, text/jpeg, unknown/, video/flv, video/mp4, video/wmv)
+  - **Episodes**: 7655 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, text/jpeg, unknown/, video/flv, video/mp4, video/wmv)
 
 - **[Halacha Chabura: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_halacha_chabura)**
   - **Categories**: Halacha
@@ -5699,7 +6038,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parsha: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_parsha)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 439 (audio/mp3)
+  - **Episodes**: 440 (audio/mp3)
 
 - **[Shiur Kesubos: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_shiur_kesubos)**
   - **Categories**: Talmud Bavli/Iyun
@@ -5711,37 +6050,43 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 71 (audio/mp3)
 
 
-### R Hertzka Greenfeld (3,264 episodes)
+### R Hertzka Greenfeld (3,567 episodes)
 
 - **[23 Minute Daf With Rabbi Hertzka Greenfeld](https://torahapp.org/share/p/OU_5415)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 1600 (audio)
+  - **Episodes**: 1757 (audio)
 
 - **[Amud Hayomi with Rabbi Hertzka Greenfeld](https://torahapp.org/share/p/OU_7527)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 1024 (audio, video)
+  - **Episodes**: 1169 (audio, video)
 
 - **[﻿Rabbi Hertzka Greenfeld on the Mishnah](https://torahapp.org/share/p/OU_5083)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 640 (audio)
+  - **Episodes**: 641 (audio)
 
 
-### R Hillel Feldman (1,337 episodes)
+### R Hillel Eisenberg (180 episodes)
+
+- **[R Hillel Eisenberg: ShiurBank](https://torahapp.org/share/p/SB_hillel-eisenberg)**
+  - **Episodes**: 180 (audio)
+
+
+### R Hillel Feldman (1,458 episodes)
 
 - **[Mishnah: R Hillel Feldman: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_hillel_feldman)**
   - **Categories**: Mishnah
-  - **Episodes**: 1337 (audio, video)
+  - **Episodes**: 1458 (audio, video)
 
 
-### R Hillel Shaps (219 episodes)
+### R Hillel Shaps (253 episodes)
 
 - **[Eliyahu Hanavi: The Life and the Lore: R Hillel Shaps](https://torahapp.org/share/p/TC_70041)**
-  - **Episodes**: 16 (audio)
+  - **Episodes**: 25 (audio)
 
 - **[Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920)**
   - **Categories**: Machshava, Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 13 (audio)
+  - **Episodes**: 22 (audio)
 
 - **[Hidden Miracle: Behind the Scenes in the Book of Esther: R Hillel Shaps](https://torahapp.org/share/p/TC_28801)**
   - **Categories**: Holidays/Purim
@@ -5758,7 +6103,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[On the Same Page: R Hillel Shaps](https://torahapp.org/share/p/TC_55129)**
   - **Categories**: Talmud Bavli
-  - **Episodes**: 103 (audio)
+  - **Episodes**: 119 (audio)
 
 - **[Parsha Illuminated: R Hillel Shaps](https://torahapp.org/share/p/TC_58577)**
   - **Categories**: Parsha/Derasha
@@ -5769,11 +6114,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 13 (audio)
 
 
-### R Howard Apfel (224 episodes)
+### R Howard Apfel (228 episodes)
 
 - **[All: R Howard Apfel](https://torahapp.org/share/p/YU_80324_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 224 (application/pdf, audio/mp3, audio/wma, video/flv, video/mp4)
+  - **Episodes**: 228 (application/pdf, audio/mp3, audio/wma, video/flv, video/mp4)
 
 
 ### R Ian Pear (70 episodes)
@@ -5784,18 +6129,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 70 (audio, video)
 
 
-### R Ian Shaffer (593 episodes)
+### R Ian Shaffer (610 episodes)
 
 - **[All: R Ian Shaffer](https://torahapp.org/share/p/YU_80737_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 593 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 610 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Ike Sultan (1,235 episodes)
+### R Ike Sultan (1,478 episodes)
 
 - **[All: R Ike Sultan](https://torahapp.org/share/p/YU_81765_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1235 (application/msword, application/pdf, audio/mp3, text/html, unknown/, unknown/.mp4, video/mp4)
+  - **Episodes**: 1478 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/mp4, text/html, unknown/, unknown/.mp4, video/mp4)
 
 
 ### R Ilan Ginian (48 episodes)
@@ -5805,11 +6150,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 48 (video)
 
 
-### R Immanuel Bernstein (1,127 episodes)
+### R Immanuel Bernstein (1,181 episodes)
 
 - **[All: R Immanuel Bernstein](https://torahapp.org/share/p/YU_82609_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 372 (application/pdf, audio/mp3)
+  - **Episodes**: 404 (application/pdf, audio/mp3)
 
 - **[Dimensions in Chumash](https://torahapp.org/share/p/OU_3991)**
   - **Categories**: Parsha
@@ -5817,7 +6162,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Morals and Meanings](https://torahapp.org/share/p/OU_9306)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 81 ()
+  - **Episodes**: 88 ()
 
 - **[Pshuto Shel Mikra: From the Teachings of Rav Yehuda Copperman](https://torahapp.org/share/p/OU_5975)**
   - **Categories**: Parsha/Derasha
@@ -5825,7 +6170,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rabbi Immanuel Bernstein on Parsha](https://torahapp.org/share/p/OU_3124)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 490 (audio)
+  - **Episodes**: 505 (audio)
 
 
 ### R Immanuel Bernstein;R Bernie Fox (129 episodes)
@@ -5835,18 +6180,26 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 129 ()
 
 
-### R Isaac Bernstein (78 episodes)
+### R Isaac Bernstein (145 episodes)
+
+- **[All: R Isaac Bernstein](https://torahapp.org/share/p/YU_83806_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 67 (audio/mp3, audio/mp4)
 
 - **[Rabbi Isaac Bernstein on the Parsha](https://torahapp.org/share/p/OU_4119)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 78 (audio, video)
 
 
-### R Isaac Rice (1,181 episodes)
+### R Isaac Rice (1,243 episodes)
 
 - **[All: R Isaac Rice](https://torahapp.org/share/p/YU_81808_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1175 (audio/mp3)
+  - **Episodes**: 1218 (audio/m4a, audio/mp3)
+
+- **[Rabbi Isaac Rice on Hilchos Shabbos](https://torahapp.org/share/p/OU_10729)**
+  - **Categories**: Halacha
+  - **Episodes**: 19 (audio)
 
 - **[Timely Topics in Halacha](https://torahapp.org/share/p/OU_3832)**
   - **Categories**: Halacha
@@ -5860,14 +6213,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 216 (audio, video)
 
 
-### R Itamar Rosensweig (964 episodes)
+### R Itamar Rosensweig (1,026 episodes)
 
 - **[All: R Itamar Rosensweig](https://torahapp.org/share/p/YU_81744_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 964 (application/pdf, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 1026 (application/pdf, audio/mp3, unknown/, video/mp4)
 
 
-### R Jack Abramowitz (7,356 episodes)
+### R Itzchak Refeal Abuhatzeira (124 episodes)
+
+- **[R Itzchak Refeal Abuhatzeira: ShiurBank](https://torahapp.org/share/p/SB_itzchak-refeal-abuhatzeira)**
+  - **Categories**: Chasidus
+  - **Episodes**: 124 (audio)
+
+
+### R Jack Abramowitz (7,506 episodes)
 
 - **[100 Brachos a Day](https://torahapp.org/share/p/OU_3834)**
   - **Categories**: Halacha/Orach Chayim/Seuda & Brachot
@@ -5883,13 +6243,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Books**: Shulchan Arukh, Orach Chayim
   - **Episodes**: 7 ()
 
-- **[Avos d'Rabbi Nosson](https://torahapp.org/share/p/OU_2929)**
-  - **Categories**: Talmud Bavli
-  - **Episodes**: 9 (audio)
-
 - **[Do We Say Tachanun Today?](https://torahapp.org/share/p/OU_7229)**
   - **Categories**: Halacha
-  - **Episodes**: 37 ()
+  - **Episodes**: 42 ()
 
 - **[HaShoneh Halachos](https://torahapp.org/share/p/OU_138)**
   - **Categories**: Halacha/Orach Chayim
@@ -5898,7 +6254,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[HaShoneh Halachos 2: Mishneh Torah](https://torahapp.org/share/p/OU_3768)**
   - **Categories**: Halacha
-  - **Episodes**: 4048 ()
+  - **Episodes**: 4201 ()
 
 - **[Haftarah](https://torahapp.org/share/p/OU_14)**
   - **Categories**: Parsha/Haftorah
@@ -5924,7 +6280,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Q&A With Rabbi Jack](https://torahapp.org/share/p/OU_4555)**
   - **Categories**: Machshava
-  - **Episodes**: 164 ()
+  - **Episodes**: 165 ()
 
 - **[Seven Universal Laws](https://torahapp.org/share/p/OU_3754)**
   - **Categories**: Mitzvot
@@ -5985,19 +6341,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 9 (application/pdf)
 
 
-### R Jack Abramowitz;OU Staff (7 episodes)
-
-- **[Yizkor](https://torahapp.org/share/p/OU_134)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 7 ()
-
-
-### R Jacob Bernstein (197 episodes)
+### R Jacob Bernstein (234 episodes)
 
 - **[All: R Jacob Bernstein](https://torahapp.org/share/p/YU_82955_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 197 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 234 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
 ### R James Kennard (6 episodes)
@@ -6007,11 +6355,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 6 (application/pdf, video)
 
 
-### R Jared Anstandig (110 episodes)
+### R Jared Anstandig (114 episodes)
 
 - **[All: R Jared Anstandig](https://torahapp.org/share/p/YU_82622_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 110 (application/msword, audio/mp3, video/mp4)
+  - **Episodes**: 114 (application/msword, audio/mp3, audio/mp4, video/mp4)
 
 
 ### R Jason Finkelstein (135 episodes)
@@ -6021,13 +6369,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 135 (application/pdf, audio/m4a, audio/mp3)
 
 
-### R Jay Goldberg;R Dr. Tzvi Hersh Weinreb;R Yaakov Taubes;R Eric Levy;R Yaakov Glasser;R Reuven Boshnack;OU Torah;R Zvi Nussbaum;Mordechai Y. Cazbii;R Micah Greenland;R Yitz Novak;R Yitzchak Etshalom;R Avishai Magence;R Aryeh Kaplan;R Jonah Lerner;R Jack Abramowitz;R Ilan Haber;R Aryeh Lightstone;Shlomo Schwartz;R David Pardo;R Shlomo Einhorn;R Akiva Tendler;R David Felsenthal;R Aaron Greenberg;R Jonathan Shulman;R Josh Ross;R Yosef Grossman (2,097 episodes)
-
-- **[Mishna Yomit](https://torahapp.org/share/p/OU_2923)**
-  - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 2097 (audio)
-
-
 ### R Jeff Rothman (80 episodes)
 
 - **[All: R Jeff Rothman](https://torahapp.org/share/p/YU_81539_all)**
@@ -6035,39 +6376,39 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 80 (audio/mp3, video/mp4)
 
 
-### R Jeffrey Saks (543 episodes)
+### R Jeffrey Saks (556 episodes)
 
 - **[All: R Jeffrey Saks](https://torahapp.org/share/p/YU_80152_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 543 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 556 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Jeremy Golker (361 episodes)
+### R Jeremy Golker (480 episodes)
 
 - **[All: R Jeremy Golker](https://torahapp.org/share/p/YU_83798_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 361 (audio/mp3, video/mp4)
+  - **Episodes**: 480 (audio/mp3, video/mp4)
 
 
-### R Jeremy Wieder (2,175 episodes)
+### R Jeremy Wieder (2,185 episodes)
 
 - **[All: R Jeremy Wieder](https://torahapp.org/share/p/YU_80214_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2175 (application/msword, application/pdf, audio/mp3, audio/wma, text/html, unknown/)
+  - **Episodes**: 2185 (application/msword, application/pdf, audio/mp3, audio/wma, text/html, unknown/)
 
 
-### R Jesse Horn (553 episodes)
+### R Jesse Horn (570 episodes)
 
 - **[All: R Jesse Horn](https://torahapp.org/share/p/YU_80477_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 553 (application/msword, application/pdf, audio/mp3, audio/wma, video/flv, video/mp4)
+  - **Episodes**: 570 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/mp4, audio/wma, video/flv, video/mp4)
 
 
-### R Joel Finkelstein (1,055 episodes)
+### R Joel Finkelstein (1,077 episodes)
 
 - **[All: R Joel Finkelstein](https://torahapp.org/share/p/YU_80973_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1055 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 1077 (application/pdf, audio/mp3, text/html)
 
 
 ### R Joel Padowitz (5,458 episodes)
@@ -6092,18 +6433,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 109 (application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Johnny Solomon (98 episodes)
+### R Johnny Solomon (101 episodes)
 
 - **[All: R Johnny Solomon](https://torahapp.org/share/p/YU_81940_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 98 (application/pdf, audio/mp3)
+  - **Episodes**: 101 (application/pdf, audio/mp3)
 
 
-### R Jonah Steinmetz (778 episodes)
+### R Jon Green;R Michoel Rovinsky;Mordi Sprero;Keevy Fried;Elliot Tanzman;Yardenna Bannett;R Jack Melul;R Ben Gonsher;Avi Schwartz;Necahma Kamelhar;Penny Pazornick.;R Noah;Sarah Cheses;Shoshana Charnoff;R Dani Appel;Hart Levine;Ari Hoffman;R Mordechai Torzcyner;Ariel Pardo;R Yehoshua Marchuck;Scott Shulman.;Rachel Shammah;R Chaim Loike;Devora Jaye;Shira Neuman;Sam Zitin;R Ari Goldberg;Ari Ziegler;OU Alumni;R Akiva Naiman;R Ari Strulowitz;Hillel Bierbrier;R Yaakov Frankiel;Josh Cohen;Corrine Malachi;R Ari Segal;Marc Fein;Meira Spivak;R Glenn Black;R Dovid Cohen.;R Yehuda Maryles;R Moshe Dovid Weissman;R Pinchas Stolper;R Dov Emerson;R Darren Levin;Carol Rhine;Amanda Esraeilian;R Judah Hulkower;R Tuvia Fried;R Yitzchok Dinovitzer;R Tzali Freedman;R Gideon Black;Avi Levy;R Aaron Chaim Larson;R Dr. Joseph Ozarowski;R Moshe Zucker;Yoni Colman;Dana Sicherman;R Adi Isaacs;R David Katz;R Yisroel Kaminetsky;R Phil Karesh;R Mordechai Burg;Chaim Strassman;R Azriel Rosner;Jonathan Teitelbaum;R Moshe Rosenstein;Natan Brownstein;Margot Reinstein;Willie Balk;Kivi Naiman;R Ari Koretzky;Erin Stiebel;Asher Becker;R Jesse Horn;Ari Zucker;Daniel Levine;R Ari Neuman;Dov Pianko;Ayelet Prero;Jonathan Zar;DL Lavin;Estee Balk;Yosef Kurtz;R Eli Zians;Yisrael Katz;Ariella Weinstein;Eitan Ungar;Shlomo Mandel;Moshe Kurtz;R Binyamin Kaminetsky;Miriam Schwartz;R Moshe Benovitz;Rivka Lock;Simon Springer;R David Markowitz;R Israel Lashak;Karen Hochhauser;R Reuven Boshnack;R Micah Greenland;R Jack Abramowitz;R Yaakov Glasser;R David Felsenthal;R Aaron Greenberg (111 episodes)
+
+- **[ThinkingJ](https://torahapp.org/share/p/OU_88)**
+  - **Categories**: Parsha/Derasha
+  - **Episodes**: 111 (video)
+
+
+### R Jonah Steinmetz (892 episodes)
 
 - **[All: R Jonah Steinmetz](https://torahapp.org/share/p/YU_82486_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 778 (application/pdf, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 892 (application/pdf, audio/mp3, audio/mp4, video/flv, video/mp4)
 
 
 ### R Jonathan Bienenfeld (238 episodes)
@@ -6127,32 +6475,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 126 (audio/mp3)
 
 
-### R Jonathan Green (149 episodes)
+### R Jonathan Green (173 episodes)
 
 - **[All: R Jonathan Green](https://torahapp.org/share/p/YU_82346_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 149 (audio/mp3, video/flv, video/mov, video/mp4)
+  - **Episodes**: 173 (application/pdf, audio/mp3, video/flv, video/mov, video/mp4)
 
 
-### R Jonathan Kaplan (759 episodes)
+### R Jonathan Kaplan (802 episodes)
 
 - **[All: R Jonathan Kaplan](https://torahapp.org/share/p/YU_81905_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 759 (application/pdf, audio/mp3)
+  - **Episodes**: 802 (application/pdf, audio/mp3)
 
 
-### R Jonathan Morgenstern (168 episodes)
+### R Jonathan Morgenstern (201 episodes)
 
 - **[All: R Jonathan Morgenstern](https://torahapp.org/share/p/YU_81437_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 168 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 201 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Jonathan Muskat (1,728 episodes)
+### R Jonathan Muskat (1,773 episodes)
 
 - **[All: R Jonathan Muskat](https://torahapp.org/share/p/YU_82280_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1728 (audio/m4a, audio/mp3, unknown/)
+  - **Episodes**: 1773 (audio/m4a, audio/mp3, unknown/)
 
 
 ### R Jonathan Sacks (500 episodes)
@@ -6162,18 +6510,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 500 (audio)
 
 
-### R Jonathan Ziring (5,559 episodes)
+### R Jonathan Ziring (6,005 episodes)
 
 - **[All: R Jonathan Ziring](https://torahapp.org/share/p/YU_81766_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 5559 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 6005 (application/msword, application/pdf, audio/mp3, audio/mp4, audio/ogg, text/html, video/flv)
 
 
-### R Jordan Auerbach (289 episodes)
+### R Jordan Auerbach (494 episodes)
 
 - **[All: R Jordan Auerbach](https://torahapp.org/share/p/YU_83404_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 289 (audio/m4a, audio/mp3)
+  - **Episodes**: 494 (audio/m4a, audio/mp3)
 
 
 ### R Joseph B. Soloveitchik (590 episodes)
@@ -6197,14 +6545,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 32 (audio/mp3)
 
 
-### R Joseph B. Soloveitchik;R Menachem Genack (603 episodes)
-
-- **[Rav Soloveitchik Along the Daf](https://torahapp.org/share/p/OU_4048)**
-  - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 603 (audio, video)
-
-
-### R Joseph Dana (2,168 episodes)
+### R Joseph Dana (2,515 episodes)
 
 - **[All: R Joseph Dana](https://torahapp.org/share/p/YU_83666_all)**
   - **Categories**: YUTorah Teacher
@@ -6212,39 +6553,39 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Mishnah Yomi with Rabbi Joseph Dana](https://torahapp.org/share/p/OU_8870)**
   - **Categories**: Mishnah
-  - **Episodes**: 1562 (audio)
+  - **Episodes**: 1874 (audio)
 
 - **[Rabbi Joseph Dana AMJ](https://torahapp.org/share/p/OU_9307)**
   - **Categories**: Kids, Mishnah/AMJ
-  - **Episodes**: 178 (audio)
+  - **Episodes**: 213 (audio)
 
 
-### R Josh Blass (499 episodes)
+### R Josh Blass (503 episodes)
 
 - **[All: R Josh Blass](https://torahapp.org/share/p/YU_80253_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 499 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 503 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Josh Flug (338 episodes)
+### R Josh Flug (340 episodes)
 
 - **[All: R Josh Flug](https://torahapp.org/share/p/YU_80238_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 338 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 340 (application/pdf, audio/mp3, text/html)
 
 
-### R Josh Grajower (123 episodes)
+### R Josh Grajower (133 episodes)
 
 - **[All: R Josh Grajower](https://torahapp.org/share/p/YU_81768_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 123 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 133 (application/pdf, audio/mp3, video/flv)
 
 
-### R Josh Kahn (68 episodes)
+### R Josh Kahn (73 episodes)
 
 - **[All: R Josh Kahn](https://torahapp.org/share/p/YU_82549_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 68 (application/pdf, audio/mp3)
+  - **Episodes**: 73 (application/pdf, audio/mp3)
 
 
 ### R Josh Strulowitz (103 episodes)
@@ -6254,11 +6595,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 103 (application/msword, application/pdf, audio/mp3, video/mov)
 
 
-### R Joshua Goller (220 episodes)
+### R Joshua Goller (231 episodes)
 
 - **[All: R Joshua Goller](https://torahapp.org/share/p/YU_82759_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 220 (application/pdf, audio/mp3, text/html, unknown/opus)
+  - **Episodes**: 231 (application/pdf, audio/mp3, text/html)
 
 
 ### R Joshua Hess (440 episodes)
@@ -6268,39 +6609,39 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 440 (audio/mp3)
 
 
-### R Joshua Kaufman (133 episodes)
+### R Joshua Kaufman (195 episodes)
 
 - **[All: R Joshua Kaufman](https://torahapp.org/share/p/YU_83095_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 133 (application/pdf, audio/mp3)
+  - **Episodes**: 195 (application/msword, application/pdf, audio/m4a, audio/mp3)
 
 
-### R Judah Kerbel (340 episodes)
+### R Judah Kerbel (353 episodes)
 
 - **[All: R Judah Kerbel](https://torahapp.org/share/p/YU_83160_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 340 (application/pdf, audio/m4a, audio/mp3, text/html)
+  - **Episodes**: 353 (application/pdf, audio/m4a, audio/mp3, text/html)
 
 
-### R Judah Mischel (135 episodes)
+### R Judah Mischel (137 episodes)
 
 - **[All: R Judah Mischel](https://torahapp.org/share/p/YU_81029_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 135 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 137 (audio/mp3, video/flv, video/mp4)
 
 
-### R Kalman Topp (135 episodes)
+### R Kalman Topp (147 episodes)
 
 - **[All: R Kalman Topp](https://torahapp.org/share/p/YU_81919_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 135 (audio/mp3, text/html)
+  - **Episodes**: 147 (audio/mp3, text/html)
 
 
-### R Keith Flaks Bsimcha (1,485 episodes)
+### R Keith Flaks Bsimcha (1,562 episodes)
 
 - **[All: R Keith Flaks Bsimcha](https://torahapp.org/share/p/YU_82389_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1485 (application/msword, audio/m4a, audio/mp3)
+  - **Episodes**: 1562 (application/msword, audio/m4a, audio/mp3)
 
 
 ### R Kenny Hirschhorn (223 episodes)
@@ -6310,11 +6651,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 223 (audio/m4a, audio/mp3, video/flv)
 
 
-### R Kevin Perlitsh (81 episodes)
+### R Kevin Perlitsh (86 episodes)
 
 - **[All: R Kevin Perlitsh](https://torahapp.org/share/p/YU_83219_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 81 (audio/mp3)
+  - **Episodes**: 86 (audio/mp3)
 
 
 ### R Kivi Naiman (81 episodes)
@@ -6345,15 +6686,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 547 (application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Lazer Brody (59 episodes)
+### R Lazer Brody (61 episodes)
 
 - **[Likutei Moharan Podcast: Rabbi Lazer Brody](https://torahapp.org/share/p/3P_torch_r_lazer_brody_likutei_moharan)**
   - **Categories**: Chasidus/Likutei Moharan
   - **Books**: Likutei Moharan
-  - **Episodes**: 59 (audio)
+  - **Episodes**: 61 (audio)
 
 
-### R Leiby Burnham (345 episodes)
+### R Leiby Burnham (461 episodes)
 
 - **[Burnham on the Parsha: R Leiby Burnham](https://torahapp.org/share/p/TC_17410)**
   - **Categories**: Machshava, Parsha/Derasha
@@ -6361,18 +6702,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Jewish Living with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_32478)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 119 (audio)
+  - **Episodes**: 122 (audio)
 
 - **[The Daily Parsha Piece with Rabbi Leiby Burnham](https://torahapp.org/share/p/TC_72855)**
   - **Categories**: Machshava, Nach/Shiur, Parsha/Derasha
-  - **Episodes**: 172 (audio)
+  - **Episodes**: 285 (audio)
 
 - **[The Parsha with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_28117)**
   - **Categories**: Machshava, Parsha/Derasha
   - **Episodes**: 11 (audio)
 
 
-### R Levi Avtzon (1,183 episodes)
+### R Levi Avtzon (1,482 episodes)
 
 - **[21st Century Jew Podcast: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_21st_century_jew)**
   - **Categories**: Chasidus
@@ -6380,12 +6721,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Daily Chumash in English: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_daily_chumash_en)**
   - **Categories**: Parsha/Shnayim Mikra
-  - **Episodes**: 591 (audio)
+  - **Episodes**: 741 (audio)
 
 - **[Tanya to Transform: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_r_avtzon_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 583 (audio)
+  - **Episodes**: 732 (audio)
 
 
 ### R Levi Rapoport (768 episodes)
@@ -6402,30 +6743,30 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 113 (application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Lord Jonathan Sacks ztz"l (792 episodes)
+### R Lord Jonathan Sacks ztz"l (810 episodes)
 
 - **[Rabbi Sacks on Parsha](https://torahapp.org/share/p/OU_7)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 792 ()
+  - **Episodes**: 810 ()
 
 
-### R Maimon Elbaz (632 episodes)
+### R Maimon Elbaz (669 episodes)
 
 - **[Mishnah: R Maimon Elbaz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_maimon_elbaz)**
   - **Categories**: Mishnah
-  - **Episodes**: 632 (audio, video)
+  - **Episodes**: 669 (audio, video)
 
 
-### R Manis Friedman (1,243 episodes)
+### R Manis Friedman (1,545 episodes)
 
 - **[Hayom Yom with Rabbi Manis Friedman: Chabad.org](https://torahapp.org/share/p/ch_r_friedman_hayom)**
   - **Categories**: Chasidus/Chabad/Hayom Yom
-  - **Episodes**: 647 (audio)
+  - **Episodes**: 797 (audio)
 
 - **[Tanya - Leap Year: Chabad.org: R Manis Friedman](https://torahapp.org/share/p/ch_r_friedman_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 596 (audio)
+  - **Episodes**: 748 (audio)
 
 
 ### R Mark Glass (157 episodes)
@@ -6435,45 +6776,45 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 157 (application/pdf, audio/mp3, audio/wav)
 
 
-### R Mark Wildes (545 episodes)
+### R Mark Wildes (552 episodes)
 
 - **[All: R Mark Wildes](https://torahapp.org/share/p/YU_80466_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 545 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 552 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Matt Schneeweiss (213 episodes)
+### R Matt Schneeweiss (274 episodes)
 
 - **[All: R Matt Schneeweiss](https://torahapp.org/share/p/YU_83858_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 213 (audio/mp3, video/mp4)
+  - **Episodes**: 274 (audio/mp3, video/mp4)
 
 
-### R Maury Grebenau (156 episodes)
+### R Maury Grebenau (166 episodes)
 
 - **[All: R Maury Grebenau](https://torahapp.org/share/p/YU_81071_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 156 (application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 166 (application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Mayer E. Twersky (559 episodes)
+### R Mayer E. Twersky (561 episodes)
 
 - **[All: R Mayer E. Twersky](https://torahapp.org/share/p/YU_80198_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 559 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv)
+  - **Episodes**: 561 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv)
 
 
-### R Meir Bulman (376 episodes)
+### R Meir Bulman (466 episodes)
 
 - **[Alei Shor - Discovering Ourselves: R Meir Bulman](https://torahapp.org/share/p/TC_43264)**
   - **Episodes**: 2 (audio)
 
 - **[Halacha Illuminated: R Meir Bulman](https://torahapp.org/share/p/TC_40929)**
   - **Categories**: Halacha
-  - **Episodes**: 13 (audio)
+  - **Episodes**: 24 (audio)
 
 - **[Illuminating the Essence of Chanukah: R Meir Bulman](https://torahapp.org/share/p/TC_59687)**
-  - **Episodes**: 19 (audio)
+  - **Episodes**: 31 (audio)
 
 - **[Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006)**
   - **Categories**: Holidays/Pesach
@@ -6488,21 +6829,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Illuminating the Essence of Tisha B'Av: R Meir Bulman](https://torahapp.org/share/p/TC_43231)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav
   - **Books**: Kinnot for Tisha B'Av (Ashkenaz), Lamentations, Seder Tisha B'Av (Edot HaMizrach)
-  - **Episodes**: 27 (audio)
+  - **Episodes**: 28 (audio)
 
 - **[Illuminating the Essence of the Parsha: R Meir Bulman](https://torahapp.org/share/p/TC_70110)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 14 (audio)
+  - **Episodes**: 19 (audio)
 
 - **[Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232)**
   - **Categories**: Holidays/Elul & Tishrei
   - **Books**: Mishneh Torah, Repentance, Selichot Edot HaMizrach, Selichot Nusach Ashkenaz Lita, Selichot Nusach Lita Linear, Selichot Nusach Polin, Unetaneh Tokef
-  - **Episodes**: 17 (audio)
+  - **Episodes**: 58 (audio)
 
 - **[Maharal - Gevuros Hashem: R Meir Bulman](https://torahapp.org/share/p/TC_39521)**
   - **Categories**: Machshava/Maharal
   - **Books**: Gevurot Hashem
   - **Episodes**: 9 (audio)
+
+- **[Maharal - Ner Mitzvah: R Meir Bulman](https://torahapp.org/share/p/TC_59688)**
+  - **Categories**: Machshava/Maharal
+  - **Episodes**: 13 (audio)
 
 - **[Maharal - Nesiv Hateshuva: R Meir Bulman](https://torahapp.org/share/p/TC_43262)**
   - **Categories**: Machshava/Maharal
@@ -6520,7 +6865,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Nefesh Hachaim - Understanding Our World: R Meir Bulman](https://torahapp.org/share/p/TC_38324)**
   - **Categories**: Machshava
   - **Books**: Nefesh HaChayim
-  - **Episodes**: 107 (audio)
+  - **Episodes**: 114 (audio)
 
 - **[Orchos Shabbos: R Meir Bulman](https://torahapp.org/share/p/TC_43265)**
   - **Categories**: Halacha, Holidays/Shabbos
@@ -6534,18 +6879,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 406 (audio/m4a, audio/mp3, text/html)
 
 
-### R Meir Goldwicht (1,413 episodes)
+### R Meir Goldwicht (1,427 episodes)
 
 - **[All: R Meir Goldwicht](https://torahapp.org/share/p/YU_80073_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1413 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4, video/wmv)
-
-
-### R Meir Goldwicht;R Eliyahu Safran;R David Rabhan;R Shlomo Horwitz;Nathan Safran;R Avi Kilimnick;R Dr. Tzvi Hersh Weinreb;R Etiel Goldwicht;R Amnon Bazak;R Pinny Roth;Dena Freundlich;R Shimshon Nadel;R Asher Brander;Steven Genack;R Azarya Berzon;R Aaron Goldscheider;Michal Horowitz;R Chaim Ilson;R Dr. Yitzchak Breitowitz;R Neil Winkler;Aviva Orlian;R Reuven Tradburks;R James Kennard;Barry Yaffe;R Jack Abramowitz;R Hershel Schachter;Shlomo Schwartz;Pearl Borow;R Steven Weil;R Eli Ozarowski;R Dr. Alan Kimche;Leah Feinberg;R Yossi Goldin (347 episodes)
-
-- **[Parsha from OU](https://torahapp.org/share/p/OU_3111)**
-  - **Categories**: Parsha/Derasha
-  - **Episodes**: 347 (audio, video)
+  - **Episodes**: 1427 (application/pdf, audio/m4a, audio/mp3, audio/mp4, text/html, video/flv, video/mp4, video/wmv)
 
 
 ### R Meir Soloveichik (22 episodes)
@@ -6562,11 +6900,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 185 (application/pdf, audio/mp3)
 
 
-### R Menachem Brick (257 episodes)
+### R Menachem Brick (259 episodes)
 
 - **[All: R Menachem Brick](https://torahapp.org/share/p/YU_81681_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 257 (audio/m4a, audio/mp3)
+  - **Episodes**: 259 (audio/m4a, audio/mp3)
 
 
 ### R Menachem Drelich (34 episodes)
@@ -6597,6 +6935,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 156 (audio)
 
 
+### R Menachem Genack;R Joseph B. Soloveitchik (605 episodes)
+
+- **[Rav Soloveitchik Along the Daf](https://torahapp.org/share/p/OU_4048)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Extra
+  - **Episodes**: 605 (audio, video)
+
+
 ### R Menachem Goldberger (221 episodes)
 
 - **[A Few Minutes with Rabbi Goldberger: R Menachem Goldberger](https://torahapp.org/share/p/TC_15655)**
@@ -6615,23 +6960,23 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 87 (audio)
 
 
-### R Menachem Leibtag (227 episodes)
+### R Menachem Leibtag (284 episodes)
 
 - **[All: R Menachem Leibtag](https://torahapp.org/share/p/YU_80348_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 155 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 212 (application/pdf, audio/mp3, video/mp4)
 
 - **[Rabbi Menachem Leibtag on Parsha](https://torahapp.org/share/p/OU_3842)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 72 ()
 
 
-### R Menachem Neustadt;R Yitschak Subotzky;R Meyer Maryles;R Nosson Neustadt;R Doniel Yehudah Neustadt;R Reuvain Mendelowitz;R Yaakov Neuburger;R Meyer Maryles;R Binyamin Feldman;R Meyer Maryles (298 episodes)
+### R Menachem Neustadt;R Yitschak Subotzky;R Meyer Maryles;R Nosson Neustadt;R Doniel Yehudah Neustadt;R Reuvain Mendelowitz;R Yaakov Neuburger;R Meyer Maryles;R Binyamin Feldman;R Meyer Maryles (316 episodes)
 
 - **[Ohr Olam Mishnah Berurah](https://torahapp.org/share/p/OU_3854)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 298 ()
+  - **Episodes**: 316 ()
 
 
 ### R Menachem Penner (295 episodes)
@@ -6641,11 +6986,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 295 (application/msword, application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Menachem Siderson (463 episodes)
+### R Menachem Siderson (589 episodes)
 
 - **[What's a Jew to Do: R Menachem Siderson](https://torahapp.org/share/p/TC_58515)**
   - **Categories**: Halacha
-  - **Episodes**: 463 (audio)
+  - **Episodes**: 589 (audio)
 
 
 ### R Menachem Tenenbaum (9 episodes)
@@ -6656,20 +7001,20 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 9 ()
 
 
-### R Menachem Yusewitz (1,121 episodes)
+### R Menachem Yusewitz (1,162 episodes)
 
 - **[Daily Chumash By Rabbi Mendel Yusewitz: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_chumash)**
   - **Categories**: Parsha/Shnayim Mikra
-  - **Episodes**: 317 (audio)
+  - **Episodes**: 327 (audio)
 
 - **[Daily Kitzur Shulchan Aruch with Rabbi Mendel Yusewitz: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_kitzur)**
   - **Categories**: Halacha/Kitzur Shulchan Arukh
   - **Books**: Kitzur Shulchan Arukh
-  - **Episodes**: 335 (audio)
+  - **Episodes**: 349 (audio)
 
 - **[Daily Rambam By Rabbi Mendel Yusewitz - 3 Chapters a day: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_rambam3)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 324 (audio)
+  - **Episodes**: 341 (audio)
 
 - **[Learn 'Tomid' Swiftly with Rabbi Mendel Yusewitz: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_swift_gemara)**
   - **Episodes**: 96 (audio)
@@ -6680,19 +7025,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 49 (audio)
 
 
-### R Mendel Blachman (46 episodes)
+### R Menachem Zev Kramer (2 episodes)
+
+- **[R Menachem Zev Kramer: ShiurBank](https://torahapp.org/share/p/SB_menachem-zev-kramer)**
+  - **Episodes**: 2 (audio)
+
+
+### R Mendel Blachman (55 episodes)
 
 - **[All: R Mendel Blachman](https://torahapp.org/share/p/YU_81143_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 46 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 55 (audio/mp3, video/flv, video/mp4)
 
 
-### R Mendel Kaplan (590 episodes)
+### R Mendel Kaplan (740 episodes)
 
 - **[Sefer HaMitzvot with Rabbi Kaplan: Chabad.org](https://torahapp.org/share/p/ch_r_kaplan_mitzvos)**
   - **Categories**: Mitzvot
   - **Books**: Sefer HaChinukh
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 
 ### R Mendel Kessin (8 episodes)
@@ -6703,10 +7054,16 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 8 (audio)
 
 
-### R Mendy Goldberg (310 episodes)
+### R Mendel Krasnjanski (237 episodes)
+
+- **[R Mendel Krasnjanski: ShiurBank](https://torahapp.org/share/p/SB_mendel-krasnjanski)**
+  - **Episodes**: 237 (audio)
+
+
+### R Mendy Goldberg (328 episodes)
 
 - **[Online Torah Classes with Rabbi Mendy Goldberg](https://torahapp.org/share/p/3P_r_mendy_goldberg_online_torah)**
-  - **Episodes**: 310 (audio)
+  - **Episodes**: 328 (audio)
 
 
 ### R Mendy Majesky (233 episodes)
@@ -6717,18 +7074,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 233 (audio)
 
 
-### R Mendy Newman (1,236 episodes)
+### R Mendy Newman (1,387 episodes)
 
 - **[Daf From RBS: R Mendy Newman](https://torahapp.org/share/p/TC_39960)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 1236 (audio)
+  - **Episodes**: 1387 (audio)
 
 
-### R Michael Hoenig (717 episodes)
+### R Michael Hoenig (737 episodes)
 
 - **[All: R Michael Hoenig](https://torahapp.org/share/p/YU_81852_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 717 (audio/mp3, video/flv)
+  - **Episodes**: 737 (audio/mp3, audio/wav, video/flv)
 
 
 ### R Michael Olshin (86 episodes)
@@ -6738,11 +7095,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 86 (audio/mp3)
 
 
-### R Michael Rosensweig (3,507 episodes)
+### R Michael Rosensweig (3,566 episodes)
 
 - **[All: R Michael Rosensweig](https://torahapp.org/share/p/YU_80146_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3507 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3566 (application/pdf, audio/m4a, audio/mp3, audio/mp4, text/html, video/flv, video/mp4)
 
 
 ### R Michael Siev (485 episodes)
@@ -6752,32 +7109,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 485 (application/pdf, audio/mp3, text/html)
 
 
-### R Michael Taubes (2,895 episodes)
+### R Michael Taubes (3,001 episodes)
 
 - **[All: R Michael Taubes](https://torahapp.org/share/p/YU_80195_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2895 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3001 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/mp4, text/html, video/flv, video/mp4)
 
 
-### R Michoel Coleman;DJ;R Yisroel Rokowsky;R Yitzchok Mincer;R Dr. Tzvi Hersh Weinreb;R Moshe Elefant;R Donneal Epstein;R Menachem Adler;R Yoel Schonfeld;R Yosef Grossman (2,706 episodes)
+### R Michoel Coleman;DJ;R Yisroel Rokowsky;R Donneal Epstein;R Dr. Tzvi Hersh Weinreb;R Yitzchok Mincer;R Moshe Elefant;R Yoel Schonfeld;R Yosef Grossman;R Menachem Adler (2,706 episodes)
 
 - **[Daf Yomi with Rabbi Elefant](https://torahapp.org/share/p/OU_159)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
   - **Episodes**: 2706 (audio)
 
 
-### R Michoel Sorotzkin (144 episodes)
+### R Michoel Sorotzkin (152 episodes)
 
 - **[Navi Shiur: R Michoel Sorotzkin](https://torahapp.org/share/p/TC_28186)**
   - **Categories**: Nach/Shiur
-  - **Episodes**: 144 (audio)
+  - **Episodes**: 152 (audio)
 
 
-### R Michoel Zylberman (1,646 episodes)
+### R Michoel Zylberman (1,673 episodes)
 
 - **[All: R Michoel Zylberman](https://torahapp.org/share/p/YU_80336_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1646 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/mp4)
+  - **Episodes**: 1673 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/mp4)
 
 
 ### R Mickey Ellman (108 episodes)
@@ -6795,11 +7152,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (audio)
 
 
-### R Mordechai Appel (215 episodes)
+### R Mordechai Appel (236 episodes)
 
 - **[D'rachim B'Parsha With Rabbi Mordechai Appel](https://torahapp.org/share/p/OU_4145)**
   - **Categories**: Parsha
-  - **Episodes**: 215 (application/pdf)
+  - **Episodes**: 236 (application/pdf)
 
 
 ### R Mordechai Becher (161 episodes)
@@ -6809,18 +7166,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 161 (application/pdf, audio/mp3, audio/wav, video/flv, video/mp4)
 
 
-### R Mordechai Burg (277 episodes)
+### R Mordechai Burg (278 episodes)
 
 - **[All: R Mordechai Burg](https://torahapp.org/share/p/YU_80967_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 277 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 278 (audio/mp3, video/flv, video/mp4)
 
 
-### R Mordechai Djavaheri (380 episodes)
+### R Mordechai Djavaheri (383 episodes)
 
 - **[All: R Mordechai Djavaheri](https://torahapp.org/share/p/YU_82654_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 380 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 383 (application/pdf, audio/mp3, video/flv)
 
 
 ### R Mordechai Greenberg (343 episodes)
@@ -6830,11 +7187,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 343 (application/msword, application/pdf, audio/mp3, video/flv)
 
 
-### R Mordechai I. Willig (3,653 episodes)
+### R Mordechai I. Willig (3,725 episodes)
 
 - **[All: R Mordechai I. Willig](https://torahapp.org/share/p/YU_80215_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3653 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3725 (application/pdf, audio/m4a, audio/mp3, audio/mp4, text/html, video/flv, video/mp4)
 
 
 ### R Mordechai Kaplan (152 episodes)
@@ -6865,11 +7222,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 177 (video)
 
 
-### R Mordechai Rhine (743 episodes)
+### R Mordechai Rhine (751 episodes)
 
 - **[All: R Mordechai Rhine](https://torahapp.org/share/p/YU_82861_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 161 (audio/mp3, video/mp4)
+  - **Episodes**: 169 (audio/mp3, video/mp4)
 
 - **[Parenting Chabura: R Mordechai Rhine](https://torahapp.org/share/p/TC_22695)**
   - **Episodes**: 12 (audio)
@@ -6878,18 +7235,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 570 (audio)
 
 
-### R Mordechai Torczyner (4,645 episodes)
+### R Mordechai Torczyner (4,770 episodes)
 
 - **[All: R Mordechai Torczyner](https://torahapp.org/share/p/YU_81072_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 4645 (application/pdf, audio/mp3, text/html, unknown/)
-
-
-### R Mordechai Willig;R Elazar Muskin;R Yonason Sacks;R Hershel Schachter (4 episodes)
-
-- **[Torah New York: The Rav](https://torahapp.org/share/p/OU_3852)**
-  - **Categories**: Machshava
-  - **Episodes**: 4 (video)
+  - **Episodes**: 4770 (application/pdf, audio/mp3, text/html, unknown/)
 
 
 ### R Mordy Friedman (194 episodes)
@@ -6899,25 +7249,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 194 (audio/mp3, audio/ogg, video/mp4)
 
 
-### R Moshe Aberman (97 episodes)
+### R Moshe Aberman (109 episodes)
 
 - **[All: R Moshe Aberman](https://torahapp.org/share/p/YU_81872_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 97 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 109 (audio/mp3, video/flv, video/mp4)
 
 
-### R Moshe Ahron Friedman (73 episodes)
+### R Moshe Ahron Friedman (78 episodes)
 
 - **[Rav Moshe Ahron Friedman On The Parsha](https://torahapp.org/share/p/OU_4922)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 73 (audio, video)
+  - **Episodes**: 78 (audio, video)
 
 
-### R Moshe B Perlstein (283 episodes)
+### R Moshe B Perlstein (407 episodes)
 
 - **[Daily Maamar: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67382)**
   - **Categories**: Chasidus
-  - **Episodes**: 275 (audio)
+  - **Episodes**: 399 (audio)
 
 - **[In Depth Shiur on Ramabam and Talmud: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67383)**
   - **Categories**: Chasidus
@@ -6949,18 +7299,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 8 ()
 
 
-### R Moshe Elazer Cohn (27 episodes)
+### R Moshe Dov Heber (649 episodes)
+
+- **[R Moshe Dov Heber: ShiurBank](https://torahapp.org/share/p/SB_moshe-dov-heber)**
+  - **Episodes**: 649 (audio)
+
+
+### R Moshe Elazer Cohn (45 episodes)
 
 - **[Rabbi Cohn on the Parsha: R Moshe Elazer Cohn](https://torahapp.org/share/p/TC_74258)**
   - **Categories**: Nach/Shiur, Parsha/Derasha
-  - **Episodes**: 27 (audio)
+  - **Episodes**: 45 (audio)
 
 
-### R Moshe Elefant (3,034 episodes)
+### R Moshe Elefant (3,215 episodes)
 
 - **[Daf Yomi with Rabbi Elefant - Cycle 14](https://torahapp.org/share/p/OU_4049)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2396 (audio)
+  - **Episodes**: 2555 (audio)
 
 - **[Pirkei Avos with Rabbi Elefant](https://torahapp.org/share/p/OU_3797)**
   - **Categories**: Mishnah/Pirkei Avot
@@ -6974,15 +7330,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rabbi Moshe Elefant on the Parsha](https://torahapp.org/share/p/OU_4107)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 246 (audio)
+  - **Episodes**: 268 (audio)
 
 
-### R Moshe Elefant;R Sruly Bornstein;R Yissocher Frand;R Moshe Hauer, zt"l;R Aryeh Lebowitz;R Dr. Josh Joseph;R Yitzy Hisiger;R Moshe Taragin;R Eytan Feiner;R Shalom Menachem Wohlgelernter;R Ariel Shoshan;R Ephraim Eliyahu Shapiro;R Shalom Rosner;R Yisroel Reisman;R Binyomin Weinrib;R Yoir Adler;R Moshe Ahron Friedman;Yisroel Besser;R Yoni Levin;R Elimelech Biderman;R Dr. Eliezer Brodt;R Dovid Bashevkin;Esther Wein;R Zecharia Resnik;All Parsha Initiative;R Shlomo Farhi;R Yehoshua Hartman (97 episodes)
+### R Moshe Erlbaum (49 episodes)
 
-- **[All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479)**
-  - **Categories**: Holidays/Pesach
-  - **Books**: Pesach Haggadah, Pesach Haggadah Edot Hamizrah
-  - **Episodes**: 97 (application/pdf, audio, video)
+- **[R Moshe Erlbaum: ShiurBank](https://torahapp.org/share/p/SB_moshe-erlbaum)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 49 (audio)
 
 
 ### R Moshe Ganz (15 episodes)
@@ -7041,84 +7396,95 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 260 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Moshe Kurtz (445 episodes)
+### R Moshe Kurtz (452 episodes)
 
 - **[All: R Moshe Kurtz](https://torahapp.org/share/p/YU_83010_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 400 (application/pdf, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 407 (application/pdf, audio/m4a, audio/mp3, video/mp4)
 
 - **[Shu"T First, Ask Questions Later: R Moshe Kurtz](https://torahapp.org/share/p/3P_shut_first)**
   - **Categories**: Halacha/Responsa
   - **Episodes**: 45 (audio)
 
 
-### R Moshe Meir Weiss (3,577 episodes)
+### R Moshe Meir Weiss (3,722 episodes)
 
 - **[Mishnah: R Moshe Meir Weiss: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_moshe_meir_weiss)**
   - **Categories**: Mishnah
-  - **Episodes**: 3577 (audio, video)
+  - **Episodes**: 3722 (audio, video)
 
 
-### R Moshe Mustacchi (2,401 episodes)
+### R Moshe Mustacchi (2,551 episodes)
 
 - **[Daf Yomi with Rabbi Moshe Mustacchi](https://torahapp.org/share/p/3P_r-mustacchi-daf)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2401 (audio)
+  - **Episodes**: 2551 (audio)
 
 
-### R Moshe N. Reichman (85 episodes)
+### R Moshe N. Reichman (104 episodes)
 
 - **[All: R Moshe N. Reichman](https://torahapp.org/share/p/YU_80457_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 85 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 104 (audio/m4a, audio/mp3, audio/mp4, video/mp4)
 
 
-### R Moshe Perlstein;R Eliyahu Kaminetzky;R Eli Nosson Silberberg;R Moshe Weiss (1,180 episodes)
+### R Moshe Perlstein;R Eliyahu Kaminetzky;R Eli Nosson Silberberg;R Moshe Weiss (1,493 episodes)
 
 - **[In-Depth Rambam Insights: Chabad.org](https://torahapp.org/share/p/ch_indepth_rambam3)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 1180 (audio)
+  - **Episodes**: 1493 (audio)
 
 
-### R Moshe Pessin (2,338 episodes)
+### R Moshe Pessin (2,475 episodes)
 
 - **[All: R Moshe Pessin](https://torahapp.org/share/p/YU_83216_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2338 (audio/mp3, audio/wav, audio/wma)
+  - **Episodes**: 2475 (audio/mp3, audio/wav, audio/wma)
 
 - **[Rashi Daf Yomi: R Moshe Pessin](https://torahapp.org/share/p/YU_83216_rashi_daf_yomi)**
   - **Books**: Rashi on ___
-  - **Episodes**: 1694 (audio/mp3, audio/wav, audio/wma)
+  - **Episodes**: 1831 (audio/mp3, audio/wav, audio/wma)
 
 
-### R Moshe Poleyeff (417 episodes)
+### R Moshe Poleyeff (971 episodes)
 
 - **[All: R Moshe Poleyeff](https://torahapp.org/share/p/YU_83457_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 417 (audio/mp3, unknown/)
+  - **Episodes**: 487 (audio/mp3, unknown/)
+
+- **[R Moshe Poleyeff: ShiurBank](https://torahapp.org/share/p/SB_moshe-poleyeff)**
+  - **Episodes**: 484 (audio)
 
 
-### R Moshe Rothman (1,075 episodes)
+### R Moshe Rothman (1,343 episodes)
 
 - **[All: R Moshe Rothman](https://torahapp.org/share/p/YU_83396_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 581 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 625 (application/pdf, audio/mp3, video/mp4)
 
 - **[Chumash Rashi: R Moshe Rothman](https://torahapp.org/share/p/TC_47778)**
   - **Categories**: Parsha/Derasha
   - **Episodes**: 336 (audio)
 
+- **[R Moshe Rothman: ShiurBank](https://torahapp.org/share/p/SB_moshe-rothman)**
+  - **Episodes**: 179 (audio)
+
+- **[Tefillah Outlined](https://torahapp.org/share/p/OU_10694)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 24 (audio)
+
 - **[Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 158 (audio)
+  - **Episodes**: 179 (audio)
 
 
-### R Moshe Schochet (75 episodes)
+### R Moshe Schochet (78 episodes)
 
 - **[All: R Moshe Schochet](https://torahapp.org/share/p/YU_82767_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 75 (application/pdf, audio/mp3)
+  - **Episodes**: 78 (application/pdf, audio/mp3)
 
 
 ### R Moshe Schwed (252 episodes)
@@ -7137,15 +7503,23 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 27 (audio)
 
 
-### R Moshe Schwed;All Daf Initiative (53 episodes)
+### R Moshe Schwed;All Daf Initiative (55 episodes)
 
 - **[All Daf Presentations and Clips](https://torahapp.org/share/p/OU_5943)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 45 (application/pdf, audio, video)
+  - **Episodes**: 47 (application/pdf, audio, video)
 
 - **[Gitin Explored](https://torahapp.org/share/p/OU_7064)**
   - **Categories**: Talmud Bavli/Select Topics
   - **Episodes**: 8 (video)
+
+
+### R Moshe Schwed;Dr. Henry Abramson (5 episodes)
+
+- **[Pesach Content](https://torahapp.org/share/p/OU_4063)**
+  - **Categories**: Holidays/Pesach
+  - **Books**: Pesach Haggadah, Pesach Haggadah Edot Hamizrah
+  - **Episodes**: 5 (video)
 
 
 ### R Moshe Schwed;R Aharon Feldman (10 episodes)
@@ -7155,11 +7529,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 10 (video)
 
 
-### R Moshe Schwerd (2,066 episodes)
+### R Moshe Schwed;R Yoni Levin;R Yosef Kaiser;R Yeshai Bane;R Chaim Eisenstein;R Aryeh Lebowitz;R Avraham Shmidman (445 episodes)
+
+- **[Daf in Practice](https://torahapp.org/share/p/OU_4031)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Extra
+  - **Episodes**: 445 (audio)
+
+
+### R Moshe Schwerd (2,130 episodes)
 
 - **[Mekoros L'Havana V'Iyun](https://torahapp.org/share/p/OU_4032)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
-  - **Episodes**: 2066 (application/pdf)
+  - **Episodes**: 2130 (application/pdf)
 
 
 ### R Moshe Snow (9 episodes)
@@ -7170,18 +7551,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 9 (video)
 
 
-### R Moshe Sokoloff (1,061 episodes)
+### R Moshe Sokoloff (1,102 episodes)
 
 - **[All: R Moshe Sokoloff](https://torahapp.org/share/p/YU_82113_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1061 (audio/mp3)
+  - **Episodes**: 1102 (audio/mp3)
 
 
-### R Moshe Soloveichik (333 episodes)
+### R Moshe Soloveichik (347 episodes)
 
 - **[All: R Moshe Soloveichik](https://torahapp.org/share/p/YU_81884_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 333 (application/msword, application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 347 (application/msword, application/pdf, audio/mp3, video/mp4)
 
 
 ### R Moshe Stav (154 episodes)
@@ -7191,19 +7572,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 154 (application/msword, audio/mp3, video/mp4)
 
 
-### R Moshe Steiner (603 episodes)
+### R Moshe Steiner (720 episodes)
 
 - **[Reflections on the Daily "Hayom Yom": Chabad.org: R Moshe Steiner](https://torahapp.org/share/p/ch_r_steiner_hayom)**
   - **Categories**: Chasidus/Chabad/Hayom Yom
-  - **Episodes**: 603 (audio)
+  - **Episodes**: 720 (audio)
 
 
-### R Moshe Taragin (7,634 episodes)
+### R Moshe Taragin (7,911 episodes)
 
 - **[10 Minute Rashi: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_10_minute_rashi)**
   - **Categories**: Parsha/Meforshim
   - **Books**: Rashi on ___
-  - **Episodes**: 566 (audio/mp3)
+  - **Episodes**: 580 (audio/mp3)
 
 - **[49 Gateways: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_49_gateways)**
   - **Categories**: Machshava/Jewish History/Torah Giants
@@ -7215,12 +7596,16 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 7282 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 7543 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
 
 - **[An Ishbitz: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_an_ishbitz)**
   - **Categories**: Parsha/Meforshim
   - **Books**: Beit Yaakov on Torah, Mei HaShiloach, Sod Yesharim, Tiferet Yosef
   - **Episodes**: 30 (audio/mp3)
+
+- **[Echoes of Rashi](https://torahapp.org/share/p/OU_10760)**
+  - **Categories**: Parsha/Meforshim
+  - **Episodes**: 15 (video)
 
 - **[Meshech Chochmah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_meshech_chochmah)**
   - **Categories**: Parsha/Meforshim
@@ -7229,15 +7614,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Midrash For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_midrash_for)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 208 (audio/mp3)
+  - **Episodes**: 220 (audio/mp3)
 
 - **[Nefesh Hachaim: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_nefesh_hachaim)**
   - **Books**: Nefesh HaChayim
-  - **Episodes**: 18 (audio/mp3)
+  - **Episodes**: 27 (audio/mp3)
 
 - **[Neziv For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_neziv_for)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 111 (audio/m4a, audio/mp3)
+  - **Episodes**: 114 (audio/mp3)
 
 - **[Post Shacharit Torah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_post_shacharit_torah)**
   - **Episodes**: 484 (audio/mp3)
@@ -7262,17 +7647,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rabbi Moshe Taragin on the Parsha](https://torahapp.org/share/p/OU_9273)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 53 (video)
+  - **Episodes**: 54 (video)
 
 - **[Ramban For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_ramban_for)**
   - **Categories**: Parsha/Meforshim
   - **Books**: Ramban on ___
-  - **Episodes**: 93 (audio/mp3)
+  - **Episodes**: 98 (audio/mp3)
 
 - **[Rav Amital: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_rav_amital)**
   - **Categories**: Machshava/Jewish History/Torah Giants
   - **Books**: HaMiddot leCheker haHalakhah
-  - **Episodes**: 202 (audio/mp3)
+  - **Episodes**: 203 (audio/mp3)
 
 - **[Rav Lichtenstein: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_rav_lichtenstein)**
   - **Categories**: Machshava/Jewish History/Torah Giants
@@ -7289,7 +7674,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Sichat Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sichat_mussar)**
   - **Categories**: Musar
-  - **Episodes**: 226 (audio/mp3)
+  - **Episodes**: 240 (audio/mp3)
 
 - **[Sunday Night Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sunday_night_mussar)**
   - **Categories**: Musar
@@ -7304,7 +7689,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 19 (audio/mp3)
 
 - **[Thoughts For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_thoughts_for)**
-  - **Episodes**: 336 (application/msword, application/pdf, audio/mp3, text/html)
+  - **Episodes**: 346 (application/msword, application/pdf, audio/mp3, text/html)
 
 - **[Three Weeks: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_three_weeks)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav
@@ -7316,11 +7701,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 34 (audio/mp3)
 
 
-### R Moshe Teitelbaum (558 episodes)
+### R Moshe Taub;R Baruch Taub (419 episodes)
+
+- **[Rabbi Taub on Parsha](https://torahapp.org/share/p/OU_81)**
+  - **Categories**: Parsha/Derasha
+  - **Episodes**: 419 (audio, video)
+
+
+### R Moshe Teitelbaum (579 episodes)
 
 - **[All: R Moshe Teitelbaum](https://torahapp.org/share/p/YU_80884_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 558 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 579 (application/pdf, audio/mp3, text/html)
 
 
 ### R Moshe Tuchman (149 episodes)
@@ -7337,25 +7729,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 69 ()
 
 
-### R Moshe Tzvi Weinberg (2,702 episodes)
+### R Moshe Tzvi Weinberg (2,705 episodes)
 
 - **[All: R Moshe Tzvi Weinberg](https://torahapp.org/share/p/YU_80898_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2702 (application/msword, application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 2705 (application/msword, application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Moshe Walter (543 episodes)
+### R Moshe Walter (565 episodes)
 
 - **[All: R Moshe Walter](https://torahapp.org/share/p/YU_81022_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 543 (application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, video/flv)
+  - **Episodes**: 565 (application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, video/flv)
 
 
-### R Moshe Weinberger (5,662 episodes)
+### R Moshe Weinberger (5,701 episodes)
 
 - **[All: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 5662 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 5701 (audio/mp3, video/flv, video/mp4)
 
 - **[Baal Shem Tov: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_baal_shem_tov)**
   - **Categories**: Chasidus/Baal Shem Tov
@@ -7456,7 +7848,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Three Weeks: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_three_weeks)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav
   - **Books**: Kinnot for Tisha B'Av (Ashkenaz), Lamentations, Seder Tisha B'Av (Edot HaMizrach)
-  - **Episodes**: 56 (audio/mp3)
+  - **Episodes**: 62 (audio/mp3)
 
 - **[Tiferes Yisroel: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_tiferes_yisroel)**
   - **Categories**: Chasidus
@@ -7483,32 +7875,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 283 (audio/m4a, audio/mp3)
 
 
-### R Motti Dahan (2,386 episodes)
+### R Motti Dahan (2,607 episodes)
 
 - **[Rabbi Motti Dahan Amud Shiur](https://torahapp.org/share/p/OU_7797)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 2386 (audio)
+  - **Episodes**: 2607 (audio)
 
 
-### R Motti Neuburger (275 episodes)
+### R Motti Neuburger (278 episodes)
 
 - **[All: R Motti Neuburger](https://torahapp.org/share/p/YU_81332_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 275 (application/pdf, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 278 (application/pdf, audio/m4a, audio/mp3, video/mp4)
 
 
-### R Nachi Klein (309 episodes)
+### R Nachi Klein (314 episodes)
 
 - **[All: R Nachi Klein](https://torahapp.org/share/p/YU_83050_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 309 (audio/mp3, video/mp4)
+  - **Episodes**: 314 (audio/mp3, video/mp4)
 
 
-### R Nachman Simon (1,659 episodes)
+### R Nachman Simon (1,781 episodes)
 
 - **[Torah On One Foot](https://torahapp.org/share/p/3P_on-one-foot)**
   - **Categories**: Parsha
-  - **Episodes**: 1659 (audio)
+  - **Episodes**: 1781 (audio)
 
 
 ### R Nachum Sauer (68 episodes)
@@ -7518,27 +7910,39 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 68 (audio/mp3, video/mp4)
 
 
-### R Naftali Kassorla (294 episodes)
+### R Naftali Ganzweig (199 episodes)
+
+- **[R Naftali Ganzweig: ShiurBank](https://torahapp.org/share/p/SB_naftali-ganzweig)**
+  - **Categories**: Holidays/Pesach, Parsha
+  - **Books**: Pesach Haggadah, Pesach Haggadah Edot Hamizrah
+  - **Episodes**: 199 (audio)
+
+
+### R Naftali Kassorla (684 episodes)
+
+- **[R Naftali Kassorla: ShiurBank](https://torahapp.org/share/p/SB_naftali-kassorla)**
+  - **Categories**: Holidays, Musar, Parsha
+  - **Episodes**: 342 (audio)
 
 - **[Torah Today with Rabbi K: R Naftali Kassorla](https://torahapp.org/share/p/TC_32799)**
   - **Categories**: Halacha, Machshava/Jewish History, Musar
-  - **Episodes**: 294 (audio)
+  - **Episodes**: 342 (audio)
 
 
-### R Naftali Silberberg (590 episodes)
+### R Naftali Silberberg (739 episodes)
 
 - **[Let's Talk Tanya: Chabad.org: R Naftali Silberberg](https://torahapp.org/share/p/ch_r_silberberg_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 739 (audio)
 
 
-### R Nasan Maimon (1,223 episodes)
+### R Nasan Maimon (1,306 episodes)
 
 - **[Breslov Torah - R' Nasan Maimon](https://torahapp.org/share/p/3P_maimon-breslov-torah)**
   - **Categories**: Chasidus/Breslov/Likutei Halakhot, Parsha
   - **Books**: Likutei Halakhot
-  - **Episodes**: 712 (audio)
+  - **Episodes**: 795 (audio)
 
 - **[Breslov Torah: Lekutey Moharan: R Nasan Maimon](https://torahapp.org/share/p/TC_49975)**
   - **Categories**: Chasidus
@@ -7553,7 +7957,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 106 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Neil Winkler (112 episodes)
+### R Natanel Lebowitz;R Shai Kaminetzky;R Andrew Israeli;R Josh Schulman;R Yisroel Benovitz;R Michael Rosensweig;R Yisroel Kaminetsky;R Binyamin Kaminetsky;R Moshe Benovitz;R Mayer Twersky;R Moshe Turetsky;R Zvi Sobolofsky;R Tanchum Cohen;R Josh Grajower (12 episodes)
+
+- **[NCSY Summer Torah](https://torahapp.org/share/p/OU_10727)**
+  - **Categories**: Halacha, Machshava
+  - **Episodes**: 12 (audio, video)
+
+
+### R Neil Winkler (120 episodes)
 
 - **[History is HIS Story](https://torahapp.org/share/p/OU_4062)**
   - **Categories**: Machshava/Jewish History
@@ -7561,7 +7972,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Trailblazing the Text of Tanach](https://torahapp.org/share/p/OU_9005)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 48 (video)
+  - **Episodes**: 56 (video)
 
 
 ### R Netanel Frankenthal (6 episodes)
@@ -7576,45 +7987,63 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 6 (audio/mp3)
 
 
-### R Netanel Wiederblank (2,368 episodes)
+### R Netanel Wiederblank (2,458 episodes)
 
 - **[All: R Netanel Wiederblank](https://torahapp.org/share/p/YU_80335_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2368 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 2458 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
 
 
-### R Nissan Kaplan (137 episodes)
+### R Nir Menussi (336 episodes)
+
+- **[R Nir Menussi: ShiurBank](https://torahapp.org/share/p/SB_nir-menussi)**
+  - **Episodes**: 336 (audio)
+
+
+### R Nissan Kaplan (143 episodes)
 
 - **[Rabbi Nissan Kaplan On The Parsha](https://torahapp.org/share/p/OU_4127)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 137 (video)
+  - **Episodes**: 143 (video)
 
 
-### R Nissim Yagen (362 episodes)
+### R Nissim Yagen (331 episodes)
 
 - **[Rabbi Nissim Yagen Shiur Torah - רב ניסים יגן זצ"ל Netivei Ohr](https://torahapp.org/share/p/3P_r-yagen)**
-  - **Episodes**: 362 (audio)
+  - **Episodes**: 331 (audio)
 
 
-### R Noach Goldstein (604 episodes)
+### R Noach Goldstein (659 episodes)
 
 - **[All: R Noach Goldstein](https://torahapp.org/share/p/YU_81762_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 604 (application/pdf, audio/mp3, unknown/opus, video/mp4)
+  - **Episodes**: 659 (application/pdf, audio/mp3, audio/mp4, unknown/opus, video/mp4)
 
 
-### R Noah Gardenswartz (194 episodes)
+### R Noah Gardenswartz (198 episodes)
 
 - **[All: R Noah Gardenswartz](https://torahapp.org/share/p/YU_82094_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 194 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 198 (application/pdf, audio/mp3, video/flv)
 
 
-### R Noah Whittenburg (474 episodes)
+### R Noah Whittenburg (595 episodes)
 
 - **[All: R Noah Whittenburg](https://torahapp.org/share/p/YU_83313_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 474 (application/pdf, audio/mp3)
+  - **Episodes**: 595 (application/pdf, audio/mp3, audio/wav)
+
+
+### R Noam Koenigsberg (4 episodes)
+
+- **[R Noam Koenigsberg: ShiurBank](https://torahapp.org/share/p/SB_noam-koenigsberg)**
+  - **Episodes**: 4 (audio)
+
+
+### R Nochum Malinowitz (5,000 episodes)
+
+- **[R Nochum Malinowitz: ShiurBank](https://torahapp.org/share/p/SB_nochum-malinowitz)**
+  - **Episodes**: 5000 (audio)
 
 
 ### R Norman Lamm (313 episodes)
@@ -7624,31 +8053,42 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 313 (application/pdf, audio/mp3, text/html, video/wmv)
 
 
-### R Nosson Rich (1,687 episodes)
+### R Nosson Hirth (22 episodes)
+
+- **[R Nosson Hirth: ShiurBank](https://torahapp.org/share/p/SB_nosson-hirth)**
+  - **Episodes**: 22 (audio)
+
+
+### R Nosson Rich (3,305 episodes)
 
 - **[All: R Nosson Rich](https://torahapp.org/share/p/YU_81875_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1687 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 1688 (audio/mp3, video/flv, video/mp4)
+
+- **[R Nosson Rich: ShiurBank](https://torahapp.org/share/p/SB_nosson-rich)**
+  - **Categories**: Halacha/Orach Chayim
+  - **Books**: Shulchan Arukh, Orach Chayim
+  - **Episodes**: 1617 (audio)
 
 
-### R Oren Neiman (1,325 episodes)
+### R Oren Neiman (1,347 episodes)
 
 - **[All: R Oren Neiman](https://torahapp.org/share/p/YU_83224_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1325 (audio/m4a, audio/mp3)
+  - **Episodes**: 1347 (audio/m4a, audio/mp3)
 
 
-### R Oshi Bloom (1,115 episodes)
+### R Oshi Bloom (1,154 episodes)
 
 - **[All: R Oshi Bloom](https://torahapp.org/share/p/YU_83712_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1115 (audio/mp3, unknown/)
+  - **Episodes**: 1154 (audio/m4a, audio/mp3, unknown/)
 
 
-### R Ovadia Yosef (935 episodes)
+### R Ovadia Yosef (998 episodes)
 
 - **[Maran Hacham Ovadia Yosef הרב עובדיה יוסף זצ"ל Yechave Daat יחוה דעת](https://torahapp.org/share/p/3P_r-ovadia-yosef)**
-  - **Episodes**: 935 (audio)
+  - **Episodes**: 998 (audio)
 
 
 ### R Ozer Glickman (197 episodes)
@@ -7665,37 +8105,47 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 19 (audio)
 
 
-### R Philip Moskowitz (450 episodes)
+### R Philip Moskowitz (476 episodes)
 
 - **[All: R Philip Moskowitz](https://torahapp.org/share/p/YU_81499_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 450 (audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 476 (audio/mp3, video/flv, video/mp4)
 
 
-### R Pinchas Gross (2,150 episodes)
+### R Pinchas Gross (2,293 episodes)
 
 - **[Parparaos HaDaf](https://torahapp.org/share/p/OU_4225)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 2150 (audio)
+  - **Episodes**: 2293 (audio)
 
 
-### R Pinny Rosenthal (1,109 episodes)
+### R Pinchas Wolhendler (34 episodes)
+
+- **[Mishnah: R Pinchas Wolhendler: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_pinchas_wolhendler)**
+  - **Categories**: Mishnah
+  - **Episodes**: 34 (audio)
+
+
+### R Pinny Rosenthal (1,132 episodes)
 
 - **[All: R Pinny Rosenthal](https://torahapp.org/share/p/YU_80468_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1109 (audio/m4a, audio/mp3, audio/wma, video/mp4)
+  - **Episodes**: 1122 (audio/m4a, audio/mp3, audio/wma, video/mp4)
+
+- **[R Pinny Rosenthal: ShiurBank](https://torahapp.org/share/p/SB_pinny-rosenthal)**
+  - **Episodes**: 10 (audio)
 
 
-### R Raymond Haber (3,710 episodes)
+### R Raymond Haber (3,941 episodes)
 
 - **[Daf Yomi with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-daf)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2129 (audio)
+  - **Episodes**: 2252 (audio)
 
 - **[Daily Halacha with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-halacha)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Shulchan Arukh, Orach Chayim
-  - **Episodes**: 1581 (audio)
+  - **Episodes**: 1689 (audio)
 
 
 ### R Reuven Berman (402 episodes)
@@ -7705,18 +8155,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 402 (application/msword, application/pdf, audio/mp3, video/mp4)
 
 
-### R Reuven Boshnack (457 episodes)
+### R Reuven Boshnack (463 episodes)
 
 - **[All: R Reuven Boshnack](https://torahapp.org/share/p/YU_82347_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 457 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 463 (application/pdf, audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Reuven Brand (1,988 episodes)
+### R Reuven Brand (2,037 episodes)
 
 - **[All: R Reuven Brand](https://torahapp.org/share/p/YU_80393_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1951 (application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 2000 (application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/flv, video/mp4)
 
 - **[The World of Shabbos Reimagined](https://torahapp.org/share/p/OU_7595)**
   - **Categories**: Halacha
@@ -7730,11 +8180,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 82 (audio/mp3)
 
 
-### R Reuven Chaim Klein (86 episodes)
+### R Reuven Chaim Klein (99 episodes)
 
 - **[Pirkei deRabbi Eliezer](https://torahapp.org/share/p/OU_8260)**
   - **Categories**: Machshava
-  - **Episodes**: 86 (audio)
+  - **Episodes**: 99 (audio)
 
 
 ### R Reuven Leuchter (66 episodes)
@@ -7755,7 +8205,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 26 (audio)
 
 
-### R Reuven Leuchter הרב לויכטר (954 episodes)
+### R Reuven Leuchter הרב לויכטר (1,014 episodes)
 
 - **[Chumash-Rashi: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_13625)**
   - **Categories**: Parsha/Derasha
@@ -7767,14 +8217,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Rav Leuchter Last Vaadim  הרב לויכטר שיעורים אחרונים: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_20421)**
   - **Categories**: Musar
-  - **Episodes**: 831 (audio)
+  - **Episodes**: 891 (audio)
 
 - **[Thursday Night Vaad: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_16024)**
   - **Categories**: Musar
   - **Episodes**: 83 (audio)
 
 
-### R Reuven Mann;R Dr. Tzvi Hersh Weinreb;R Dr. Gidon Rothstein;R Eric Levy;R Menachem Leibtag;R Yitzchak Etshalom;R Jack Abramowitz (382 episodes)
+### R Reuven Mann;R Yitzchak Etshalom;R Eric Levy;R Dr. Tzvi Hersh Weinreb;R Menachem Leibtag;R Dr. Gidon Rothstein;R Jack Abramowitz (382 episodes)
 
 - **[Shnayim Mikra](https://torahapp.org/share/p/OU_12)**
   - **Categories**: Parsha/Shnayim Mikra
@@ -7788,7 +8238,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 39 ()
 
 
-### R Reuven Spolter (3,347 episodes)
+### R Reuven Spolter (3,647 episodes)
 
 - **[All: R Reuven Spolter](https://torahapp.org/share/p/YU_80458_all)**
   - **Categories**: YUTorah Teacher
@@ -7796,14 +8246,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Mishnah Yomit in Video - Two Mishnayot Each Day from the Mishnah Project: R Reuven Spolter](https://torahapp.org/share/p/3P_r_reuven_spolter_mishnah_yomit)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 2533 (audio)
+  - **Episodes**: 2833 (audio)
 
 
-### R Reuven Taragin (2,112 episodes)
+### R Reuven Taragin (2,155 episodes)
 
 - **[All: R Reuven Taragin](https://torahapp.org/share/p/YU_80274_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1970 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, audio/wma, text/html, video/flv, video/mp4)
+  - **Episodes**: 2013 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, audio/wma, text/html, video/flv, video/mov, video/mp4)
 
 - **[Five-Minute-Parsha](https://torahapp.org/share/p/OU_3977)**
   - **Categories**: Parsha/Derasha
@@ -7825,6 +8275,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 68 (audio, video)
 
 
+### R Richard Hidary (2,220 episodes)
+
+- **[R Richard Hidary: ShiurBank](https://torahapp.org/share/p/SB_richard-hidary)**
+  - **Episodes**: 2220 (audio)
+
+
 ### R Robbie Schrier (82 episodes)
 
 - **[All: R Robbie Schrier](https://torahapp.org/share/p/YU_82362_all)**
@@ -7832,11 +8288,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 82 (application/msword, application/pdf, audio/mp3, video/mp4)
 
 
-### R Robby Charnoff (572 episodes)
+### R Robby Charnoff (573 episodes)
 
 - **[All: R Robby Charnoff](https://torahapp.org/share/p/YU_82272_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 572 (audio/mp3)
+  - **Episodes**: 573 (audio/mp3)
 
 
 ### R Robert Shur (122 episodes)
@@ -7854,43 +8310,43 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 138 (audio)
 
 
-### R Ryan Levian (1,268 episodes)
+### R Ryan Levian (1,421 episodes)
 
 - **[All: R Ryan Levian](https://torahapp.org/share/p/YU_83536_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1268 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 1421 (audio/m4a, audio/mp3, audio/mp4, video/mp4)
 
 
-### R S Horowitz (1,337 episodes)
+### R S Horowitz (1,468 episodes)
 
 - **[Gemara Markings Daf Yomi: R S Horowitz](https://torahapp.org/share/p/TC_38541)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 1337 (audio)
+  - **Episodes**: 1468 (audio)
 
 
-### R Sammy Bergman (435 episodes)
+### R Sammy Bergman (452 episodes)
 
 - **[All: R Sammy Bergman](https://torahapp.org/share/p/YU_83185_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 435 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 452 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Sariel Malitzky (741 episodes)
+### R Sariel Malitzky (831 episodes)
 
 - **[All: R Sariel Malitzky](https://torahapp.org/share/p/YU_82287_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 741 (audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 831 (application/pdf, audio/m4a, audio/mp3, unknown/, video/mp4)
 
 
-### R Scott Kahn (403 episodes)
+### R Scott Kahn (459 episodes)
 
 - **[Intimate Judaism: R Scott Kahn](https://torahapp.org/share/p/3P_r_scott_kahn_intimate_judaism)**
   - **Categories**: Machshava/Interview/Relationships
-  - **Episodes**: 81 (audio)
+  - **Episodes**: 85 (audio)
 
 - **[Orthodox Conundrum: R Scott Kahn](https://torahapp.org/share/p/3P_r_scott_kahn_conundrum)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 300 (audio)
+  - **Episodes**: 352 (audio)
 
 - **[The Maimonides Minute: R Scott Kahn](https://torahapp.org/share/p/3P_r_scott_kahn_maimonides)**
   - **Categories**: Halacha/Rambam
@@ -7912,18 +8368,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 77 (application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Shabsi Hess (1,314 episodes)
+### R Shabsi Hess (1,426 episodes)
 
 - **[Rabbi Shabsi Hess Gemara & Rashi](https://torahapp.org/share/p/OU_6998)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 1314 (video)
+  - **Episodes**: 1426 (video)
 
 
-### R Shai Finkelstein (285 episodes)
+### R Shai Finkelstein (294 episodes)
 
 - **[Unlocking the Messages in Chazal](https://torahapp.org/share/p/OU_3840)**
   - **Categories**: Machshava
-  - **Episodes**: 285 (audio, video)
+  - **Episodes**: 294 (audio, video)
+
+
+### R Shai Kaminetzky (127 episodes)
+
+- **[All: R Shai Kaminetzky](https://torahapp.org/share/p/YU_83512_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 127 (application/pdf, audio/mp3)
 
 
 ### R Shais Avraham Horowitz (17 episodes)
@@ -7950,11 +8413,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 79 (audio)
 
 
-### R Shalom Rosner (9,575 episodes)
+### R Shalom Menachem Wohlgelernter (292 episodes)
+
+- **[Kelomar - Chumash Rashi Clarified](https://torahapp.org/share/p/OU_9968)**
+  - **Categories**: Parsha/Shnayim Mikra
+  - **Episodes**: 292 (audio, video)
+
+
+### R Shalom Rosner (9,794 episodes)
 
 - **[All: R Shalom Rosner](https://torahapp.org/share/p/YU_80263_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2569 (application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 2577 (application/pdf, audio/m4a, audio/mp3, text/html, unknown/, video/flv, video/mp4)
 
 - **[Daf Biyun with Rabbi Rosner](https://torahapp.org/share/p/OU_2906)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
@@ -7970,15 +8440,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Nach Yomi with Rabbi Shalom Rosner](https://torahapp.org/share/p/OU_8194)**
   - **Categories**: Nach
-  - **Episodes**: 633 (audio)
+  - **Episodes**: 651 (audio)
 
 - **[Rabbi Rosner on Nach](https://torahapp.org/share/p/OU_3746)**
   - **Categories**: Nach/Shiur
-  - **Episodes**: 60 (audio)
+  - **Episodes**: 72 (audio)
 
 - **[Rabbi Shalom Rosner on The Parsha](https://torahapp.org/share/p/OU_6)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 808 (audio, video)
+  - **Episodes**: 828 (audio, video)
 
 - **[Sefer Hamitzvot](https://torahapp.org/share/p/OU_151)**
   - **Categories**: Mitzvot
@@ -7992,17 +8462,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Yerushalmi With Rabbi Shalom Rosner](https://torahapp.org/share/p/OU_6076)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 1357 (audio)
+  - **Episodes**: 1518 (audio)
 
 
-### R Shalom Rosner;R Yosef Grossman (130 episodes)
+### R Shalom Rosner;R Yosef Grossman (131 episodes)
 
 - **[Talmud Yerushalmi](https://torahapp.org/share/p/OU_2917)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 130 (audio, video)
+  - **Episodes**: 131 (audio, video)
 
 
-### R Shaul Aryeh Rosenberg (134 episodes)
+### R Shamai Wahrman (139 episodes)
+
+- **[All: R Shamai Wahrman](https://torahapp.org/share/p/YU_83885_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 139 (audio/mp3, video/mp4)
+
+
+### R Shaul Aryeh Rosenberg (150 episodes)
 
 - **[Megillas Esther Explained](https://torahapp.org/share/p/OU_5314)**
   - **Categories**: Nach/Kesuvim/Esther
@@ -8011,7 +8488,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Pondering The Parsha with Rabbi Shaul Aryeh Rosenberg](https://torahapp.org/share/p/OU_7863)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 124 (audio)
+  - **Episodes**: 140 (audio)
 
 
 ### R Shaul Aryeh Rosenberg;All Parsha Initiative (403 episodes)
@@ -8021,38 +8498,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 403 (audio)
 
 
-### R Shaul Robinson;HaR Mordechai Finkelman;R Mayer Twersky;R Dovid Goldwasser;R Aharon Kahn;HaR Noach Isaac Oelbaum;R Eli Mansour;R Moshe Schwerd;R Moshe Weinberger;OU Staff (13 episodes)
-
-- **[Tefillah Workshop](https://torahapp.org/share/p/OU_131)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 13 (audio, video)
-
-
-### R Shay Schachter (2,081 episodes)
+### R Shay Schachter (2,127 episodes)
 
 - **[All: R Shay Schachter](https://torahapp.org/share/p/YU_81522_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2081 (application/msword, application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 2127 (application/msword, application/pdf, audio/mp3, audio/mp4, text/html, video/flv, video/mp4)
 
 
-### R Shay Schachter;R Dr. Tzvi Hersh Weinreb;R David Aaron;Lori Palatnik;Yaffa Palti;R Ilan Feldman;R Moshe Schochet;R Yisroel Isaacs;Ruchi Koval;R Dov Zinger;R Michael Taubes;Slovie Jungreis-Wolff;R Larry Rothwachs;R Chaim Marcus;R Gershon Albert;R Derek Gormin;R Menachem Goldberger;R Moshe Hauer, zt"l;R Aryeh Lebowitz;R Dr. Josh Joseph;R Ariel Shoshan;Jaclyn Sova;R Shmuel Silber;Shifra Rabenstein;R Efrem Goldberg;R Ahron Lopiansky (89 episodes)
-
-- **[B'himatzo](https://torahapp.org/share/p/OU_5776)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 89 (video)
-
-
-### R Shaya Katz (3,012 episodes)
+### R Shaya Katz (3,181 episodes)
 
 - **[All: R Shaya Katz](https://torahapp.org/share/p/YU_83164_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3012 (audio/m4a, audio/mp3)
+  - **Episodes**: 3181 (audio/m4a, audio/mp3)
 
 - **[Legends and Lessons: R Shaya Katz](https://torahapp.org/share/p/YU_83164_legends_and_lessons)**
   - **Categories**: Machshava/Jewish History/Torah Giants
-  - **Episodes**: 77 (audio/mp3)
+  - **Episodes**: 82 (audio/mp3)
 
 - **[Mishlei and Modern Psychology: R Shaya Katz](https://torahapp.org/share/p/YU_83164_mishlei_and_modern_psychology)**
   - **Categories**: Machshava, Nach/Kesuvim/Mishlei
@@ -8060,7 +8521,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 123 (audio/mp3)
 
 - **[Peshischa on the Parsha: R Shaya Katz](https://torahapp.org/share/p/YU_83164_peshischa_on_the_parsha)**
-  - **Episodes**: 272 (audio/mp3)
+  - **Episodes**: 288 (audio/mp3)
 
 
 ### R Shaya Sussman (518 episodes)
@@ -8070,25 +8531,38 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 518 (application/pdf)
 
 
-### R Shimmy Steinmetz (133 episodes)
+### R Shimmy Steinmetz (154 episodes)
 
 - **[All: R Shimmy Steinmetz](https://torahapp.org/share/p/YU_83509_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 133 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 154 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Shimon Isaacson (1,338 episodes)
+### R Shimon Felder (87 episodes)
+
+- **[R Shimon Felder: ShiurBank](https://torahapp.org/share/p/SB_shimon-felder)**
+  - **Categories**: Holidays, Musar, Parsha
+  - **Episodes**: 87 (audio)
+
+
+### R Shimon Grunin (16 episodes)
+
+- **[R Shimon Grunin: ShiurBank](https://torahapp.org/share/p/SB_shimon-grunin)**
+  - **Episodes**: 16 (audio)
+
+
+### R Shimon Isaacson (1,401 episodes)
 
 - **[All: R Shimon Isaacson](https://torahapp.org/share/p/YU_80423_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1338 (audio/mp3, audio/wav, text/html, video/flv, video/mp4)
+  - **Episodes**: 1401 (audio/mp3, audio/mp4, audio/wav, text/html, video/flv, video/mp4)
 
 
-### R Shimon Schenker (75 episodes)
+### R Shimon Schenker (76 episodes)
 
 - **[All: R Shimon Schenker](https://torahapp.org/share/p/YU_82500_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 75 (application/pdf, audio/mp3)
+  - **Episodes**: 76 (application/pdf, audio/mp3)
 
 
 ### R Shimon Spitzer (36 episodes)
@@ -8098,18 +8572,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 36 (audio, video)
 
 
-### R Shimon Spitzer;R Moshe Chaim Kahan (488 episodes)
+### R Shimon Spitzer;R Moshe Chaim Kahan (589 episodes)
 
 - **[Rabbi Moshe Chaim Kahan Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8703)**
   - **Categories**: Halacha
-  - **Episodes**: 488 (video)
+  - **Episodes**: 589 (video)
 
 
-### R Shimshon Nadel (178 episodes)
+### R Shimshon Nadel (182 episodes)
 
 - **[All: R Shimshon Nadel](https://torahapp.org/share/p/YU_82883_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 84 (application/pdf, audio/mp3)
+  - **Episodes**: 88 (application/pdf, audio/mp3)
 
 - **[Halacha and Medina](https://torahapp.org/share/p/OU_4076)**
   - **Categories**: Halacha
@@ -8120,11 +8594,29 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 7 (video)
 
 
-### R Shloime Schwartzberg (5,831 episodes)
+### R Shloime Balsam (2,654 episodes)
+
+- **[R Shloime Balsam: ShiurBank](https://torahapp.org/share/p/SB_shloime-balsam)**
+  - **Episodes**: 2654 (audio)
+
+
+### R Shloime Greenberger (11 episodes)
+
+- **[R Shloime Greenberger: ShiurBank](https://torahapp.org/share/p/SB_shloime-greenberger)**
+  - **Episodes**: 11 (audio)
+
+
+### R Shloime Halberstam (2 episodes)
+
+- **[R Shloime Halberstam: ShiurBank](https://torahapp.org/share/p/SB_shloime-halberstam)**
+  - **Episodes**: 2 (audio)
+
+
+### R Shloime Schwartzberg (5,862 episodes)
 
 - **[Daf Hachaim Daf Yomi](https://torahapp.org/share/p/OU_3996)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2691 (audio)
+  - **Episodes**: 2690 (audio)
 
 - **[Daf Hachaim Intro](https://torahapp.org/share/p/OU_3995)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
@@ -8133,7 +8625,28 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Rabbi Shloime Schwartzberg Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8567)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 522 (audio)
+  - **Episodes**: 554 (audio)
+
+
+### R Shloime Schwartzberg;Daf Hachaim (2,640 episodes)
+
+- **[Daf Hachaim Review](https://torahapp.org/share/p/OU_3997)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Recap
+  - **Episodes**: 2640 (video)
+
+
+### R Shloime Schwartzberg;R Moshe Schwed;R Chaim Jachter;Dr. Henry Abramson;Eruv Network;R Yosef Jacobovits (35 episodes)
+
+- **[Bringing Eruvin To Life](https://torahapp.org/share/p/OU_4080)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 35 (video)
+
+
+### R Shloime Schwartzberg;R Shloimy Schwartzberg (2,574 episodes)
+
+- **[Tosafos with Rabbi Schwartzberg](https://torahapp.org/share/p/OU_4051)**
+  - **Categories**: Talmud Bavli/Daf Yomi/Iyun
+  - **Episodes**: 2574 (audio, video)
 
 
 ### R Shloimy Greenwald (869 episodes)
@@ -8191,18 +8704,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 98 (audio)
 
 
-### R Shloimy Schwartzberg;R Shloime Schwartzberg (2,556 episodes)
+### R Shloimy Halpern (590 episodes)
 
-- **[Tosafos with Rabbi Schwartzberg](https://torahapp.org/share/p/OU_4051)**
-  - **Categories**: Talmud Bavli/Daf Yomi/Iyun
-  - **Episodes**: 2556 (audio, video)
+- **[R Shloimy Halpern: ShiurBank](https://torahapp.org/share/p/SB_shloimy-halpern)**
+  - **Categories**: Holidays, Parsha
+  - **Episodes**: 590 (audio)
 
 
-### R Shlomo Cynamon (513 episodes)
+### R Shlomo Cynamon (596 episodes)
 
 - **[Amud Hayomi with Rabbi Shlomo Cynamon](https://torahapp.org/share/p/OU_7630)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 513 (audio, video)
+  - **Episodes**: 596 (audio, video)
 
 
 ### R Shlomo Einhorn (769 episodes)
@@ -8212,11 +8725,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 769 (application/pdf, audio/mp3, text/html)
 
 
-### R Shlomo Farhi (1,400 episodes)
+### R Shlomo Eisenberg (354 episodes)
+
+- **[R Shlomo Eisenberg: ShiurBank](https://torahapp.org/share/p/SB_shlomo-eisenberg)**
+  - **Episodes**: 354 (audio)
+
+
+### R Shlomo Farhi (1,471 episodes)
 
 - **[A Torah State Of Mind](https://torahapp.org/share/p/3P_torah-state-of-mind)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 1400 (audio)
+  - **Episodes**: 1471 (audio)
 
 
 ### R Shlomo Katz (74 episodes)
@@ -8238,18 +8757,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1791 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Shlomo Weissmann (131 episodes)
+### R Shlomo Weissmann (135 episodes)
 
 - **[All: R Shlomo Weissmann](https://torahapp.org/share/p/YU_81164_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 131 (application/pdf, audio/mp3)
+  - **Episodes**: 135 (application/pdf, audio/mp3)
 
 
-### R Shlomo Yosef Zevin (50 episodes)
+### R Shlomo Yosef Zevin (65 episodes)
 
 - **[Jewish Stories Podcast: Chabad.org: R Shlomo Yosef Zevin](https://torahapp.org/share/p/ch_jewish_stories)**
   - **Categories**: Chasidus/Stories
-  - **Episodes**: 50 (audio)
+  - **Episodes**: 65 (audio)
 
 
 ### R Shlomo Zuckier (126 episodes)
@@ -8259,25 +8778,29 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 126 (application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Shmuel  Abramowitz (525 episodes)
+### R Shmuel  Abramowitz (527 episodes)
 
 - **[Mishnah: R Shmuel  Abramowitz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_abramowitz)**
   - **Categories**: Mishnah
-  - **Episodes**: 525 (audio)
+  - **Episodes**: 527 (audio)
 
 
-### R Shmuel Bernath (4,482 episodes)
+### R Shmuel Bernath (4,788 episodes)
 
 - **[Daf Yomi with Rabbi Bernath](https://torahapp.org/share/p/OU_4067)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 4482 (audio)
+  - **Episodes**: 4788 (audio)
 
 
-### R Shmuel Goldin (36 episodes)
+### R Shmuel Goldin (67 episodes)
 
 - **[Chumash B'Iyun](https://torahapp.org/share/p/OU_9506)**
   - **Categories**: Parsha
   - **Episodes**: 23 (video)
+
+- **[Pshat in the Parsha](https://torahapp.org/share/p/OU_10100)**
+  - **Categories**: Parsha
+  - **Episodes**: 31 (video)
 
 - **[Sefer Bereishit b'Iyun](https://torahapp.org/share/p/OU_7996)**
   - **Categories**: Parsha/Derasha
@@ -8291,11 +8814,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 149 (audio, video)
 
 
-### R Shmuel Herzfeld (801 episodes)
+### R Shmuel Herzfeld (1,054 episodes)
 
 - **[5-Minute Daf Yomi with Rabbi Shmuel Herzfeld](https://torahapp.org/share/p/3P_r_shmuel_herzfeld_5_min_daf)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 801 (audio)
+  - **Episodes**: 1054 (audio)
 
 
 ### R Shmuel Ismach (97 episodes)
@@ -8305,11 +8828,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 97 (audio)
 
 
-### R Shmuel Lesher (381 episodes)
+### R Shmuel Lesher (432 episodes)
 
 - **[All: R Shmuel Lesher](https://torahapp.org/share/p/YU_83081_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 381 (application/pdf, audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 432 (application/pdf, audio/m4a, audio/mp3, video/mp4)
 
 
 ### R Shmuel Marcus (283 episodes)
@@ -8340,7 +8863,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 122 (audio/mp3, video/flv)
 
 
-### R Shmuel Silber (624 episodes)
+### R Shmuel Ross (66 episodes)
+
+- **[All: R Shmuel Ross](https://torahapp.org/share/p/YU_83974_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 66 (audio/mp3, audio/mp4, video/mp4)
+
+
+### R Shmuel Silber (646 episodes)
 
 - **[Likutei Moharan](https://torahapp.org/share/p/OU_3860)**
   - **Categories**: Chasidus/Likutei Moharan, Parsha/Meforshim
@@ -8362,7 +8892,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Virtual Drasha with Rabbi Shmuel Silber](https://torahapp.org/share/p/OU_5710)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 196 (video)
+  - **Episodes**: 218 (video)
 
 
 ### R Shmuel Silber;R Mendel Kessin (88 episodes)
@@ -8380,7 +8910,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 132 (application/msword, audio/mp3)
 
 
-### R Shmuel Wise (1,509 episodes)
+### R Shmuel Wise (1,676 episodes)
 
 - **[Daf Yomi B'Iyun - Real Clear Daf](https://torahapp.org/share/p/OU_3814)**
   - **Categories**: Talmud Bavli/Daf Yomi/Iyun
@@ -8388,11 +8918,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Mishnah: R Shmuel Wise: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_wise)**
   - **Categories**: Mishnah
-  - **Episodes**: 1432 (audio, video)
+  - **Episodes**: 1599 (audio, video)
 
 - **[Q&A Daf Yomi Review - Real Clear Daf](https://torahapp.org/share/p/OU_3831)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
   - **Episodes**: 64 ()
+
+
+### R Shmuel Zucker (18 episodes)
+
+- **[The Inner Depths of the Parsha](https://torahapp.org/share/p/OU_10103)**
+  - **Categories**: Parsha/Extra
+  - **Episodes**: 18 (video)
 
 
 ### R Shnayor Burton (497 episodes)
@@ -8409,7 +8946,31 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 325 (audio)
 
 
-### R Shua Katz (990 episodes)
+### R Sholom Ahron Ehrenfeld (English) (1,043 episodes)
+
+- **[R Sholom Ahron Ehrenfeld (English): ShiurBank](https://torahapp.org/share/p/SB_sholom-ahron-ehrenfeld)**
+  - **Episodes**: 1043 (audio)
+
+
+### R Sholom Ahron Ehrenfeld (Hebrew) (166 episodes)
+
+- **[R Sholom Ahron Ehrenfeld (Hebrew): ShiurBank](https://torahapp.org/share/p/SB_sholom-ahron-ehrenfeld-hebrew)**
+  - **Episodes**: 166 (audio)
+
+
+### R Sholom Ahron Ehrenfeld (Yiddish) (452 episodes)
+
+- **[R Sholom Ahron Ehrenfeld (Yiddish): ShiurBank](https://torahapp.org/share/p/SB_sholom-ahron-ehrenfeld-yiddish)**
+  - **Episodes**: 452 (audio)
+
+
+### R Shraga Neuberger (3 episodes)
+
+- **[R Shraga Neuberger: ShiurBank](https://torahapp.org/share/p/SB_shraga-neuberger)**
+  - **Episodes**: 3 (audio)
+
+
+### R Shua Katz (1,090 episodes)
 
 - **[48 Kinyanei Torah: R Shua Katz](https://torahapp.org/share/p/YU_82342_48_kinyanei_torah)**
   - **Categories**: Holidays/Shavous
@@ -8417,12 +8978,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Shua Katz](https://torahapp.org/share/p/YU_82342_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 990 (application/pdf, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 1090 (application/pdf, audio/mp3, audio/mp4, unknown/, video/mp4)
 
 - **[Dirshu Mishna Berura Yomi: R Shua Katz](https://torahapp.org/share/p/YU_82342_dirshu_mishna_berura_yomi)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 676 (audio/mp3, video/mp4)
+  - **Episodes**: 742 (application/pdf, audio/mp3, audio/mp4, video/mp4)
 
 - **[The Halachos of Cooking on Yom Tov: R Shua Katz](https://torahapp.org/share/p/YU_82342_the_halachos_of_cooking_on_yom_tov)**
   - **Episodes**: 2 (audio/mp3)
@@ -8431,18 +8992,27 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 80 (audio/mp3, video/mp4)
 
 
-### R Simi Lerner (107 episodes)
+### R Simcha Fisch (27 episodes)
+
+- **[R Simcha Fisch: ShiurBank](https://torahapp.org/share/p/SB_simcha-fisch)**
+  - **Episodes**: 27 (audio)
+
+
+### R Simi Lerner (116 episodes)
 
 - **[Horeb](https://torahapp.org/share/p/OU_4128)**
   - **Categories**: Machshava
-  - **Episodes**: 107 (audio)
+  - **Episodes**: 116 (audio)
 
 
-### R Simon Basalely (246 episodes)
+### R Simon Basalely (753 episodes)
 
 - **[All: R Simon Basalely](https://torahapp.org/share/p/YU_81368_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 246 (application/pdf, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 256 (application/pdf, audio/mp3, text/html, video/mp4)
+
+- **[R Simon Basalely: ShiurBank](https://torahapp.org/share/p/SB_simon-basalely)**
+  - **Episodes**: 497 (audio)
 
 
 ### R Simon Jacobson (105 episodes)
@@ -8452,18 +9022,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 105 (audio)
 
 
-### R Simon Wolf (4,902 episodes)
+### R Simon Wolf (4,925 episodes)
 
 - **[All: R Simon Wolf](https://torahapp.org/share/p/YU_81705_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 4902 (application/msword, application/pdf, audio/mp3, text/ppt)
+  - **Episodes**: 4925 (application/msword, application/pdf, audio/mp3, text/ppt)
 
 
-### R Sruly Bornstein (4,747 episodes)
+### R Sruly Bornstein (9,891 episodes)
 
 - **[Daf Yomi with Rabbi Bornstein](https://torahapp.org/share/p/OU_4045)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2650 (audio, video)
+  - **Episodes**: 2682 (audio, video)
+
+- **[R Sruly Bornstein: ShiurBank](https://torahapp.org/share/p/SB_sruly-bornstein)**
+  - **Episodes**: 5000 (audio)
 
 - **[Rabbi Sruly Bornstein on the Mishnah](https://torahapp.org/share/p/OU_5116)**
   - **Categories**: Mishnah/Mishnah Yomi
@@ -8471,21 +9044,28 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Reid Bites](https://torahapp.org/share/p/OU_4258)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 1968 (audio, video)
+  - **Episodes**: 2080 (audio, video)
 
 - **[The Incredible Bracha of Mishna Yomi](https://torahapp.org/share/p/OU_5249)**
   - **Categories**: Mishnah/Select Topics
   - **Episodes**: 1 (video)
 
 
-### R Stephen Knapp (68 episodes)
+### R Stephen Knapp (80 episodes)
 
 - **[All: R Stephen Knapp](https://torahapp.org/share/p/YU_83790_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 68 (application/pdf, audio/mp3)
+  - **Episodes**: 80 (application/pdf, audio/mp3)
 
 
-### R Steven Pruzansky (498 episodes)
+### R Steven Miodownik (97 episodes)
+
+- **[All: R Steven Miodownik](https://torahapp.org/share/p/YU_83813_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 97 (audio/mp3)
+
+
+### R Steven Pruzansky (502 episodes)
 
 - **[2000 Years The Jewish Odyssey: R Steven Pruzansky](https://torahapp.org/share/p/YU_80132_2000_years_the_jewish_odyssey)**
   - **Categories**: Machshava/Jewish History
@@ -8493,7 +9073,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Steven Pruzansky](https://torahapp.org/share/p/YU_80132_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 498 (audio/m4a, audio/mp3, text/html)
+  - **Episodes**: 502 (audio/m4a, audio/mp3, text/html)
 
 - **[Great Decisions: R Steven Pruzansky](https://torahapp.org/share/p/YU_80132_great_decisions)**
   - **Categories**: Machshava/Jewish History
@@ -8537,6 +9117,27 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 41 (audio)
 
 
+### R Steven Weil;R David Rabhan;R Shlomo Horwitz;Nathan Safran;R Avi Kilimnick;R Etiel Goldwicht;R Amnon Bazak;R Pinny Roth;Dena Freundlich;R Asher Brander;Steven Genack;R Eliyahu Safran;R Aaron Goldscheider;R Reuven Tradburks;R James Kennard;R Shimshon Nadel;Barry Yaffe;R Azarya Berzon;R Dr. Tzvi Hersh Weinreb;R Dr. Yitzchak Breitowitz;R Chaim Ilson;Pearl Borow;Michal Horowitz;R Meir Goldwicht;R Eli Ozarowski;R Dr. Aaron Adler;R Yossi Goldin;Leah Feinberg;R Dr. Alan Kimche;Aviva Orlian;R Neil Winkler;Shlomo Schwartz;R Hershel Schachter;R Jack Abramowitz (365 episodes)
+
+- **[Parsha from OU](https://torahapp.org/share/p/OU_3111)**
+  - **Categories**: Parsha/Derasha
+  - **Episodes**: 365 (audio, video)
+
+
+### R Steven Weil;R Michael Rosensweig;Rebbitzin Tziporah Heller;R Dr. Jacob J. Schacter;R Yisrael Cohn;R Azarya Berzon;R Dr. Yitzchak Breitowitz;Pearl Borow;Rabbanit Shani Taragin;R Lord Jonathan Sacks ztz"l;Laurie Novick (12 episodes)
+
+- **[Jerusalem](https://torahapp.org/share/p/OU_3825)**
+  - **Categories**: Machshava
+  - **Episodes**: 12 (audio, video)
+
+
+### R Steven Weil;Sivan Rahav Meir;R Eli Mansour;R Hayyim Angel;R Yosef Adler;R Shalom Rosner;R Dr. Tzvi Hersh Weinreb;R Yosef Zvi Rimon (9 episodes)
+
+- **[Torah New York: Israel](https://torahapp.org/share/p/OU_3809)**
+  - **Categories**: Machshava
+  - **Episodes**: 9 (video)
+
+
 ### R Stevie Haber (1,094 episodes)
 
 - **[Daf Yomi By Rabbi Stevie Haber](https://torahapp.org/share/p/3P_r-stevie-haber-daf)**
@@ -8544,11 +9145,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1094 (audio)
 
 
-### R Tanchum Cohen (2,365 episodes)
+### R Tanchum Cohen (2,403 episodes)
 
 - **[All: R Tanchum Cohen](https://torahapp.org/share/p/YU_80042_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2365 (application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 2403 (application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
 
 
 ### R Todd Berman (179 episodes)
@@ -8565,25 +9166,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 80 (audio/mp3)
 
 
-### R Tzachi Diamond (126 episodes)
+### R Tzachi Diamond (146 episodes)
 
 - **[All: R Tzachi Diamond](https://torahapp.org/share/p/YU_83761_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 126 (audio/m4a, audio/mp3)
+  - **Episodes**: 146 (audio/mp3)
 
 
-### R Tzvi Benoff (774 episodes)
+### R Tzvi Benoff (937 episodes)
 
 - **[All: R Tzvi Benoff](https://torahapp.org/share/p/YU_83239_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 606 (application/msword, application/pdf, audio/m4a, audio/mp3, unknown/, video/mp4)
+  - **Episodes**: 659 (application/msword, application/pdf, audio/m4a, audio/mp3, unknown/, video/mp4)
 
 - **[Nach Yomi: R Tzvi Benoff](https://torahapp.org/share/p/TC_74624)**
   - **Categories**: Nach/Shiur
-  - **Episodes**: 168 (audio)
+  - **Episodes**: 278 (audio)
 
 
-### R Tzvi Mordechai Feldheim (200 episodes)
+### R Tzvi Kramer (2 episodes)
+
+- **[R Tzvi Kramer: ShiurBank](https://torahapp.org/share/p/SB_tzvi-kramer)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 2 (audio)
+
+
+### R Tzvi Mordechai Feldheim (213 episodes)
 
 - **[The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744)**
   - **Categories**: Holidays, Musar, Parsha/Derasha
@@ -8591,7 +9199,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Torah for The Week: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30762)**
   - **Categories**: Holidays, Parsha/Derasha
-  - **Episodes**: 166 (audio)
+  - **Episodes**: 179 (audio)
 
 
 ### R Tzvi Sinensky (369 episodes)
@@ -8601,12 +9209,23 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 369 (application/pdf, audio/mp3, text/html)
 
 
-### R Tzvi Yaakov Stein (605 episodes)
+### R Tzvi Yaakov Stein (650 episodes)
 
 - **[Rabbi Tzvi Yaakov Stein KSA](https://torahapp.org/share/p/OU_9473)**
   - **Categories**: Halacha/Kitzur Shulchan Arukh
   - **Books**: Kitzur Shulchan Arukh
-  - **Episodes**: 605 (audio)
+  - **Episodes**: 650 (audio)
+
+
+### R Uren Reich (23 episodes)
+
+- **[Chasam Sofer with Rabbi Uren Reich](https://torahapp.org/share/p/OU_10794)**
+  - **Categories**: Parsha/Meforshim
+  - **Episodes**: 11 (audio)
+
+- **[Meshech Chochma with Rabbi Uren Reich](https://torahapp.org/share/p/OU_10793)**
+  - **Categories**: Parsha/Meforshim
+  - **Episodes**: 12 (audio)
 
 
 ### R Uri Orlian (1,156 episodes)
@@ -8616,11 +9235,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1156 (application/pdf, audio/m4a, audio/mp3, text/html)
 
 
-### R Uri Yehuda Greenspan (398 episodes)
+### R Uri Yehuda Greenspan (464 episodes)
 
 - **[Rabbi Uri Yehuda Greenspan on Halacha](https://torahapp.org/share/p/OU_8525)**
   - **Categories**: Halacha
-  - **Episodes**: 398 (video)
+  - **Episodes**: 464 (video)
 
 
 ### R Usher Smith (5 episodes)
@@ -8642,11 +9261,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 48 ()
 
 
-### R Yaacov Feit (80 episodes)
+### R Yaacov Feit (94 episodes)
 
 - **[All: R Yaacov Feit](https://torahapp.org/share/p/YU_80410_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 80 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 94 (application/pdf, audio/mp3, text/html)
 
 
 ### R Yaacov Haber (807 episodes)
@@ -8668,32 +9287,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 113 ()
 
 
-### R Yaacov Thaler (2,067 episodes)
+### R Yaacov Thaler (2,130 episodes)
 
 - **[All: R Yaacov Thaler](https://torahapp.org/share/p/YU_80519_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2067 (audio/mp3)
+  - **Episodes**: 2130 (audio/mp3)
 
 
-### R Yaakov B. Neuburger (2,078 episodes)
+### R Yaakov B. Neuburger (2,182 episodes)
 
 - **[All: R Yaakov B. Neuburger](https://torahapp.org/share/p/YU_80124_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2078 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 2182 (application/pdf, audio/m4a, audio/mp3, audio/mp4, video/flv, video/mp4)
 
 
-### R Yaakov Gibber (483 episodes)
+### R Yaakov Gibber (484 episodes)
 
 - **[All: R Yaakov Gibber](https://torahapp.org/share/p/YU_83001_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 483 (audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 484 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Yaakov Glasser (236 episodes)
+### R Yaakov Glasser (239 episodes)
 
 - **[All: R Yaakov Glasser](https://torahapp.org/share/p/YU_82133_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 236 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 239 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
 ### R Yaakov Hoffman (296 episodes)
@@ -8703,11 +9322,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 296 (audio/mp3)
 
 
-### R Yaakov Jungreis (534 episodes)
+### R Yaakov Jungreis (594 episodes)
 
 - **[Rabbi Yaakov Jungreis Amud Shiur](https://torahapp.org/share/p/OU_8458)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
-  - **Episodes**: 534 (video)
+  - **Episodes**: 594 (video)
 
 
 ### R Yaakov Klein (84 episodes)
@@ -8724,21 +9343,28 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 100 (audio)
 
 
-### R Yaakov Moshe Katz (1,071 episodes)
+### R Yaakov Moshe Katz (1,120 episodes)
 
 - **[Rabbi Yaakov Moshe Katz Iyun Shiur](https://torahapp.org/share/p/OU_5809)**
   - **Categories**: Talmud Bavli/Amud Yomi/Iyun
-  - **Episodes**: 1071 (video)
+  - **Episodes**: 1120 (video)
 
 
-### R Yaakov Nagel (4,005 episodes)
+### R Yaakov Nagel (4,227 episodes)
 
 - **[Daf Yomi: Rabbi Yaakov Nagel](https://torahapp.org/share/p/3P_torch_r_yaakov_nagel_daf_yomi)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 4005 (audio)
+  - **Episodes**: 4227 (audio)
 
 
-### R Yaakov Trump (3,687 episodes)
+### R Yaakov Thaler (5 episodes)
+
+- **[R Yaakov Thaler: ShiurBank](https://torahapp.org/share/p/SB_yaakov-thaler)**
+  - **Categories**: Parsha
+  - **Episodes**: 5 (audio)
+
+
+### R Yaakov Trump (3,712 episodes)
 
 - **[Aliyah Outlines](https://torahapp.org/share/p/OU_4134)**
   - **Categories**: Parsha/Shnayim Mikra
@@ -8746,7 +9372,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[All: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2104 (application/pdf, audio/mp3, unknown/, video/flv, video/mp4)
+  - **Episodes**: 2129 (application/pdf, audio/m4a, audio/mp3, unknown/, video/flv, video/mp4)
 
 - **[Epilogues - Overview of the Weekly Haftorah](https://torahapp.org/share/p/OU_5644)**
   - **Categories**: Parsha/Haftorah
@@ -8778,18 +9404,24 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 16 (audio/mp3)
 
 
-### R Yaakov Werblowsky (107 episodes)
+### R Yaakov Werblowsky (175 episodes)
 
 - **[All: R Yaakov Werblowsky](https://torahapp.org/share/p/YU_80258_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 107 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 108 (application/pdf, audio/mp3, text/html, video/flv)
+
+- **[R Yaakov Werblowsky: ShiurBank](https://torahapp.org/share/p/SB_yaakov-werblowsky)**
+  - **Episodes**: 67 (audio)
 
 
-### R Yaakov Wolbe (2,157 episodes)
+### R Yaakov Wolbe (4,049 episodes)
+
+- **[R Yaakov Wolbe: ShiurBank](https://torahapp.org/share/p/SB_yaakov-wolbe)**
+  - **Episodes**: 1821 (audio)
 
 - **[The Ethics Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_pirkeiavos)**
   - **Categories**: Mishnah/Pirkei Avot
-  - **Episodes**: 314 (audio)
+  - **Episodes**: 371 (audio)
 
 - **[The Jewish History Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_jewish_history)**
   - **Categories**: Machshava/Jewish History
@@ -8806,11 +9438,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[This Jewish Life with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_this_jewish_life)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 545 (audio)
+  - **Episodes**: 558 (audio)
 
 - **[Torah 101 with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_torah101)**
   - **Categories**: Machshava
-  - **Episodes**: 114 (audio)
+  - **Episodes**: 115 (audio)
 
 
 ### R Yaakov Yosef Reinman (59 episodes)
@@ -8834,28 +9466,34 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 42 (video)
 
 
-### R Yamin Goldsmith (2,713 episodes)
+### R Yakov Yosef Buxbaum (238 episodes)
+
+- **[R Yakov Yosef Buxbaum: ShiurBank](https://torahapp.org/share/p/SB_rabbi-yakov-yosef-buxbaum)**
+  - **Episodes**: 238 (audio)
+
+
+### R Yamin Goldsmith (2,898 episodes)
 
 - **[All: R Yamin Goldsmith](https://torahapp.org/share/p/YU_81972_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2713 (audio/m4a, audio/mp3, video/flv)
+  - **Episodes**: 2898 (audio/m4a, audio/mp3, video/flv)
 
 
-### R Yaniv Meirov (227 episodes)
+### R Yaniv Meirov (231 episodes)
 
 - **[Chazaq's Torah Talks](https://torahapp.org/share/p/3P_chazaq-talks)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 227 (audio)
+  - **Episodes**: 231 (audio)
 
 
-### R Yechezkel Freundlich (576 episodes)
+### R Yechezkel Freundlich (598 episodes)
 
 - **[All: R Yechezkel Freundlich](https://torahapp.org/share/p/YU_82786_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 576 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 598 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Yechezkel Hartman (4,005 episodes)
+### R Yechezkel Hartman (4,306 episodes)
 
 - **[All: R Yechezkel Hartman](https://torahapp.org/share/p/YU_82457_all)**
   - **Categories**: YUTorah Teacher
@@ -8863,11 +9501,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Short Machshava on the Daf](https://torahapp.org/share/p/OU_4102)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 2348 (application/pdf, audio, video)
+  - **Episodes**: 2501 (application/pdf, audio, video)
 
 - **[Yerushalmi with Rabbi Yechezkel Hartman](https://torahapp.org/share/p/OU_9406)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 1338 (audio)
+  - **Episodes**: 1486 (audio)
 
 
 ### R Yechezkel Yakovson (68 episodes)
@@ -8877,45 +9515,48 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 68 (audio/mp3)
 
 
-### R Yechiel Eisenstadt;All Parsha Initiative (26 episodes)
+### R Yechiel Eisenstadt;All Parsha Initiative (45 episodes)
 
 - **[The Weekly Haftarah](https://torahapp.org/share/p/OU_4071)**
   - **Categories**: Parsha/Haftorah
-  - **Episodes**: 26 (audio)
+  - **Episodes**: 45 (audio)
 
 
-### R Yechiel Morris (302 episodes)
+### R Yechiel Morris (315 episodes)
 
 - **[All: R Yechiel Morris](https://torahapp.org/share/p/YU_82985_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 302 (audio/mp3, text/html)
+  - **Episodes**: 315 (audio/mp3, text/html)
 
 
-### R Yechiel Shaffer (66 episodes)
+### R Yechiel Shaffer (104 episodes)
 
 - **[All: R Yechiel Shaffer](https://torahapp.org/share/p/YU_82492_all)**
   - **Categories**: YUTorah Teacher
   - **Episodes**: 66 (application/pdf, audio/mp3, text/jpg)
 
+- **[R Yechiel Shaffer: ShiurBank](https://torahapp.org/share/p/SB_yechiel-shaffer)**
+  - **Episodes**: 38 (audio)
 
-### R Yehoshua B. Gordon (2,365 episodes)
+
+### R Yehoshua B. Gordon (2,965 episodes)
 
 - **[Parshah With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_parshah)**
   - **Categories**: Parsha/Shnayim Mikra
-  - **Episodes**: 592 (audio)
+  - **Episodes**: 742 (audio)
 
 - **[Rambam 3 Chapters with Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_rambam3)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 - **[Rambam With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_rambam1)**
   - **Categories**: Halacha/Rambam
-  - **Episodes**: 590 (audio)
+  - **Episodes**: 740 (audio)
 
 - **[Tanya With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_tanya)**
   - **Categories**: Chasidus/Chabad/Tanya
   - **Books**: Tanya
-  - **Episodes**: 593 (audio)
+  - **Episodes**: 743 (audio)
 
 
 ### R Yehoshua Domosh (22 episodes)
@@ -8925,36 +9566,43 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 22 (audio)
 
 
-### R Yehoshua Grunstein (1,839 episodes)
+### R Yehoshua Grunstein (1,903 episodes)
 
 - **[All: R Yehoshua Grunstein](https://torahapp.org/share/p/YU_80425_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1839 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 1903 (application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Yehoshua Hartman (178 episodes)
+### R Yehoshua Hartman (185 episodes)
 
 - **[Maharal with Rabbi Hartman](https://torahapp.org/share/p/OU_4117)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 178 (video)
+  - **Episodes**: 185 (video)
 
 
-### R Yehoshua Rubenstein (2,077 episodes)
+### R Yehoshua Rubenstein (2,230 episodes)
 
 - **[All: R Yehoshua Rubenstein](https://torahapp.org/share/p/YU_82460_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 2077 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 2230 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Yehuda Balsam (3,781 episodes)
+### R Yehuda Balsam (3,792 episodes)
 
 - **[All: R Yehuda Balsam](https://torahapp.org/share/p/YU_81208_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1330 (application/pdf, audio/m4a, audio/mp3)
+  - **Episodes**: 1331 (application/pdf, audio/m4a, audio/mp3)
 
 - **[Daf Yomi Quiz](https://torahapp.org/share/p/OU_4075)**
   - **Categories**: Talmud Bavli/Daf Yomi/Recap
-  - **Episodes**: 2451 (text/quiz)
+  - **Episodes**: 2461 (text/quiz)
+
+
+### R Yehuda Davis (39 episodes)
+
+- **[R Yehuda Davis: ShiurBank](https://torahapp.org/share/p/SB_yehuda-davis)**
+  - **Categories**: Halacha/Responsa
+  - **Episodes**: 39 (audio)
 
 
 ### R Yehuda Goldschmidt (471 episodes)
@@ -8964,11 +9612,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 471 (audio/m4a, audio/mp3)
 
 
-### R Yehuda Mann (155 episodes)
+### R Yehuda Levin (32 episodes)
+
+- **[R Yehuda Levin: ShiurBank](https://torahapp.org/share/p/SB_yehuda-levin)**
+  - **Categories**: Parsha
+  - **Episodes**: 32 (audio)
+
+
+### R Yehuda Mann (168 episodes)
 
 - **[All: R Yehuda Mann](https://torahapp.org/share/p/YU_83416_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 155 (application/pdf, audio/mp3)
+  - **Episodes**: 168 (application/pdf, audio/mp3)
 
 
 ### R Yehuda Susman (316 episodes)
@@ -8978,11 +9633,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 316 (audio/mp3, video/flv, video/mp4)
 
 
-### R Yehuda Turetsky (1,124 episodes)
+### R Yehuda Turetsky (1,174 episodes)
 
 - **[All: R Yehuda Turetsky](https://torahapp.org/share/p/YU_81241_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1124 (application/pdf, audio/mp3, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 1174 (application/pdf, audio/mp3, text/html, unknown/, video/flv, video/mp4)
 
 
 ### R Yehuda Werblowsky (158 episodes)
@@ -9013,11 +9668,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 222 (audio, video)
 
 
-### R Yisroel Bloom (391 episodes)
+### R Yisroel Bloom (412 episodes)
 
 - **[All: R Yisroel Bloom](https://torahapp.org/share/p/YU_81740_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 391 (audio/mp3, video/flv)
+  - **Episodes**: 412 (audio/mp3, video/flv)
 
 
 ### R Yisroel Blumenthal (38 episodes)
@@ -9027,22 +9682,30 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 38 (audio)
 
 
-### R Yisroel Juskowitz (133 episodes)
+### R Yisroel Juskowitz (158 episodes)
 
 - **[All: R Yisroel Juskowitz](https://torahapp.org/share/p/YU_83780_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 70 (audio/mp3)
+  - **Episodes**: 75 (audio/mp3)
 
 - **[The Inspired Parsha](https://torahapp.org/share/p/OU_9704)**
   - **Categories**: Parsha
-  - **Episodes**: 63 (video)
+  - **Episodes**: 83 (video)
 
 
-### R Yisroel Kaminetsky (3,118 episodes)
+### R Yisroel Kaminetsky (3,284 episodes)
 
 - **[All: R Yisroel Kaminetsky](https://torahapp.org/share/p/YU_80493_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3118 (audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 3284 (audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
+
+
+### R Yisroel Meir Paretzky;R Leonard Steinberg;R Eliyahu W. Ferrell;R Gavriel Price;R Moshe Zywica;R Gershon Segal;R Seth Mandel, R Chaim Goldberg;R Avrohom Stone;R Yerachmiel Morrison;R Donneal Epstein;R Yisroel Bendelstein;R Eliyahu Safran;R Dov Schreier;R Aharon Brun-Kestler;R Yisroel Belsky;R Nachum Rabinowitz;R Chaim Goldberg;R David Gorelik;R Avrohom Gordimer;R Eli Gersten;OU Kosher;R David Bistricer;R Yaakov Luban;R Menachem Adler;R Eli Gersten;R Akiva Tendler;R Hershel Schachter (108 episodes)
+
+- **[Kosher Tidbits](https://torahapp.org/share/p/OU_154)**
+  - **Categories**: Halacha/Yoreh De'ah/Kashrut & Issur Veheter
+  - **Books**: Shulchan Arukh, Yoreh De'ah
+  - **Episodes**: 108 (audio, video)
 
 
 ### R Yisroel Meir Paretzky;chaimmermelstein;Daf A Week;R Pinchas Mordechai Teitz (563 episodes)
@@ -9052,41 +9715,49 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 563 (audio)
 
 
-### R Yisroel Reisman (698 episodes)
+### R Yisroel Reisman (2,022 episodes)
 
 - **[HaRav Yisroel Reisman](https://torahapp.org/share/p/3P_r-yisroel-reisman)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 259 (audio)
+  - **Episodes**: 287 (audio)
+
+- **[R Yisroel Reisman: ShiurBank](https://torahapp.org/share/p/SB_yisroel-reisman)**
+  - **Categories**: Talmud Bavli
+  - **Episodes**: 1256 (audio)
 
 - **[Rabbi Yisroel Reisman on Parsha - PDF](https://torahapp.org/share/p/OU_4121)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 198 (application/pdf)
+  - **Episodes**: 218 (application/pdf)
 
 - **[Rabbi Yisroel Reisman on the Parsha](https://torahapp.org/share/p/OU_4116)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 241 (audio)
+  - **Episodes**: 261 (audio)
 
 
-### R Yisroel Weiss (548 episodes)
+### R Yisroel Weiss (737 episodes)
 
 - **[Rabbi Yisroel Weiss Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8561)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
   - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 548 (audio, video)
+  - **Episodes**: 656 (audio, video)
+
+- **[Rabbi Yisroel Weiss KSA](https://torahapp.org/share/p/OU_10795)**
+  - **Categories**: Halacha
+  - **Episodes**: 81 (audio, video)
 
 
-### R Yissocher Frand (220 episodes)
+### R Yissocher Frand (235 episodes)
 
 - **[Rabbi Frand on the Parsha](https://torahapp.org/share/p/OU_4146)**
   - **Categories**: Parsha/Extra
-  - **Episodes**: 220 (video)
+  - **Episodes**: 235 (video)
 
 
-### R Yitzchak Berkovits (725 episodes)
+### R Yitzchak Berkovits (755 episodes)
 
 - **[All: R Yitzchak Berkovits](https://torahapp.org/share/p/YU_83513_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 153 (audio/mp3, video/mov, video/mp4)
+  - **Episodes**: 183 (audio/mp3, video/mov, video/mp4)
 
 - **[Rabbi Yitzchak Berkovits Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8570)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
@@ -9101,25 +9772,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 145 (application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
 
 
-### R Yitzchak Etshalom (3,227 episodes)
+### R Yitzchak Etshalom (3,390 episodes)
 
 - **[All: R Yitzchak Etshalom](https://torahapp.org/share/p/YU_80366_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 573 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 585 (application/pdf, audio/mp3, video/mp4)
 
 - **[Between the Lines of the Bible: R Yitzchak Etshalom](https://torahapp.org/share/p/3P_between_the_lines_of_the_bible)**
   - **Categories**: Parsha
   - **Books**: Psalms
-  - **Episodes**: 316 (audio)
+  - **Episodes**: 328 (audio)
 
 - **[Daf Yomi with Rav Yitzchak Etshalom](https://torahapp.org/share/p/3P_daf_yomi_with_rav_yitzchak_etshalom)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2323 (audio)
+  - **Episodes**: 2462 (audio)
 
 - **[Rabbi Etshalom on Esther](https://torahapp.org/share/p/OU_3756)**
   - **Categories**: Nach/Kesuvim/Esther
   - **Books**: Esther
   - **Episodes**: 15 (audio)
+
+
+### R Yitzchak Etshalom;R Eric Levy;R Reuven Boshnack;R Dr. Tzvi Hersh Weinreb;R Zvi Nussbaum;R David Pardo;R Avishai Magence;R Yosef Grossman;R Jay Goldberg;Mordechai Y. Cazbii;OU Torah;R Akiva Tendler;R Yitz Novak;Shlomo Schwartz;R Micah Greenland;R Jack Abramowitz;R Ilan Haber;R Shlomo Einhorn;R Yaakov Glasser;R David Felsenthal;R Jonathan Shulman;R Aryeh Lightstone;R Aryeh Kaplan;R Josh Ross;R Yaakov Taubes;R Jonah Lerner;R Aaron Greenberg (2,097 episodes)
+
+- **[Mishna Yomit](https://torahapp.org/share/p/OU_2923)**
+  - **Categories**: Mishnah/Mishnah Yomi
+  - **Episodes**: 2097 (audio)
 
 
 ### R Yitzchak Feigenbaum (19 episodes)
@@ -9134,26 +9812,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 4 (video)
 
 
-### R Yitzchak Mandel (354 episodes)
+### R Yitzchak Mandel (538 episodes)
 
 - **[All: R Yitzchak Mandel](https://torahapp.org/share/p/YU_82646_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 354 (application/pdf, audio/m4a, audio/mp3, audio/ogg)
+  - **Episodes**: 538 (application/pdf, audio/mp3, video/mp4)
 
 
-### R Yitzchak Shmuel Ackerman (79 episodes)
+### R Yitzchak Shmuel Ackerman (100 episodes)
 
 - **[Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789)**
   - **Categories**: Machshava, Mishnah/Pirkei Avot
-  - **Books**: Pirkei Avot
-  - **Episodes**: 79 (audio)
+  - **Episodes**: 100 (audio)
 
 
-### R Yitzchok Cohen (300 episodes)
+### R Yitzchok Cohen (302 episodes)
 
 - **[All: R Yitzchok Cohen](https://torahapp.org/share/p/YU_80044_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 300 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
+  - **Episodes**: 302 (application/msword, application/pdf, audio/mp3, text/html, video/flv)
 
 
 ### R Yitzchok Gutterman (298 episodes)
@@ -9205,7 +9882,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 276 (audio)
 
 
-### R Yitzhak Grossman (284 episodes)
+### R Yitzhak Grossman (300 episodes)
 
 - **[Lunch and Learn: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17686)**
   - **Categories**: Halacha
@@ -9213,7 +9890,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parashah Explorations: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17685)**
   - **Categories**: Halacha
-  - **Episodes**: 154 (audio)
+  - **Episodes**: 170 (audio)
 
 - **[Reading Responsa: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17515)**
   - **Categories**: Halacha/Responsa
@@ -9227,11 +9904,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 572 (application/msword, application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Yitzy Weiss (74 episodes)
+### R Yitzy Weiss (76 episodes)
 
 - **[All: R Yitzy Weiss](https://torahapp.org/share/p/YU_83651_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 74 (application/pdf, audio/mp3)
+  - **Episodes**: 76 (application/pdf, audio/mp3)
 
 
 ### R Yochanan Bechhofer (231 episodes)
@@ -9257,6 +9934,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 12 (audio)
 
 
+### R Yochanan Cohen (881 episodes)
+
+- **[R Yochanan Cohen: ShiurBank](https://torahapp.org/share/p/SB_yochanan-cohen)**
+  - **Episodes**: 881 (audio)
+
+
+### R Yochanan David (36 episodes)
+
+- **[R Yochanan David: ShiurBank](https://torahapp.org/share/p/SB_yochanan-david)**
+  - **Episodes**: 36 (audio)
+
+
 ### R Yoel Gold (144 episodes)
 
 - **[Daf Yomi by R' Yoel Gold](https://torahapp.org/share/p/3P_r-yoel-gold-daf)**
@@ -9264,11 +9953,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 144 (audio)
 
 
-### R Yoel Rackovsky (108 episodes)
+### R Yoel Rackovsky (114 episodes)
 
 - **[All: R Yoel Rackovsky](https://torahapp.org/share/p/YU_81125_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 108 (audio/mp3, text/html, video/mp4)
+  - **Episodes**: 114 (audio/mp3, text/html, video/mp4)
 
 
 ### R Yoel Schreier (335 episodes)
@@ -9278,39 +9967,46 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 335 (audio/mp3)
 
 
-### R Yoel Weizberg (158 episodes)
+### R Yoel Weizberg (286 episodes)
 
 - **[All: R Yoel Weizberg](https://torahapp.org/share/p/YU_83808_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 158 (audio/m4a, audio/mp3, video/mp4)
+  - **Episodes**: 286 (audio/m4a, audio/mp3, video/mp4)
 
 
-### R Yoir Adler (146 episodes)
+### R Yoir Adler (168 episodes)
 
 - **[Zera Shimshon](https://torahapp.org/share/p/OU_5941)**
   - **Categories**: Parsha/Meforshim
-  - **Episodes**: 146 (video)
+  - **Episodes**: 168 (video)
 
 
-### R Yona Reiss (660 episodes)
+### R Yomtov Goldberger (19 episodes)
+
+- **[R Yomtov Goldberger: ShiurBank](https://torahapp.org/share/p/SB_yomtov-goldberger)**
+  - **Categories**: Halacha
+  - **Episodes**: 19 (audio)
+
+
+### R Yona Reiss (675 episodes)
 
 - **[All: R Yona Reiss](https://torahapp.org/share/p/YU_80140_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 660 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 675 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Yonah Gross (1,013 episodes)
+### R Yonah Gross (1,026 episodes)
 
 - **[All: R Yonah Gross](https://torahapp.org/share/p/YU_81055_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1013 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
+  - **Episodes**: 1026 (application/msword, application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
 
 
-### R Yonah Sklare (458 episodes)
+### R Yonah Sklare (519 episodes)
 
 - **[All: R Yonah Sklare](https://torahapp.org/share/p/YU_83326_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 271 (audio/m4a, audio/mp3)
+  - **Episodes**: 314 (audio/m4a, audio/mp3, audio/mp4)
 
 - **[Creative Textual Studies on Parsha](https://torahapp.org/share/p/OU_4090)**
   - **Categories**: Parsha
@@ -9322,7 +10018,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Patterns in the Parsha](https://torahapp.org/share/p/OU_4753)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 138 (audio, video)
+  - **Episodes**: 156 (audio, video)
 
 - **[The Panoramic Parsha](https://torahapp.org/share/p/OU_9605)**
   - **Categories**: Parsha
@@ -9336,11 +10032,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1224 (application/pdf, audio/mp3, text/html)
 
 
-### R Yonatan Shai Freedman (885 episodes)
+### R Yonason Sacks;R Elazar Muskin;R Mordechai Willig;R Hershel Schachter (4 episodes)
+
+- **[Torah New York: The Rav](https://torahapp.org/share/p/OU_3852)**
+  - **Categories**: Machshava
+  - **Episodes**: 4 (video)
+
+
+### R Yonatan Shai Freedman (914 episodes)
 
 - **[All: R Yonatan Shai Freedman](https://torahapp.org/share/p/YU_82495_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 885 (audio/mp3, video/flv)
+  - **Episodes**: 914 (audio/mp3, video/flv)
+
+
+### R Yoni Ash (205 episodes)
+
+- **[R Yoni Ash: ShiurBank](https://torahapp.org/share/p/SB_yoni-ash)**
+  - **Categories**: Holidays, Musar, Parsha
+  - **Episodes**: 205 (audio)
 
 
 ### R Yoni Fox (129 episodes)
@@ -9350,11 +10060,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 129 (audio/mp3, text/html, video/mp4)
 
 
-### R Yoni Levin (4,653 episodes)
+### R Yoni Levin (4,703 episodes)
 
 - **[All: R Yoni Levin](https://torahapp.org/share/p/YU_81169_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 4434 (application/msword, application/pdf, audio/mp3, audio/wav, text/html, video/mp4)
+  - **Episodes**: 4468 (application/msword, application/pdf, audio/mp3, audio/wav, text/html, video/mp4)
 
 - **[Daily Dose of Halacha](https://torahapp.org/share/p/OU_4068)**
   - **Categories**: Halacha
@@ -9362,21 +10072,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Parsha Pearls by Rabbi Yoni Levin](https://torahapp.org/share/p/OU_4140)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 148 (audio, video)
+  - **Episodes**: 164 (audio, video)
 
 
-### R Yoni Mandelstam (281 episodes)
+### R Yoni Mandelstam (302 episodes)
 
 - **[All: R Yoni Mandelstam](https://torahapp.org/share/p/YU_82281_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 281 (audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 302 (audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Yoni Miller (141 episodes)
+### R Yoni Miller (144 episodes)
 
 - **[All: R Yoni Miller](https://torahapp.org/share/p/YU_81723_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 141 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 144 (application/pdf, audio/mp3, video/mp4)
 
 
 ### R Yoni Mozeson (99 episodes)
@@ -9386,18 +10096,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 99 (audio/mp3, video/flv, video/mp4)
 
 
-### R Yoni Pere (283 episodes)
+### R Yoni Pere (326 episodes)
 
 - **[All: R Yoni Pere](https://torahapp.org/share/p/YU_82650_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 283 (application/pdf, audio/mp3)
+  - **Episodes**: 326 (application/pdf, audio/m4a, audio/mp3, video/flv)
 
 
-### R Yoni Rabinovitch (92 episodes)
+### R Yoni Rabinovitch (109 episodes)
 
 - **[All: R Yoni Rabinovitch](https://torahapp.org/share/p/YU_83604_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 92 (application/pdf, audio/mp3)
+  - **Episodes**: 109 (application/pdf, audio/mp3)
 
 
 ### R Yoni Sacks (268 episodes)
@@ -9407,11 +10117,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 268 (audio/mp3, video/mp4)
 
 
-### R Yoni Slater (3,199 episodes)
+### R Yoni Slater (3,408 episodes)
 
 - **[All: R Yoni Slater](https://torahapp.org/share/p/YU_82926_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 3199 (audio/m4a, audio/mp3)
+  - **Episodes**: 3408 (audio/m4a, audio/mp3)
 
 
 ### R Yosef Adler (1,027 episodes)
@@ -9421,11 +10131,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1027 (application/pdf, audio/mp3)
 
 
-### R Yosef Blau (109 episodes)
+### R Yosef Blau (123 episodes)
 
 - **[All: R Yosef Blau](https://torahapp.org/share/p/YU_80023_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 109 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 123 (application/pdf, audio/mp3, text/html, video/flv, video/mp4)
 
 - **[Kol Dodi Dofek Chaburah: R Yosef Blau](https://torahapp.org/share/p/YU_80023_kol_dodi_dofek_chaburah)**
   - **Books**: Kol Dodi Dofek
@@ -9446,15 +10156,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 162 (application/msword, application/pdf, audio/mp3, text/html, video/mp4)
 
 
-### R Yosef Greenwald (2,686 episodes)
+### R Yosef Greenwald (2,915 episodes)
 
 - **[Mishnah & Meforshim with Rabbi Yosef Greenwald](https://torahapp.org/share/p/OU_6107)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1334 (audio)
+  - **Episodes**: 1451 (audio)
 
 - **[Mishnah: R Yosef Greenwald: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_yosef_greenwald)**
   - **Categories**: Mishnah
-  - **Episodes**: 1352 (audio)
+  - **Episodes**: 1464 (audio)
 
 
 ### R Yosef Grossman (150 episodes)
@@ -9464,18 +10174,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 150 (audio)
 
 
-### R Yosef Jacobovits (492 episodes)
+### R Yosef Jacobovits (599 episodes)
 
 - **[תמצית דף יומי בהלכה](https://torahapp.org/share/p/OU_8604)**
   - **Categories**: Halacha
-  - **Episodes**: 492 (audio, video)
+  - **Episodes**: 599 (audio, video)
 
 
-### R Yosef Katz (1,885 episodes)
+### R Yosef Katz (1,957 episodes)
 
 - **[Mishna Yomi: R Yosef Katz](https://torahapp.org/share/p/TC_27066)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1600 (audio)
+  - **Episodes**: 1671 (audio)
 
 - **[Mishnah Berurah Daily: R Yosef Katz](https://torahapp.org/share/p/TC_34066)**
   - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
@@ -9488,29 +10198,35 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[Shiurim from Yosef Katz](https://torahapp.org/share/p/TC_32882)**
   - **Categories**: Halacha, Machshava/Jewish History
-  - **Episodes**: 244 (audio)
+  - **Episodes**: 245 (audio)
 
 
-### R Yosef Katzman (649 episodes)
+### R Yosef Katzman (799 episodes)
 
 - **[Hayom Yom with Rabbi Yosef Katzman: Chabad.org](https://torahapp.org/share/p/ch_r_katzman_hayom)**
   - **Categories**: Chasidus/Chabad/Hayom Yom
-  - **Episodes**: 649 (audio)
+  - **Episodes**: 799 (audio)
 
 
-### R Yosef Miller (936 episodes)
+### R Yosef Miller (1,037 episodes)
 
 - **[Shulchan Aruch Yomi: R Yosef Miller](https://torahapp.org/share/p/3P_shulchan_aruch_yomi_yosef_miller)**
   - **Categories**: Halacha/Orach Chayim, Halacha/Yoreh De'ah
   - **Books**: Shulchan Arukh, Orach Chayim, Shulchan Arukh, Yoreh De'ah
-  - **Episodes**: 936 (audio)
+  - **Episodes**: 1037 (audio)
 
 
-### R Yosef Soloveichik (853 episodes)
+### R Yosef Nusbacher (10 episodes)
+
+- **[R Yosef Nusbacher: ShiurBank](https://torahapp.org/share/p/SB_yosef-nusbacher)**
+  - **Episodes**: 10 (audio)
+
+
+### R Yosef Soloveichik (867 episodes)
 
 - **[All: R Yosef Soloveichik](https://torahapp.org/share/p/YU_81594_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 827 (application/msword, application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 841 (application/msword, application/pdf, audio/mp3, video/flv)
 
 - **[Brisklive: R Yosef Soloveichik](https://torahapp.org/share/p/TC_32189)**
   - **Categories**: Talmud Bavli
@@ -9531,11 +10247,15 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 174 (application/pdf, audio/mp3, video/flv, video/mp4)
 
 
-### R Yosef Zvi Rimon (116 episodes)
+### R Yosef Zvi Rimon (135 episodes)
+
+- **[Bein Adam L'Chaveiro with Rav Rimon](https://torahapp.org/share/p/OU_10761)**
+  - **Categories**: Machshava
+  - **Episodes**: 6 (video)
 
 - **[Hilkhot Shabbat](https://torahapp.org/share/p/OU_7394)**
   - **Categories**: Halacha
-  - **Episodes**: 116 ()
+  - **Episodes**: 129 (application/pdf)
 
 
 ### R Yosef katz (6 episodes)
@@ -9545,6 +10265,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 6 (audio)
 
 
+### R Yoseph Spigelman (10 episodes)
+
+- **[R Yoseph Spigelman: ShiurBank](https://torahapp.org/share/p/SB_yoseph-spigelman)**
+  - **Episodes**: 10 (audio)
+
+
 ### R Yosi Heber (204 episodes)
 
 - **[Daf Yomi Masechta Review](https://torahapp.org/share/p/OU_2918)**
@@ -9552,26 +10278,33 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 204 (audio)
 
 
-### R Yosie Levine (188 episodes)
+### R Yosie Levine (190 episodes)
 
 - **[All: R Yosie Levine](https://torahapp.org/share/p/YU_80462_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 188 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
+  - **Episodes**: 190 (application/msword, application/pdf, audio/m4a, audio/mp3, video/flv, video/mp4)
 
 
-### R Yossi Goldin (56 episodes)
+### R Yossi Goldberg (5 episodes)
+
+- **[R Yossi Goldberg: ShiurBank](https://torahapp.org/share/p/SB_yossi-goldberg)**
+  - **Categories**: Parsha
+  - **Episodes**: 5 (audio)
+
+
+### R Yossi Goldin (60 episodes)
 
 - **[Understanding Tefillah](https://torahapp.org/share/p/OU_9040)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 56 (video)
+  - **Episodes**: 60 (video)
 
 
-### R Yossi Katz (310 episodes)
+### R Yossi Katz (311 episodes)
 
 - **[All: R Yossi Katz](https://torahapp.org/share/p/YU_83191_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 208 (application/pdf, audio/mp3, video/mp4)
+  - **Episodes**: 209 (application/pdf, audio/mp3, video/mp4)
 
 - **[Amud Yomi: R Yossi Katz](https://torahapp.org/share/p/TC_49248)**
   - **Categories**: Talmud Bavli/Amud Yomi/Shiur
@@ -9584,6 +10317,12 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Tefillah: R Yossi Katz](https://torahapp.org/share/p/TC_47040)**
   - **Categories**: Halacha, Machshava
   - **Episodes**: 7 (audio)
+
+
+### R Yossi Lipskier (424 episodes)
+
+- **[R Yossi Lipskier: ShiurBank](https://torahapp.org/share/p/SB_yossi-lipskier)**
+  - **Episodes**: 424 (audio)
 
 
 ### R Yossi Michalowicz (842 episodes)
@@ -9633,21 +10372,27 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 61 (audio)
 
 
-### R Yumi Kleinbart (641 episodes)
+### R Yumi Kleinbart (805 episodes)
 
 - **[R' Yumi Kleinbart On Talmud Yerushalmi](https://torahapp.org/share/p/OU_9373)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 641 (audio)
+  - **Episodes**: 805 (audio)
 
 
-### R Zachary Frisch (134 episodes)
+### R Zach Frisch (75 episodes)
+
+- **[R Zach Frisch: ShiurBank](https://torahapp.org/share/p/SB_zach-frisch)**
+  - **Episodes**: 75 (audio)
+
+
+### R Zachary Frisch (137 episodes)
 
 - **[All: R Zachary Frisch](https://torahapp.org/share/p/YU_83031_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 134 (audio/m4a, audio/mp3, video/flv)
+  - **Episodes**: 137 (audio/m4a, audio/mp3, video/flv)
 
 
-### R Zecharia Resnik (6,243 episodes)
+### R Zecharia Resnik (6,651 episodes)
 
 - **[Introduction To Mishnayos with Rabbi Zecharia Resnik - Jr. Edition](https://torahapp.org/share/p/OU_5152)**
   - **Categories**: Mishnah/Select Topics
@@ -9659,11 +10404,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[The Quick Daf - Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4066)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2327 (audio)
+  - **Episodes**: 2485 (audio)
 
 - **[The Quick Mishnah with Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4819)**
   - **Categories**: Mishnah/Mishnah Yomi
-  - **Episodes**: 1649 (audio)
+  - **Episodes**: 1742 (audio)
 
 - **[The Quick Parsha Recap](https://torahapp.org/share/p/OU_4122)**
   - **Categories**: Parsha/Shnayim Mikra/Recap
@@ -9671,7 +10416,7 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[The Quick Parsha with Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4106)**
   - **Categories**: Parsha/Shnayim Mikra
-  - **Episodes**: 344 (audio)
+  - **Episodes**: 343 (audio)
 
 - **[The Quick Vort With Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4123)**
   - **Categories**: Parsha/Derasha
@@ -9679,10 +10424,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 - **[The Quick Yerushalmi](https://torahapp.org/share/p/OU_6073)**
   - **Categories**: Talmud Yerushalmi/Yerushalmi Yomi
-  - **Episodes**: 1345 (audio)
+  - **Episodes**: 1503 (audio)
 
 
-### R Zechariah Saltman (44 episodes)
+### R Zechariah Saltman (96 episodes)
+
+- **[R Zechariah Saltman: ShiurBank](https://torahapp.org/share/p/SB_zechariah-saltman)**
+  - **Episodes**: 52 (audio)
 
 - **[Uplifted by The Parsha: R Zechariah Saltman](https://torahapp.org/share/p/TC_61588)**
   - **Categories**: Parsha/Derasha
@@ -9696,11 +10444,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 84 (audio/mp3)
 
 
-### R Zev Goldberg (96 episodes)
+### R Zev Goldberg (108 episodes)
 
 - **[All: R Zev Goldberg](https://torahapp.org/share/p/YU_81608_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 96 (application/pdf, audio/mp3)
+  - **Episodes**: 108 (application/pdf, audio/m4a, audio/mp3)
 
 
 ### R Zev Katz (9 episodes)
@@ -9718,33 +10466,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 47 (audio, video)
 
 
-### R Zev Leff;R Mordechai Torzcyner;R Menachem Penner;R Simcha Hochbaum;R Moshe Tzvi Weinberg;Stephen Glicksman, PhD;Batya Jacob;R Judah Mischel;R Ari Enkin;Eytan Aryeh;R Dovid M. Cohen;Zemira Ozarowski;R Jack Abramowitz;R Aaron E. Glatt, MD;R Yitzchok Gutterman (26 episodes)
-
-- **[NAIM](https://torahapp.org/share/p/OU_3923)**
-  - **Categories**: Machshava
-  - **Episodes**: 26 (audio, video)
-
-
-### R Zev Leff;R Yochanan Zweig;R Yonason Sacks;Senator Joseph Lieberman;R Menachem Genack;Lori Palatnik;R Eliezer Breitowitz;R Eli Mansour;Shira Smiles;R Moshe Hauer, zt"l;R Dr. Ari Bergmann;R Hershel Schachter;OU Womens Initiative;R Moshe Weinberger;R Efrem Goldberg;R Ahron Lopiansky (17 episodes)
-
-- **[Torah New York: Hashkafa](https://torahapp.org/share/p/OU_3808)**
-  - **Categories**: Machshava
-  - **Episodes**: 17 (video)
-
-
 ### R Zev Reichman (2,388 episodes)
 
 - **[All: R Zev Reichman](https://torahapp.org/share/p/YU_80138_all)**
   - **Categories**: YUTorah Teacher
   - **Episodes**: 2388 (application/pdf, audio/m4a, audio/mp3, text/html, video/mp4)
-
-
-### R Zev Smith;R Aaron E. Glatt, MD;R Yitzchak Berkovits;R Ephraim Glatt, Esq. (1,818 episodes)
-
-- **[Dirshu Mishnah Berurah Yomi](https://torahapp.org/share/p/OU_3762)**
-  - **Categories**: Halacha/Orach Chayim/Mishnah Berurah
-  - **Books**: Mishnah Berurah, Shulchan Arukh, Orach Chayim
-  - **Episodes**: 1818 (audio, video)
 
 
 ### R Zevulun Charlop (140 episodes)
@@ -9754,25 +10480,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 140 (application/pdf, audio/mp3, text/html, video/flv)
 
 
-### R Zvi Davidson (342 episodes)
+### R Zvi Davidson (391 episodes)
 
 - **[All: R Zvi Davidson](https://torahapp.org/share/p/YU_83188_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 342 (audio/mp3, text/html, video/flv, video/mp4)
+  - **Episodes**: 391 (audio/m4a, audio/mp3, text/html, video/flv, video/mp4)
 
 
-### R Zvi Herman (1,548 episodes)
+### R Zvi Herman (1,613 episodes)
 
 - **[All: R Zvi Herman](https://torahapp.org/share/p/YU_81575_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1548 (audio/mp3)
+  - **Episodes**: 1613 (audio/mp3)
 
 
-### R Zvi Lew (245 episodes)
+### R Zvi Lew (258 episodes)
 
 - **[All: R Zvi Lew](https://torahapp.org/share/p/YU_80859_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 245 (application/pdf, audio/mp3)
+  - **Episodes**: 258 (application/pdf, audio/mp3)
 
 
 ### R Zvi Ralbag (282 episodes)
@@ -9782,18 +10508,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 282 (audio/mp3)
 
 
-### R Zvi Romm (1,195 episodes)
+### R Zvi Romm (1,196 episodes)
 
 - **[All: R Zvi Romm](https://torahapp.org/share/p/YU_80854_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1195 (application/pdf, audio/mp3, text/html)
+  - **Episodes**: 1196 (application/pdf, audio/mp3, text/html)
 
 
-### R Zvi Sobolofsky (9,516 episodes)
+### R Zvi Sobolofsky (9,762 episodes)
 
 - **[All: R Zvi Sobolofsky](https://torahapp.org/share/p/YU_80182_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 9453 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/wav, text/html, unknown/, video/flv, video/mp4)
+  - **Episodes**: 9699 (application/msword, application/pdf, audio/m4a, audio/mp3, audio/mp4, audio/wav, text/html, unknown/, video/flv, video/mp4)
 
 - **[Shas Topics](https://torahapp.org/share/p/OU_2926)**
   - **Categories**: Talmud Bavli
@@ -9802,14 +10528,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Shev Shmaisa](https://torahapp.org/share/p/OU_2932)**
   - **Categories**: Talmud Bavli
   - **Episodes**: 23 (audio)
-
-
-### R Zvi Sobolofsky;R Cary Friedman;R Dovid Cohen;R Dovid Grossman;R Greenwald;Dayan Yaakov Rappaport;R Ari Marburger;R Tzvi Ralbag;R Aharon Kahn;R Hershel Schachter (83 episodes)
-
-- **[Business Ethics](https://torahapp.org/share/p/OU_137)**
-  - **Categories**: Halacha/Choshen Mishpat/Business
-  - **Books**: Shulchan Arukh, Choshen Mishpat
-  - **Episodes**: 83 (video)
 
 
 ### Rabbanit Shani Taragin (66 episodes)
@@ -9822,13 +10540,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Shani Taragin on Nach](https://torahapp.org/share/p/OU_3976)**
   - **Categories**: Nach/Shiur
   - **Episodes**: 56 (audio, video)
-
-
-### Rebbitzin Tziporah Heller;R Dr. Jacob J. Schacter;R Azarya Berzon;Laurie Novick;R Yisrael Cohn;R Dr. Yitzchak Breitowitz;R Michael Rosensweig;Rabbanit Shani Taragin;R Lord Jonathan Sacks ztz"l;Pearl Borow;R Steven Weil (12 episodes)
-
-- **[Jerusalem](https://torahapp.org/share/p/OU_3825)**
-  - **Categories**: Machshava
-  - **Episodes**: 12 (audio, video)
 
 
 ### Rebecca Belizon (74 episodes)
@@ -9852,6 +10563,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 149 ()
 
 
+### Rina Zerykier (68 episodes)
+
+- **[All: Rina Zerykier](https://torahapp.org/share/p/YU_83007_all)**
+  - **Categories**: YUTorah Teacher
+  - **Episodes**: 68 (audio/mp3)
+
+
 ### Rivka Lerner;R Simi Lerner (34 episodes)
 
 - **[Nuanced Judaism](https://torahapp.org/share/p/OU_5416)**
@@ -9866,20 +10584,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 67 (application/pdf, audio/mp3, text/html)
 
 
-### Sara Leah Haber;R Allen Schwartz;R Jack Abramowitz;R Dr. Tzvi Hersh Weinreb;Nechama Price;Dena Levie;Liz Diament;Yael Gelernter;Yael Dworkin;Leah Falik;OU Torah;Adina Ellis;Elisheva Shmidman;Michal Horowitz;R Dr. Yitzchak Breitowitz;Zemira Ozarowski;Rabbanit Rookie Billet;Aviva Orlian;Rabbanit Shani Taragin;Shira Schiowitz;Aviva Dworkin;R Jack Abramowitz;Abby Lerner;Atara Starr;OU Womens Initiative;Chana Deutsch;Dr. Chana Tannenbaum;Pearl Borow;Esther Wachstock;Chana Leah Rapoport;R Eli Ozarowski;Dr. Adina Shmidman;Liat Mayerfeld;Rebecca Belizon;Sara Malka Reichman;Leah Feinberg;Sara Malka Winter (87 episodes)
-
-- **[Nach on OU](https://torahapp.org/share/p/OU_3757)**
-  - **Categories**: Nach/Shiur
-  - **Episodes**: 87 (application/pdf, audio, video)
-
-
-### Sara Leah Haber;R Moshe Zywica;OU Israel;R Shay Schachter;R Ezra Friedman;R Yirmiyohu Kaganoff;Sarah Rudolph;R Baruch Taub;Avi Lasdun, PhD;R Shimshon Nadel;R Azarya Berzon;R Eliezer Lerner;R Aba Wagensberg;R Ari Kahn;Laurie Novick;R Ezra Sarna;Jacob Newman;R Moshe Bloom;R Aschi Dick;Adina Ellis;Daniel Adler;R Moshe Kurtz;R Dr. Yitzchak Breitowitz;R Daniel Glatstein;Rabbanit Shani Taragin;R Moshe Taragin;Shoshan Raiz;R Jack Abramowitz;R Jeremy Perlow;R Hershel Schachter;R Aaron E. Glatt, MD;R Yochanan Bechhofer;R Menachem Genack;R Asher Weiss;R Eli Ozarowski (73 episodes)
-
-- **[Halacha on OU](https://torahapp.org/share/p/OU_3116)**
-  - **Categories**: Halacha
-  - **Episodes**: 73 (application/pdf, audio, video)
-
-
 ### Shabbos Daily (1 episodes)
 
 - **[Shabbos Daily](https://torahapp.org/share/p/OU_7427)**
@@ -9887,11 +10591,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1 ()
 
 
-### Shani Taragin (127 episodes)
+### Shalvie Friedman;Esti Kimche;Michal Horowitz;Jaclyn Sova;Ruhama Welcher;Dr. Michelle Sarna;Shifra Rabenstein;Yael Davidowitz;Elana Moskowitz;Dina Schoonmaker (61 episodes)
+
+- **[Counting Toward Sinai: Middot](https://torahapp.org/share/p/OU_9737)**
+  - **Categories**: Holidays/Shavous
+  - **Episodes**: 61 (audio)
+
+
+### Shani Taragin (128 episodes)
 
 - **[All: Shani Taragin](https://torahapp.org/share/p/YU_80264_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 127 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 128 (application/pdf, audio/mp3, video/flv)
 
 
 ### Shas Illuminated (2,658 episodes)
@@ -9901,11 +10612,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 2658 (audio)
 
 
-### Shaul C. Greenwald (2,039 episodes)
+### Shaul C. Greenwald (2,072 episodes)
 
 - **[Daf Yomi with Shaul C. Greenwald](https://torahapp.org/share/p/OU_5677)**
   - **Categories**: Talmud Bavli/Daf Yomi/Shiur
-  - **Episodes**: 2039 (audio)
+  - **Episodes**: 2072 (audio)
 
 
 ### Shaya Sussman 2;R Shaya Sussman (717 episodes)
@@ -9929,26 +10640,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 35 (audio)
 
 
-### Shira Smiles (1,557 episodes)
+### Shira Smiles (1,581 episodes)
 
 - **[All: Shira Smiles](https://torahapp.org/share/p/YU_80850_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 1012 (application/pdf, audio/mp3, unknown/)
+  - **Episodes**: 1025 (application/pdf, audio/mp3, unknown/)
 
 - **[Shira Smiles on Parsha](https://torahapp.org/share/p/OU_83)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 534 (application/pdf, audio, video)
+  - **Episodes**: 545 (application/pdf, audio, video)
 
 - **[Torah Tapestries](https://torahapp.org/share/p/OU_3848)**
   - **Categories**: Parsha
   - **Episodes**: 11 ()
-
-
-### Shira Smiles;Michal Horowitz;Aviva Orlian;Shira Schiowitz;Elana Flaumenhaft;Elisheva Kaminetsky;Rachel Baum;Tzivi Zuckerman;Hudi Elsant;Dr. Esther Shkop;Emma Katz;Amy Horowitz;Ora Lee Kanner;Dr. Chana Tannenbaum;Professor Shoshana Schechter;Chana Meira Katz;Rivka Kahan;Hyndi Mendelowitz;Esther Wachstock;Shira Hochheimer;Chana Leah Rapoport;Ruhama Welcher;Liat Mayerfeld;Rachel Besser;Dr. Danielle Bloom;Leah Feinberg;Sara Malka Winter (294 episodes)
-
-- **[Torat Imecha Parsha](https://torahapp.org/share/p/OU_4093)**
-  - **Categories**: Parsha/Derasha
-  - **Episodes**: 294 (audio)
 
 
 ### Shlomo Schwartz (44 episodes)
@@ -9959,25 +10663,32 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 44 (video)
 
 
-### Shomrei Emunah;Steven Genack;R Daniel Glatstein;R Moshe Taragin;R Yochanan Bechhofer;R Dr. Eliezer Brodt (10 episodes)
+### Shnayim Yomi (85 episodes)
+
+- **[Shnayim Yomi](https://torahapp.org/share/p/OU_10796)**
+  - **Categories**: Parsha/Shnayim Mikra
+  - **Episodes**: 85 (video)
+
+
+### Shomrei Emunah;Steven Genack;R Moshe Taragin;R Yochanan Bechhofer;R Daniel Glatstein;R Dr. Eliezer Brodt (10 episodes)
 
 - **[Remembering Rav Chaim Kanievsky ztz"l](https://torahapp.org/share/p/OU_4918)**
   - **Categories**: Machshava
   - **Episodes**: 10 (audio, video)
 
 
-### Simon Wolf (644 episodes)
+### Simon Wolf (685 episodes)
 
 - **[The Daf Companion](https://torahapp.org/share/p/OU_4056)**
   - **Categories**: Talmud Bavli/Daf Yomi/Extra
-  - **Episodes**: 644 (application/pdf)
+  - **Episodes**: 685 (application/pdf)
 
 
-### Sruly Shain (236 episodes)
+### Sruly Shain (256 episodes)
 
 - **[2 Minutes 4 Torah](https://torahapp.org/share/p/OU_4125)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 236 (video)
+  - **Episodes**: 256 (video)
 
 
 ### TABC Kol Torah (116 episodes)
@@ -10012,6 +10723,20 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 15 (video)
 
 
+### TorahApp (14 episodes)
+
+- **[TorahApp: Parsha Pictures (Torah Leining by Rabbi Chaim Fessel)](https://torahapp.org/share/p/TA_torahapp_parsha_pictures)**
+  - **Categories**: Kids, Parsha/Shnayim Mikra
+  - **Episodes**: 14 (audio)
+
+
+### Tzivi Zuckerman (13 episodes)
+
+- **[Torat Imecha Machshavah](https://torahapp.org/share/p/OU_10104)**
+  - **Categories**: Machshava
+  - **Episodes**: 13 (audio)
+
+
 ### Virtual Halacha Program (1 episodes)
 
 - **[Mishnah Berurah Quizzes](https://torahapp.org/share/p/OU_8769)**
@@ -10019,22 +10744,22 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 1 (text/quiz)
 
 
-### Weekly Tefilah Focus (367 episodes)
+### Weekly Tefilah Focus (382 episodes)
 
 - **[Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127)**
   - **Categories**: Tefillah
   - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 367 ()
+  - **Episodes**: 382 ()
 
 
-### Weekly Tefilah Focus;Daf A Week;R Avi Heller;R Larry Rothwachs;R Yaakov Glasser;R Beni Krohn;R Jack Abramowitz;R Yitzchok Gutterman (2,051 episodes)
+### Weekly Tefilah Focus;Daf A Week;R Avi Heller;R Larry Rothwachs;R Jack Abramowitz;R Yaakov Glasser;R Beni Krohn;R Yitzchok Gutterman (2,104 episodes)
 
 - **[Daf Hashavua](https://torahapp.org/share/p/OU_3803)**
   - **Categories**: Talmud Bavli/Daf a Week/Shiur
-  - **Episodes**: 2051 (application/pdf, audio)
+  - **Episodes**: 2104 (application/pdf, audio)
 
 
-### YGW Bais Medrash (1,264 episodes)
+### YGW Bais Medrash (1,283 episodes)
 
 - **[Rav Aaron Lopiansky Tisha B'Av Kinnos: YGW Bais Medrash](https://torahapp.org/share/p/TC_12574)**
   - **Categories**: Holidays/3 Weeks & Tisha Bav, Machshava
@@ -10042,14 +10767,14 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 449 (audio)
 
 - **[Shiurim from the Bais Medrash of YGW - Tiferes Gedaliah: YGW Bais Medrash](https://torahapp.org/share/p/TC_11465)**
-  - **Episodes**: 815 (audio)
+  - **Episodes**: 834 (audio)
 
 
-### YUConnects (112 episodes)
+### YUConnects (117 episodes)
 
 - **[CandiDate](https://torahapp.org/share/p/3P_candidate)**
   - **Categories**: Machshava/Interview/Relationships
-  - **Episodes**: 112 (audio)
+  - **Episodes**: 117 (audio)
 
 
 ### YULA Boys Likutei Ohr (73 episodes)
@@ -10059,18 +10784,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 73 (application/pdf)
 
 
-### YUTORAH (374 episodes)
+### YUTORAH (391 episodes)
 
 - **[All: YUTORAH](https://torahapp.org/share/p/YU_80342_all)**
   - **Categories**: YUTorah Teacher
-  - **Episodes**: 374 (application/pdf, audio/mp3, video/flv)
+  - **Episodes**: 391 (application/pdf, audio/mp3, video/flv)
 
 
-### Yaakov Wolff (135 episodes)
+### Yaakov Wolff (155 episodes)
 
 - **[Shtark Tank with Yaakov Wolff](https://torahapp.org/share/p/3P_shtark_tank)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 135 (audio)
+  - **Episodes**: 155 (audio)
 
 
 ### Yad Avrohom - Artscroll Mesorah (1 episodes)
@@ -10094,22 +10819,6 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 - **[Three Weeks, One Heart: A Journey to Deepen Ahavas Yisrael](https://torahapp.org/share/p/OU_8835)**
   - **Categories**: Machshava
   - **Episodes**: 19 (audio)
-
-
-### Yael Gelernter;Elisheva Shmidman;Zemira Ozarowski;Rabbanit Rookie Billet;Sarina Novick;Leora Bednarsh;Rabbanit Fran Miller;Rabbanit Etta Bendavid;Karen Hochhauser;Abby Lorkis;Aura Sutton;Yehudis Golshevsky;Karen Goldscheider;Rabbanit Shani Taragin;Tali Ifrah;Hava Preil;Dini Coopersmith;Sara Frieberg;Tali Pfeiffer;Zahava Sturm;Rivka Yudin;Aviva Dworkin;Abby Lerner;Atara Starr;Elana Glatt;Sivan Rahav Meir;OU Womens Initiative;Chana Deutsch;Dr. Chana Tannenbaum;Leah Herzog;Leah Silver;Rivi Frankel;Dr. Adina Shmidman;Rivka Segal;Sara Malka Reichman;Leah Feinberg (35 episodes)
-
-- **[Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502)**
-  - **Categories**: Tefillah
-  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
-  - **Episodes**: 35 (audio)
-
-
-### Yael Gelernter;Shira Smiles;Rabbanit Shani Taragin;Sivan Rahav Meir;OU Womens Initiative;Rivi Frankel;Dr. Adina Shmidman;Rivka Segal;Sara Malka Reichman;Rivka Ravitz;Leah Feinberg;Dina Schoonmaker (12 episodes)
-
-- **[Tehillim for Our Times](https://torahapp.org/share/p/OU_7663)**
-  - **Categories**: Nach/Kesuvim/Tehillim
-  - **Books**: Psalms
-  - **Episodes**: 12 (audio)
 
 
 ### Yair Lichtman (154 episodes)
@@ -10140,11 +10849,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 383 (audio/mp3, text/jpg)
 
 
-### Yisroel Besser (169 episodes)
+### Yisroel Besser (180 episodes)
 
 - **[Leil Shishi with Yisroel Besser](https://torahapp.org/share/p/OU_4291)**
   - **Categories**: Parsha/Extra
-  - **Episodes**: 169 (video)
+  - **Episodes**: 180 (video)
 
 
 ### Yisroel Fulda (603 episodes)
@@ -10162,18 +10871,18 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 13 (audio/mp3)
 
 
-### Yitzhak Grossman (47 episodes)
+### Yitzhak Grossman (49 episodes)
 
 - **[Navigating Navi: Yitzhak Grossman](https://torahapp.org/share/p/TC_30998)**
   - **Categories**: Nach/Shiur
-  - **Episodes**: 47 (audio)
+  - **Episodes**: 49 (audio)
 
 
-### Yitzi Horowitz, LCSW (58 episodes)
+### Yitzi Horowitz, LCSW (65 episodes)
 
 - **[Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302)**
   - **Categories**: Chasidus, Machshava, Parsha/Derasha
-  - **Episodes**: 58 (audio)
+  - **Episodes**: 65 (audio)
 
 
 ### Yonatan Kurz (81 episodes)
@@ -10197,6 +10906,21 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 66 ()
 
 
+### Zemira Ozarowski;R Jack Abramowitz;R Sam Shor;Barry Wolfson;Steven Genack;R Yaakov Haber;Sylvie Schatz;R Eliyahu Safran;R Binyamin Zimmerman;Barry Yaffe;R Menachem Nissel;R Dr. Tzvi Hersh Weinreb;OU Kosher;Pearl Borow;Leah Feinberg;R David Aaron;R Jack Abramowitz (32 episodes)
+
+- **[Tefillah on OU](https://torahapp.org/share/p/OU_3751)**
+  - **Categories**: Tefillah
+  - **Books**: Shabbat Siddur Sefard Linear, Siddur Ashkenaz, Siddur Edot HaMizrach, Siddur Sefard, Weekday Siddur Chabad, Weekday Siddur Sefard Linear
+  - **Episodes**: 32 (application/pdf, audio, video)
+
+
+### Zemira Ozarowski;R Mordechai Torzcyner;R Menachem Penner;R Simcha Hochbaum;R Moshe Tzvi Weinberg;Stephen Glicksman, PhD;Batya Jacob;R Judah Mischel;R Ari Enkin;Eytan Aryeh;R Dovid M. Cohen;R Zev Leff;R Aaron E. Glatt, MD;R Jack Abramowitz;R Yitzchok Gutterman (26 episodes)
+
+- **[NAIM](https://torahapp.org/share/p/OU_3923)**
+  - **Categories**: Machshava
+  - **Episodes**: 26 (audio, video)
+
+
 ### graberb;Chazzanim Berson, Motzen,;Muller;Charlie Harary (3 episodes)
 
 - **[Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812)**
@@ -10205,11 +10929,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 3 (video)
 
 
-### graberb;R Dr. Tzvi Hersh Weinreb (456 episodes)
+### graberb;R Dr. Tzvi Hersh Weinreb (466 episodes)
 
 - **[Rabbi Weinreb on Parsha](https://torahapp.org/share/p/OU_8)**
   - **Categories**: Parsha/Derasha
-  - **Episodes**: 456 ()
+  - **Episodes**: 466 ()
 
 
 ### lebowicze;Bais Havaad Halacha Center (2,526 episodes)
@@ -10219,11 +10943,11 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
   - **Episodes**: 2526 (audio)
 
 
-### torahweb.org (231 episodes)
+### torahweb.org (233 episodes)
 
 - **[TorahWeb Live Events](https://torahapp.org/share/p/3P_torahweb)**
   - **Categories**: Machshava/Interview
-  - **Episodes**: 231 (audio)
+  - **Episodes**: 233 (audio)
 
 
 ### torch (21 episodes)
@@ -10247,9 +10971,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 ## Shiurim by Category
 
 
-### Chasidus (32 series)
+### Chasidus (35 series)
 
-[21st Century Jew Podcast: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_21st_century_jew), [A Few Minutes with Rabbi Goldberger: R Menachem Goldberger](https://torahapp.org/share/p/TC_15655), [Bilvavi: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_bilvavi), [Bnei Machshava Tova: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_bnei_machshava_tova), [Breslov Torah: Lekutey Moharan: R Nasan Maimon](https://torahapp.org/share/p/TC_49975), [Byam Darkecha Avodah Lmaseh: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_byam_darkecha_avodah_lmaseh), [Chassidic Discourses - Mamarim by Rabbi Yitzchok Minkowicz](https://torahapp.org/share/p/SN_6abc231c), [Chassidus Shiurim - by Rabbi Simon Jacobson](https://torahapp.org/share/p/SN_debd7da2), [Chassidus with Rabbi S Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_a60d780f), [Chassidus: R Eli Markowitz](https://torahapp.org/share/p/TC_13377), [Chemdas Hayamim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_chemdas_hayamim), [Daily Maamar: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67382), [Eretz Chafetz: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_eretz_chafetz), [Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291), [Hachsharas Avreichim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_hachsharas_avreichim), [In Depth Shiur on Ramabam and Talmud: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67383), [Maayanei Hayeshua: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_maayanei_hayeshua), [Mevoh Hashearim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_mevoh_hashearim), [Oros Hakodesh: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_oros_hakodesh), [Oros Hateshuvah: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_oros_hateshuvah), [Pardes of the Parsha: R Yossi Michalowicz](https://torahapp.org/share/p/TC_33669), [Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302), [Sefer HaTanya](https://torahapp.org/share/p/OU_147), [Sifrei Chassidus: R Menachem Goldberger](https://torahapp.org/share/p/TC_15653), [Sifrei Machshava: R Menachem Goldberger](https://torahapp.org/share/p/TC_15654), [Study With Me: Zohar: R Menachem Drelich](https://torahapp.org/share/p/TC_39745), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [The Bilvavi On Mesilas Yesharim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_the_bilvavi_on_mesilas_yesharim), [Thoughts on the Weekly Parsha: R Eli Markowitz](https://torahapp.org/share/p/TC_13378), [Tiferes Yisroel: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_tiferes_yisroel), [Time for Torah with Rabbi Silberberg: Chassidic Insights into the Parshah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_33977), [Understanding the Sefiros: R Yossi Michalowicz](https://torahapp.org/share/p/TC_40852)
+[21st Century Jew Podcast: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_21st_century_jew), [A Few Minutes with Rabbi Goldberger: R Menachem Goldberger](https://torahapp.org/share/p/TC_15655), [Bilvavi: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_bilvavi), [Bnei Machshava Tova: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_bnei_machshava_tova), [Breslov Torah: Lekutey Moharan: R Nasan Maimon](https://torahapp.org/share/p/TC_49975), [Byam Darkecha Avodah Lmaseh: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_byam_darkecha_avodah_lmaseh), [Chassidic Discourses - Mamarim by Rabbi Yitzchok Minkowicz](https://torahapp.org/share/p/SN_6abc231c), [Chassidus Shiurim - by Rabbi Simon Jacobson](https://torahapp.org/share/p/SN_debd7da2), [Chassidus with Rabbi S Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_a60d780f), [Chassidus: R Eli Markowitz](https://torahapp.org/share/p/TC_13377), [Chemdas Hayamim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_chemdas_hayamim), [Daily Maamar: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67382), [Eretz Chafetz: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_eretz_chafetz), [Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291), [Hachsharas Avreichim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_hachsharas_avreichim), [In Depth Shiur on Ramabam and Talmud: R Moshe B Perlstein](https://torahapp.org/share/p/TC_67383), [Maayanei Hayeshua: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_maayanei_hayeshua), [Mevoh Hashearim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_mevoh_hashearim), [Oros Hakodesh: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_oros_hakodesh), [Oros Hateshuvah: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_oros_hateshuvah), [Pardes of the Parsha: R Yossi Michalowicz](https://torahapp.org/share/p/TC_33669), [R Avshi Weingot: ShiurBank](https://torahapp.org/share/p/SB_avshi-weingot), [R Eliyahu Pereira: ShiurBank](https://torahapp.org/share/p/SB_eliyahu-pereira), [R Itzchak Refeal Abuhatzeira: ShiurBank](https://torahapp.org/share/p/SB_itzchak-refeal-abuhatzeira), [Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302), [Sefer HaTanya](https://torahapp.org/share/p/OU_147), [Sifrei Chassidus: R Menachem Goldberger](https://torahapp.org/share/p/TC_15653), [Sifrei Machshava: R Menachem Goldberger](https://torahapp.org/share/p/TC_15654), [Study With Me: Zohar: R Menachem Drelich](https://torahapp.org/share/p/TC_39745), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [The Bilvavi On Mesilas Yesharim: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_the_bilvavi_on_mesilas_yesharim), [Thoughts on the Weekly Parsha: R Eli Markowitz](https://torahapp.org/share/p/TC_13378), [Tiferes Yisroel: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_tiferes_yisroel), [Time for Torah with Rabbi Silberberg: Chassidic Insights into the Parshah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_33977), [Understanding the Sefiros: R Yossi Michalowicz](https://torahapp.org/share/p/TC_40852)
 
 ### Chasidus/Baal Shem Tov (4 series)
 
@@ -10287,9 +11011,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Jewish Stories Podcast: Chabad.org: R Shlomo Yosef Zevin](https://torahapp.org/share/p/ch_jewish_stories), [Ordinary People, Extraordinary Stories: Chabad.org: Chana Weisberg](https://torahapp.org/share/p/ch_ordinary_people)
 
-### Halacha (70 series)
+### Halacha (77 series)
 
-[12 Minute Halacha: R Eli Markowitz](https://torahapp.org/share/p/TC_11867), [5 Min Review with Rabbi Gabi Fried](https://torahapp.org/share/p/OU_8568), [6 Minute Sefer Hachinuch: R Dov Winston](https://torahapp.org/share/p/YU_83011_6_minute_sefer_hachinuch), [A Universe of Chesed](https://torahapp.org/share/p/OU_9140), [Daily Dose of Halacha](https://torahapp.org/share/p/OU_4068), [Daily Dvar Halacha: R Eli Reingold](https://torahapp.org/share/p/TC_22957), [Daily Halacha Highlights](https://torahapp.org/share/p/OU_8603), [Daily Shulchon Aruch: R Mendy Majesky](https://torahapp.org/share/p/3P_r-majesky-sa), [Dalet Amot of Halacha](https://torahapp.org/share/p/OU_3806), [Do We Say Tachanun Today?](https://torahapp.org/share/p/OU_7229), [Everyday Halacha in Depth: R Eli Reingold](https://torahapp.org/share/p/TC_12299), [From The Rabbis Desk: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_from_the_rabbis_desk), [HaShoneh Halachos 2: Mishneh Torah](https://torahapp.org/share/p/OU_3768), [Halacha Chabura: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_halacha_chabura), [Halacha Highlights: R Eli Markowitz](https://torahapp.org/share/p/TC_15656), [Halacha Illuminated: R Meir Bulman](https://torahapp.org/share/p/TC_40929), [Halacha L'Maaseh](https://torahapp.org/share/p/OU_3753), [Halacha Yomit: R Dov Winston](https://torahapp.org/share/p/YU_83011_halacha_yomit), [Halacha and Medina](https://torahapp.org/share/p/OU_4076), [Halacha on OU](https://torahapp.org/share/p/OU_3116), [Halachic Highlights](https://torahapp.org/share/p/OU_4091), [Halachic and Hashkafic Issues in Contemporary Society](https://torahapp.org/share/p/OU_3836), [Headlines](https://torahapp.org/share/p/OU_3801), [Hilchot Bein Adam l’Chaveiro](https://torahapp.org/share/p/OU_3935), [Hilkhot Shabbat](https://torahapp.org/share/p/OU_7394), [Kitzur Shulchan Aruch - Halacha: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47686), [Living with Light: The WHY Behind the WHAT of Jewish Practice: R Hillel Shaps](https://torahapp.org/share/p/TC_69886), [Lunch and Learn: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17686), [Master Meseches Megilah: R Yossi Michalowicz](https://torahapp.org/share/p/TC_58457), [Mishnah Berurah Quizzes](https://torahapp.org/share/p/OU_8769), [Money in Halacha: R Eli Markowitz](https://torahapp.org/share/p/TC_38326), [Musings of a Book Collector](https://torahapp.org/share/p/OU_9440), [OU Kosher Halacha Yomis](https://torahapp.org/share/p/OU_3858), [Orchos Shabbos: R Meir Bulman](https://torahapp.org/share/p/TC_43265), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [Parashah Explorations: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17685), [Practical Halacha](https://torahapp.org/share/p/OU_3122), [Rabbi Aryeh Kerzner on Hilchos Shabbos](https://torahapp.org/share/p/OU_7460), [Rabbi Dr. Yitzchak Breitowitz on Halacha](https://torahapp.org/share/p/OU_5150), [Rabbi Kahn on Halacha](https://torahapp.org/share/p/OU_136), [Rabbi Moshe Chaim Kahan Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8703), [Rabbi Uri Yehuda Greenspan on Halacha](https://torahapp.org/share/p/OU_8525), [Rambam Hilchos: R Ally Ehrman](https://torahapp.org/share/p/YU_80346_rambam_hilchos), [Rambam Yomi: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_rambam_yomi), [Rambam Yomi: R Dov Winston](https://torahapp.org/share/p/TC_74386), [Rav Asher Weiss - Shiurim & Divrei Torah - Minchas Asher](https://torahapp.org/share/p/3P_minchasasher), [Rav Shimon Spitzer on Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8564), [Rav Yitzchok Zalman Gips on Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8563), [Sephardicast: R Yehoshua Domosh](https://torahapp.org/share/p/TC_50227), [Shabbos Daily](https://torahapp.org/share/p/OU_7427), [Shiurim from Yosef Katz](https://torahapp.org/share/p/TC_32882), [Shiurim on Halacha](https://torahapp.org/share/p/OU_3932), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [Taking Responsibility for Torah](https://torahapp.org/share/p/3P_responsibility-torah), [Tefillah: R Yossi Katz](https://torahapp.org/share/p/TC_47040), [Ten Minute Halacha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_halacha), [Ten-Minute Halacha on Hilchos Shabbos](https://torahapp.org/share/p/OU_7295), [The Life and Legacy of R. Dovid Feinstein Zt"l: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_44862), [The World of Shabbos Reimagined](https://torahapp.org/share/p/OU_7595), [Timely Topics in Halacha](https://torahapp.org/share/p/OU_3832), [Torah New York: Halacha](https://torahapp.org/share/p/OU_3810), [Torah Today with Rabbi K: R Naftali Kassorla](https://torahapp.org/share/p/TC_32799), [Torah and Technology](https://torahapp.org/share/p/OU_6800), [Torat Imecha Halacha: Bein Adam L'Chaveiro](https://torahapp.org/share/p/OU_8903), [Torat Imecha Shabbos](https://torahapp.org/share/p/OU_8802), [What's The Halacha, A Practical Review](https://torahapp.org/share/p/OU_8736), [What's a Jew to Do: R Menachem Siderson](https://torahapp.org/share/p/TC_58515), [You Wait Three Hours?](https://torahapp.org/share/p/OU_7763), [לקדשו: Learning Shabbos, Living Shabbos](https://torahapp.org/share/p/OU_7596), [תמצית דף יומי בהלכה](https://torahapp.org/share/p/OU_8604)
+[12 Minute Halacha: R Eli Markowitz](https://torahapp.org/share/p/TC_11867), [5 Min Review with Rabbi Gabi Fried](https://torahapp.org/share/p/OU_8568), [6 Minute Sefer Hachinuch: R Dov Winston](https://torahapp.org/share/p/YU_83011_6_minute_sefer_hachinuch), [A Universe of Chesed](https://torahapp.org/share/p/OU_9140), [Daily Dose of Halacha](https://torahapp.org/share/p/OU_4068), [Daily Dvar Halacha: R Eli Reingold](https://torahapp.org/share/p/TC_22957), [Daily Halacha Highlights](https://torahapp.org/share/p/OU_8603), [Daily Shulchon Aruch: R Mendy Majesky](https://torahapp.org/share/p/3P_r-majesky-sa), [Dalet Amot of Halacha](https://torahapp.org/share/p/OU_3806), [Do We Say Tachanun Today?](https://torahapp.org/share/p/OU_7229), [Everyday Halacha in Depth: R Eli Reingold](https://torahapp.org/share/p/TC_12299), [From The Rabbis Desk: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_from_the_rabbis_desk), [HaShoneh Halachos 2: Mishneh Torah](https://torahapp.org/share/p/OU_3768), [Halacha Chabura: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_halacha_chabura), [Halacha Highlights: R Eli Markowitz](https://torahapp.org/share/p/TC_15656), [Halacha Illuminated: R Meir Bulman](https://torahapp.org/share/p/TC_40929), [Halacha L'Maaseh](https://torahapp.org/share/p/OU_3753), [Halacha Yomit: R Dov Winston](https://torahapp.org/share/p/YU_83011_halacha_yomit), [Halacha and Medina](https://torahapp.org/share/p/OU_4076), [Halacha on OU](https://torahapp.org/share/p/OU_3116), [Halachic Highlights](https://torahapp.org/share/p/OU_4091), [Halachic and Hashkafic Issues in Contemporary Society](https://torahapp.org/share/p/OU_3836), [Headlines](https://torahapp.org/share/p/OU_3801), [Hilchot Bein Adam l’Chaveiro](https://torahapp.org/share/p/OU_3935), [Hilkhot Shabbat](https://torahapp.org/share/p/OU_7394), [Kitzur Shulchan Aruch - Halacha: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47686), [Living with Light: The WHY Behind the WHAT of Jewish Practice: R Hillel Shaps](https://torahapp.org/share/p/TC_69886), [Lunch and Learn: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17686), [Master Meseches Megilah: R Yossi Michalowicz](https://torahapp.org/share/p/TC_58457), [Mishnah Berurah Quizzes](https://torahapp.org/share/p/OU_8769), [Money in Halacha: R Eli Markowitz](https://torahapp.org/share/p/TC_38326), [Musings of a Book Collector](https://torahapp.org/share/p/OU_9440), [NCSY Summer Torah](https://torahapp.org/share/p/OU_10727), [OU Kosher Halacha Yomis](https://torahapp.org/share/p/OU_3858), [Orchos Shabbos: R Meir Bulman](https://torahapp.org/share/p/TC_43265), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [Parashah Explorations: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17685), [Practical Halacha](https://torahapp.org/share/p/OU_3122), [R Asael Kent: ShiurBank](https://torahapp.org/share/p/SB_asael-kent), [R Yomtov Goldberger: ShiurBank](https://torahapp.org/share/p/SB_yomtov-goldberger), [Rabbi Aryeh Kerzner on Hilchos Shabbos](https://torahapp.org/share/p/OU_7460), [Rabbi Dr. Yitzchak Breitowitz on Halacha](https://torahapp.org/share/p/OU_5150), [Rabbi Isaac Rice on Hilchos Shabbos](https://torahapp.org/share/p/OU_10729), [Rabbi Kahn on Halacha](https://torahapp.org/share/p/OU_136), [Rabbi Moshe Chaim Kahan Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8703), [Rabbi Uri Yehuda Greenspan on Halacha](https://torahapp.org/share/p/OU_8525), [Rabbi Yisroel Weiss KSA](https://torahapp.org/share/p/OU_10795), [Rambam Hilchos: R Ally Ehrman](https://torahapp.org/share/p/YU_80346_rambam_hilchos), [Rambam Yomi: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_rambam_yomi), [Rambam Yomi: R Dov Winston](https://torahapp.org/share/p/TC_74386), [Rav Asher Weiss - Shiurim & Divrei Torah - Minchas Asher](https://torahapp.org/share/p/3P_minchasasher), [Rav Shimon Spitzer on Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8564), [Rav Yitzchok Zalman Gips on Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8563), [Sefer Chofetz Chaim](https://torahapp.org/share/p/OU_10101), [Sephardicast: R Yehoshua Domosh](https://torahapp.org/share/p/TC_50227), [Shabbos Daily](https://torahapp.org/share/p/OU_7427), [Shiurim from Yosef Katz](https://torahapp.org/share/p/TC_32882), [Shiurim on Halacha](https://torahapp.org/share/p/OU_3932), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [Taking Responsibility for Torah](https://torahapp.org/share/p/3P_responsibility-torah), [Tefillah: R Yossi Katz](https://torahapp.org/share/p/TC_47040), [Ten Minute Halacha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_halacha), [Ten-Minute Halacha on Hilchos Shabbos](https://torahapp.org/share/p/OU_7295), [The Life and Legacy of R. Dovid Feinstein Zt"l: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_44862), [The World of Shabbos Reimagined](https://torahapp.org/share/p/OU_7595), [Timely Topics in Halacha](https://torahapp.org/share/p/OU_3832), [Torah New York: Halacha](https://torahapp.org/share/p/OU_3810), [Torah Today with Rabbi K: R Naftali Kassorla](https://torahapp.org/share/p/TC_32799), [Torah and Technology](https://torahapp.org/share/p/OU_6800), [Torat Imecha Halacha: Bein Adam L'Chaveiro](https://torahapp.org/share/p/OU_8903), [Torat Imecha Shabbos](https://torahapp.org/share/p/OU_8802), [Turn Friday into Erev Shabbos](https://torahapp.org/share/p/OU_10728), [What's The Halacha, A Practical Review](https://torahapp.org/share/p/OU_8736), [What's a Jew to Do: R Menachem Siderson](https://torahapp.org/share/p/TC_58515), [You Wait Three Hours?](https://torahapp.org/share/p/OU_7763), [לקדשו: Learning Shabbos, Living Shabbos](https://torahapp.org/share/p/OU_7596), [תמצית דף יומי בהלכה](https://torahapp.org/share/p/OU_8604)
 
 ### Halacha/Choshen Mishpat/Business (5 series)
 
@@ -10307,9 +11031,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Chofetz Chaim: R Dr. Jonathan Schwartz](https://torahapp.org/share/p/YU_81355_chofetz_chaim), [Hilchos Lashon Hara](https://torahapp.org/share/p/OU_3861)
 
-### Halacha/Orach Chayim (2 series)
+### Halacha/Orach Chayim (3 series)
 
-[HaShoneh Halachos](https://torahapp.org/share/p/OU_138), [Shulchan Aruch Yomi: R Yosef Miller](https://torahapp.org/share/p/3P_shulchan_aruch_yomi_yosef_miller)
+[HaShoneh Halachos](https://torahapp.org/share/p/OU_138), [R Nosson Rich: ShiurBank](https://torahapp.org/share/p/SB_nosson-rich), [Shulchan Aruch Yomi: R Yosef Miller](https://torahapp.org/share/p/3P_shulchan_aruch_yomi_yosef_miller)
 
 ### Halacha/Orach Chayim/Mishnah Berurah (15 series)
 
@@ -10335,9 +11059,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Chabad.org - Daily Torah Study](https://torahapp.org/share/p/ch_dailystudy), [Daily Rambam By Rabbi Levi Rapoport - 1 Chapter a day](https://torahapp.org/share/p/3P_daily_rambam_r_levi_rapoport), [Daily Rambam By Rabbi Mendel Yusewitz - 3 Chapters a day: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_rambam3), [In-Depth Rambam Insights: Chabad.org](https://torahapp.org/share/p/ch_indepth_rambam3), [Rambam - 3 Chapters a Day - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_07c3ddbb), [Rambam 3 Chapters with Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_rambam3), [Rambam Audio Classes (3 Chapter Cycle): Chabad.org: SEI](https://torahapp.org/share/p/ch_r_sie_rambam3), [Rambam Audio Classes: Chabad.org: SEI](https://torahapp.org/share/p/ch_r_sie_rambam1), [Rambam Digest for 3 Chapters: Chabad.org: R Avraham Meyer Zajac](https://torahapp.org/share/p/ch_r_zajac_rambam3_digest), [Rambam Digest: Chabad.org: R Avraham Meyer Zajac](https://torahapp.org/share/p/ch_r_zajac_rambam1_digest), [Rambam With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_rambam1), [Rambam with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_rambam3), [The Maimonides Minute: R Scott Kahn](https://torahapp.org/share/p/3P_r_scott_kahn_maimonides)
 
-### Halacha/Responsa (3 series)
+### Halacha/Responsa (4 series)
 
-[A Responsum a Day](https://torahapp.org/share/p/OU_3798), [Reading Responsa: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17515), [Shu"T First, Ask Questions Later: R Moshe Kurtz](https://torahapp.org/share/p/3P_shut_first)
+[A Responsum a Day](https://torahapp.org/share/p/OU_3798), [R Yehuda Davis: ShiurBank](https://torahapp.org/share/p/SB_yehuda-davis), [Reading Responsa: R Yitzhak Grossman](https://torahapp.org/share/p/TC_17515), [Shu"T First, Ask Questions Later: R Moshe Kurtz](https://torahapp.org/share/p/3P_shut_first)
 
 ### Halacha/Yoreh De'ah (7 series)
 
@@ -10359,9 +11083,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [SCP Chazara](https://torahapp.org/share/p/3P_scp-chazara)
 
-### Holidays (7 series)
+### Holidays (15 series)
 
-[Chabad Customs - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chabad-customs), [Living Higher With Chaim Reidel](https://torahapp.org/share/p/3P_living-higher), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744), [Time for Torah with Rabbi Silberberg: Shavuos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_64750), [Torah for The Week: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30762), [שואלים ודורשים 30 יום: A daily study of Mishna for the Jewish holidays: Mr. Ari Katz](https://torahapp.org/share/p/TC_36934)
+[Chabad Customs - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chabad-customs), [Living Higher With Chaim Reidel](https://torahapp.org/share/p/3P_living-higher), [R Alexander Coleman: ShiurBank](https://torahapp.org/share/p/SB_alexander-coleman), [R Azriel Chaim Goldfein: ShiurBank](https://torahapp.org/share/p/SB_azriel-chaim-goldfein), [R Binyomin Wachman: ShiurBank](https://torahapp.org/share/p/SB_binyomin-wachman), [R Eliyahu Tzadok: ShiurBank](https://torahapp.org/share/p/SB_eli-tzadok), [R Naftali Kassorla: ShiurBank](https://torahapp.org/share/p/SB_naftali-kassorla), [R Shimon Felder: ShiurBank](https://torahapp.org/share/p/SB_shimon-felder), [R Shloimy Halpern: ShiurBank](https://torahapp.org/share/p/SB_shloimy-halpern), [R Yoni Ash: ShiurBank](https://torahapp.org/share/p/SB_yoni-ash), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744), [Time for Torah with Rabbi Silberberg: Shavuos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_64750), [Torah for The Week: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30762), [שואלים ודורשים 30 יום: A daily study of Mishna for the Jewish holidays: Mr. Ari Katz](https://torahapp.org/share/p/TC_36934)
 
 ### Holidays/3 Weeks & Tisha Bav (9 series)
 
@@ -10371,9 +11095,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions)
 
-### Holidays/Elul & Tishrei (7 series)
+### Holidays/Elul & Tishrei (8 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
 ### Holidays/Elul & Tishrei/Rosh Hashana (1 series)
 
@@ -10383,9 +11107,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah)
 
-### Holidays/Pesach (14 series)
+### Holidays/Pesach (15 series)
 
-[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
+[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [R Naftali Ganzweig: ShiurBank](https://torahapp.org/share/p/SB_naftali-ganzweig), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
 
 ### Holidays/Purim (8 series)
 
@@ -10419,17 +11143,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Study With Me: Zohar: R Menachem Drelich](https://torahapp.org/share/p/TC_39745), [Zohar on the Parsha with Rabbi Minkowicz](https://torahapp.org/share/p/SN_797c7b49)
 
-### Kids (4 series)
+### Kids (5 series)
 
-[Rabbi Joseph Dana AMJ](https://torahapp.org/share/p/OU_9307), [Rabbi Sarna on the Mishnah AMJ](https://torahapp.org/share/p/OU_8936), [Rabbi Zecharia Resnik On The Mishnah - Kids Edition](https://torahapp.org/share/p/OU_5053), [The Adventures of Zevy & Zaidy](https://torahapp.org/share/p/3P_zevy-zaidy)
+[Rabbi Joseph Dana AMJ](https://torahapp.org/share/p/OU_9307), [Rabbi Sarna on the Mishnah AMJ](https://torahapp.org/share/p/OU_8936), [Rabbi Zecharia Resnik On The Mishnah - Kids Edition](https://torahapp.org/share/p/OU_5053), [The Adventures of Zevy & Zaidy](https://torahapp.org/share/p/3P_zevy-zaidy), [TorahApp: Parsha Pictures (Torah Leining by Rabbi Chaim Fessel)](https://torahapp.org/share/p/TA_torahapp_parsha_pictures)
 
 ### Leining (6 series)
 
 [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [Eicha Leining: R Netanel Frankenthal](https://torahapp.org/share/p/YU_80331_eicha_leining), [Kol Hamikrah](https://torahapp.org/share/p/OU_5743), [Tikun Korim for holidays - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-holidays), [Tikun Korim for the weekly Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-weekly), [Virtual Cantor: Josh Sharfman](https://torahapp.org/share/p/3P_virtualcantor)
 
-### Machshava (94 series)
+### Machshava (99 series)
 
-[2 Minutes of Redemption: R Dov Winston](https://torahapp.org/share/p/TC_74387), [A Taste of Torah Live](https://torahapp.org/share/p/OU_6469), [Am Levadad with Rabbi Alan Haber](https://torahapp.org/share/p/3P_r_alan_haber_am_levadad), [Ani Maamin: But Do You Know It’s Really True?](https://torahapp.org/share/p/OU_6667), [Body & Soul](https://torahapp.org/share/p/OU_4120), [Burnham on the Parsha: R Leiby Burnham](https://torahapp.org/share/p/TC_17410), [By Way Of Introduction: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_by_way_of_introduction), [Chassidus: R Eli Markowitz](https://torahapp.org/share/p/TC_13377), [Chiddushim](https://torahapp.org/share/p/OU_4077), [Chief Rabbi Yitzchak Isaac Halevi Herzog zt"l: His Struggle and Vision for the Body and Soul of Klal Yisrael](https://torahapp.org/share/p/OU_4158), [Chofetz Chaim Yomi: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47689), [Daas Tevunos: R Eliezer Lachman](https://torahapp.org/share/p/TC_65554), [Derech Hashem: A framework for Yidishkite: R Moshe Chaim Blate](https://torahapp.org/share/p/TC_34048), [Ein Yaakov: R Shlomo Katz](https://torahapp.org/share/p/TC_13232), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Hayom Yom Thoughts for the Day: R Baruch Epstein](https://torahapp.org/share/p/TC_60454), [Hisbodedus: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_hisbodedus), [Horeb](https://torahapp.org/share/p/OU_4128), [In Conversation...](https://torahapp.org/share/p/OU_4098), [Jerusalem](https://torahapp.org/share/p/OU_3825), [Jewish Dietary Laws](https://torahapp.org/share/p/OU_3779), [Jewish Ethicist](https://torahapp.org/share/p/OU_140), [Kibbud Av Vem: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_kibbud_av_vem), [Lessons from Eretz Yisrael](https://torahapp.org/share/p/OU_149), [Likutei Halachot](https://torahapp.org/share/p/OU_5182), [Living with Emunah: R Efrem Goldberg](https://torahapp.org/share/p/3P_r_efrem_goldberg_living_with_emunah), [Machshava from OU](https://torahapp.org/share/p/OU_3113), [Machshava: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_machshava), [Maharal](https://torahapp.org/share/p/OU_3790), [Mammas in Pajamas: Miriam Miller and Ayala Kohn](https://torahapp.org/share/p/TC_54933), [Meaningful Judaism](https://torahapp.org/share/p/ab_meaningul), [Mesillas Yesharim](https://torahapp.org/share/p/OU_3128), [Mishlei and Modern Psychology: R Shaya Katz](https://torahapp.org/share/p/YU_83164_mishlei_and_modern_psychology), [Mourning With Meaning](https://torahapp.org/share/p/OU_6965), [NAIM](https://torahapp.org/share/p/OU_3923), [Nefesh Hachaim - Understanding Our World: R Meir Bulman](https://torahapp.org/share/p/TC_38324), [Nuanced Judaism](https://torahapp.org/share/p/OU_5416), [Orchos Chaim LaRosh: R Eliyahu Reingold](https://torahapp.org/share/p/TC_71137), [Pain is a Reality, Suffering is a Choice](https://torahapp.org/share/p/OU_4084), [Pardes](https://torahapp.org/share/p/OU_143), [Parenting and Being Parented](https://torahapp.org/share/p/OU_3859), [Parsha: R Eliezer Lachman](https://torahapp.org/share/p/TC_58593), [Parshas Derachim](https://torahapp.org/share/p/OU_4721), [Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789), [Pirkei deRabbi Eliezer](https://torahapp.org/share/p/OU_8260), [Q And A: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_q_and_a), [Q&A With Rabbi Jack](https://torahapp.org/share/p/OU_4555), [Rabbi Dovid Katz on Jewish History](https://torahapp.org/share/p/OU_3980), [Rabbi Kahn on Machshava](https://torahapp.org/share/p/OU_145), [Ramchal](https://torahapp.org/share/p/OU_3824), [Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302), [Rav Aaron Lopiansky Tisha B'Av Kinnos: YGW Bais Medrash](https://torahapp.org/share/p/TC_12574), [Remembering Rav Chaim Kanievsky ztz"l](https://torahapp.org/share/p/OU_4918), [Rosh Chodesh: Lunch 'n Learn](https://torahapp.org/share/p/OU_5216), [Shiurim on Rambam](https://torahapp.org/share/p/OU_3807), [Shiva](https://torahapp.org/share/p/OU_3829), [Something Different](https://torahapp.org/share/p/OU_4149), [Study With Me: Zohar: R Menachem Drelich](https://torahapp.org/share/p/TC_39745), [Take Ten for Torah](https://torahapp.org/share/p/OU_3855), [Tanya Crosspoints: Chabad, Arizal, and Volozhin: R Menachem Drelich](https://torahapp.org/share/p/TC_46651), [Tanya Thoughts: R Baruch Epstein](https://torahapp.org/share/p/TC_60453), [Tefillah: R Yossi Katz](https://torahapp.org/share/p/TC_47040), [The 13 Foundations](https://torahapp.org/share/p/OU_3129), [The 30th Yahrzeit of the Rav](https://torahapp.org/share/p/OU_6700), [The Biblical Abraham Accords](https://torahapp.org/share/p/OU_4687), [The Daily Parsha Piece with Rabbi Leiby Burnham](https://torahapp.org/share/p/TC_72855), [The Giants Who Shaped Modern Orthodoxy](https://torahapp.org/share/p/OU_4089), [The God Papers](https://torahapp.org/share/p/OU_3120), [The Journaling Journey](https://torahapp.org/share/p/OU_7163), [The Parsha with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_28117), [The Rav in his Own Voice](https://torahapp.org/share/p/OU_148), [The Shema Podcast: Dan Kullman](https://torahapp.org/share/p/3P_torch_shema), [The Symbolism Of: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_the_symbolism_of), [The Thought of Rav Kook on Eretz Yisrael](https://torahapp.org/share/p/OU_6074), [The Thought of Rav Soloveitchik](https://torahapp.org/share/p/OU_4522), [The Torah, Life And Thought Of: R Dov Winston](https://torahapp.org/share/p/YU_83011_the_torah,_life_and_thought_of), [The Way of Hashem, The Path of Man](https://torahapp.org/share/p/OU_4079), [The World of Rav Kook](https://torahapp.org/share/p/OU_9006), [Three Weeks, One Heart: A Journey to Deepen Ahavas Yisrael](https://torahapp.org/share/p/OU_8835), [Time for Torah with Rabbi Silberberg: Inspiring Topics: R Elyahu Silberberg](https://torahapp.org/share/p/TC_36891), [Tomer Devorah](https://torahapp.org/share/p/OU_6932), [Torah 101 with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_torah101), [Torah Los Angeles](https://torahapp.org/share/p/OU_3900), [Torah New York: Hashkafa](https://torahapp.org/share/p/OU_3808), [Torah New York: Israel](https://torahapp.org/share/p/OU_3809), [Torah New York: The Rav](https://torahapp.org/share/p/OU_3852), [Torah on One Foot](https://torahapp.org/share/p/OU_3804), [Tzarich Iyun](https://torahapp.org/share/p/OU_141), [Tzipisa L'Yeshua](https://torahapp.org/share/p/OU_7262), [Understanding Judaism](https://torahapp.org/share/p/OU_142), [Understanding the Sefiros: R Yossi Michalowicz](https://torahapp.org/share/p/TC_40852), [Unlocking the Messages in Chazal](https://torahapp.org/share/p/OU_3840), [What Does the Fox Say? Insights Into Perek Shira](https://torahapp.org/share/p/OU_6271), [אם בישראל: Sara Schenirer's Vision to Revive Klal Yisrael](https://torahapp.org/share/p/OU_7196)
+[2 Minutes of Redemption: R Dov Winston](https://torahapp.org/share/p/TC_74387), [A Taste of Torah Live](https://torahapp.org/share/p/OU_6469), [Am Levadad with Rabbi Alan Haber](https://torahapp.org/share/p/3P_r_alan_haber_am_levadad), [Ani Maamin: But Do You Know It’s Really True?](https://torahapp.org/share/p/OU_6667), [Bein Adam L'Chaveiro with Rav Rimon](https://torahapp.org/share/p/OU_10761), [Body & Soul](https://torahapp.org/share/p/OU_4120), [Burnham on the Parsha: R Leiby Burnham](https://torahapp.org/share/p/TC_17410), [By Way Of Introduction: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_by_way_of_introduction), [Chassidus: R Eli Markowitz](https://torahapp.org/share/p/TC_13377), [Chiddushim](https://torahapp.org/share/p/OU_4077), [Chief Rabbi Yitzchak Isaac Halevi Herzog zt"l: His Struggle and Vision for the Body and Soul of Klal Yisrael](https://torahapp.org/share/p/OU_4158), [Chofetz Chaim Yomi: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47689), [Daas Tevunos: R Eliezer Lachman](https://torahapp.org/share/p/TC_65554), [Derech Hashem: A framework for Yidishkite: R Moshe Chaim Blate](https://torahapp.org/share/p/TC_34048), [Ein Yaakov: R Shlomo Katz](https://torahapp.org/share/p/TC_13232), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Hayom Yom Thoughts for the Day: R Baruch Epstein](https://torahapp.org/share/p/TC_60454), [Hisbodedus: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_hisbodedus), [Horeb](https://torahapp.org/share/p/OU_4128), [In Conversation...](https://torahapp.org/share/p/OU_4098), [Jerusalem](https://torahapp.org/share/p/OU_3825), [Jewish Dietary Laws](https://torahapp.org/share/p/OU_3779), [Jewish Ethicist](https://torahapp.org/share/p/OU_140), [Kibbud Av Vem: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_kibbud_av_vem), [Lessons from Eretz Yisrael](https://torahapp.org/share/p/OU_149), [Likutei Halachot](https://torahapp.org/share/p/OU_5182), [Living with Emunah: R Efrem Goldberg](https://torahapp.org/share/p/3P_r_efrem_goldberg_living_with_emunah), [Machshava from OU](https://torahapp.org/share/p/OU_3113), [Machshava: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_machshava), [Maharal](https://torahapp.org/share/p/OU_3790), [Mammas in Pajamas: Miriam Miller and Ayala Kohn](https://torahapp.org/share/p/TC_54933), [Meaningful Judaism](https://torahapp.org/share/p/ab_meaningul), [Mesillas Yesharim](https://torahapp.org/share/p/OU_3128), [Mishlei and Modern Psychology: R Shaya Katz](https://torahapp.org/share/p/YU_83164_mishlei_and_modern_psychology), [Mourning With Meaning](https://torahapp.org/share/p/OU_6965), [NAIM](https://torahapp.org/share/p/OU_3923), [NCSY Summer Torah](https://torahapp.org/share/p/OU_10727), [Nefesh Hachaim - Understanding Our World: R Meir Bulman](https://torahapp.org/share/p/TC_38324), [Nuanced Judaism](https://torahapp.org/share/p/OU_5416), [Orchos Chaim LaRosh: R Eliyahu Reingold](https://torahapp.org/share/p/TC_71137), [Pain is a Reality, Suffering is a Choice](https://torahapp.org/share/p/OU_4084), [Pardes](https://torahapp.org/share/p/OU_143), [Parenting and Being Parented](https://torahapp.org/share/p/OU_3859), [Parsha: R Eliezer Lachman](https://torahapp.org/share/p/TC_58593), [Parshas Derachim](https://torahapp.org/share/p/OU_4721), [Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789), [Pirkei deRabbi Eliezer](https://torahapp.org/share/p/OU_8260), [Q And A: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_q_and_a), [Q&A With Rabbi Jack](https://torahapp.org/share/p/OU_4555), [R Aryeh Leibowitz: ShiurBank](https://torahapp.org/share/p/SB_aryeh-leibowitz), [Rabbi Dovid Katz on Jewish History](https://torahapp.org/share/p/OU_3980), [Rabbi Kahn on Machshava](https://torahapp.org/share/p/OU_145), [Ramchal](https://torahapp.org/share/p/OU_3824), [Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302), [Rav Aaron Lopiansky Tisha B'Av Kinnos: YGW Bais Medrash](https://torahapp.org/share/p/TC_12574), [Rav Kook on Self-Improvement (Sefer Midot HaRaya)](https://torahapp.org/share/p/OU_10001), [Remembering Rav Chaim Kanievsky ztz"l](https://torahapp.org/share/p/OU_4918), [Rosh Chodesh: Lunch 'n Learn](https://torahapp.org/share/p/OU_5216), [Shiurim on Rambam](https://torahapp.org/share/p/OU_3807), [Shiva](https://torahapp.org/share/p/OU_3829), [Something Different](https://torahapp.org/share/p/OU_4149), [Study With Me: Zohar: R Menachem Drelich](https://torahapp.org/share/p/TC_39745), [Take Ten for Torah](https://torahapp.org/share/p/OU_3855), [Tanya Crosspoints: Chabad, Arizal, and Volozhin: R Menachem Drelich](https://torahapp.org/share/p/TC_46651), [Tanya Thoughts: R Baruch Epstein](https://torahapp.org/share/p/TC_60453), [Tefillah: R Yossi Katz](https://torahapp.org/share/p/TC_47040), [The 13 Foundations](https://torahapp.org/share/p/OU_3129), [The 30th Yahrzeit of the Rav](https://torahapp.org/share/p/OU_6700), [The Biblical Abraham Accords](https://torahapp.org/share/p/OU_4687), [The Daily Parsha Piece with Rabbi Leiby Burnham](https://torahapp.org/share/p/TC_72855), [The Giants Who Shaped Modern Orthodoxy](https://torahapp.org/share/p/OU_4089), [The God Papers](https://torahapp.org/share/p/OU_3120), [The Journaling Journey](https://torahapp.org/share/p/OU_7163), [The Parsha with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_28117), [The Rav in his Own Voice](https://torahapp.org/share/p/OU_148), [The Shema Podcast: Dan Kullman](https://torahapp.org/share/p/3P_torch_shema), [The Symbolism Of: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_the_symbolism_of), [The Thought of Rav Kook on Eretz Yisrael](https://torahapp.org/share/p/OU_6074), [The Thought of Rav Soloveitchik](https://torahapp.org/share/p/OU_4522), [The Torah, Life And Thought Of: R Dov Winston](https://torahapp.org/share/p/YU_83011_the_torah,_life_and_thought_of), [The Way of Hashem, The Path of Man](https://torahapp.org/share/p/OU_4079), [The World of Rav Kook](https://torahapp.org/share/p/OU_9006), [Three Weeks, One Heart: A Journey to Deepen Ahavas Yisrael](https://torahapp.org/share/p/OU_8835), [Time for Torah with Rabbi Silberberg: Inspiring Topics: R Elyahu Silberberg](https://torahapp.org/share/p/TC_36891), [Tomer Devorah](https://torahapp.org/share/p/OU_6932), [Torah 101 with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_torah101), [Torah Los Angeles](https://torahapp.org/share/p/OU_3900), [Torah New York: Hashkafa](https://torahapp.org/share/p/OU_3808), [Torah New York: Israel](https://torahapp.org/share/p/OU_3809), [Torah New York: The Rav](https://torahapp.org/share/p/OU_3852), [Torah on One Foot](https://torahapp.org/share/p/OU_3804), [Torat Imecha Machshavah](https://torahapp.org/share/p/OU_10104), [Tzarich Iyun](https://torahapp.org/share/p/OU_141), [Tzipisa L'Yeshua](https://torahapp.org/share/p/OU_7262), [Understanding Judaism](https://torahapp.org/share/p/OU_142), [Understanding the Sefiros: R Yossi Michalowicz](https://torahapp.org/share/p/TC_40852), [Unlocking the Messages in Chazal](https://torahapp.org/share/p/OU_3840), [What Does the Fox Say? Insights Into Perek Shira](https://torahapp.org/share/p/OU_6271), [אם בישראל: Sara Schenirer's Vision to Revive Klal Yisrael](https://torahapp.org/share/p/OU_7196)
 
 ### Machshava/Bitachon (12 series)
 
@@ -10459,9 +11183,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [49 Gateways: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_49_gateways), [A Short Burst of Biography](https://torahapp.org/share/p/OU_3992), [Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291), [Great Jewish Thinkers](https://torahapp.org/share/p/OU_3983), [Great Rabbis Of The 20th Century: R Steven Pruzansky](https://torahapp.org/share/p/YU_80132_great_rabbis_of_the_20th_century), [Jewish Heritage Tour: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_jewish_heritage_tour), [Kivrei Tzadikim: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_kivrei_tzadikim), [Legends and Lessons: R Shaya Katz](https://torahapp.org/share/p/YU_83164_legends_and_lessons), [Likut Harav: R Joseph B. Soloveitchik](https://torahapp.org/share/p/YU_80186_likut_harav), [Poskim And Pesakim: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_poskim_and_pesakim), [Rav Amital: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_rav_amital), [Rav Lichtenstein: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_rav_lichtenstein), [Rav Moshe Feinstein And His Halachic Adversaries: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_rav_moshe_feinstein_and_his_halachic_adversaries), [The Centurions: R Steven Pruzansky](https://torahapp.org/share/p/YU_80132_the_centurions), [The Life and Legacy of R. Dovid Feinstein Zt"l: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_44862), [The Office of Rabbi Sacks: R Jonathan Sacks](https://torahapp.org/share/p/3P_r_jonathan_sacks_office_of), [The Rav: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_the_rav), [Time for Torah with Rabbi Silberberg: Masters of the Oral Tradition: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32336)
 
-### Machshava/Maharal (4 series)
+### Machshava/Maharal (5 series)
 
-[Maharal - Gevuros Hashem: R Meir Bulman](https://torahapp.org/share/p/TC_39521), [Maharal - Nesiv Hateshuva: R Meir Bulman](https://torahapp.org/share/p/TC_43262), [Maharal - Ohr Chadash: R Meir Bulman](https://torahapp.org/share/p/TC_74150), [Maharal Nesiv Hatorah: R Meir Bulman](https://torahapp.org/share/p/TC_40928)
+[Maharal - Gevuros Hashem: R Meir Bulman](https://torahapp.org/share/p/TC_39521), [Maharal - Ner Mitzvah: R Meir Bulman](https://torahapp.org/share/p/TC_59688), [Maharal - Nesiv Hateshuva: R Meir Bulman](https://torahapp.org/share/p/TC_43262), [Maharal - Ohr Chadash: R Meir Bulman](https://torahapp.org/share/p/TC_74150), [Maharal Nesiv Hatorah: R Meir Bulman](https://torahapp.org/share/p/TC_40928)
 
 ### Machshava/Maharal/Tiferet Yisrael (4 series)
 
@@ -10499,9 +11223,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Moreh Nevuchim](https://torahapp.org/share/p/OU_4072), [Moreh Nevuchim: R Aaron Lopiansky](https://torahapp.org/share/p/TC_14293), [Moreh Nevuchim: R Yossi Michalowicz](https://torahapp.org/share/p/TC_44721)
 
-### Mishnah (16 series)
+### Mishnah (18 series)
 
-[5 Minute Mishnayos: R Dov Winston](https://torahapp.org/share/p/YU_83011_5_minute_mishnayos), [Mishnah Yomi with Rabbi Joseph Dana](https://torahapp.org/share/p/OU_8870), [Mishnah with Bartenura commentary - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_mishnah), [Mishnah: R Bentzy Rosenberg: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_bentzy_rosenberg), [Mishnah: R Daniel Glatstein: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_daniel_glatstein), [Mishnah: R Hillel Feldman: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_hillel_feldman), [Mishnah: R Maimon Elbaz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_maimon_elbaz), [Mishnah: R Mordechai Lebhar: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_mordechai_lebhar), [Mishnah: R Moshe Meir Weiss: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_moshe_meir_weiss), [Mishnah: R Shmuel  Abramowitz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_abramowitz), [Mishnah: R Shmuel Neiman: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_neiman), [Mishnah: R Shmuel Wise: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_wise), [Mishnah: R Yisroel Apelbaum: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_yisroel_apelbaum), [Mishnah: R Yosef Greenwald: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_yosef_greenwald), [Mishnayos - משניות לעילוי נשמת משה יצחק בן דב: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47688), [Rabbi James Kennard on Pirkei Avot](https://torahapp.org/share/p/OU_9041)
+[5 Minute Mishnayos: R Dov Winston](https://torahapp.org/share/p/YU_83011_5_minute_mishnayos), [Mishnah Yomi with Rabbi Joseph Dana](https://torahapp.org/share/p/OU_8870), [Mishnah with Bartenura commentary - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_mishnah), [Mishnah: R Bentzy Rosenberg: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_bentzy_rosenberg), [Mishnah: R Daniel Glatstein: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_daniel_glatstein), [Mishnah: R Elan Perchik: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_elan_perchik), [Mishnah: R Hillel Feldman: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_hillel_feldman), [Mishnah: R Maimon Elbaz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_maimon_elbaz), [Mishnah: R Mordechai Lebhar: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_mordechai_lebhar), [Mishnah: R Moshe Meir Weiss: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_moshe_meir_weiss), [Mishnah: R Pinchas Wolhendler: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_pinchas_wolhendler), [Mishnah: R Shmuel  Abramowitz: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_abramowitz), [Mishnah: R Shmuel Neiman: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_neiman), [Mishnah: R Shmuel Wise: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_shmuel_wise), [Mishnah: R Yisroel Apelbaum: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_yisroel_apelbaum), [Mishnah: R Yosef Greenwald: TorahAnytime](https://torahapp.org/share/p/TAT_mishnah_r_yosef_greenwald), [Mishnayos - משניות לעילוי נשמת משה יצחק בן דב: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47688), [Rabbi James Kennard on Pirkei Avot](https://torahapp.org/share/p/OU_9041)
 
 ### Mishnah/AMJ (2 series)
 
@@ -10515,9 +11239,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Zichru Mishnah Simanim](https://torahapp.org/share/p/OU_5084)
 
-### Mishnah/Pirkei Avot (13 series)
+### Mishnah/Pirkei Avot (14 series)
 
-[An In-Depth Study of Pirkei Avos](https://torahapp.org/share/p/OU_8326), [Counting Toward Sinai - Pirkei Avot](https://torahapp.org/share/p/OU_5217), [Ethics of Eden](https://torahapp.org/share/p/OU_3765), [Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789), [Pirkei Avos with Rabbi Elefant](https://torahapp.org/share/p/OU_3797), [Pirkei Avos: Connecting the Tannaim With Their Lessons](https://torahapp.org/share/p/OU_6568), [Pirkei Avot: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_pirkei_avot), [Rabbi Zev Leff on Pirkei Avot](https://torahapp.org/share/p/OU_3847), [Rambam on Pirkei Avot](https://torahapp.org/share/p/OU_4143), [The Ethics Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_pirkeiavos), [The Weekly Avos](https://torahapp.org/share/p/OU_6601), [Three-Minute Avot](https://torahapp.org/share/p/OU_3960), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324)
+[An In-Depth Study of Pirkei Avos](https://torahapp.org/share/p/OU_8326), [Counting Toward Sinai - Pirkei Avot](https://torahapp.org/share/p/OU_5217), [Ethics of Eden](https://torahapp.org/share/p/OU_3765), [Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789), [Pirkei Avos with Rabbi Elefant](https://torahapp.org/share/p/OU_3797), [Pirkei Avos: Connecting the Tannaim With Their Lessons](https://torahapp.org/share/p/OU_6568), [Pirkei Avot: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_pirkei_avot), [R Aryeh Leibowitz: ShiurBank](https://torahapp.org/share/p/SB_aryeh-leibowitz), [Rabbi Zev Leff on Pirkei Avot](https://torahapp.org/share/p/OU_3847), [Rambam on Pirkei Avot](https://torahapp.org/share/p/OU_4143), [The Ethics Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_pirkeiavos), [The Weekly Avos](https://torahapp.org/share/p/OU_6601), [Three-Minute Avot](https://torahapp.org/share/p/OU_3960), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324)
 
 ### Mishnah/Select Topics (8 series)
 
@@ -10531,9 +11255,13 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Meaning in Mitzvot](https://torahapp.org/share/p/OU_153), [Minchat Chinuch](https://torahapp.org/share/p/OU_3843), [Mitzvos Hashkulos](https://torahapp.org/share/p/OU_3792), [Our 613: Chabad.org: Chana Vigler](https://torahapp.org/share/p/ch_r_vigler_mitzvos), [Sefer HaMitzvot with Rabbi Kaplan: Chabad.org](https://torahapp.org/share/p/ch_r_kaplan_mitzvos), [Sefer Hamitzvos Daily study - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_sefer-hamitzvos), [Sefer Hamitzvos with Rabbi Bell: Chabad.org](https://torahapp.org/share/p/ch_r_bell_mitzvos), [Sefer Hamitzvot](https://torahapp.org/share/p/OU_151), [Seven Universal Laws](https://torahapp.org/share/p/OU_3754), [Shorashim](https://torahapp.org/share/p/OU_3750), [Six Constant Mitzvot](https://torahapp.org/share/p/OU_152), [Taryag](https://torahapp.org/share/p/OU_150), [Taryag Mitzvos: R Boruch Gross](https://torahapp.org/share/p/TC_50224), [The Mitzvah Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_mitzvah)
 
-### Musar (24 series)
+### Musar (29 series)
 
-[19 Letters](https://torahapp.org/share/p/OU_3115), [5 Minute Middah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_5_minute_middah), [Bitachon Shorts: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_45665), [Da Es Midosecha The Path To Self-Motivation & Joy: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_da_es_midosecha_the_path_to_self-motivation_joy), [Daily Emunah](https://torahapp.org/share/p/OU_3796), [Even Shleima (Gra): R Aaron Lopiansky](https://torahapp.org/share/p/TC_15512), [Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291), [Ideas and Inspiration](https://torahapp.org/share/p/OU_4153), [Instant Inspiration](https://torahapp.org/share/p/OU_6733), [Monday Mussur: R Yosef Katz](https://torahapp.org/share/p/TC_65252), [Orchos Tzadikim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_orchos_tzadikim_shiur), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [Rabbi Daniel Kalish Shiurim - Waterbury Mesivta](https://torahapp.org/share/p/3P_kalish-waterbury), [Rav Leuchter Last Vaadim  הרב לויכטר שיעורים אחרונים: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_20421), [Sichat Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sichat_mussar), [Sichos Mussar: R Eli Reingold](https://torahapp.org/share/p/TC_12182), [Sunday Night Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sunday_night_mussar), [The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744), [Thoughts on the Weekly Parsha: R Eli Markowitz](https://torahapp.org/share/p/TC_13378), [Thursday Night Vaad: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_16024), [Torah Today with Rabbi K: R Naftali Kassorla](https://torahapp.org/share/p/TC_32799), [Two Minutes to Acquire Life: The Power of Speech: R Yosef katz](https://torahapp.org/share/p/TC_65251), [Wednesday Night Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_wednesday_night_mussar)
+[19 Letters](https://torahapp.org/share/p/OU_3115), [5 Minute Middah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_5_minute_middah), [Bitachon Shorts: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_45665), [Da Es Midosecha The Path To Self-Motivation & Joy: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_da_es_midosecha_the_path_to_self-motivation_joy), [Daily Emunah](https://torahapp.org/share/p/OU_3796), [Even Shleima (Gra): R Aaron Lopiansky](https://torahapp.org/share/p/TC_15512), [Gedolei Torah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_12291), [Ideas and Inspiration](https://torahapp.org/share/p/OU_4153), [Instant Inspiration](https://torahapp.org/share/p/OU_6733), [Monday Mussur: R Yosef Katz](https://torahapp.org/share/p/TC_65252), [Orchos Tzadikim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_orchos_tzadikim_shiur), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [R Binny Freedman: ShiurBank](https://torahapp.org/share/p/SB_binny-freedman), [R Naftali Kassorla: ShiurBank](https://torahapp.org/share/p/SB_naftali-kassorla), [R Shimon Felder: ShiurBank](https://torahapp.org/share/p/SB_shimon-felder), [R Yoni Ash: ShiurBank](https://torahapp.org/share/p/SB_yoni-ash), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [Rabbi Daniel Kalish Shiurim - Waterbury Mesivta](https://torahapp.org/share/p/3P_kalish-waterbury), [Rav Leuchter Last Vaadim  הרב לויכטר שיעורים אחרונים: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_20421), [Sichat Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sichat_mussar), [Sichos Mussar: R Eli Reingold](https://torahapp.org/share/p/TC_12182), [Sunday Night Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_sunday_night_mussar), [The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744), [Thoughts on the Weekly Parsha: R Eli Markowitz](https://torahapp.org/share/p/TC_13378), [Thursday Night Vaad: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_16024), [Torah Today with Rabbi K: R Naftali Kassorla](https://torahapp.org/share/p/TC_32799), [Two Minutes to Acquire Life: The Power of Speech: R Yosef katz](https://torahapp.org/share/p/TC_65251), [Wednesday Night Mussar: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_wednesday_night_mussar)
+
+### Musar/Ahavat Chesed (1 series)
+
+[The Chofetz Chaim Initiative](https://torahapp.org/share/p/OU_10463)
 
 ### Music (3 series)
 
@@ -10579,9 +11307,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [A Journey Through Nach](https://torahapp.org/share/p/OU_3108), [Illuminating Scriptures: A Study of Neviem: R Yisroel Blumenthal](https://torahapp.org/share/p/TC_39797), [Meaningful Mishlei: R Avigdor Goldberger](https://torahapp.org/share/p/TC_43206), [Nach Yomi: R Tzvi Benoff](https://torahapp.org/share/p/TC_74624), [Nach on OU](https://torahapp.org/share/p/OU_3757), [Navi Shiur: R Michoel Sorotzkin](https://torahapp.org/share/p/TC_28186), [Navigating Navi: Yitzhak Grossman](https://torahapp.org/share/p/TC_30998), [One+One](https://torahapp.org/share/p/OU_128), [Parsha Points: R Baruch Epstein](https://torahapp.org/share/p/TC_60444), [Rabbi Cohn on the Parsha: R Moshe Elazer Cohn](https://torahapp.org/share/p/TC_74258), [Rabbi Dr. Yitzchak Breitowitz on Nach](https://torahapp.org/share/p/OU_5149), [Rabbi Katz on the Parsha: R Zev Katz](https://torahapp.org/share/p/TC_49247), [Rabbi Rosner on Nach](https://torahapp.org/share/p/OU_3746), [Rebbetzin Pearl Borow on Nach](https://torahapp.org/share/p/OU_3839), [Shani Taragin on Nach](https://torahapp.org/share/p/OU_3976), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [The Daily Parsha Piece with Rabbi Leiby Burnham](https://torahapp.org/share/p/TC_72855), [Time for Torah with Rabbi Silberberg: Navi: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32216), [Timely Midrash: Wisdom for Today: R Menachem Drelich](https://torahapp.org/share/p/TC_39743)
 
-### Parsha (23 series)
+### Parsha (38 series)
 
-[A Book Like No Other](https://torahapp.org/share/p/ab_book-like), [Between the Lines of the Bible: R Yitzchak Etshalom](https://torahapp.org/share/p/3P_between_the_lines_of_the_bible), [Breslov Torah - R' Nasan Maimon](https://torahapp.org/share/p/3P_maimon-breslov-torah), [Chizkuni](https://torahapp.org/share/p/OU_8095), [Chumash B'Iyun](https://torahapp.org/share/p/OU_9506), [Contemporary Parshanim](https://torahapp.org/share/p/OU_4135), [Crash Course on Sefer Vayikra](https://torahapp.org/share/p/OU_4061), [Creative Textual Studies on Parsha](https://torahapp.org/share/p/OU_4090), [D'rachim B'Parsha With Rabbi Mordechai Appel](https://torahapp.org/share/p/OU_4145), [Dimensions in Chumash](https://torahapp.org/share/p/OU_3991), [Into the Verse - A Parsha Podcast](https://torahapp.org/share/p/ab_into-verse), [KMTT - the Torah Podcast](https://torahapp.org/share/p/3P_kmtt), [Mrs. Leah Kohn](https://torahapp.org/share/p/OU_7597), [Parsha For Non-Rebbetzins](https://torahapp.org/share/p/OU_7328), [Parsha Lab from Aleph Beta](https://torahapp.org/share/p/ab_parsha-lab), [Pirchei Weekly](https://torahapp.org/share/p/OU_4141), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [The Inspired Parsha](https://torahapp.org/share/p/OU_9704), [The Panoramic Parsha](https://torahapp.org/share/p/OU_9605), [The Secrets of Chumash with Rabbi Shnayor Burton](https://torahapp.org/share/p/3P_r_shnayor_burton_secrets_of_chumash), [The Tanakh Podcast: R Alex Israel](https://torahapp.org/share/p/3P_israel-tanakh-podcast), [Torah On One Foot](https://torahapp.org/share/p/3P_on-one-foot), [Torah Tapestries](https://torahapp.org/share/p/OU_3848)
+[A Book Like No Other](https://torahapp.org/share/p/ab_book-like), [Between the Lines of the Bible: R Yitzchak Etshalom](https://torahapp.org/share/p/3P_between_the_lines_of_the_bible), [Breslov Torah - R' Nasan Maimon](https://torahapp.org/share/p/3P_maimon-breslov-torah), [Chizkuni](https://torahapp.org/share/p/OU_8095), [Chumash B'Iyun](https://torahapp.org/share/p/OU_9506), [Contemporary Parshanim](https://torahapp.org/share/p/OU_4135), [Crash Course on Sefer Vayikra](https://torahapp.org/share/p/OU_4061), [Creative Textual Studies on Parsha](https://torahapp.org/share/p/OU_4090), [D'rachim B'Parsha With Rabbi Mordechai Appel](https://torahapp.org/share/p/OU_4145), [Dimensions in Chumash](https://torahapp.org/share/p/OU_3991), [Into the Verse - A Parsha Podcast](https://torahapp.org/share/p/ab_into-verse), [KMTT - the Torah Podcast](https://torahapp.org/share/p/3P_kmtt), [Mrs. Leah Kohn](https://torahapp.org/share/p/OU_7597), [Parsha For Non-Rebbetzins](https://torahapp.org/share/p/OU_7328), [Parsha Lab from Aleph Beta](https://torahapp.org/share/p/ab_parsha-lab), [Pirchei Weekly](https://torahapp.org/share/p/OU_4141), [Pshat in the Parsha](https://torahapp.org/share/p/OU_10100), [R Alexander Coleman: ShiurBank](https://torahapp.org/share/p/SB_alexander-coleman), [R Azriel Chaim Goldfein: ShiurBank](https://torahapp.org/share/p/SB_azriel-chaim-goldfein), [R Binny Freedman: ShiurBank](https://torahapp.org/share/p/SB_binny-freedman), [R Chaim Pinz: ShiurBank](https://torahapp.org/share/p/SB_chaim-pints), [R David Aaron: ShiurBank](https://torahapp.org/share/p/SB_david-aaron), [R Eliyahu Tzadok: ShiurBank](https://torahapp.org/share/p/SB_eli-tzadok), [R Naftali Ganzweig: ShiurBank](https://torahapp.org/share/p/SB_naftali-ganzweig), [R Naftali Kassorla: ShiurBank](https://torahapp.org/share/p/SB_naftali-kassorla), [R Shimon Felder: ShiurBank](https://torahapp.org/share/p/SB_shimon-felder), [R Shloimy Halpern: ShiurBank](https://torahapp.org/share/p/SB_shloimy-halpern), [R Yaakov Thaler: ShiurBank](https://torahapp.org/share/p/SB_yaakov-thaler), [R Yehuda Levin: ShiurBank](https://torahapp.org/share/p/SB_yehuda-levin), [R Yoni Ash: ShiurBank](https://torahapp.org/share/p/SB_yoni-ash), [R Yossi Goldberg: ShiurBank](https://torahapp.org/share/p/SB_yossi-goldberg), [Rabbi Daniel Kalish Shas Illuminated](https://torahapp.org/share/p/3P_kalish-shas), [The Inspired Parsha](https://torahapp.org/share/p/OU_9704), [The Panoramic Parsha](https://torahapp.org/share/p/OU_9605), [The Secrets of Chumash with Rabbi Shnayor Burton](https://torahapp.org/share/p/3P_r_shnayor_burton_secrets_of_chumash), [The Tanakh Podcast: R Alex Israel](https://torahapp.org/share/p/3P_israel-tanakh-podcast), [Torah On One Foot](https://torahapp.org/share/p/3P_on-one-foot), [Torah Tapestries](https://torahapp.org/share/p/OU_3848)
 
 ### Parsha/Chasidus (9 series)
 
@@ -10595,29 +11323,29 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [2 Minutes 4 Torah](https://torahapp.org/share/p/OU_4125), [A Torah State Of Mind](https://torahapp.org/share/p/3P_torah-state-of-mind), [AlHaTorah](https://torahapp.org/share/p/OU_3763), [Bein Chol L'Kodesh](https://torahapp.org/share/p/OU_6238), [Burnham on the Parsha: R Leiby Burnham](https://torahapp.org/share/p/TC_17410), [Chumash Rashi: R Moshe Rothman](https://torahapp.org/share/p/TC_47778), [Chumash-Rashi: R Reuven Leuchter הרב לויכטר](https://torahapp.org/share/p/TC_13625), [Classes on the Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_classes-parsha), [Daily Chumash by Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_21fdd0c5), [Der Pshat in Posuk: R Betzalel Sochaczewski](https://torahapp.org/share/p/TC_71166), [Derasha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_derasha), [Dvar Haftorah](https://torahapp.org/share/p/OU_6899), [Erev Shabbos Drush: R Yossi Michalowicz](https://torahapp.org/share/p/TC_33392), [Esther Wein on Parsha](https://torahapp.org/share/p/OU_9), [Five-Minute-Parsha](https://torahapp.org/share/p/OU_3977), [Good Vort](https://torahapp.org/share/p/OU_10), [HaRav Yisroel Reisman](https://torahapp.org/share/p/3P_r-yisroel-reisman), [Harry's Video Blog](https://torahapp.org/share/p/OU_87), [Illuminating the Essence of the Parsha: R Meir Bulman](https://torahapp.org/share/p/TC_70110), [In The Footsteps of Our Forefathers: R Hillel Shaps](https://torahapp.org/share/p/TC_25352), [Insights Into The Parsha - With Rabbi Ephraim Shapiro.](https://torahapp.org/share/p/OU_4129), [Jewish Living with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_32478), [Lessons From The Parsha](https://torahapp.org/share/p/OU_4155), [Lessons from the Tz’enah Ur’enah](https://torahapp.org/share/p/OU_4324), [Making Sense of Sefer Bereishit](https://torahapp.org/share/p/OU_4101), [Meaningful Mishlei: R Avigdor Goldberger](https://torahapp.org/share/p/TC_43206), [Morals and Meanings](https://torahapp.org/share/p/OU_9306), [Novel Parsha Nuances](https://torahapp.org/share/p/OU_6403), [Pardes of the Parsha: R Yossi Michalowicz](https://torahapp.org/share/p/TC_33669), [Parsha Bytes: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_parsha_bytes), [Parsha Illuminated: R Hillel Shaps](https://torahapp.org/share/p/TC_58577), [Parsha Insights and Inspiration: R Aryeh Leib Zell](https://torahapp.org/share/p/TC_45666), [Parsha Inspiration: R Eli Reingold](https://torahapp.org/share/p/TC_12300), [Parsha Pearls by Rabbi Yoni Levin](https://torahapp.org/share/p/OU_4140), [Parsha Perspectives](https://torahapp.org/share/p/OU_4078), [Parsha Perspectives: R Eli Reingold](https://torahapp.org/share/p/TC_12220), [Parsha Points: R Baruch Epstein](https://torahapp.org/share/p/TC_60444), [Parsha With Passion: R Eli Hofstatter](https://torahapp.org/share/p/TC_32053), [Parsha from OU](https://torahapp.org/share/p/OU_3111), [Parsha: R Baruch Simon](https://torahapp.org/share/p/YU_80179_parsha), [Parsha: R Eliezer Lachman](https://torahapp.org/share/p/TC_58593), [Parsha: R Hershel Schachter](https://torahapp.org/share/p/YU_80153_parsha), [Parshat: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_parshat), [Patterns in the Parsha](https://torahapp.org/share/p/OU_4753), [Perlas de la Tora](https://torahapp.org/share/p/OU_85), [Pondering The Parsha with Rabbi Shaul Aryeh Rosenberg](https://torahapp.org/share/p/OU_7863), [Pshuto Shel Mikra: From the Teachings of Rav Yehuda Copperman](https://torahapp.org/share/p/OU_5975), [Rabbi Ari Kahn on Parsha](https://torahapp.org/share/p/OU_3048), [Rabbi Aryeh Lebowitz on the Parsha](https://torahapp.org/share/p/OU_4108), [Rabbi Cohn on the Parsha: R Moshe Elazer Cohn](https://torahapp.org/share/p/TC_74258), [Rabbi Daniel Glatstein on Parsha](https://torahapp.org/share/p/OU_3833), [Rabbi Dr. Sholom Gold on Parsha](https://torahapp.org/share/p/OU_3835), [Rabbi Elimelech Biderman on the Parsha](https://torahapp.org/share/p/OU_5877), [Rabbi Eytan Feiner on the Parsha](https://torahapp.org/share/p/OU_6304), [Rabbi Fox on Parsha](https://torahapp.org/share/p/OU_3771), [Rabbi Gavriel Friedman On The Parsha](https://torahapp.org/share/p/OU_4159), [Rabbi Genack On The Parsha](https://torahapp.org/share/p/OU_4142), [Rabbi Goldin on Parsha](https://torahapp.org/share/p/OU_5), [Rabbi Immanuel Bernstein on Parsha](https://torahapp.org/share/p/OU_3124), [Rabbi Isaac Bernstein on the Parsha](https://torahapp.org/share/p/OU_4119), [Rabbi Katz on the Parsha: R Zev Katz](https://torahapp.org/share/p/TC_49247), [Rabbi Menachem Leibtag on Parsha](https://torahapp.org/share/p/OU_3842), [Rabbi Moshe Elefant on the Parsha](https://torahapp.org/share/p/OU_4107), [Rabbi Moshe Hauer On The Parsha](https://torahapp.org/share/p/OU_4154), [Rabbi Moshe Hauer zt"l on Parsha](https://torahapp.org/share/p/OU_6139), [Rabbi Moshe Taragin on Parsha](https://torahapp.org/share/p/OU_4654), [Rabbi Moshe Taragin on the Parsha](https://torahapp.org/share/p/OU_9273), [Rabbi Nissan Kaplan On The Parsha](https://torahapp.org/share/p/OU_4127), [Rabbi Sacks on Parsha](https://torahapp.org/share/p/OU_7), [Rabbi Shalom Rosner on The Parsha](https://torahapp.org/share/p/OU_6), [Rabbi Soloveitchik on The Parsha: R Yossi Katz](https://torahapp.org/share/p/TC_32883), [Rabbi Taub on Parsha](https://torahapp.org/share/p/OU_81), [Rabbi Weinreb on Parsha](https://torahapp.org/share/p/OU_8), [Rabbi Y. Dov Krakowski on Parsha](https://torahapp.org/share/p/OU_3047), [Rabbi Yisroel Reisman on Parsha - PDF](https://torahapp.org/share/p/OU_4121), [Rabbi Yisroel Reisman on the Parsha](https://torahapp.org/share/p/OU_4116), [Rabbi Yochanan Bechhofer on Parsha](https://torahapp.org/share/p/OU_3786), [Ratzon HaTorah: Yitzi Horowitz, LCSW](https://torahapp.org/share/p/TC_12302), [Rav Moshe Ahron Friedman On The Parsha](https://torahapp.org/share/p/OU_4922), [Rav Soloveichik On The Parsha - by Rabbi Steven Weil](https://torahapp.org/share/p/OU_4136), [Sefer Bereishit b'Iyun](https://torahapp.org/share/p/OU_7996), [Shira Smiles on Parsha](https://torahapp.org/share/p/OU_83), [Sleepless Sermon](https://torahapp.org/share/p/OU_3841), [Sodot HaParsha](https://torahapp.org/share/p/OU_3902), [Sparks of Torah: R Dovid Nussbaum](https://torahapp.org/share/p/TC_11927), [Spirituality in the Parsha](https://torahapp.org/share/p/OU_89), [Sugyos HaParsha: R Daniel Sayani](https://torahapp.org/share/p/TC_75532), [TO GO: R Andrew Markowitz](https://torahapp.org/share/p/YU_81176_to_go), [Taryag Mitzvos: R Boruch Gross](https://torahapp.org/share/p/TC_50224), [The Daily Parsha Piece with Rabbi Leiby Burnham](https://torahapp.org/share/p/TC_72855), [The Parsha Podcast with Rabbi Yaakov Wolbe](https://torahapp.org/share/p/3P_torch_r_yaakov_wolbe_parsha), [The Parsha with Burnham: R Leiby Burnham](https://torahapp.org/share/p/TC_28117), [The Quick Vort With Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4123), [The Rav on the Parsha](https://torahapp.org/share/p/OU_4097), [The Shmuz](https://torahapp.org/share/p/OU_3783), [The Weekly Mitzva](https://torahapp.org/share/p/OU_3827), [The Yeshiva Shmuz: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30744), [ThinkingJ](https://torahapp.org/share/p/OU_88), [Thoughts  On The Parsha With Rav Asher Weiss](https://torahapp.org/share/p/OU_4192), [Thoughts on the Weekly Parsha: R Eli Markowitz](https://torahapp.org/share/p/TC_13378), [Time for Torah with Rabbi Silberberg: Chassidic Insights into the Parshah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_33977), [Time for Torah with Rabbi Silberberg: Weekly Torah Portion: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32140), [Timely Midrash: Wisdom for Today: R Menachem Drelich](https://torahapp.org/share/p/TC_39743), [Torah Insights](https://torahapp.org/share/p/OU_4131), [Torah Insights Classic](https://torahapp.org/share/p/OU_4132), [Torah Tidbits Audio](https://torahapp.org/share/p/OU_4054), [Torah Tidbits Parsha Summary](https://torahapp.org/share/p/OU_3106), [Torah Wisdom Weekly: R Yaakov Yosef Reinman](https://torahapp.org/share/p/TC_34009), [Torah for The Week: R Tzvi Mordechai Feldheim](https://torahapp.org/share/p/TC_30762), [Torat Imecha Parsha](https://torahapp.org/share/p/OU_4093), [Trailblazing the Text of Tanach](https://torahapp.org/share/p/OU_9005), [Two Minute Torah (TMT): Ari (Ziggy) Katz](https://torahapp.org/share/p/TC_70957), [Two Minute Torah: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_two_minute_torah), [Uplifted by The Parsha: R Zechariah Saltman](https://torahapp.org/share/p/TC_61588), [Vayigdal Moshe](https://torahapp.org/share/p/OU_3787), [Virtual Drasha with Rabbi Shmuel Silber](https://torahapp.org/share/p/OU_5710), [Weekly Parsha Message by Rabbi Moshe Hauer](https://torahapp.org/share/p/OU_4148), [Weekly Torah Lesson by Rabbi Yitzchok Minkowicz](https://torahapp.org/share/p/SN_408d5a29), [Zera Shimshon - Aishes Chayil: R Bentzy Rosenberg](https://torahapp.org/share/p/TC_47039), [דברים קצרים English Subtitles](https://torahapp.org/share/p/OU_5908)
 
-### Parsha/Extra (6 series)
+### Parsha/Extra (7 series)
 
-[All Parsha Guest And Special Content](https://torahapp.org/share/p/OU_5611), [Leil Shishi with Yisroel Besser](https://torahapp.org/share/p/OU_4291), [Parsha & Politics](https://torahapp.org/share/p/OU_7594), [Rabbi Frand on the Parsha](https://torahapp.org/share/p/OU_4146), [Reading Jewish History In The Parsha](https://torahapp.org/share/p/OU_7560), [Special Chanukah Content](https://torahapp.org/share/p/OU_6172)
+[All Parsha Guest And Special Content](https://torahapp.org/share/p/OU_5611), [Leil Shishi with Yisroel Besser](https://torahapp.org/share/p/OU_4291), [Parsha & Politics](https://torahapp.org/share/p/OU_7594), [Rabbi Frand on the Parsha](https://torahapp.org/share/p/OU_4146), [Reading Jewish History In The Parsha](https://torahapp.org/share/p/OU_7560), [Special Chanukah Content](https://torahapp.org/share/p/OU_6172), [The Inner Depths of the Parsha](https://torahapp.org/share/p/OU_10103)
 
 ### Parsha/Haftorah (10 series)
 
 [Epilogues - Overview of the Weekly Haftorah](https://torahapp.org/share/p/OU_5644), [Haftarah](https://torahapp.org/share/p/OU_14), [Haftarah Helper](https://torahapp.org/share/p/OU_4081), [Haftarahman](https://torahapp.org/share/p/OU_84), [Rabbi Daniel Glatstein on Haftarah](https://torahapp.org/share/p/OU_3857), [Rabbi Dr. Gidon Rothstein on Haftarah](https://torahapp.org/share/p/OU_4053), [The Haftorah Journey](https://torahapp.org/share/p/OU_4150), [The Weekly Haftarah](https://torahapp.org/share/p/OU_4071), [Tikun Korim for the weekly Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-weekly), [Torat Imecha Haftorah](https://torahapp.org/share/p/OU_9173)
 
-### Parsha/Meforshim (26 series)
+### Parsha/Meforshim (29 series)
 
-[10 Minute Rashi: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_10_minute_rashi), [Alshich HaKadosh](https://torahapp.org/share/p/OU_5974), [An Ishbitz: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_an_ishbitz), [Ba'al Haturim with Rabbi Glatstein](https://torahapp.org/share/p/OU_4112), [Bechor Shor](https://torahapp.org/share/p/OU_3877), [Ben L'Ashri with Rabbi Glatstein](https://torahapp.org/share/p/OU_4111), [Chasam Sofer](https://torahapp.org/share/p/OU_7593), [Fundamentals with Rabbi Lopiansky](https://torahapp.org/share/p/OU_4110), [Ha’amek Davar - Netziv by Rabbi Dr. Josh Joseph](https://torahapp.org/share/p/OU_4390), [Likutei Moharan](https://torahapp.org/share/p/OU_3860), [Maharal with Rabbi Hartman](https://torahapp.org/share/p/OU_4117), [Meshech Chochmah](https://torahapp.org/share/p/OU_3844), [Meshech Chochmah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_meshech_chochmah), [Midrash For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_midrash_for), [Midrash Yomi: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_midrash_yomi), [Neziv For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_neziv_for), [Ohr HaChaim by Rav Eli Mansour](https://torahapp.org/share/p/OU_4423), [Pri Tzadik For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pri_tzadik_for), [Rabbeinu Bachaye on Parsha](https://torahapp.org/share/p/OU_3931), [Ramban For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_ramban_for), [Ramban on the Parsha](https://torahapp.org/share/p/OU_9539), [Ramban on the Parsha with Rabbi Glatstein](https://torahapp.org/share/p/OU_4113), [Rav Hirsch](https://torahapp.org/share/p/OU_86), [Seforno by Rabbi Elazar Meisels](https://torahapp.org/share/p/OU_4144), [Zera Shimshon](https://torahapp.org/share/p/OU_5941), [ibn Shuiv on Parsha](https://torahapp.org/share/p/OU_3993)
+[10 Minute Rashi: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_10_minute_rashi), [Alshich HaKadosh](https://torahapp.org/share/p/OU_5974), [An Ishbitz: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_an_ishbitz), [Ba'al Haturim with Rabbi Glatstein](https://torahapp.org/share/p/OU_4112), [Bechor Shor](https://torahapp.org/share/p/OU_3877), [Ben L'Ashri with Rabbi Glatstein](https://torahapp.org/share/p/OU_4111), [Chasam Sofer](https://torahapp.org/share/p/OU_7593), [Chasam Sofer with Rabbi Uren Reich](https://torahapp.org/share/p/OU_10794), [Echoes of Rashi](https://torahapp.org/share/p/OU_10760), [Fundamentals with Rabbi Lopiansky](https://torahapp.org/share/p/OU_4110), [Ha’amek Davar - Netziv by Rabbi Dr. Josh Joseph](https://torahapp.org/share/p/OU_4390), [Likutei Moharan](https://torahapp.org/share/p/OU_3860), [Maharal with Rabbi Hartman](https://torahapp.org/share/p/OU_4117), [Meshech Chochma with Rabbi Uren Reich](https://torahapp.org/share/p/OU_10793), [Meshech Chochmah](https://torahapp.org/share/p/OU_3844), [Meshech Chochmah: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_meshech_chochmah), [Midrash For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_midrash_for), [Midrash Yomi: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_midrash_yomi), [Neziv For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_neziv_for), [Ohr HaChaim by Rav Eli Mansour](https://torahapp.org/share/p/OU_4423), [Pri Tzadik For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pri_tzadik_for), [Rabbeinu Bachaye on Parsha](https://torahapp.org/share/p/OU_3931), [Ramban For: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_ramban_for), [Ramban on the Parsha](https://torahapp.org/share/p/OU_9539), [Ramban on the Parsha with Rabbi Glatstein](https://torahapp.org/share/p/OU_4113), [Rav Hirsch](https://torahapp.org/share/p/OU_86), [Seforno by Rabbi Elazar Meisels](https://torahapp.org/share/p/OU_4144), [Zera Shimshon](https://torahapp.org/share/p/OU_5941), [ibn Shuiv on Parsha](https://torahapp.org/share/p/OU_3993)
 
-### Parsha/Shnayim Mikra (12 series)
+### Parsha/Shnayim Mikra (15 series)
 
-[Aliyah Outlines](https://torahapp.org/share/p/OU_4134), [Chumash Rashi by Rabbi Shaul Aryeh Rosenberg](https://torahapp.org/share/p/OU_4147), [Chumash with Rashi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chumash-rashi), [Daily Chumash By Rabbi Mendel Yusewitz: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_chumash), [Daily Chumash in English: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_daily_chumash_en), [In-Depth Aliya](https://torahapp.org/share/p/OU_7897), [Kol Hamikrah](https://torahapp.org/share/p/OU_5743), [Parshah With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_parshah), [Shnayim Mikra](https://torahapp.org/share/p/OU_12), [The Complete Targum Onkelos](https://torahapp.org/share/p/OU_5782), [The Quick Parsha with Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4106), [Tikun Korim for the weekly Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-weekly)
+[Aliyah Outlines](https://torahapp.org/share/p/OU_4134), [Chumash Rashi by Rabbi Shaul Aryeh Rosenberg](https://torahapp.org/share/p/OU_4147), [Chumash with Rashi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_chumash-rashi), [Daily Chumash By Rabbi Mendel Yusewitz: R Menachem Yusewitz](https://torahapp.org/share/p/3P_r_yusewitz_daily_chumash), [Daily Chumash in English: Chabad.org: R Levi Avtzon](https://torahapp.org/share/p/ch_daily_chumash_en), [In-Depth Aliya](https://torahapp.org/share/p/OU_7897), [Kelomar - Chumash Rashi Clarified](https://torahapp.org/share/p/OU_9968), [Kol Hamikrah](https://torahapp.org/share/p/OU_5743), [Parshah With Rabbi Gordon: Chabad.org](https://torahapp.org/share/p/ch_r_gordon_parshah), [Shnayim Mikra](https://torahapp.org/share/p/OU_12), [Shnayim Yomi](https://torahapp.org/share/p/OU_10796), [The Complete Targum Onkelos](https://torahapp.org/share/p/OU_5782), [The Quick Parsha with Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4106), [Tikun Korim for the weekly Parsha - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_tikun-korim-weekly), [TorahApp: Parsha Pictures (Torah Leining by Rabbi Chaim Fessel)](https://torahapp.org/share/p/TA_torahapp_parsha_pictures)
 
 ### Parsha/Shnayim Mikra/Recap (4 series)
 
 [Chumash & Rashi Tests](https://torahapp.org/share/p/OU_4588), [Parsha Review Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_parsha_review), [The Parsha Challenge](https://torahapp.org/share/p/OU_6007), [The Quick Parsha Recap](https://torahapp.org/share/p/OU_4122)
 
-### Talmud Bavli (25 series)
+### Talmud Bavli (30 series)
 
-[48 Kinyanei Torah](https://torahapp.org/share/p/OU_4065), [Avos d'Rabbi Nosson](https://torahapp.org/share/p/OU_2929), [Bringing Eruvin To Life](https://torahapp.org/share/p/OU_4080), [Brisklive: R Yosef Soloveichik](https://torahapp.org/share/p/TC_32189), [DRS Bekius: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_drs_bekius), [Gemara from OU](https://torahapp.org/share/p/OU_3112), [In-depth Gemara B'Iyun shiur: R Eliezer Lachman](https://torahapp.org/share/p/TC_58594), [Make a Siyum: Yerushalmi Makkos](https://torahapp.org/share/p/OU_5480), [Master Meseches Moed Katan: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43223), [Mesechtos Katanos](https://torahapp.org/share/p/OU_2928), [New Vistas in Lomdus](https://torahapp.org/share/p/OU_4092), [OU Daf Yomi Initiative](https://torahapp.org/share/p/OU_3929), [On the Same Page: R Hillel Shaps](https://torahapp.org/share/p/TC_55129), [Pesachim For Pesach](https://torahapp.org/share/p/OU_4105), [Rabbi Dr. Eliezer Brodt](https://torahapp.org/share/p/OU_4951), [Shas Topics](https://torahapp.org/share/p/OU_2926), [Shev Shmaisa](https://torahapp.org/share/p/OU_2932), [Songs of Shas](https://torahapp.org/share/p/OU_4047), [Sugyas HaDaf](https://torahapp.org/share/p/OU_4085), [Taking Responsibility for Torah](https://torahapp.org/share/p/3P_responsibility-torah), [Talmud - Sotah - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_talmud-sotah), [Teshuvos Rebbe Akiva Eiger](https://torahapp.org/share/p/OU_3109), [Thinking Talmudist Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_thinking_talmudist), [Torah in the City: Gemara](https://torahapp.org/share/p/OU_3811), [מראה יבמות](https://torahapp.org/share/p/OU_5417)
+[48 Kinyanei Torah](https://torahapp.org/share/p/OU_4065), [Bringing Eruvin To Life](https://torahapp.org/share/p/OU_4080), [Brisklive: R Yosef Soloveichik](https://torahapp.org/share/p/TC_32189), [DRS Bekius: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_drs_bekius), [Gemara from OU](https://torahapp.org/share/p/OU_3112), [In-depth Gemara B'Iyun shiur: R Eliezer Lachman](https://torahapp.org/share/p/TC_58594), [Make a Siyum: Yerushalmi Makkos](https://torahapp.org/share/p/OU_5480), [Master Meseches Moed Katan: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43223), [Mesechtos Katanos](https://torahapp.org/share/p/OU_2928), [New Vistas in Lomdus](https://torahapp.org/share/p/OU_4092), [OU Daf Yomi Initiative](https://torahapp.org/share/p/OU_3929), [On the Same Page: R Hillel Shaps](https://torahapp.org/share/p/TC_55129), [Pesachim For Pesach](https://torahapp.org/share/p/OU_4105), [R Asael Kent: ShiurBank](https://torahapp.org/share/p/SB_asael-kent), [R Binyomin Beiser: ShiurBank](https://torahapp.org/share/p/SB_binyomin-beiser), [R Moshe Erlbaum: ShiurBank](https://torahapp.org/share/p/SB_moshe-erlbaum), [R Tzvi Kramer: ShiurBank](https://torahapp.org/share/p/SB_tzvi-kramer), [R Yisroel Reisman: ShiurBank](https://torahapp.org/share/p/SB_yisroel-reisman), [Rabbi Dr. Eliezer Brodt](https://torahapp.org/share/p/OU_4951), [Shas Topics](https://torahapp.org/share/p/OU_2926), [Shev Shmaisa](https://torahapp.org/share/p/OU_2932), [Songs of Shas](https://torahapp.org/share/p/OU_4047), [Sugyas HaDaf](https://torahapp.org/share/p/OU_4085), [Taking Responsibility for Torah](https://torahapp.org/share/p/3P_responsibility-torah), [Talmud - Sotah - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_talmud-sotah), [Talmud Daily - 18Forty](https://torahapp.org/share/p/3P_talmud-daily), [Teshuvos Rebbe Akiva Eiger](https://torahapp.org/share/p/OU_3109), [Thinking Talmudist Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_thinking_talmudist), [Torah in the City: Gemara](https://torahapp.org/share/p/OU_3811), [מראה יבמות](https://torahapp.org/share/p/OU_5417)
 
 ### Talmud Bavli/Amud Yomi (2 series)
 
@@ -10651,9 +11379,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Daf Hachaim Intro](https://torahapp.org/share/p/OU_3995), [Daf Hachaim Mesechta Overview](https://torahapp.org/share/p/OU_4059), [Daf Hachaim Review](https://torahapp.org/share/p/OU_3997), [Daf Hachaim Review Print Version](https://torahapp.org/share/p/OU_4087), [Daf Headlines with Dovid Lichtenstein](https://torahapp.org/share/p/OU_4114), [Daf Yomi Masechta Review](https://torahapp.org/share/p/OU_2918), [Daf Yomi Quiz](https://torahapp.org/share/p/OU_4075), [Nothing but the Daf / 8 Minute Daf](https://torahapp.org/share/p/OU_4033), [Q&A Daf Yomi Review - Real Clear Daf](https://torahapp.org/share/p/OU_3831), [Quick Daf Yomi Review: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_quick_daf_yomi_review), [The Weekly Chazara with Rabbi Yossi Gleiberman](https://torahapp.org/share/p/OU_7896), [Zichru Coaching](https://torahapp.org/share/p/OU_4057), [Zichru Daf Simanim](https://torahapp.org/share/p/OU_4041), [Zichru Perek Learning Maps](https://torahapp.org/share/p/OU_4042), [Zichru Quizzes](https://torahapp.org/share/p/OU_4058)
 
-### Talmud Bavli/Daf Yomi/Shiur (39 series)
+### Talmud Bavli/Daf Yomi/Shiur (43 series)
 
-[23 Minute Daf With Rabbi Hertzka Greenfeld](https://torahapp.org/share/p/OU_5415), [29 Min Daf with Rabbi Elimelech Friedman](https://torahapp.org/share/p/OU_4100), [Daf From RBS: R Mendy Newman](https://torahapp.org/share/p/TC_39960), [Daf Hachaim Daf Yomi](https://torahapp.org/share/p/OU_3996), [Daf Yomi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_talmud), [Daf Yomi By Rabbi Stevie Haber](https://torahapp.org/share/p/3P_r-stevie-haber-daf), [Daf Yomi Shiur: R Ami Maierovits](https://torahapp.org/share/p/TC_37653), [Daf Yomi YZ: Jacob Zahler](https://torahapp.org/share/p/TC_74151), [Daf Yomi by R' Yoel Gold](https://torahapp.org/share/p/3P_r-yoel-gold-daf), [Daf Yomi by Rabbi Eli Stefansky](https://torahapp.org/share/p/OU_4099), [Daf Yomi with David Retter](https://torahapp.org/share/p/OU_4073), [Daf Yomi with Rabbi Bernath](https://torahapp.org/share/p/OU_4067), [Daf Yomi with Rabbi Bornstein](https://torahapp.org/share/p/OU_4045), [Daf Yomi with Rabbi Elefant](https://torahapp.org/share/p/OU_159), [Daf Yomi with Rabbi Elefant - Cycle 14](https://torahapp.org/share/p/OU_4049), [Daf Yomi with Rabbi Eli Markowitz](https://torahapp.org/share/p/TC_13561), [Daf Yomi with Rabbi Gavriel Friedman](https://torahapp.org/share/p/OU_4151), [Daf Yomi with Rabbi Lebowitz](https://torahapp.org/share/p/OU_4050), [Daf Yomi with Rabbi Mansour](https://torahapp.org/share/p/OU_4060), [Daf Yomi with Rabbi Moshe Mustacchi](https://torahapp.org/share/p/3P_r-mustacchi-daf), [Daf Yomi with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-daf), [Daf Yomi with Rabbi Rosner](https://torahapp.org/share/p/OU_2925), [Daf Yomi with Rabbi Rubin](https://torahapp.org/share/p/OU_4055), [Daf Yomi with Rav Yitzchak Etshalom](https://torahapp.org/share/p/3P_daf_yomi_with_rav_yitzchak_etshalom), [Daf Yomi with Shaul C. Greenwald](https://torahapp.org/share/p/OU_5677), [Daf Yomi: R Shlomo Katz](https://torahapp.org/share/p/TC_13211), [Daf Yomi: Rabbi Yaakov Nagel](https://torahapp.org/share/p/3P_torch_r_yaakov_nagel_daf_yomi), [Gemara Markings Daf Yomi: R S Horowitz](https://torahapp.org/share/p/TC_38541), [Master Daf-a-Week: R Shais Avraham Horowitz](https://torahapp.org/share/p/TC_22678), [Meseches Bava Kama - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_f73bbdd4), [Meseches Bava Metziah - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_a4ced011), [Meseches Gittin - Rabbi Shloime Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_4fa81695), [Meseches Kidushin - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_e5bcf9c1), [Meseches Sota - Rabbi S Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_49684b76), [Mesikus Hatorah: R Eliezer Zev Weitzner](https://torahapp.org/share/p/TC_43400), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [Study Talmud with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_talmud), [The Daf Academy](https://torahapp.org/share/p/OU_5380), [The Quick Daf - Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4066)
+[23 Minute Daf With Rabbi Hertzka Greenfeld](https://torahapp.org/share/p/OU_5415), [29 Min Daf with Rabbi Elimelech Friedman](https://torahapp.org/share/p/OU_4100), [Amud Hayomi with Rav Avigdor Miller zt"l](https://torahapp.org/share/p/OU_9935), [Daf From RBS: R Mendy Newman](https://torahapp.org/share/p/TC_39960), [Daf Hachaim Daf Yomi](https://torahapp.org/share/p/OU_3996), [Daf Yomi - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_talmud), [Daf Yomi By Rabbi Stevie Haber](https://torahapp.org/share/p/3P_r-stevie-haber-daf), [Daf Yomi Shiur: R Ami Maierovits](https://torahapp.org/share/p/TC_37653), [Daf Yomi YZ: Jacob Zahler](https://torahapp.org/share/p/TC_74151), [Daf Yomi by R' Yoel Gold](https://torahapp.org/share/p/3P_r-yoel-gold-daf), [Daf Yomi by Rabbi Eli Stefansky](https://torahapp.org/share/p/OU_4099), [Daf Yomi with David Retter](https://torahapp.org/share/p/OU_4073), [Daf Yomi with Rabbi Bernath](https://torahapp.org/share/p/OU_4067), [Daf Yomi with Rabbi Bornstein](https://torahapp.org/share/p/OU_4045), [Daf Yomi with Rabbi Elefant](https://torahapp.org/share/p/OU_159), [Daf Yomi with Rabbi Elefant - Cycle 14](https://torahapp.org/share/p/OU_4049), [Daf Yomi with Rabbi Eli Markowitz](https://torahapp.org/share/p/TC_13561), [Daf Yomi with Rabbi Gavriel Friedman](https://torahapp.org/share/p/OU_4151), [Daf Yomi with Rabbi Lebowitz](https://torahapp.org/share/p/OU_4050), [Daf Yomi with Rabbi Mansour](https://torahapp.org/share/p/OU_4060), [Daf Yomi with Rabbi Moshe Mustacchi](https://torahapp.org/share/p/3P_r-mustacchi-daf), [Daf Yomi with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-daf), [Daf Yomi with Rabbi Rosner](https://torahapp.org/share/p/OU_2925), [Daf Yomi with Rabbi Rubin](https://torahapp.org/share/p/OU_4055), [Daf Yomi with Rav Yitzchak Etshalom](https://torahapp.org/share/p/3P_daf_yomi_with_rav_yitzchak_etshalom), [Daf Yomi with Shaul C. Greenwald](https://torahapp.org/share/p/OU_5677), [Daf Yomi: R Shlomo Katz](https://torahapp.org/share/p/TC_13211), [Daf Yomi: Rabbi Yaakov Nagel](https://torahapp.org/share/p/3P_torch_r_yaakov_nagel_daf_yomi), [From Daf To Psak](https://torahapp.org/share/p/OU_10661), [Gemara Markings Daf Yomi: R S Horowitz](https://torahapp.org/share/p/TC_38541), [Master Daf-a-Week: R Shais Avraham Horowitz](https://torahapp.org/share/p/TC_22678), [Meseches Bava Kama - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_f73bbdd4), [Meseches Bava Metziah - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_a4ced011), [Meseches Gittin - Rabbi Shloime Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_4fa81695), [Meseches Kidushin - Rabbi Shloimy Greenwald](https://torahapp.org/share/p/SN_e5bcf9c1), [Meseches Sota - Rabbi S Greenwald: R Shloimy Greenwald](https://torahapp.org/share/p/SN_49684b76), [Mesikus Hatorah: R Eliezer Zev Weitzner](https://torahapp.org/share/p/TC_43400), [Orlando Community Kollel Torahcast](https://torahapp.org/share/p/TC_71802), [R Gavriel Elbaz: ShiurBank](https://torahapp.org/share/p/SB_gavriel-elbaz), [Study Talmud with Rabbi Zajac: Chabad.org](https://torahapp.org/share/p/ch_r_zajac_talmud), [The Daf Academy](https://torahapp.org/share/p/OU_5380), [The Daf Academy - Oraysa Cycle](https://torahapp.org/share/p/OU_10166), [The Quick Daf - Rabbi Zecharia Resnik](https://torahapp.org/share/p/OU_4066)
 
 ### Talmud Bavli/Daf a Week/Iyun (1 series)
 
@@ -10683,15 +11411,19 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [R' Yumi Kleinbart On Talmud Yerushalmi](https://torahapp.org/share/p/OU_9373), [Talmud Yerushalmi](https://torahapp.org/share/p/OU_2917), [The Quick Yerushalmi](https://torahapp.org/share/p/OU_6073), [Yerushalmi With Rabbi Shalom Rosner](https://torahapp.org/share/p/OU_6076), [Yerushalmi with Rabbi Chaim Aryeh Zev Ginzberg](https://torahapp.org/share/p/OU_6077), [Yerushalmi with Rabbi Yechezkel Hartman](https://torahapp.org/share/p/OU_9406)
 
-### Tefillah (39 series)
+### Tefillah (40 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Virtual Cantor: Josh Sharfman](https://torahapp.org/share/p/3P_virtualcantor), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Virtual Cantor: Josh Sharfman](https://torahapp.org/share/p/3P_virtualcantor), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
 ---
 
 
 ## Shiurim by Book
 
+
+### Ahavat Chesed (1 series)
+
+[The Chofetz Chaim Initiative](https://torahapp.org/share/p/OU_10463)
 
 ### Akdamut Milin (1 series)
 
@@ -10905,9 +11637,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Mishna Yomit: R Ezra Wiener](https://torahapp.org/share/p/YU_82117_mishna_yomit)
 
-### Mishneh Torah, Repentance (11 series)
+### Mishneh Torah, Repentance (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
 ### Moed Katan (1 series)
 
@@ -10933,25 +11665,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Oros Hateshuvah: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_oros_hateshuvah)
 
-### Pesach Haggadah (14 series)
+### Pesach Haggadah (15 series)
 
-[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
+[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [R Naftali Ganzweig: ShiurBank](https://torahapp.org/share/p/SB_naftali-ganzweig), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
 
 ### Pesach Haggadah Ashkenaz (1 series)
 
 [A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with)
 
-### Pesach Haggadah Edot Hamizrah (14 series)
+### Pesach Haggadah Edot Hamizrah (15 series)
 
-[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
+[A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [All Parsha On The Haggadah](https://torahapp.org/share/p/OU_5479), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur), [Change Your Pesach, Change Your Life](https://torahapp.org/share/p/OU_3759), [Classes for special occasions - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_special-occasions), [Illuminating the Essence of Pesach: R Meir Bulman](https://torahapp.org/share/p/TC_39006), [Megilas Esther & the Haggadah based on the Mechir Yayin Commentary: R Yossi Michalowicz](https://torahapp.org/share/p/TC_38788), [Pesach Content](https://torahapp.org/share/p/OU_4063), [Preparing for Pesach: R Reuven Leuchter](https://torahapp.org/share/p/TC_18795), [R Naftali Ganzweig: ShiurBank](https://torahapp.org/share/p/SB_naftali-ganzweig), [Shloshim Yom Kodem](https://torahapp.org/share/p/OU_9638), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Time for Torah with Rabbi Silberberg: Pesach: R Elyahu Silberberg](https://torahapp.org/share/p/TC_52314), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671)
 
 ### Pesachim (2 series)
 
 [A Seder With: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_a_seder_with), [Arvei Pesachim Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_arvei_pesachim_shiur)
 
-### Pirkei Avot (12 series)
+### Pirkei Avot (11 series)
 
-[An In-Depth Study of Pirkei Avos](https://torahapp.org/share/p/OU_8326), [Counting Toward Sinai - Pirkei Avot](https://torahapp.org/share/p/OU_5217), [Ethics of Eden](https://torahapp.org/share/p/OU_3765), [Pirkei Avos in Real Life: R Yitzchak Shmuel Ackerman](https://torahapp.org/share/p/TC_64789), [Pirkei Avos with Rabbi Elefant](https://torahapp.org/share/p/OU_3797), [Pirkei Avos: Connecting the Tannaim With Their Lessons](https://torahapp.org/share/p/OU_6568), [Pirkei Avot: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_pirkei_avot), [Rabbi Zev Leff on Pirkei Avot](https://torahapp.org/share/p/OU_3847), [Rambam on Pirkei Avot](https://torahapp.org/share/p/OU_4143), [The Weekly Avos](https://torahapp.org/share/p/OU_6601), [Three-Minute Avot](https://torahapp.org/share/p/OU_3960), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324)
+[An In-Depth Study of Pirkei Avos](https://torahapp.org/share/p/OU_8326), [Counting Toward Sinai - Pirkei Avot](https://torahapp.org/share/p/OU_5217), [Ethics of Eden](https://torahapp.org/share/p/OU_3765), [Pirkei Avos with Rabbi Elefant](https://torahapp.org/share/p/OU_3797), [Pirkei Avos: Connecting the Tannaim With Their Lessons](https://torahapp.org/share/p/OU_6568), [Pirkei Avot: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_pirkei_avot), [Rabbi Zev Leff on Pirkei Avot](https://torahapp.org/share/p/OU_3847), [Rambam on Pirkei Avot](https://torahapp.org/share/p/OU_4143), [The Weekly Avos](https://torahapp.org/share/p/OU_6601), [Three-Minute Avot](https://torahapp.org/share/p/OU_3960), [Time for Torah with Rabbi Silberberg: Pirkei Avos: R Elyahu Silberberg](https://torahapp.org/share/p/TC_41324)
 
 ### Proverbs (4 series)
 
@@ -10997,25 +11729,25 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Rebbe Nachman Mbreslov: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_rebbe_nachman_mbreslov)
 
-### Selichot Edot HaMizrach (11 series)
+### Selichot Edot HaMizrach (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
-### Selichot Nusach Ashkenaz Lita (11 series)
+### Selichot Nusach Ashkenaz Lita (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
-### Selichot Nusach Lita Linear (11 series)
+### Selichot Nusach Lita Linear (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
-### Selichot Nusach Polin (11 series)
+### Selichot Nusach Polin (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
-### Shabbat Siddur Sefard Linear (38 series)
+### Shabbat Siddur Sefard Linear (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
 ### Shulchan Arukh HaRav (2 series)
 
@@ -11029,9 +11761,9 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Hilchos Mikvaos: R Baruch Simon](https://torahapp.org/share/p/YU_80179_hilchos_mikvaos), [Hilchos Niddah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_hilchos_niddah), [Hilchot Niddah: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_hilchot_niddah), [Nisuyin Shiur: R Baruch Simon](https://torahapp.org/share/p/YU_80179_nisuyin_shiur), [Yichud Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_yichud_shiur)
 
-### Shulchan Arukh, Orach Chayim (42 series)
+### Shulchan Arukh, Orach Chayim (43 series)
 
-[100 Brachos a Day](https://torahapp.org/share/p/OU_3834), [All About Shnayim Mikra v’Echad Targum](https://torahapp.org/share/p/OU_4118), [Birchos Hanehenin: R Baruch Simon](https://torahapp.org/share/p/YU_80179_birchos_hanehenin), [Daily Halacha with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-halacha), [Dirshu Mishna Berura Yomi: R Shua Katz](https://torahapp.org/share/p/YU_82342_dirshu_mishna_berura_yomi), [Dirshu Mishnah Berurah Yomi](https://torahapp.org/share/p/OU_3762), [HaShoneh Halachos](https://torahapp.org/share/p/OU_138), [Hilchos Shabbos Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_hilchos_shabbos_shiur), [Hilchos Shabbos: R Baruch Simon](https://torahapp.org/share/p/YU_80179_hilchos_shabbos), [Hilchot Brachot](https://torahapp.org/share/p/OU_3933), [Hilchot Shabbat: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_hilchot_shabbat), [Menachot Hilchos Tzitzis: R Baruch Simon](https://torahapp.org/share/p/YU_80179_menachot_hilchos_tzitzis), [Mishna Berura Daf Hashavua](https://torahapp.org/share/p/OU_5446), [Mishna Berura Shiur With The Dirshu Program: R Ami Maierovits](https://torahapp.org/share/p/TC_41062), [Mishna Brurah Yomi: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_mishna_brurah_yomi), [Mishnah Berura (Dirshu cycle): R Eli Markowitz](https://torahapp.org/share/p/TC_28800), [Mishnah Berurah Daily: R Yosef Katz](https://torahapp.org/share/p/TC_34066), [Mishnah Brurah Iyun Chaburah](https://torahapp.org/share/p/OU_3774), [OU Kosher Halacha Yomis on Hilchos Shabbos](https://torahapp.org/share/p/OU_8029), [Ohr Olam Mishnah Berurah](https://torahapp.org/share/p/OU_3854), [Perek Hatecheiles Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_perek_hatecheiles_shiur), [Rabbi Aryeh Beer: Mishnah Berurah Shiur](https://torahapp.org/share/p/TC_53879), [Rabbi Aryeh Lebowitz Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8569), [Rabbi Dov Tepler Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8566), [Rabbi Gabi Fried Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8524), [Rabbi Shloime Schwartzberg Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8567), [Rabbi Shmuel Silber on Hilchos Shabbos](https://torahapp.org/share/p/OU_9107), [Rabbi Yisroel Weiss Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8561), [Rabbi Yitzchak Berkovits Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8570), [SCP Chazara](https://torahapp.org/share/p/3P_scp-chazara), [SCP Hilchos Seuda: R Eli Belizon](https://torahapp.org/share/p/YU_80706_scp_hilchos_seuda), [Shani Taragin on Hilchot Shabbat](https://torahapp.org/share/p/OU_5151), [Shloshim Yom Kodem HeChag](https://torahapp.org/share/p/OU_4124), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Shulchan Aruch Yomi: R Yosef Miller](https://torahapp.org/share/p/3P_shulchan_aruch_yomi_yosef_miller), [Ten Minute Halacha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_halacha), [The 39 Melachos](https://torahapp.org/share/p/OU_3130), [The Concise Code: Hilchot Shabbat](https://torahapp.org/share/p/OU_7963), [The Laws of Brachos](https://torahapp.org/share/p/OU_4130), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671), [Tzurba Hilchot Shabbat](https://torahapp.org/share/p/OU_7493), [Vorhand Muktzeh: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_muktzeh)
+[100 Brachos a Day](https://torahapp.org/share/p/OU_3834), [All About Shnayim Mikra v’Echad Targum](https://torahapp.org/share/p/OU_4118), [Birchos Hanehenin: R Baruch Simon](https://torahapp.org/share/p/YU_80179_birchos_hanehenin), [Daily Halacha with Rabbi Raymond Haber](https://torahapp.org/share/p/3P_r-raymond-haber-halacha), [Dirshu Mishna Berura Yomi: R Shua Katz](https://torahapp.org/share/p/YU_82342_dirshu_mishna_berura_yomi), [Dirshu Mishnah Berurah Yomi](https://torahapp.org/share/p/OU_3762), [HaShoneh Halachos](https://torahapp.org/share/p/OU_138), [Hilchos Shabbos Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_hilchos_shabbos_shiur), [Hilchos Shabbos: R Baruch Simon](https://torahapp.org/share/p/YU_80179_hilchos_shabbos), [Hilchot Brachot](https://torahapp.org/share/p/OU_3933), [Hilchot Shabbat: R Assaf Bednarsh](https://torahapp.org/share/p/YU_80256_hilchot_shabbat), [Menachot Hilchos Tzitzis: R Baruch Simon](https://torahapp.org/share/p/YU_80179_menachot_hilchos_tzitzis), [Mishna Berura Daf Hashavua](https://torahapp.org/share/p/OU_5446), [Mishna Berura Shiur With The Dirshu Program: R Ami Maierovits](https://torahapp.org/share/p/TC_41062), [Mishna Brurah Yomi: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_mishna_brurah_yomi), [Mishnah Berura (Dirshu cycle): R Eli Markowitz](https://torahapp.org/share/p/TC_28800), [Mishnah Berurah Daily: R Yosef Katz](https://torahapp.org/share/p/TC_34066), [Mishnah Brurah Iyun Chaburah](https://torahapp.org/share/p/OU_3774), [OU Kosher Halacha Yomis on Hilchos Shabbos](https://torahapp.org/share/p/OU_8029), [Ohr Olam Mishnah Berurah](https://torahapp.org/share/p/OU_3854), [Perek Hatecheiles Shiur: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_perek_hatecheiles_shiur), [R Nosson Rich: ShiurBank](https://torahapp.org/share/p/SB_nosson-rich), [Rabbi Aryeh Beer: Mishnah Berurah Shiur](https://torahapp.org/share/p/TC_53879), [Rabbi Aryeh Lebowitz Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8569), [Rabbi Dov Tepler Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8566), [Rabbi Gabi Fried Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8524), [Rabbi Shloime Schwartzberg Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8567), [Rabbi Shmuel Silber on Hilchos Shabbos](https://torahapp.org/share/p/OU_9107), [Rabbi Yisroel Weiss Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8561), [Rabbi Yitzchak Berkovits Daf Yomi B'Halacha](https://torahapp.org/share/p/OU_8570), [SCP Chazara](https://torahapp.org/share/p/3P_scp-chazara), [SCP Hilchos Seuda: R Eli Belizon](https://torahapp.org/share/p/YU_80706_scp_hilchos_seuda), [Shani Taragin on Hilchot Shabbat](https://torahapp.org/share/p/OU_5151), [Shloshim Yom Kodem HeChag](https://torahapp.org/share/p/OU_4124), [Shulchan Aruch Harav - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_shulchan-aruch-harav), [Shulchan Aruch Yomi: R Yosef Miller](https://torahapp.org/share/p/3P_shulchan_aruch_yomi_yosef_miller), [Ten Minute Halacha: R Aryeh Lebowitz](https://torahapp.org/share/p/YU_80714_ten_minute_halacha), [The 39 Melachos](https://torahapp.org/share/p/OU_3130), [The Concise Code: Hilchot Shabbat](https://torahapp.org/share/p/OU_7963), [The Laws of Brachos](https://torahapp.org/share/p/OU_4130), [Torat Imecha Hilchot Pesach](https://torahapp.org/share/p/OU_9671), [Tzurba Hilchot Shabbat](https://torahapp.org/share/p/OU_7493), [Vorhand Muktzeh: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_muktzeh)
 
 ### Shulchan Arukh, Yoreh De'ah (23 series)
 
@@ -11041,17 +11773,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Rebbe Nachman Mbreslov: R Moshe Weinberger](https://torahapp.org/share/p/YU_80208_rebbe_nachman_mbreslov)
 
-### Siddur Ashkenaz (38 series)
+### Siddur Ashkenaz (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
-### Siddur Edot HaMizrach (38 series)
+### Siddur Edot HaMizrach (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
-### Siddur Sefard (38 series)
+### Siddur Sefard (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
 ### Sod Yesharim (1 series)
 
@@ -11081,17 +11813,17 @@ TorahLM.org API, self-documenting at https://torahlm.org/skill.md.
 
 [Torah Ohr - Rabbi Chaim Wolosow](https://torahapp.org/share/p/tr_torah-ohr)
 
-### Unetaneh Tokef (11 series)
+### Unetaneh Tokef (12 series)
 
-[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
+[40 Seconds for 40 Days: R Dov Winston](https://torahapp.org/share/p/YU_83011_40_seconds_for_40_days), [All Parsha Elul/Tishrei](https://torahapp.org/share/p/OU_5842), [Hilkhot Yom Hakippurim: R Daniel Fridman](https://torahapp.org/share/p/YU_80738_hilkhot_yom_hakippurim), [Illuminating the Essence of the Yomim Noraim: R Meir Bulman](https://torahapp.org/share/p/TC_43232), [Pre Rosh Hashana: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_rosh_hashana), [Pre Yom Kippur: R Moshe Taragin](https://torahapp.org/share/p/YU_80307_pre_yom_kippur), [Preparing for the Yamim Noraim: R Reuven Leuchter](https://torahapp.org/share/p/TC_13675), [R Avraham Snow: ShiurBank](https://torahapp.org/share/p/SB_avraham-snow), [Rambam Hilchos Teshuva: R Dov Winston](https://torahapp.org/share/p/YU_83011_rambam_hilchos_teshuva), [Sefer Yonah: R Daniel Fox](https://torahapp.org/share/p/YU_81811_sefer_yonah), [Selichos Unveiled](https://torahapp.org/share/p/3P_selichos-unveiled), [Time for Torah with Rabbi Silberberg: Tishrei: R Elyahu Silberberg](https://torahapp.org/share/p/TC_58564)
 
-### Weekday Siddur Chabad (38 series)
+### Weekday Siddur Chabad (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
-### Weekday Siddur Sefard Linear (38 series)
+### Weekday Siddur Sefard Linear (39 series)
 
-[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
+[6 Minute Siddur Snippets: R Efrem Goldberg](https://torahapp.org/share/p/YU_81012_6_minute_siddur_snippets), [A Look in the Siddur: R Daniel Fox](https://torahapp.org/share/p/YU_81811_a_look_in_the_siddur), [Audio of selected prayers - Rabbi Cham Wolosow](https://torahapp.org/share/p/tr_prayer), [B'himatzo](https://torahapp.org/share/p/OU_5776), [CBYomi Your Shul, On The Go](https://torahapp.org/share/p/3P_jewish-history-cbyom), [Counting Toward Sinai - Tefillah](https://torahapp.org/share/p/OU_4064), [Counting Toward Sinai – Shabbat Tefillot and Zemirot](https://torahapp.org/share/p/OU_5481), [Counting Toward Sinai: Shemoneh Esrei](https://torahapp.org/share/p/OU_6502), [Different Shades of Prayer](https://torahapp.org/share/p/OU_8128), [Fundamentals of Prayer: R Hillel Shaps](https://torahapp.org/share/p/TC_20920), [Gates of Prayer: R Yossi Michalowicz](https://torahapp.org/share/p/TC_43906), [Kaddish](https://torahapp.org/share/p/OU_133), [Names](https://torahapp.org/share/p/OU_3761), [Power Your Prayer](https://torahapp.org/share/p/OU_4082), [Prayer Podcast: Rabbi Aryeh Wolbe](https://torahapp.org/share/p/3P_torch_r_aryeh_wolbe_prayer), [Rabbi Daniel Glatstein on Tefillah](https://torahapp.org/share/p/OU_4040), [Rabbi Weil On Tefillah](https://torahapp.org/share/p/OU_130), [Shemoneh Esrei](https://torahapp.org/share/p/OU_129), [Tefillah Outlined](https://torahapp.org/share/p/OU_10694), [Tefillah Outlined: R Moshe Rothman](https://torahapp.org/share/p/TC_47777), [Tefillah Tips](https://torahapp.org/share/p/OU_132), [Tefillah Workshop](https://torahapp.org/share/p/OU_131), [Tefillah on OU](https://torahapp.org/share/p/OU_3751), [Tefillah: Easier Done Than Said](https://torahapp.org/share/p/OU_6404), [The OU's Daily Tehillim and Chizuk Call](https://torahapp.org/share/p/OU_4115), [The Power of Amen](https://torahapp.org/share/p/OU_4126), [The What and Why of Prayer: R Yaakov Trump](https://torahapp.org/share/p/YU_81063_the_what_and_why_of_prayer), [Three Steps Forward](https://torahapp.org/share/p/OU_6767), [Time for Torah with Rabbi Silberberg: 13 Principles of Faith: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32337), [Time for Torah with Rabbi Silberberg: Teffilah: R Elyahu Silberberg](https://torahapp.org/share/p/TC_32338), [Torah New York: Tefillah](https://torahapp.org/share/p/OU_3812), [Torata](https://torahapp.org/share/p/OU_3850), [Understanding Tefillah](https://torahapp.org/share/p/OU_9040), [Vaad on Tefilla: R Sender Breiner](https://torahapp.org/share/p/TC_43225), [Vaad on Tefillah: R Aaron Lopiansky](https://torahapp.org/share/p/TC_13375), [Vorhand Tefillah: R Baruch Simon](https://torahapp.org/share/p/YU_80179_vorhand_tefillah), [Weekly Tefilah Focus](https://torahapp.org/share/p/OU_3127), [Yemei Ratzon: Tefillah](https://torahapp.org/share/p/OU_4086), [Yizkor](https://torahapp.org/share/p/OU_134)
 
 ### Zohar (3 series)
 
