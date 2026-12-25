@@ -70368,7 +70368,7 @@ Version (He): On Your Way (Segments: 919, License: Public Domain)
 [https://torahapp.org/share/book/Ralbag%20on%20Job/r/6:1:1](https://torahapp.org/share/book/Ralbag%20on%20Job/r/6:1:1)
 
 
-**ביאור מלות המענה** , ויען איוב ויאמר:
+**ביאור מלות המענה**, ויען איוב ויאמר:
 
 
 

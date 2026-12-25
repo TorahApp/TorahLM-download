@@ -2681,11 +2681,11 @@ footnotes:
 רִבִּי יִרְמְיָה רִבִּי שְׁמוּאֵל בַּר חָלָף בְּשֵׁם רַב אָדָא בַּר אַחֲוָה. הַמִּתְפַּלֵּל לֹא יָרוֹק עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת. אָמַר רִבִּי יוֹסֵה בֵּירִבִּי בּוּן. וְכֵן הָרוֹקִין אַל יִתְפַּלֵּל עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת. תַּנֵּי. הַמִּתְפַּלֵּל לֹא יַטִּיל מַיִם עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת. וְכֵן הַמַּיטִּיל מַיִם אַל יִתְפַּלֵּל עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת. אָמַר רִבִּי יַעֲקֹב בַּר אָחָא. לֹא סוֹף דָּבָר עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת אֶלָּא אֲפִילוּ שָׁהָא כְדֵי הִילּוּךְ אַרְבַּע אַמּוֹת. אִם אוֹמֵר אַתְּ. עַד שֶׁיְּהַלֵּךְ אַרְבַּע אַמּוֹת יְהֵא אָסוּר. אַף אֲנִי אוֹמֵר. אַחֵר בָּא וְהִיטִּיל שָׁם.
 
 
-⁹ Rebbi Jeremiah, Rebbi Samuel bar Ḥalaph in the name of Rav Ada bar Aḥava: He who prayed should not spit until he walked four cubits. Rebbi Yose bar Rebbi Abun said, similarly (spittle) (he who spat)¹⁰> is the correct one. should not pray until he walked four cubits. He who urinates should not pray until he walks four cubits¹¹. Rebbi Jacob bar Aḥa said: not only that he walks four cubits but even if he waits corresponding to a walk of four cubits. If you say that he is forbidden until he removes himself four cubits, I say that somebody else came and urinated there¹².
+⁹ Rebbi Jeremiah, Rebbi Samuel bar Ḥalaph in the name of Rav Ada bar Aḥava: He who prayed should not spit until he walked four cubits. Rebbi Yose bar Rebbi Abun said, similarly (spittle) (he who spat)¹⁰ is the correct one. should not pray until he walked four cubits. He who urinates should not pray until he walks four cubits¹¹. Rebbi Jacob bar Aḥa said: not only that he walks four cubits but even if he waits corresponding to a walk of four cubits. If you say that he is forbidden until he removes himself four cubits, I say that somebody else came and urinated there¹².
 
 footnotes:
 ⁹ This is copied from a longer discussion in Berakhot3:5 (6d line 60, Notes 251–252,ב).
-¹⁰ The text <from (i)Berakhot
+¹⁰ The text from Berakhot
 ¹¹ In the Tosephta (Berakhot2:19), the language is more restrictive: “A person should not urinate at the place where he prays unless he removes himself four cubits. Once he urinated he should not pray unless he removed himself four cubits. If it is dry or absorbed (in the earth) it is permitted.” This text is the basis of the discussion of the Babli 27b but not of the Yerushalmi.
 ¹² And there is no place in the world where he could pray. The Babli (Berakhot25a) explicitly rules out this argument and states that one is forbidden only at a place where certainly somebody urinated and the moisture is still recognizable.
 

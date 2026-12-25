@@ -15130,7 +15130,7 @@ footnotes:
 **“Laban said: Indeed, if only it will be in accordance with your statement” (Genesis 30:34).** 
 “Laban said: Indeed, if only [*hen lu*] it will be in accordance with your statement” – Rabbi Ḥiyya bar Rabba said: Each and every matter that Laban would stipulate with Jacob, he would renege upon it ten times retroactively, as it is stated: “*Hen lu*.”¹⁶ The Rabbis say: One hundred times, as it is stated: “But your father has cheated me, and changed my wages ten times [*monim*]” (Genesis 31:7) – ten times ten, as a quorum [*minyan*] is no fewer than ten. 
 **“He established a distance of three days’ journey between himself and Jacob. Jacob herded the remaining flock of Laban” (Genesis 30:36).** 
-“He established a distance of three days…Jacob herded the remaining [*notarot*] flock of Laban” – Reish Lakish said: *Notarot* – among them of poor quality, among them barren, and among them ill. *Nateret* is written <just as="" it="" says:="" the="" front="" and="" the="" back="" teeth="" of="" the="" emperor="" fell="" [(i="")natur]>.¹⁷
+“He established a distance of three days…Jacob herded the remaining [*notarot*] flock of Laban” – Reish Lakish said: *Notarot* – among them of poor quality, among them barren, and among them ill. *Nateret* is written (just as="" it="" says:="" the="" front="" and="" the="" back="" teeth="" of="" the="" emperor="" fell="" [natur]).¹⁷
 
 footnotes:
 ¹⁶ Hen means yes, lu indicates uncertainty, which constitutes the first step toward reneging on his agreement.

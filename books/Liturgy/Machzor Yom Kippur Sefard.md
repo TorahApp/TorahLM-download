@@ -26203,7 +26203,7 @@ who has gone on to her eternity. For the sake of the charity which they gave to 
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Sefard/s/Mincha%20Service,_Reader%27s%20Repetition/r/94](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Sefard/s/Mincha%20Service,_Reader%27s%20Repetition/r/94)
 
 
-small>וְעַל חֵטְא שֶׁחָטָאנוּ לְפָנֶיךָ בְּמַאֲכָל וּבְמִשְׁתֶּה:
+וְעַל חֵטְא שֶׁחָטָאנוּ לְפָנֶיךָ בְּמַאֲכָל וּבְמִשְׁתֶּה:
 
 
 ###### Machzor Yom Kippur Sefard, Mincha Service, Reader's Repetition 95
@@ -26267,7 +26267,7 @@ small>וְעַל חֵטְא שֶׁחָטָאנוּ לְפָנֶיךָ בְּמַ
 [https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Sefard/s/Mincha%20Service,_Reader%27s%20Repetition/r/102](https://torahapp.org/share/book/Machzor%20Yom%20Kippur%20Sefard/s/Mincha%20Service,_Reader%27s%20Repetition/r/102)
 
 
-small>עַל חֵטְא שֶׁחָטָאנוּ לְפָנֶיךָ בִּפְרִיקַת עוֹל:
+עַל חֵטְא שֶׁחָטָאנוּ לְפָנֶיךָ בִּפְרִיקַת עוֹל:
 
 
 ###### Machzor Yom Kippur Sefard, Mincha Service, Reader's Repetition 103

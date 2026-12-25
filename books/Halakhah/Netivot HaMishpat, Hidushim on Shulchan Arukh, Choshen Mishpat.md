@@ -13469,7 +13469,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:10](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:10)
 
 
-**אלא מכח מגו.** ) (ע"ב דדוק' במקום שאילו היה טוען טענת המגו היה חייב ג"כ שבועה כגון בהחזרתי במגו דנאנסו אף שיש ע"א שהחזיר חייב שבועה כיון דא"נ אלא מכח מגו דנאנסו ואלו היה טוען נאנסו היה חייב שבועה דהא אין לו עד שלא נאנס דהא היה מכחיש להעד שאומר החזרתי מש"ה אף בטענת החזרתי חייב שבועה רק דפטור בכה"ג מטעם שכתבתי בביאורים ויש נ"מ במקום אחר אבל במשכון שנאמן לטעון למשכון במגו דלקוח ויש לו עד המסייע בסך ההלואה כיון שאילו היה טוען לקוח אין צריך לישבע גם עכשיו שטוען משכון אין צריך לישבע:
+**אלא מכח מגו.**) (ע"ב דדוק' במקום שאילו היה טוען טענת המגו היה חייב ג"כ שבועה כגון בהחזרתי במגו דנאנסו אף שיש ע"א שהחזיר חייב שבועה כיון דא"נ אלא מכח מגו דנאנסו ואלו היה טוען נאנסו היה חייב שבועה דהא אין לו עד שלא נאנס דהא היה מכחיש להעד שאומר החזרתי מש"ה אף בטענת החזרתי חייב שבועה רק דפטור בכה"ג מטעם שכתבתי בביאורים ויש נ"מ במקום אחר אבל במשכון שנאמן לטעון למשכון במגו דלקוח ויש לו עד המסייע בסך ההלואה כיון שאילו היה טוען לקוח אין צריך לישבע גם עכשיו שטוען משכון אין צריך לישבע:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 87:11
@@ -13525,7 +13525,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:17](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/87:17)
 
 
-**דחשיד לי בכך.** ) (ע"ב דבשאר שבועות הבא על הספק א"י לטעון אשתבע לי דחשיד לי בכך דוקא בשותפין דא"י להשביע כ"א כשיש לו הוכחה לחושדו יכול לומר כך:
+**דחשיד לי בכך.**) (ע"ב דבשאר שבועות הבא על הספק א"י לטעון אשתבע לי דחשיד לי בכך דוקא בשותפין דא"י להשביע כ"א כשיש לו הוכחה לחושדו יכול לומר כך:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 87:18
@@ -13688,7 +13688,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:11](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:11)
 
 
-**שא"י אם חטים** ) (ע"ב דהעיקר דכשהתביעות של חו"ש הן ביום אחד ודאי חייב וכן מסיק הש"ך:
+**שא"י אם חטים**) (ע"ב דהעיקר דכשהתביעות של חו"ש הן ביום אחד ודאי חייב וכן מסיק הש"ך:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 88:12
@@ -13824,7 +13824,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:28](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/88:28)
 
 
-**לאביך בידי.** ) (דאם היורש טוען ברי מנה לאבא בידך ויודע אני שלא נפרע חייב ש"ד ודוקא בטוען ברי ע"פ אביו שאמר לו שחייב לו פטור אבל בטוען ברי ע"פ עצמו חייב אבל אם אינו טוען ברי רק שהלוה לו וא"י אם נפרע אם לאו פטור שיש לו מגו דאי בעי הי' טוען שפרע הכל:
+**לאביך בידי.**) (דאם היורש טוען ברי מנה לאבא בידך ויודע אני שלא נפרע חייב ש"ד ודוקא בטוען ברי ע"פ אביו שאמר לו שחייב לו פטור אבל בטוען ברי ע"פ עצמו חייב אבל אם אינו טוען ברי רק שהלוה לו וא"י אם נפרע אם לאו פטור שיש לו מגו דאי בעי הי' טוען שפרע הכל:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 88:29
@@ -13851,7 +13851,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/89:1](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/89:1)
 
 
-**שכרו פרוטה.** ) (ע"ב דהש"ך מסיק דדוקא כשיש כפירה שתי מעין רק דלא בעינן שיהי' כל הכפירה שתי מעין בפרעון רק אפי' כופר בקציצה ובפרעון סך הכל שתי מעין אף דעל כפירת הקציצה לא מהימן רק על כפירת הפרעון וכפירת הפרעון אינו אלא פרוטה מ"מ נשבע. אבל כשאינו עולה כל הכפירה רק פרוטה אינו נשבע. והעיקר דלא כהש"ך רק אם כל שכרו הוא רק פרוטה נשבע שלא ילך השכיר בפחי נפש אבל אם שכרו הוא יותר והכפיר' היא פרוטה אינו נשבע:
+**שכרו פרוטה.**) (ע"ב דהש"ך מסיק דדוקא כשיש כפירה שתי מעין רק דלא בעינן שיהי' כל הכפירה שתי מעין בפרעון רק אפי' כופר בקציצה ובפרעון סך הכל שתי מעין אף דעל כפירת הקציצה לא מהימן רק על כפירת הפרעון וכפירת הפרעון אינו אלא פרוטה מ"מ נשבע. אבל כשאינו עולה כל הכפירה רק פרוטה אינו נשבע. והעיקר דלא כהש"ך רק אם כל שכרו הוא רק פרוטה נשבע שלא ילך השכיר בפחי נפש אבל אם שכרו הוא יותר והכפיר' היא פרוטה אינו נשבע:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 89:2
@@ -14281,7 +14281,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/91:14](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/91:14)
 
 
-**נשבע התובע ונוטל.** ) (בנק"ח כדין שליח דמורה היתירא משום דטרח וע"ב:
+**נשבע התובע ונוטל.**) (בנק"ח כדין שליח דמורה היתירא משום דטרח וע"ב:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 91:15
@@ -14377,7 +14377,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/91:26](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/91:26)
 
 
-**החנוני נשבע היסת** ) (וע"ב שאפי' יש עדים שעשה הלוקח אחד מדרכי הקנין הדין כך וכן ברישא שהלוקח נשבע בנק"ח ונוטל הדין אפי' לא עשה הלוקח א' מדרכי הקנין:
+**החנוני נשבע היסת**) (וע"ב שאפי' יש עדים שעשה הלוקח אחד מדרכי הקנין הדין כך וכן ברישא שהלוקח נשבע בנק"ח ונוטל הדין אפי' לא עשה הלוקח א' מדרכי הקנין:
 
 
 
@@ -14412,7 +14412,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/92:4](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/92:4)
 
 
-**מלוה ישנ'.** ) (ע"ב דאפילו יש לו פטורים מכל התביעות מ"מ י"ל כך.
+**מלוה ישנ'.**) (ע"ב דאפילו יש לו פטורים מכל התביעות מ"מ י"ל כך.
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 92:5
@@ -14615,7 +14615,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/93:15](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/93:15)
 
 
-**א"א שישבע ראובן.** ) (ע"ב דדוקא כשהוא באופן שלא נעשו המעות מלוה אצלו מעיקרא כגון שהניחו סתם זה יותר וזה פחות רק שהוא באופן המבואר בסימן קע"ו ס"ה שהשכר והפחת לאמצע אבל אם הטיל אחד יותר בתורת הלואה או בתורת עדות שפלגא מלוה הוי השותף השני שא"י אם נפסד כאומר א"י אם פרעתיך ונשבע שנפסד בידו וניטל וכן בשותפין שיש תח"י זה חצי הסחורה ות"י השני חצי הסחור' וטוען א' שהסחור' שבידו נפסד בשבע ונוטל חלק מהחצי השני שביד השני וע' ביאורים:
+**א"א שישבע ראובן.**) (ע"ב דדוקא כשהוא באופן שלא נעשו המעות מלוה אצלו מעיקרא כגון שהניחו סתם זה יותר וזה פחות רק שהוא באופן המבואר בסימן קע"ו ס"ה שהשכר והפחת לאמצע אבל אם הטיל אחד יותר בתורת הלואה או בתורת עדות שפלגא מלוה הוי השותף השני שא"י אם נפסד כאומר א"י אם פרעתיך ונשבע שנפסד בידו וניטל וכן בשותפין שיש תח"י זה חצי הסחורה ות"י השני חצי הסחור' וטוען א' שהסחור' שבידו נפסד בשבע ונוטל חלק מהחצי השני שביד השני וע' ביאורים:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 93:16
@@ -14639,7 +14639,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/93:18](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/93:18)
 
 
-**ישלם מביתו ויתבע מלוי.** ) (וע"ב דמיירי שהן שותפין בכל עסקיהם או שידוע שהחוב הוא מעסק ידוע של שותפות מש"ה כשהשטר ביד ראובן דל"ל מגו ודאי דחייב לשלם וכשהשטר ביד שמעון שיש לו מגו דאי בעי' קלתי' תליא בפלוגתא שהביא הש"ך בסימן ס"ב אי נו"נ נאמן במגו כשהשטרות כתובין על שמו:
+**ישלם מביתו ויתבע מלוי.**) (וע"ב דמיירי שהן שותפין בכל עסקיהם או שידוע שהחוב הוא מעסק ידוע של שותפות מש"ה כשהשטר ביד ראובן דל"ל מגו ודאי דחייב לשלם וכשהשטר ביד שמעון שיש לו מגו דאי בעי' קלתי' תליא בפלוגתא שהביא הש"ך בסימן ס"ב אי נו"נ נאמן במגו כשהשטרות כתובין על שמו:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 93:19
@@ -15397,7 +15397,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:4](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:4)
 
 
-**וטעו בכל שהוא** ) (וע"ב דהבירור הוא כשיבואו ארבעה מעצמן ואומרים ששוה יותר דבשומא הולכין אחר רוב דיעות ואין הב"ד חוקרין לשאול פי שמאים אחרים רק אם באו מעצמן יותר שמאים ואומרים שטעו הראשונים שומעין להן:
+**וטעו בכל שהוא**) (וע"ב דהבירור הוא כשיבואו ארבעה מעצמן ואומרים ששוה יותר דבשומא הולכין אחר רוב דיעות ואין הב"ד חוקרין לשאול פי שמאים אחרים רק אם באו מעצמן יותר שמאים ואומרים שטעו הראשונים שומעין להן:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 103:5
@@ -15405,7 +15405,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:5](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:5)
 
 
-**וכופין את הלוה.** ) (וע"ב דדוקא כשנמצא קונ' לקנות כפי שומת שויו אבל כשאין קונה רק בפחות משוויו אין כופין אותו רק שיכול לפרוע לו המותר ולהחזיק בקרקע:
+**וכופין את הלוה.**) (וע"ב דדוקא כשנמצא קונ' לקנות כפי שומת שויו אבל כשאין קונה רק בפחות משוויו אין כופין אותו רק שיכול לפרוע לו המותר ולהחזיק בקרקע:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 103:6
@@ -15437,7 +15437,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:9](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/103:9)
 
 
-**יכול למוכרה.** ) (וע"ב דהיינו שמכרה המלוה ואח"כ נעשה בב"ד שומא והכרזה והחלט' המכירה בטל למפרע:
+**יכול למוכרה.**) (וע"ב דהיינו שמכרה המלוה ואח"כ נעשה בב"ד שומא והכרזה והחלט' המכירה בטל למפרע:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 103:10
@@ -15809,7 +15809,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:1](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:1)
 
 
-**ממלוה שהיתה לאביהם ביד אחרים.** ) (וע"ב דבכתובה אינו גובה ממלוה שחייב היורש גופיה להמוריש:
+**ממלוה שהיתה לאביהם ביד אחרים.**) (וע"ב דבכתובה אינו גובה ממלוה שחייב היורש גופיה להמוריש:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 107:2
@@ -15849,7 +15849,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:6](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/107:6)
 
 
-**וי"א שאינו גובה** ) (וע"ב דאפי' הדמים הם ביד הלוקח עדיין רק שמקנה להלוקח הקרקע בק"ס אינו גובה מהדמים לדיעה זו ואם מכרו מטלטלי תליא ג"כ במחלוקת זו אם גובה מהדמים ש"ך דלא כסמ"ע דס"ל דאין גובין מהדמים של המטלטלים שמכרו לכ"ע:
+**וי"א שאינו גובה**) (וע"ב דאפי' הדמים הם ביד הלוקח עדיין רק שמקנה להלוקח הקרקע בק"ס אינו גובה מהדמים לדיעה זו ואם מכרו מטלטלי תליא ג"כ במחלוקת זו אם גובה מהדמים ש"ך דלא כסמ"ע דס"ל דאין גובין מהדמים של המטלטלים שמכרו לכ"ע:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 107:7
@@ -15876,7 +15876,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:2](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/108:2)
 
 
-**לקטן אפוטרופס** ) (וע"ב כאן מיירי אפוטרופס נו"נ בנכסי יתומים מש"ה אין עליו דין עד וחייב לישבע ובסי' ר"צ סי"ב מיירי שאינו נו"נ בנכסיהם רק שהעמידוהו לטעון בנכסי יתומים לכך יש עליו דין עד:
+**לקטן אפוטרופס**) (וע"ב כאן מיירי אפוטרופס נו"נ בנכסי יתומים מש"ה אין עליו דין עד וחייב לישבע ובסי' ר"צ סי"ב מיירי שאינו נו"נ בנכסיהם רק שהעמידוהו לטעון בנכסי יתומים לכך יש עליו דין עד:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 108:3
@@ -15919,7 +15919,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:3](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:3)
 
 
-**ויחזירו האונאה** ) (ע"ב דבין נתאנו היתומים ובין נתאנה הבע"ח) (ואם נתאנה בשתות לענין כדי שיראה) (ע"ב דאין חילוק בין כדי שיראה או אחר כדי שיראה וע"ב) (דדין המבואר כאן ל"ש באם החזיק הלוה הקרקע או המטלטלין כפי שומת ב"ד אבל אם הוסיפו על השומא והבע"ח הוסיף ונתאנה בהוספה שהוסיף המקח קיים אבל אם גם השמאים טעו בשומא המקח בטל כשהיה הטעות בשומא בשתות:
+**ויחזירו האונאה**) (ע"ב דבין נתאנו היתומים ובין נתאנה הבע"ח) (ואם נתאנה בשתות לענין כדי שיראה) (ע"ב דאין חילוק בין כדי שיראה או אחר כדי שיראה וע"ב) (דדין המבואר כאן ל"ש באם החזיק הלוה הקרקע או המטלטלין כפי שומת ב"ד אבל אם הוסיפו על השומא והבע"ח הוסיף ונתאנה בהוספה שהוסיף המקח קיים אבל אם גם השמאים טעו בשומא המקח בטל כשהיה הטעות בשומא בשתות:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 109:4
@@ -15927,7 +15927,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:4](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:4)
 
 
-**מכרו ע"י שליח.** ) (היינו דבמכירת ב"ד ג"כ בעי בקנין או שטר אחלטתא ובמטלטלין שהמשיכו ואם גמרו הקנין ע"י שליח האונאה בכל שהוא:
+**מכרו ע"י שליח.**) (היינו דבמכירת ב"ד ג"כ בעי בקנין או שטר אחלטתא ובמטלטלין שהמשיכו ואם גמרו הקנין ע"י שליח האונאה בכל שהוא:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 109:5
@@ -15935,7 +15935,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:5](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/109:5)
 
 
-**שופט.** ) (ע"ב דדוקא ישראל שהיה חייב לעכו"ם או באלמנה שמכרה לכתובתה אבל ישראל שחייב לחבירו והלך המלוה בערכאות ומכר קרקע שלא ברשות ב"ד המקח בטל:
+**שופט.**) (ע"ב דדוקא ישראל שהיה חייב לעכו"ם או באלמנה שמכרה לכתובתה אבל ישראל שחייב לחבירו והלך המלוה בערכאות ומכר קרקע שלא ברשות ב"ד המקח בטל:
 
 
 
@@ -15946,7 +15946,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:1](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/111:1)
 
 
-**לא יטרוף ממשעבדי.** ) (ואם ראובן יש לו על שמעון ב' חובות אחד בשטר ואחד בעל פה גובה מנכסי בנ"ח של שמעון וחוב שבעל פה מדברים שיש בהם דין קדימה לבע"ח מוקדם של שטר א"י לגבות על חוב שבשטר מלקוחות כי יכולין לומר הנחתי לו מקום לגבות:
+**לא יטרוף ממשעבדי.**) (ואם ראובן יש לו על שמעון ב' חובות אחד בשטר ואחד בעל פה גובה מנכסי בנ"ח של שמעון וחוב שבעל פה מדברים שיש בהם דין קדימה לבע"ח מוקדם של שטר א"י לגבות על חוב שבשטר מלקוחות כי יכולין לומר הנחתי לו מקום לגבות:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 111:2
@@ -16153,7 +16153,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:3](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:3)
 
 
-**ביד מי שתרצה** ) (וע"ב דדוקח במעות הדין כן אבל בחפץ מסויים חייב כשמסר שלא בעדים והוא כופר:
+**ביד מי שתרצה**) (וע"ב דדוקח במעות הדין כן אבל בחפץ מסויים חייב כשמסר שלא בעדים והוא כופר:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 121:4
@@ -16161,7 +16161,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:4](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:4)
 
 
-**ובדרך שב"א** ) (ע"ב דאם אמר לו שלח ביד פ' וידוע שדרכו של פ' תמיד לאותו דרך פטור אף שיש שם סכנות דרכים אבל בשלח ביד מי שתרצה חייב:
+**ובדרך שב"א**) (ע"ב דאם אמר לו שלח ביד פ' וידוע שדרכו של פ' תמיד לאותו דרך פטור אף שיש שם סכנות דרכים אבל בשלח ביד מי שתרצה חייב:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 121:5
@@ -16209,7 +16209,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:10](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/121:10)
 
 
-**חותמו לסימן** ) (וע"ב דדעת הש"ך דבכת"י שלח ע"י פ' או אפי' בכת"י אחר והוא חתם שמו או בגדולי הדור שחתם סימן שלו כגון כוורא או מכותא מהני אפי' בלא עדים אבל בכתב יד אחר ולא חתם שמו רק חתם סימן והוא אינו מגדולי הדיר דזה ל"ה חתימ' גמורה או אפי' לא מסר רק הדיוקני לבד ומודה המלו' שעשאו שליח להביאם ומסר לו הדיוקני אפי' לא עשאו בעדים מהני אבל אם אינו מודה שמסר לו הדיוקני אפי' נכתב על גבי הדיוקני שישלח ע"י והשליח אומר שזהו כת"י המלוה והמלו' מכחישו ואומר שאינו כת"י והדיוקני מצאו או גנבו נאמן המלו' בטענות אלו רק שצריך לישבע או קב"ח אבל בכת"י גמור או בחתימ' גמורה אפי' בכת"י סופר א"נ בטענות אלו לומר שגנב או שמצא הכת"י וכן עיקר:
+**חותמו לסימן**) (וע"ב דדעת הש"ך דבכת"י שלח ע"י פ' או אפי' בכת"י אחר והוא חתם שמו או בגדולי הדור שחתם סימן שלו כגון כוורא או מכותא מהני אפי' בלא עדים אבל בכתב יד אחר ולא חתם שמו רק חתם סימן והוא אינו מגדולי הדיר דזה ל"ה חתימ' גמורה או אפי' לא מסר רק הדיוקני לבד ומודה המלו' שעשאו שליח להביאם ומסר לו הדיוקני אפי' לא עשאו בעדים מהני אבל אם אינו מודה שמסר לו הדיוקני אפי' נכתב על גבי הדיוקני שישלח ע"י והשליח אומר שזהו כת"י המלוה והמלו' מכחישו ואומר שאינו כת"י והדיוקני מצאו או גנבו נאמן המלו' בטענות אלו רק שצריך לישבע או קב"ח אבל בכת"י גמור או בחתימ' גמורה אפי' בכת"י סופר א"נ בטענות אלו לומר שגנב או שמצא הכת"י וכן עיקר:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 121:11
@@ -16507,7 +16507,7 @@ Version (He): Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 (Segments: 4067, L
 [https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/133:9](https://torahapp.org/share/book/Netivot%20HaMishpat%2C%20Hidushim%20on%20Shulchan%20Arukh%2C%20Choshen%20Mishpat/r/133:9)
 
 
-**כדי שלא יוכל לטעון החזרתי לך** ) (וא"נ במיגו דנאנסו דלא מיבעיא לדעת הפוסקים לעיל בסי' ע' דאפי' אם הביא עדים אחרים לא מהני כ"ש דמיגו לא מהני אלא אפי' להנך פוסקים דמהני עדים אחרים מ"מ מיגו לא מהני דהא עיקר ההתראה דבפני פ' ופ' אמרו בש"ס דהוא כדי דלא לידחיי' ואי יהא נאמן במיגו הלא יכול לדחותו דהא לעולם יש לו מגו ובודאי היה דעתו בהתראתו לפסול המגו. וע"ב דאם טוען לקחתי החפץ ועדיין לא נתתי לך הדמים שאין טענתו רק על גוף החפץ דנאמן דנגד גוף החפץ יש לו מיגו דהחזרתי אף שהתרה בו דהא אם יטעון החזרתי לא יתחייב לשלם לו רק דמים והדמי' הרי רוצ' לשלם לו:
+**כדי שלא יוכל לטעון החזרתי לך**) (וא"נ במיגו דנאנסו דלא מיבעיא לדעת הפוסקים לעיל בסי' ע' דאפי' אם הביא עדים אחרים לא מהני כ"ש דמיגו לא מהני אלא אפי' להנך פוסקים דמהני עדים אחרים מ"מ מיגו לא מהני דהא עיקר ההתראה דבפני פ' ופ' אמרו בש"ס דהוא כדי דלא לידחיי' ואי יהא נאמן במיגו הלא יכול לדחותו דהא לעולם יש לו מגו ובודאי היה דעתו בהתראתו לפסול המגו. וע"ב דאם טוען לקחתי החפץ ועדיין לא נתתי לך הדמים שאין טענתו רק על גוף החפץ דנאמן דנגד גוף החפץ יש לו מיגו דהחזרתי אף שהתרה בו דהא אם יטעון החזרתי לא יתחייב לשלם לו רק דמים והדמי' הרי רוצ' לשלם לו:
 
 
 ###### Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 133:10

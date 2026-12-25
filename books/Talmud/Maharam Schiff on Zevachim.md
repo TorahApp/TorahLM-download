@@ -1581,7 +1581,7 @@ Version (He): Vilna Edition (Segments: 198, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20Schiff%20on%20Zevachim/r/24b:5](https://torahapp.org/share/book/Maharam%20Schiff%20on%20Zevachim/r/24b:5)
 
 
-ד"ה **ולקחת כו' כתיב הס"ד: ומ"ה ולא לפני פניו דלא כו'** .
+ד"ה **ולקחת כו' כתיב הס"ד: ומ"ה ולא לפני פניו דלא כו'**.
 
 
 ###### Maharam Schiff on Zevachim 24b:6
@@ -1605,7 +1605,7 @@ Version (He): Vilna Edition (Segments: 198, License: Public Domain)
 [https://torahapp.org/share/book/Maharam%20Schiff%20on%20Zevachim/r/24b:8](https://torahapp.org/share/book/Maharam%20Schiff%20on%20Zevachim/r/24b:8)
 
 
-ד"ה **בכהונה בבגדי כהונה עיין לעיל בתוס' (זבחים דף יג) בד"ה בכהן כשר כו'** :
+ד"ה **בכהונה בבגדי כהונה עיין לעיל בתוס' (זבחים דף יג) בד"ה בכהן כשר כו'**:
 
 
 ###### Maharam Schiff on Zevachim 24b:9

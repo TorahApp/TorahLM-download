@@ -830,7 +830,7 @@ just like G-d commanded us to inquire on the matter of the Unity, despite that w
 [https://torahapp.org/share/book/Marpeh%20la%27Nefesh/s/Introduction%20of%20the%20Author/r/86](https://torahapp.org/share/book/Marpeh%20la%27Nefesh/s/Introduction%20of%20the%20Author/r/86)
 
 
-**ומה ה' דורש ממך כי אם עשות משפט ואהבת חסד והצנע לכת עם אלהיך** :
+**ומה ה' דורש ממך כי אם עשות משפט ואהבת חסד והצנע לכת עם אלהיך**:
 
 
 ###### Marpeh la'Nefesh, Introduction of the Author 87
@@ -838,7 +838,7 @@ just like G-d commanded us to inquire on the matter of the Unity, despite that w
 [https://torahapp.org/share/book/Marpeh%20la%27Nefesh/s/Introduction%20of%20the%20Author/r/87](https://torahapp.org/share/book/Marpeh%20la%27Nefesh/s/Introduction%20of%20the%20Author/r/87)
 
 
-**השכל וידוע אותי כי אני ה' עושה חסד משפט וצדקה בארץ כי באלה חפצתי נאם ה'** :
+**השכל וידוע אותי כי אני ה' עושה חסד משפט וצדקה בארץ כי באלה חפצתי נאם ה'**:
 
 
 ###### Marpeh la'Nefesh, Introduction of the Author 88

@@ -3003,7 +3003,7 @@ PRAYER FOR RAIN
 [https://torahapp.org/share/book/Rabbi%20Sacks%20on%20Siddur/s/Festivals,_Prayer%20for%20Rain/r/6](https://torahapp.org/share/book/Rabbi%20Sacks%20on%20Siddur/s/Festivals,_Prayer%20for%20Rain/r/6)
 
 
-אַף־בְּרִי *Af-bri is the name of the angel of rain*: Job 37:11 reads: “Even when it is clear [*af-bri*], He gives the dense clouds their load, and the clouds spread His mist abroad.” Rashi interprets the phrase *Af-bri* as “the angel of rain,” a personification of the two aspects of rain. At times it is fierce, like anger (*af* ); at others it is gentle, healing (*bri*) the earth’s thirst.
+אַף־בְּרִי *Af-bri is the name of the angel of rain*: Job 37:11 reads: “Even when it is clear [*af-bri*], He gives the dense clouds their load, and the clouds spread His mist abroad.” Rashi interprets the phrase *Af-bri* as “the angel of rain,” a personification of the two aspects of rain. At times it is fierce, like anger (*af*); at others it is gentle, healing (*bri*) the earth’s thirst.
 
 
 ###### Rabbi Sacks on Siddur, Festivals, Prayer for Rain 12

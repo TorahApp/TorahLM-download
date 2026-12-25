@@ -20053,7 +20053,7 @@ footnotes:
 וַיִּפֶן אַחֲרָיו וַיִּרְאֵם, וַיִּפֶן אַחֲרָיו, דְּאִסְתָּכַּל לַאֲחוֹרָא, אִי יְהַדְרוּן בְּתִיוּבְתָּא, וְאִם לָאו. וַיִּרְאֵם, מַאי וַיִּרְאֵם. אִסְתָּכַּל בְּהוּ, דְּהָא לֵית זַרְעָא מְתַּתְקְנָא זַמִּין לְנָפְקָא מִנַּיְיהוּ, וְאוּקְמוּהָ. וַיִּרְאֵם, הָא אוּקְמוּהָ, דְּאִתְעָבֵידוּ בְּלֵילְיָא דְּכִפּוּרֵי. מִיַּד וַיְקַלְלֵם בְּשֵׁם יְיָ'.
 
 
-“And he looked behind him and saw them” (2 Kings 2, 24); that is, he surveyed their future to see whether they would ever turn back from their evil ways, “and he saw them” as being such that were not ever to bring forth any good seed. Again, “and he saw them”, that is, he recognized them as such as had been conceived on the night of the Day of Atonement;¹ straightway, therefore, “he cursed them in the name of the Lord” (*Ibid.)* .
+“And he looked behind him and saw them” (2 Kings 2, 24); that is, he surveyed their future to see whether they would ever turn back from their evil ways, “and he saw them” as being such that were not ever to bring forth any good seed. Again, “and he saw them”, that is, he recognized them as such as had been conceived on the night of the Day of Atonement;¹ straightway, therefore, “he cursed them in the name of the Lord” (*Ibid.)*.
 
 footnotes:
 ¹ When marital relations are forbidden.

@@ -310,7 +310,7 @@ footnotes:
 Zophar taps *strange, cold, flowing waters (Jeremiah 18:14)* from the founts of understanding and philosophy, and on the basis of abstract perception, by examination and drawing from what is subsequent that which was prior,¹⁰ as is the method of the Peripatetic philosophers,¹¹ he assembled *his loft in heaven*, *its construction founded on earth (Amos 9:6)*.
 
 footnotes:
-¹⁰ i> What is subsequent - the observed physical phenomena; what was prior - the underlying principles, universals or general qualities: We do not think that we know a thing until we are acquainted with its primary conditions or first principles and have carried our analysis as far as its simplest elements. Plainly therefore in the science of Nature, as in other branches of study, our first task will be to try to determine what relates to its principles. The natural way of doing this is to start from the things which are more knowable and obvious to us and proceed towards those which are clearer and more knowable by nature. So in the present inquiry we must follow this method and advance from what is more obscure by nature, but clearer to us, towards what is more clear and more knowable by nature. (Aristotle's Physics 1, Ch. 1).
+¹⁰ What is subsequent - the observed physical phenomena; what was prior - the underlying principles, universals or general qualities: We do not think that we know a thing until we are acquainted with its primary conditions or first principles and have carried our analysis as far as its simplest elements. Plainly therefore in the science of Nature, as in other branches of study, our first task will be to try to determine what relates to its principles. The natural way of doing this is to start from the things which are more knowable and obvious to us and proceed towards those which are clearer and more knowable by nature. So in the present inquiry we must follow this method and advance from what is more obscure by nature, but clearer to us, towards what is more clear and more knowable by nature. (Aristotle's Physics 1, Ch. 1).
 ¹¹ Here, Zophar is identified as a follower of Aristotle, but Malbim interprets his speech in the first cycle in terms drawn eclectically from Kantian philosophy.
 
 
@@ -595,7 +595,7 @@ footnotes:
 שיטת בלדד הסתומה חקר על חמישה אופנים, וכל החמישה פנים היו כקצף על פני מים מפני תשובותיו.
 
 
-He demolishes Bildad's arcane theory in five different ways, *each like surf breaking upon the water (Hosea 10:7)* ,
+He demolishes Bildad's arcane theory in five different ways, *each like surf breaking upon the water (Hosea 10:7)*,
 
 
 ###### Malbim on Job, Introduction 49
@@ -712,7 +712,7 @@ And with this the combatants return to camp after the first cycle of speeches.
 
 
 The companions cannot refute the second syllogism—that which relates to the prosperity of the wicked—by disputing the subject of the minor premise as Eliphaz had done in the First Act. For though we may suppose that a righteous person may have sinned in secret, it cannot be suggested that a wicked man is really a saint. Nor, after Job had so scornfully dismissed the principles of his philosophy, is there any point in returning to the attack led by Zophar on the major premise; no purpose is served in trying to convince someone on the basis of assumptions and principles that he repudiates. Consequently, they all now turn their attention to the predicate of the minor premise, namely, that the prosperity of the wicked is not genuine, though each chooses a different tack. 
-With regards to Job, they all now consider his case to be *an example and a byword (Ezekiel 14:8)* of that of a wicked man who had prospered. This had become clear to them from the great effort he had invested in his attempt to undermine the corner-stones of faith and the spirited rhetoric and carefully construed arguments he had employed. Evidently, he must have held these ideas for some time and so they now relate to him as being a wholly *wicked person who rejects God (Psalms 10:13)* .
+With regards to Job, they all now consider his case to be *an example and a byword (Ezekiel 14:8)* of that of a wicked man who had prospered. This had become clear to them from the great effort he had invested in his attempt to undermine the corner-stones of faith and the spirited rhetoric and carefully construed arguments he had employed. Evidently, he must have held these ideas for some time and so they now relate to him as being a wholly *wicked person who rejects God (Psalms 10:13)*.
 
 
 ###### Malbim on Job, Introduction 58
@@ -2860,7 +2860,7 @@ By being driven from home by famine or war, you may be saved from some other mor
 
 
 To illustrate the general idea underlying these verses, Malbim refers to the following passage from the Talmud (Niddah 31a): 
-*Like two men who set out on a trading expedition and one of them began to blaspheme and malign when a thorn stuck in him [and he had to cancel his journey]. Subsequently, however, when he heard that his friend's ship had sunk in the sea he began to glorify and give praise [to God]…Even a person for whom a miracle is performed is unaware of the miracle.* .
+*Like two men who set out on a trading expedition and one of them began to blaspheme and malign when a thorn stuck in him [and he had to cancel his journey]. Subsequently, however, when he heard that his friend's ship had sunk in the sea he began to glorify and give praise [to God]…Even a person for whom a miracle is performed is unaware of the miracle.*.
 
 
 

@@ -5889,7 +5889,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 845, License: Public Domain
 [https://torahapp.org/share/book/Perush%20Maharzu%20on%20Eichah%20Rabbah/r/3:11:1](https://torahapp.org/share/book/Perush%20Maharzu%20on%20Eichah%20Rabbah/r/3:11:1)
 
 
-**כי לא יזנח** :
+**כי לא יזנח**:
 
 
 ###### Perush Maharzu on Eichah Rabbah 3:11:2

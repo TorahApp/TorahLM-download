@@ -10153,7 +10153,7 @@ And Jakob said to his sons, whom he called his brethren, Collect stones. And the
 וּקְרָא לֵיהּ לָבָן אוֹגַר סָהִיד וְיַעֲקב קָרָא לֵיהּ בְּלִישַׁן בֵּית קוּדְשָׁא גַלְעֵד
 
 
-And Laban called it Ogar Sahid but Jakob called it in the holy tongue, Gal-ed. <<
+And Laban called it Ogar Sahid but Jakob called it in the holy tongue, Gal-ed. <
 
 
 ###### Targum Jonathan on Genesis 31:48
@@ -10164,7 +10164,7 @@ And Laban called it Ogar Sahid but Jakob called it in the holy tongue, Gal-ed. <
 וַאֲמַר לָבָן דָגוֹרָא הָדֵין סָהִיד בֵּינָא וּבֵנָךְ יוֹמָא דֵין עַל כֵּן קְרָא שְׁמֵיהּ גַלְעֵד
 
 
-And Laban said, This mound is a witness between me and you today; therefore it was called, Gal-ed;>>
+And Laban said, This mound is a witness between me and you today; therefore it was called, Gal-ed;
 
 
 ###### Targum Jonathan on Genesis 31:49

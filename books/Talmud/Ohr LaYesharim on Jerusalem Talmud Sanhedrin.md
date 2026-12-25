@@ -2939,7 +2939,7 @@ Jewish and Roman law: a comparative study (בועז כהן)
 [https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/365](https://torahapp.org/share/book/Ohr%20LaYesharim%20on%20Jerusalem%20Talmud%20Sanhedrin/s/Introduction/r/365)
 
 
-מחקרים בתלמוד ובמדרש - ספר זיכרון לתרצה ליפשיץ **> "**והחי יתן אל לבו": על מנהגי הספד ותנחומים בבבל ובארץ ישראל בתקופת התלמוד (פינחס מנדל)
+מחקרים בתלמוד ובמדרש - ספר זיכרון לתרצה ליפשיץ ** "**והחי יתן אל לבו": על מנהגי הספד ותנחומים בבבל ובארץ ישראל בתקופת התלמוד (פינחס מנדל)
 
 
 ###### Ohr LaYesharim on Jerusalem Talmud Sanhedrin, Introduction 366

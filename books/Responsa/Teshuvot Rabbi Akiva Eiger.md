@@ -18182,7 +18182,7 @@ Version (He): Warsaw, 1901 (Segments: 2502, License: Public Domain)
 [https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger/r/191:6](https://torahapp.org/share/book/Teshuvot%20Rabbi%20Akiva%20Eiger/r/191:6)
 
 
-< הקודם
+הקודם
 
 
 

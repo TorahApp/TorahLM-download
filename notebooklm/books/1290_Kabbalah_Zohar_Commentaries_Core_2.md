@@ -4756,7 +4756,7 @@ footnotes:
 מאן חיה. 
 דא מלכות 
 דאיהי ניצוץ לתתא מן רקיע 
-כגוונא דא (נ"א **ָ** )
+כגוונא דא (נ"א **ָ**)
 
 
 Who is the *ḥayah*? 
@@ -7137,7 +7137,7 @@ footnotes:
 For there are fifty gates of freedom, with Her, 
 corresponding to the fifty times, 
 that the ‘Exodus from Egypt’ is mentioned in the Torah. 
-This is the meaning of (Ex. 2:12) *And he turned ‘this way and that’*¹² *...* , 
+This is the meaning of (Ex. 2:12) *And he turned ‘this way and that’*¹² *...*, 
 with these fifty letters, with which they unify Him, 
 every day, twice: 
 (Deut. 6:4) *Hear*¹ *O Israel...* in which there are: 
@@ -20554,7 +20554,7 @@ footnotes:
 ואית רעש דייתי תמן.
 
 
-What is (Ez. 3:12) *... the sound of a great noise*¹ *...* ? 
+What is (Ez. 3:12) *... the sound of a great noise*¹ *...*? 
 For there is noise, and there is noise. 
 There is a noise of which it is said: (1 King. 19:11) *... Y”Y is not in the noise...* 
 for the blessed Holy One does not come there. 
@@ -23990,7 +23990,7 @@ And at that time,
 all those limbs receive, by means of ‘channels’, 
 one from the other. 
 It is this that is written: (Ex. 26:5) *... the loops paralleling one to another*. 
-[Var. (Ex. 36:12) *... one to one...* ]*.*
+[Var. (Ex. 36:12) *... one to one...*]*.*
 
 
 ###### Tikkunei Zohar 39a:11
@@ -38267,7 +38267,7 @@ corresponding to ‘the seventy appointed-ones’
 Its extra lobe is the snake, ‘the wife of whoring’, 
 because its [Var. her] leftovers 
 are taken by the spleen which is darkness, 
-and upon it is stated: (Gen. 1:5) *... and the darkness He called ‘night’*¹ *...* , 
+and upon it is stated: (Gen. 1:5) *... and the darkness He called ‘night’*¹ *...*, 
 for her dominion is in exile – which is night.
 
 footnotes:
@@ -47367,7 +47367,7 @@ footnotes:
 
 And this stone is the Yod¹ on top of א¹, 
 and the Yod¹ at its end, 
-of it is stated: (Is. 46:10) *He tells the end from the beginning...* , 
+of it is stated: (Is. 46:10) *He tells the end from the beginning...*, 
 and She is [Var. and He is]: 
 YOD QE VAV QE² 
 [Var. YOD QeY VAV QeY² ] 

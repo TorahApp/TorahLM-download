@@ -10448,7 +10448,7 @@ With regard to the *halakha* that one must pay the full cost of the damage in a 
 הַאי מִבְּעֵי לֵיהּ לִיתֵּן צַעַר בִּמְקוֹם נֶזֶק! אִם כֵּן, לִכְתּוֹב קְרָא: ״פֶּצַע בְּפָצַע״; מַאי ״תַּחַת פָּצַע״ – שְׁמַע מִינַּהּ תַּרְתֵּי.
 
 
-The Gemara asks: But **this** verse **is necessary** in order **to** indicate that one must **pay** compensation for **pain,** even **in a case** where he pays compensation for **damage** caused by the injury. Consequently, it seems that that verse cannot also be the source of the principle derived by the school of Ḥizkiyya. The Gemara answers: **If** it is **so** that the superfluous phrase is intended to teach only that, then **let the verse write: *Petza befatza*,** which carries the same meaning. **What,** then, is meant by the superfluous word *taḥat* in the phrase “*petza **taḥat patza*****”?** It indicates that we must **derive two** conclusions **from it:** That one is liable to pay for pain even in a case where he pays compensation for damage, and that he is liable for unintentional damage as he is for intentional damage, and for damage caused by accident as for damage caused willingly.
+The Gemara asks: But **this** verse **is necessary** in order **to** indicate that one must **pay** compensation for **pain,** even **in a case** where he pays compensation for **damage** caused by the injury. Consequently, it seems that that verse cannot also be the source of the principle derived by the school of Ḥizkiyya. The Gemara answers: **If** it is **so** that the superfluous phrase is intended to teach only that, then **let the verse write: *Petza befatza*,** which carries the same meaning. **What,** then, is meant by the superfluous word *taḥat* in the phrase “*petza **taḥat patza***”? It indicates that we must **derive two** conclusions **from it:** That one is liable to pay for pain even in a case where he pays compensation for damage, and that he is liable for unintentional damage as he is for intentional damage, and for damage caused by accident as for damage caused willingly.
 
 
 ###### Bava Kamma 26b:3
@@ -17113,7 +17113,7 @@ The Gemara asks: **And according to those *tanna’im* who expound this** verse:
 נָפְקָא לְהוּ מֵ״אֶת בְּשָׂרוֹ״ – אֶת הַטָּפֵל לִבְשָׂרוֹ, מַאי נִיהוּ – עוֹרוֹ.
 
 
-The Gemara answers: **They derive it from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro*****].”** The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh.** And **what is that?** That is **its hide.**
+The Gemara answers: **They derive it from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro***].” The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh.** And **what is that?** That is **its hide.**
 
 
 ###### Bava Kamma 41b:6

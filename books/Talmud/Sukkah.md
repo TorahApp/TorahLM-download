@@ -6084,7 +6084,7 @@ The Gemara asks: **What is** the practical difference **between them?** The Gema
 רַב תָּנֵי חֲדָא, וּשְׁמוּאֵל תָּנֵי תַּרְתֵּי. רַב תָּנֵי חֲדָא: סוּכָּה מְדוּבְלֶלֶת, מַאי מְדוּבְלֶלֶת — מְדוּלְדֶּלֶת, שֶׁצִּילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה. וּשְׁמוּאֵל תָּנֵי תַּרְתֵּי: מַאי מְדוּבְלֶלֶת — מְבוּלְבֶּלֶת, וְתַרְתֵּי קָתָנֵי: סוּכָּה מְבוּלְבֶּלֶת כְּשֵׁרָה, וְצִילָּתָהּ מְרוּבָּה מֵחַמָּתָהּ — כְּשֵׁרָה.
 
 
-The Gemara explains: **Rav taught** the first clause in the mishna as **one** *halakha*, **and Shmuel taught** that clause as **two** *halakhot*. **Rav taught one** *halakha*: The *halakha* of **a *sukka meduvlelet*.** And **what is** a *sukka **meduvlelet*****?** It is a **sparse** *sukka*. Nevertheless, as long **as the shade exceeds the sunlight** the *sukka* **is fit. And Shmuel taught two** *halakhot*. **What is** a *sukka **meduvlelet*****?** It is a **disordered** *sukka*. **And he teaches two** *halakhot*: **A disordered *sukka* is fit, and one whose shade exceeds its sunlight is fit.**
+The Gemara explains: **Rav taught** the first clause in the mishna as **one** *halakha*, **and Shmuel taught** that clause as **two** *halakhot*. **Rav taught one** *halakha*: The *halakha* of **a *sukka meduvlelet*.** And **what is** a *sukka **meduvlelet***? It is a **sparse** *sukka*. Nevertheless, as long **as the shade exceeds the sunlight** the *sukka* **is fit. And Shmuel taught two** *halakhot*. **What is** a *sukka **meduvlelet***? It is a **disordered** *sukka*. **And he teaches two** *halakhot*: **A disordered *sukka* is fit, and one whose shade exceeds its sunlight is fit.**
 
 
 ###### Sukkah 22a:4

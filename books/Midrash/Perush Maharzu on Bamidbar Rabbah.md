@@ -27813,7 +27813,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 4109, License: Public Domai
 [https://torahapp.org/share/book/Perush%20Maharzu%20on%20Bamidbar%20Rabbah/r/18:22:5](https://torahapp.org/share/book/Perush%20Maharzu%20on%20Bamidbar%20Rabbah/r/18:22:5)
 
 
-**ודורך על במתי ארץ** . כמ"ש ב"ר סוף פר' כ"ג שאוקינוס גבוה מכל העולם ע"כ נקרא במתי ארץ:
+**ודורך על במתי ארץ**. כמ"ש ב"ר סוף פר' כ"ג שאוקינוס גבוה מכל העולם ע"כ נקרא במתי ארץ:
 
 
 ###### Perush Maharzu on Bamidbar Rabbah 18:22:6

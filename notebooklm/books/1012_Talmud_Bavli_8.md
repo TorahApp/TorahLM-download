@@ -11492,7 +11492,7 @@ With regard to the release of a Hebrew slave it is written: **“You shall furni
 וּלְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה, דְּאָמַר: נִתְבָּרֵךְ הַבַּיִת בִּגְלָלוֹ – מַעֲנִיקִין לוֹ, לֹא נִתְבָּרֵךְ הַבַּיִת בִּגְלָלוֹ – אֵין מַעֲנִיקִין, ״תַּעֲנִיק״ לְמָה לִי? דִּבְּרָה תוֹרָה כִּלְשׁוֹן בְּנֵי אָדָם.
 
 
-The Gemara asks: **And according to Rabbi Elazar ben Azarya, who says:** If **the house is blessed because of him, one furnishes him** with gifts, and if **the house is not blessed because of him,** one need **not furnish** him with gifts, **why do I** need a compound verb, “*ha’aneik **ta’anik*****”?** The Gemara answers: **The Torah speaks in the language of people.** The compound verb is a common conversational style, and the Torah employs the same style. Rabbi Elazar ben Azarya holds there is nothing extraordinary about it and therefore, nothing may be derived from it.
+The Gemara asks: **And according to Rabbi Elazar ben Azarya, who says:** If **the house is blessed because of him, one furnishes him** with gifts, and if **the house is not blessed because of him,** one need **not furnish** him with gifts, **why do I** need a compound verb, “*ha’aneik **ta’anik***”? The Gemara answers: **The Torah speaks in the language of people.** The compound verb is a common conversational style, and the Torah employs the same style. Rabbi Elazar ben Azarya holds there is nothing extraordinary about it and therefore, nothing may be derived from it.
 
 
 ###### Bava Metzia 31b:11
@@ -11514,7 +11514,7 @@ With regard to the mitzva of lending money to the poor it is written: “But you
 וּלְרַבִּי שִׁמְעוֹן דְּאָמַר: יֵשׁ לוֹ וְאֵינוֹ רוֹצֶה לְהִתְפַּרְנֵס אֵין נִזְקָקִין לוֹ, ״תַּעֲבִיטֶנּוּ״ לְמָה לִי? דִּבְּרָה תוֹרָה כִּלְשׁוֹן בְּנֵי אָדָם.
 
 
-The Gemara asks: **And according to Rabbi Shimon, who says** that in a case where **he has** resources **and does not want to support himself** with his resources **one is not obligated to attend to his** needs, **why do I** need a doubled verb: “*Ha’avet **ta’avitennu*****”?** The Gemara answers: **The Torah speaks in the language of people** and nothing may be derived from it.
+The Gemara asks: **And according to Rabbi Shimon, who says** that in a case where **he has** resources **and does not want to support himself** with his resources **one is not obligated to attend to his** needs, **why do I** need a doubled verb: “*Ha’avet **ta’avitennu***”? The Gemara answers: **The Torah speaks in the language of people** and nothing may be derived from it.
 
 
 ###### Bava Metzia 31b:13

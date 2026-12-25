@@ -2690,7 +2690,7 @@ For one may not set aside one person's life for another's. You might ask about t
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oholot/r/10:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oholot/r/10:3:2)
 
 
-**ותטמא כנגד הטומאה** . כנגד הטומאה טמא. כן הוא בנוסחת מהר"ם ז"ל:
+**ותטמא כנגד הטומאה**. כנגד הטומאה טמא. כן הוא בנוסחת מהר"ם ז"ל:
 
 
 

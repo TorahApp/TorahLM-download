@@ -13695,7 +13695,7 @@ Everyone wonders: Why is it necessary to travel to the tzaddik to hear (ethical 
 ב כִּי צָרִיךְ לְזַכֵּךְ אֶת הַפָּנִים, שֶׁיּוּכַל כָּל אֶחָד לִרְאוֹת אֶת פָּנָיו בַּפָּנִים שֶׁלּוֹ כְּמוֹ בְּמַרְאָה, עַד אֲשֶׁר בְּלֹא תוֹכָחָה וּבְלֹא מוּסָר יִתְחָרֵט חֲבֵרוֹ תֵּכֶף עַל מַעֲשָׂיו, רַק מִמַּה שֶּׁיַּבִּיט בַּפָּנִים שֶׁלּוֹ, כִּי עַל־יְדֵי שֶׁיַּבִּיט בַּפָּנִים שֶׁלּוֹ יִרְאֶה אֶת עַצְמוֹ כְּמוֹ בְּמַרְאָה, אֵיךְ פָּנָיו מְשֻׁקָּע בְּחֹשֶׁךְ:
 
 
-**2.** Now, the tzaddik has a pure countenance.> Everyone can see his own face in the face of (the tzaddik), as [he could] in a mirror. As a result, even without rebuke and without reproof, his friend will feel remorse for his deeds just by having looked into (the tzaddik’s) face. This is because by looking into his face, a person will see himself as if in a mirror and, [realizing] how he is immersed in darkness, (will feel remorse).
+**2.** Now, the tzaddik has a pure countenance. Everyone can see his own face in the face of (the tzaddik), as [he could] in a mirror. As a result, even without rebuke and without reproof, his friend will feel remorse for his deeds just by having looked into (the tzaddik’s) face. This is because by looking into his face, a person will see himself as if in a mirror and, [realizing] how he is immersed in darkness, (will feel remorse).
 
 
 
@@ -21587,7 +21587,7 @@ Because of this, the generality of the *gidim,* which is the holy *brit,* is cal
 וְעַל שֵׁם זֶה נִקְרָא בְּרִית: זֹהַר הָרָקִיע, כִּי קֹדֶם הַתִּקּוּן, אֲזַי הָרָקִיעַ הוּא בִּבְחִינַת (איוב כ׳:כ״ז): יְגַלּוּ שָׁמַיִם עֲווֹנוֹ. וְאַחַר הַתִּקּוּן, אֲזַי מַזְהִיר וּמְטַהֵר אֶת הָרָקִיעַ, בִּבְחִינַת לָשׁוֹן שֶׁל זְהוֹרִית, שֶׁהוּא מַלְבִּין עֲווֹנוֹתֵיהֶן שֶׁל שְׁסָ"ה לָאוִין, וּמַשְׁפִּיעַ לַבְנוּנִית בִּשְׁסָ"ה גִּידִין, בִּבְחִינַת: בְּכָל עֵת יִהְיוּ בְּגָדֶיךָ לְבָנִים.
 
 
-And because of this, *brit* is called “the brightness of the firmament.” For then, prior to rectification, it is in the category of (Job 20:27), “The heaven will reveal his transgression.” But after rectification, it then brightens and purifies the firmament—corresponding to the crimson-colored strap which whitens the transgressions of the three hundred sixty-five (*gidim,* the three hundred sixty-five) prohibitions (Yoma 67a) —and causes whiteness to flow into the three hundred sixty-five *gidim,* corresponding to, “At all times let your garments be white.” { **“Like a *nesher* (an eagle) arousing its> *kein* (ne st), hovering over its *gozel* (young)”** (Deuteronomy 32:11). }
+And because of this, *brit* is called “the brightness of the firmament.” For then, prior to rectification, it is in the category of (Job 20:27), “The heaven will reveal his transgression.” But after rectification, it then brightens and purifies the firmament—corresponding to the crimson-colored strap which whitens the transgressions of the three hundred sixty-five (*gidim,* the three hundred sixty-five) prohibitions (Yoma 67a) —and causes whiteness to flow into the three hundred sixty-five *gidim,* corresponding to, “At all times let your garments be white.” { **“Like a *nesher* (an eagle) arousing its *kein* (ne st), hovering over its *gozel* (young)”** (Deuteronomy 32:11). }
 
 
 ###### Likutei Moharan 29:4:5
@@ -50601,7 +50601,7 @@ However, someone who has as yet not attained the highest level of truth but is n
 וְהַיְנוּ דִּכְתִיב צֹהַר תַּעֲשֶׂה לַתֵּבָה – כְּלוֹמַר שֶׁתְּדַבֵּר דִּבּוּרֵי אֱמֶת הַמְּאִירִים. וְעַל זֶה פֵּרֵשׁ רַשִׁ"י:
 
 
-This is what is written: **Make a light for the *teivah* (ark)—**That is, speak *teivot* (words) and> expressions of truth which illuminate. And on this Rashi explains:
+This is what is written: **Make a light for the *teivah* (ark)—**That is, speak *teivot* (words) and expressions of truth which illuminate. And on this Rashi explains:
 
 
 ###### Likutei Moharan 112:2:3

@@ -8347,7 +8347,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 884, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kelim/r/2:3:6](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kelim/r/2:3:6)
 
 
-**שייטין** . (ישעיה כה יא) כאשר יפרש השוחה לשחות מתרגמינן כמה דמפרש שיאטין למישט. הר"ש:
+**שייטין**. (ישעיה כה יא) כאשר יפרש השוחה לשחות מתרגמינן כמה דמפרש שיאטין למישט. הר"ש:
 
 
 ###### Tosafot Yom Tov on Mishnah Kelim 2:3:7
@@ -18233,7 +18233,7 @@ For one may not set aside one person's life for another's. You might ask about t
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oholot/r/10:3:2](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Oholot/r/10:3:2)
 
 
-**ותטמא כנגד הטומאה** . כנגד הטומאה טמא. כן הוא בנוסחת מהר"ם ז"ל:
+**ותטמא כנגד הטומאה**. כנגד הטומאה טמא. כן הוא בנוסחת מהר"ם ז"ל:
 
 
 
@@ -31056,7 +31056,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 234, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Mikvaot/r/9:5:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Mikvaot/r/9:5:1)
 
 
-**והמור** . [בערוך פי' מור מסתכ"י *)] ונ"א וחמר. ושתיהן בפי' הרמב"ם. ומפרש וחמר שהוא עפר דבק דומה לזפת:
+**והמור**. [בערוך פי' מור מסתכ"י *)] ונ"א וחמר. ושתיהן בפי' הרמב"ם. ומפרש וחמר שהוא עפר דבק דומה לזפת:
 
 
 ###### Tosafot Yom Tov on Mishnah Mikvaot 9:5:2

@@ -541,7 +541,7 @@ Version (He): Vilna Edition (Segments: 1570, License: Public Domain)
 [https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/48](https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/48)
 
 
-**שמתפללין** . פי' תפלת י"ח עצמה:
+**שמתפללין**. פי' תפלת י"ח עצמה:
 
 
 
@@ -893,7 +893,7 @@ Version (He): Vilna Edition (Segments: 1570, License: Public Domain)
 [https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/80](https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/80)
 
 
-**משעה** . ובגמרא ורי"ף גרס מיום:
+**משעה**. ובגמרא ורי"ף גרס מיום:
 
 
 
@@ -4149,7 +4149,7 @@ Version (He): Vilna Edition (Segments: 1570, License: Public Domain)
 [https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/376](https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/376)
 
 
-**כדאמרינן** . בגמרא ואע"ג דאתמר עליה וה"מ כלומר שמחזיקים ליה שעשה תשובה בדברים שבגופו אבל בממונא עד דמהדר למריה ושמא התם שאני דאהרהור קאי אבל לספר לא התירו ויותר נ"ל דהך דלספר נמי לא איירי אלא בדברים שבגופו דאילו בדברים שבממונא כיון דלא אהדר למריה מה בזיון עביד ליה איהו דביזה נפשיה דלא אהדר למריה:
+**כדאמרינן**. בגמרא ואע"ג דאתמר עליה וה"מ כלומר שמחזיקים ליה שעשה תשובה בדברים שבגופו אבל בממונא עד דמהדר למריה ושמא התם שאני דאהרהור קאי אבל לספר לא התירו ויותר נ"ל דהך דלספר נמי לא איירי אלא בדברים שבגופו דאילו בדברים שבממונא כיון דלא אהדר למריה מה בזיון עביד ליה איהו דביזה נפשיה דלא אהדר למריה:
 
 
 
@@ -17132,7 +17132,7 @@ Version (He): Vilna Edition (Segments: 1570, License: Public Domain)
 [https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/1557](https://torahapp.org/share/book/Maadaney%20Yom%20Tov%20on%20Berakhot/r/1557)
 
 
-**ובאפונדתו** . פירש"י חגור חלול כו' והוא דרך ביזוי. תלמידי הר"י:
+**ובאפונדתו**. פירש"י חגור חלול כו' והוא דרך ביזוי. תלמידי הר"י:
 
 
 

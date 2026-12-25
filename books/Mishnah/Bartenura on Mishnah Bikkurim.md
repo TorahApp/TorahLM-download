@@ -54,7 +54,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria
 **וְדֶרֶךְ הַיָּחִיד אוֹ דֶרֶךְ הָרַבִּים בָּאֶמְצַע.** כְּגוֹן שֶׁיֵּשׁ לוֹ שְׁתֵּי גִנּוֹת מִשְּׁנֵי צִדֵּי הַדְּרָכִים, אֵינוֹ מֵבִיא, שֶׁאֵין כָּל הַגִּדּוּלִים מֵאַדְמָתוֹ:
 
 
-**But a road for an individual or a public road is in the middle** . For example, he has two gardens on the two sides of some road; he doesn't bring, because not all the growth is in his land.
+**But a road for an individual or a public road is in the middle**. For example, he has two gardens on the two sides of some road; he doesn't bring, because not all the growth is in his land.
 
 
 ###### Bartenura on Mishnah Bikkurim 1:1:4

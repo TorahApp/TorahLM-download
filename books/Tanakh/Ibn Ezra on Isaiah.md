@@ -243,7 +243,7 @@ footnotes:
 **ועמי לא התבונן.** הטעם כפול כדרך רוב נבואות, ושירת האזינו גם משלי בלעם, והטעם, כי אני גדלתי' והם לא הכירוני:
 
 
-*My people doth not consider.* Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. 32), in the parables of Balaam (Num. 23., 24i>My people doth not consider. Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. xxxii.), in the parables of Balaam (Num. xxiii., xxiv.), etc.¹² The meaning of the whole verse is, I have brought them up, but they do not know me.
+*My people doth not consider.* Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. 32), in the parables of Balaam (Num. 23., 24My people doth not consider. Repetition of the preceding idea, as usual in most of the prophecies, in the song of Moses (Deut. xxxii.), in the parables of Balaam (Num. xxiii., xxiv.), etc.¹² The meaning of the whole verse is, I have brought them up, but they do not know me.
 
 footnotes:
 ¹² In Hebrew the repetition is used in the prophetical but not in the historical style.—I. E. on Ex. 14:19.
@@ -433,7 +433,7 @@ footnotes:
 **וחבורה.** מכה שתתחבר אליה הלחה:
 
 
-חבורת *A sore* attended with suppuration. >
+חבורת *A sore* attended with suppuration.
 
 
 ###### Ibn Ezra on Isaiah 1:6:5
@@ -13615,7 +13615,7 @@ footnotes:
 **ארץ רחבת-ידים.** היא בבל:
 
 
-*A large country*. Babylon.²⁷<
+*A large country*. Babylon.²⁷
 
 footnotes:
 ²⁷ According to I. E. this catastrophe of the house of Shebna took place in the days of the Babylonian invasion during the reign of king Jehoiakim or Zedekiah, when Shebna himself was probably no more alive; for Manasseh reigned 55, Amon 2, Josiah 31, Jehoahaz ¼, Jehoiakim 11 years; and to these a part of the reign of Hezekiah must be added. It can hardily be understood why I.E. transfers this catastrophe to a later period and takes Eliakim, the son of Hilkiah, for the son of that Hilkiah, who officiated as high priest during the reign of king Josiah, while the text seems to point at the reign of Hezekiah (comp. 36:22), unless we assume that he is anxious to refer the second part of the chapter to the same period, to which, as he believed, the first part alluded. (Comp. ver. 6).
@@ -25037,7 +25037,7 @@ footnotes:
 וטעם [**לאחור**] העתידות הבאות לאחור הוא הזמן הבא, כי הזמן שעבר יקרא לפנים, אז נדע כי יש בכם כח להטיב ולהרע:
 
 
-לאחור *hereafter* it is the opposite of לפנים (Ruth 4:7). *And know* etc. We shall then know that you have power to do good or evil.<
+לאחור *hereafter* it is the opposite of לפנים (Ruth 4:7). *And know* etc. We shall then know that you have power to do good or evil.
 
 
 ###### Ibn Ezra on Isaiah 41:23:4

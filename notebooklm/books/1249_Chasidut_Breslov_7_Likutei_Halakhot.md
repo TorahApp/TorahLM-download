@@ -2637,7 +2637,7 @@ Version (En): Likutey Halakhot, Breslov Research Institute. Translated and eluci
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:4:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:4:1)
 
 
-**הלכות שותפים בקרקע** :
+**הלכות שותפים בקרקע**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Neighbor Damages 1:4:2
@@ -2661,7 +2661,7 @@ Version (En): Likutey Halakhot, Breslov Research Institute. Translated and eluci
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:5:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:5:1)
 
 
-**הלכות חלוקת שותפות** :
+**הלכות חלוקת שותפות**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Neighbor Damages 1:5:2
@@ -3302,7 +3302,7 @@ Version (En): Likutey Halakhot, Breslov Research Institute. Translated and eluci
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Immovable%20Partnerships/r/5:14:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Immovable%20Partnerships/r/5:14:1)
 
 
-**הלכות מצרנות** :
+**הלכות מצרנות**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Immovable Partnerships 5:14:2

@@ -3411,7 +3411,7 @@ footnotes:
 (שמות יב,לו) **"וַיי נָתַן אֶת חֵן הָעָם בְּעֵינֵי מִצְרַיִם, וַיַּשְׁאִלוּם, וַיְנַצְּלוּ אֶת מִצְרָיִם." "וַיַּשְׁאִלוּם"**, כִּשְׁמוּעוֹ: לֹא הִסְפִּיק לוֹמַר 'הַשְׁאִילֵנִי!' עַד שֶׁהוּא מוֹצִיא וְנוֹתֵן לוֹ. דִּבְרֵי רַבִּי יִשְׁמָעֵאל.
 
 
-(Ibid. 36) "And the L–rd placed the favor of the people in the eyes of Egypt and they lent them>" as the verse implies.
+(Ibid. 36) "And the L–rd placed the favor of the people in the eyes of Egypt and they lent them" as the verse implies.
 
 
 ###### Mekhilta DeRabbi Yishmael, Tractate Pischa 13:34

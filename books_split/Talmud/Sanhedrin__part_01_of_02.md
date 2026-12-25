@@ -18157,7 +18157,7 @@ The Gemara relates: **King Shapur,** the monarch of Persia, once **said to Rav �
 דְּלֶיעֱבֵד לֵיהּ אָרוֹן. ״תִּקְבְּרֶנּוּ״! לָא מַשְׁמַע לֵיהּ.
 
 
-The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu*****].”** The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
+The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu***].” The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
 
 
 ###### Sanhedrin 46b:12
@@ -27205,7 +27205,7 @@ The Gemara answers that it is necessary **for that which is taught** in a *barai
 אָמַר לוֹ רַבִּי יִשְׁמָעֵאל: וַהֲלֹא כְּבָר נֶאֱמַר ״וְנִכְרְתָה״! וְכִי שְׁלֹשָׁה עוֹלָמִים יֵשׁ? אֶלָּא ״וְנִכְרְתָה״ – בָּעוֹלָם הַזֶּה, ״הִכָּרֵת״ – לָעוֹלָם הַבָּא, ״תִּכָּרֵת״ – דִּבְּרָה תוֹרָה כִלְשׁוֹן בְּנֵי אָדָם.
 
 
-**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret*****,”** as **the Torah spoke in the language of people.**
+**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret***,” as **the Torah spoke in the language of people.**
 
 
 
@@ -41153,7 +41153,7 @@ Timna **sought to convert. She came before Abraham, Isaac, and Jacob, and they d
 אָמַר רֵישׁ לָקִישׁ: כׇּל הַמְלַמֵּד אֶת בֶּן חֲבֵירוֹ תּוֹרָה, מַעֲלֶה עָלָיו הַכָּתוּב כְּאִילּוּ עֲשָׂאוֹ, שֶׁנֶּאֱמַר: ״וְאֵת הַנֶּפֶשׁ אֲשֶׁר עָשׂוּ בְחָרָן״. רַבִּי אֶלְעָזָר אוֹמֵר: כְּאִילּוּ עֲשָׂאָן לְדִבְרֵי תוֹרָה, שֶׁנֶּאֱמַר: ״וּשְׁמַרְתֶּם אֶת דִּבְרֵי הַבְּרִית הַזֹּאת וַעֲשִׂיתֶם אֹתָם״. רָבָא אָמַר: כְּאִילּוּ עֲשָׂאוֹ לְעַצְמוֹ, שֶׁנֶּאֱמַר: ״וַעֲשִׂיתֶם אֹתָם״ – אַל תִּקְרֵי ״אֹתָם״ אֶלָּא ״אַתֶּם״.
 
 
-**Reish Lakish said:** With regard to **anyone who teaches Torah to the son of another, the verse ascribes him** credit **as though he formed** that student, **as it is stated:** “And Abram took Sarai his wife…**and the souls that they formed in Haran”** (Genesis 12:5). They are given credit for forming the students to whom they taught Torah. **Rabbi Elazar says:** It is **as though he fashioned [*asa’an*] the words of Torah** themselves, **as it is stated: “Observe the words of this covenant, *va’asitem otam*”** (Deuteronomy 29:8), indicating that studying the Torah is like fashioning it. **Rava says:** It is **as though he fashioned himself, as it is stated: “*Va’asitem otam*.” Do not read** “*va’asitem **otam*****”** as: And you shall fashion them; **rather,** read it as *va’asitem **atem*****,** meaning: You shall fashion yourself.
+**Reish Lakish said:** With regard to **anyone who teaches Torah to the son of another, the verse ascribes him** credit **as though he formed** that student, **as it is stated:** “And Abram took Sarai his wife…**and the souls that they formed in Haran”** (Genesis 12:5). They are given credit for forming the students to whom they taught Torah. **Rabbi Elazar says:** It is **as though he fashioned [*asa’an*] the words of Torah** themselves, **as it is stated: “Observe the words of this covenant, *va’asitem otam*”** (Deuteronomy 29:8), indicating that studying the Torah is like fashioning it. **Rava says:** It is **as though he fashioned himself, as it is stated: “*Va’asitem otam*.” Do not read** “*va’asitem **otam***” as: And you shall fashion them; **rather,** read it as *va’asitem **atem***, meaning: You shall fashion yourself.
 
 
 ###### Sanhedrin 99b:13

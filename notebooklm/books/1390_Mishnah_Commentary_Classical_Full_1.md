@@ -488,7 +488,7 @@ Some authors named the book after themselves, and some named it according to its
 על כן ראיתי כי נאות לקראו חבור זה בשם **תוספות יום טוב** על שם הפועל והפעול כי זה נושאו שהוסיף ביאור על ביאור הרע"ב ז"ל אם במקום שלא באר הוא אם במקום שדברי עצמו צריכין באור וכן תכונת הדבורים עשוים בצלם ודמות התוס' המחוברים על הגמרא ולהיות זאת תורת האדם דמאן דמוסיף מוסיפין ליה. בסוד חלוקא דרבנן גם מזה הצד יצדק שם תוספות יום טוב. כי זה חלקי אמרה נפשי חלק אלוה ממעל.
 
 
-Therefore, I saw fit to name my work **Tosafot Yom Tov**, based both on the nature of the work and its creator. It contains "*tosafot*" [supplements], because it adds explanations to the RAV, both in *Mishnayot* that lack adequate explanation, or in places where his own commentary needs further clarification. It also parallels the style of the commentaries of Tosafot that were composed on the Talmud. It is also a Torah principle that "one who 'adds' [to Torah learning] is himself 'added to'²⁶ from Heaven," based on the mystical explanation of the "rabbinic cloak [*chaluka / חלוקא*]". This is also an appropriate reason to call it Tosafot Yom Tov, for my soul proclaims that this is my portion [*chelek/ חלק* ]; a portion from G-d above.
+Therefore, I saw fit to name my work **Tosafot Yom Tov**, based both on the nature of the work and its creator. It contains "*tosafot*" [supplements], because it adds explanations to the RAV, both in *Mishnayot* that lack adequate explanation, or in places where his own commentary needs further clarification. It also parallels the style of the commentaries of Tosafot that were composed on the Talmud. It is also a Torah principle that "one who 'adds' [to Torah learning] is himself 'added to'²⁶ from Heaven," based on the mystical explanation of the "rabbinic cloak [*chaluka / חלוקא*]". This is also an appropriate reason to call it Tosafot Yom Tov, for my soul proclaims that this is my portion [*chelek/ חלק*]; a portion from G-d above.
 
 footnotes:
 ²⁶ The verb for “add,” מוסיף, comes from the same root as tosafot י.ס.פ–(תוספות).
@@ -68331,6 +68331,38 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 301, License: Public Doma
 
 **נוטל מכל חבית וחבית**
  חלק היו"ד מהחבית. בכדי תמ"ע שחייב. ומוכר כל העשיריות לכהן חוץ מעשירית א' שחייב לתמ"ע. [כך נ"ל פי' המשנה ע"פ הירושלמי. וכ"מ מר"ש].
+
+
+
+---
+
+# Boaz on Mishnah Horayot
+
+בועז על משנה הוריות
+
+Link: [https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Horayot](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Horayot)
+
+חיבור התשתית הקדום של חז״ל, המתעד מגוון דעות הלכתיות ממסורת התורה שבעל פה. נחתם בשנת 200 לספירה לערך.
+
+Second part of an 18th-century commentary by Rabbi Yisrael Lipschitz called Tiferet Yisrael, with lengthy analysis of the Mishnah’s topics.
+
+Sections: Chapter-comment
+
+Location: Mishnah/Acharonim on Mishnah/Boaz/Seder Nezikin
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 1, License: Public Domain)
+
+
+## Chapter 2
+
+###### Boaz on Mishnah Horayot 2:1
+
+[https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Horayot/r/2:1](https://torahapp.org/share/book/Boaz%20on%20Mishnah%20Horayot/r/2:1)
+
+
+ומ"ש רתוי"ט דלא חלה עליו שבועה אפילו בעדות שיכול להעיד, קיהה בו י"נ הרב המאה"ג מהו' ליזר מדריזן שליט"א, דאי בד"נ אין בו ממון ופטור מקרבן, ואי בדיני ממון, הרי אינו בר עדות. ונ"ל דלאו ביכול להעיד מדינא קאמר התוי"ט, רק ביכול להעיד מדיודע העדות. ואפשר עוד ע"פ מ"ש תוס' [סנהדרין די"ח ב'], דבעדות שבאפרושי מאיסורא, גם מלך מעיד, א"כ משכח"ל דמלך מעיד בממון במשביע עד סוטה, דהו"ל ג"כ עדות ממון מדמפסידה כתובתה [כשבועות דל"ב א'], והו"ל נמי אפרושי מאסורא דכשנבעלה אסור לבעלה לבוא עליה, ואע"ג דבל"ז נאסרה מקנוי וסתירה, י"ל דמיירי שכבר שתתה ולא בדקוה המים, דכשיש עד טומאה אין המים בודקין אותה [סוטה ד"ו א'], והשביע למלך שידע שנטמאת, ועל זה קאמר רתוי"ט דפטור מקרבן, דמדסתם ר"ע וקאמר דאין המלך חייב בשמיעת קול, משמע דבכל גונא ס"ל לר"ע דמלך פטור, מדאינו שייך בעדות ממון. ורק אחר חייב כה"ג:
 
 
 

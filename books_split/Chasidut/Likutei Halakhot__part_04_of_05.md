@@ -17712,7 +17712,7 @@ For the judges are in the aspect of kingship, for they rule, demand, enforce jud
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:4:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:4:1)
 
 
-**הלכות שותפים בקרקע** :
+**הלכות שותפים בקרקע**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Neighbor Damages 1:4:2
@@ -17736,7 +17736,7 @@ For the judges are in the aspect of kingship, for they rule, demand, enforce jud
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:5:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Neighbor%20Damages/r/1:5:1)
 
 
-**הלכות חלוקת שותפות** :
+**הלכות חלוקת שותפות**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Neighbor Damages 1:5:2

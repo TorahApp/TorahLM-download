@@ -2216,7 +2216,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 367, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Eikhah%20Rabbah/r/2:14:1](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Eikhah%20Rabbah/r/2:14:1)
 
 
-(לה) **ריב"ח אמר במזבח הפנימי** .באסת"ר רפ"ג הגירסא בקרנות מזבח הפנימי. ונראה נכון דדרש מדכתיב ואת אילי הארץ לקח. דאילי מפרש כמו האמורים בבנין בית יחזקאל שפירושו כמו קרנות איל והן קרנות המזבח (וי"ל דהארץ מידריש על המזבח כד"א (יחזקאל מ"ג) ומחיק הארץ וגו' וסמיך ליה וזה גב המזבח דרשי' בריש (עירובין ז') על מזבח הפנימי):
+(לה) **ריב"ח אמר במזבח הפנימי**.באסת"ר רפ"ג הגירסא בקרנות מזבח הפנימי. ונראה נכון דדרש מדכתיב ואת אילי הארץ לקח. דאילי מפרש כמו האמורים בבנין בית יחזקאל שפירושו כמו קרנות איל והן קרנות המזבח (וי"ל דהארץ מידריש על המזבח כד"א (יחזקאל מ"ג) ומחיק הארץ וגו' וסמיך ליה וזה גב המזבח דרשי' בריש (עירובין ז') על מזבח הפנימי):
 
 
 
@@ -2474,7 +2474,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 367, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Eikhah%20Rabbah/r/3:6:1](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Eikhah%20Rabbah/r/3:6:1)
 
 
-(יב) **מעשה בבנו כו'** . שמחות פי"ב ע"ש:
+(יב) **מעשה בבנו כו'**. שמחות פי"ב ע"ש:
 
 
 ###### Chiddushei HaRadal on Eikhah Rabbah 3:6:2

@@ -40434,7 +40434,7 @@ And it appears like this: Note that in the holy Zohar [it states] that the unifi
 [https://torahapp.org/share/book/Shem%20MiShmuel/s/Vayakhel/r/10:19](https://torahapp.org/share/book/Shem%20MiShmuel/s/Vayakhel/r/10:19)
 
 
-<חסר<
+חסר
 
 
 ###### Shem MiShmuel, Vayakhel 10:22

@@ -2818,7 +2818,7 @@ And he sold it - after the loan. The intermediate-quality land came under lien t
 אידי ואידי שלא היתה לו עידית - ודכ"ע בשל עולם הן שמין:
 
 
-Both this [*baraita*] and that [*baraita>* concern cases] where [the borrower] did not have superior-quality - and everyone [that is, the authors of both *baraitot*] agrees that [the quality of the borrower's land] is evaluated with respect to the world at large.
+Both this [*baraita*] and that [*baraita* concern cases] where [the borrower] did not have superior-quality - and everyone [that is, the authors of both *baraitot*] agrees that [the quality of the borrower's land] is evaluated with respect to the world at large.
 
 
 ###### Rashi on Bava Kamma 8a:7:2

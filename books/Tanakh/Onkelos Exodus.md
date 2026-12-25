@@ -3926,7 +3926,7 @@ When Pharaoh stubbornly refused to send us out, Adonoy killed every first-born i
 וַהֲוָה כַּד שַׁלַח פַּרְעֹה יָת עַמָא וְלָא דַבָּרִינוּן יְיָ אֹרַח אַרְעָא פְלִשְׁתָּאֵי אֲרֵי קָרִיבָא הוּא אֲרֵי אֲמַר יְיָ דִילְמָא **יְזוּעוּן** עַמָא בְּמֶחֱזֵיהוֹן קְרָבָא וִיתוּבוּן לְמִצְרָיִם:
 
 
-When Pharaoh sent away the people Elohim did not lead them by way of the land of the Philistines because it was the shortest route; for Elohim said, “The people might change their minds [**tremble** ] should they encounter war, and return to Egypt.
+When Pharaoh sent away the people Elohim did not lead them by way of the land of the Philistines because it was the shortest route; for Elohim said, “The people might change their minds [**tremble**] should they encounter war, and return to Egypt.
 
 
 ###### Onkelos Exodus 13:18

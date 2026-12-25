@@ -3617,7 +3617,7 @@ Version (He): Sefer Yetzirah, Warsaw 1884 (Segments: 452, License: Public Domain
 [https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:5](https://torahapp.org/share/book/Ra%27avad%20on%20Sefer%20Yetzirah/r/6:1:5)
 
 
-**מ"ם דוממת שי"ן שורקת אל"ף חוק מכריע בינתים** :
+**מ"ם דוממת שי"ן שורקת אל"ף חוק מכריע בינתים**:
 
 
 

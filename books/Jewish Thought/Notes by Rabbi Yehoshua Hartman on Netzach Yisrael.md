@@ -7238,7 +7238,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Netzach%20Yisrael/r/5:479](https://torahapp.org/share/book/Notes%20by%20Rabbi%20Yehoshua%20Hartman%20on%20Netzach%20Yisrael/r/5:479)
 
 
-[479] בבאר הששי [קלז.-קלט:]. >479א<עפ"י הפסוק [איוב לה, טז] "ואיוב הבל יפצה פיהו", וראה להלן פל"ד הערה 69.
+[479] בבאר הששי [קלז.-קלט:]. >479אעפ"י הפסוק [איוב לה, טז] "ואיוב הבל יפצה פיהו", וראה להלן פל"ד הערה 69.
 
 
 ###### Notes by Rabbi Yehoshua Hartman on Netzach Yisrael 5:480

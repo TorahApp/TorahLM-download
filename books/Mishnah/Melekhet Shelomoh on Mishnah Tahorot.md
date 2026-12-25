@@ -234,7 +234,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 245, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Tahorot/r/1:6:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Tahorot/r/1:6:3)
 
 
-**כביצה אוכל ראשון וכביצה אוכל שלישי שבללן זה וזה ראשון** :
+**כביצה אוכל ראשון וכביצה אוכל שלישי שבללן זה וזה ראשון**:
 
 
 ###### Melekhet Shelomoh on Mishnah Tahorot 1:6:4

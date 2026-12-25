@@ -30570,6 +30570,5008 @@ footnotes:
 
 ---
 
+# Ibn Ezra on Malachi
+
+אבן עזרא על מלאכי
+
+Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi)
+
+פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
+
+12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
+
+Sections: Chapter-Verse-Comment
+
+Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Ibn Ezra on Malachi -- Daat (Segments: 98, License: Public Domain)
+
+Version (En): Sefaria Community Translation (Segments: 1)
+
+
+## Chapter 1
+
+
+### Verse 1
+
+###### Ibn Ezra on Malachi 1:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:1:1)
+
+
+יש אומרים: שהוא עזרא. ולפי דעתי: שהוא שמו כאשר הוא כתוב והוא סוף הנביאים, ובעבור זה הזהיר זכרו תורת משה עבדי כי במותו נפסקה הנבואה מישראל.
+
+
+There are those that say that he is Ezra. According to my opinion that is his name, and he is the last of the prophets, and that is why he warns, "remember the Torah of Moshe the prophet" because when he died there was no more prophecy in Israel.
+
+
+###### Ibn Ezra on Malachi 1:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:1:2)
+
+
+משא - נבואה, והאומר כי על ישראל התנבא טרם גלו אשור כי לא היה בבית שני לא דיבר נכונה, כי הנה בעזרא: ויעשו בני ישראל והם רובם יהודה ובנימן. ועוד כתוב: כי חלל יהודה קדש ה' אשר אהב ובעל בת אל נכר וזהו דבר נשים נכריות שכתוב בעזרא. ועוד, שאמר על אדום: ואשים את הריו שממה, וזה היה אחר חרבן ירושלים.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Malachi 1:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:2:1)
+
+
+אהבתי - הטעם בני אב אחד אחים היו עשו ויעקב ואני נשבעתי כי בריתי אקים את יצחק ואני אהבתי יעקב ונתתי לו ארץ כנען שנשבעתי לאבותיו לתת לזרעם וגרשתי עשו מארץ השם, ונתתי לו הר שעיר בעבור כבוד אביו ובעבור רשעו שמתי הריו שממה. וכן קראהו גבול רשעה והנה אתם בני יעקב הנה שבתם אל ארץ הברית:
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Malachi 1:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:3:1)
+
+
+לתנות מדבר - תנות נקבות תנים זכרים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Malachi 1:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:4:1)
+
+
+כי, רששנו - מגזרת רש ועושר.
+
+
+###### Ibn Ezra on Malachi 1:4:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:4:2)
+
+
+וקראו להם - הקוראים.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Malachi 1:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:5:1)
+
+
+ועיניכם - רואות זאת והיה ראוי שתודו השם ותאמר יגדל ה'.
+
+
+###### Ibn Ezra on Malachi 1:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:5:2)
+
+
+ויתכן היות מעל לגבול ישראל דבק עם ואתם. וככה הוא אתם השוכנים מעל לגבול, אתם תאמרו: יגדל השם ואחר שפירש איך אהב השם את יעקב, האל להוכיח הנכבדים בהם, שהם מורי התורה והם הכהנים:
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Malachi 1:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:6:1)
+
+
+בן יכבד אב - בשכל הלב ידוע כי הבן חייב לכבד האב והעבד מוכרח מאדניו, ותשובת במה בזינו.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Malachi 1:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:7:1)
+
+
+מגישים - שאתם מגישים ולמה תאמרו: במה גאלנוך זהו הגיאול וזה עשיתם בעבור היות מזבחי נבזה בעיניכם והוא השולחן. וביחזקאל כתוב על המזבח: זה השלחן אשר לפני ה':
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Malachi 1:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:1)
+
+
+וכי, אין רע - בעיניכם.
+
+
+###### Ibn Ezra on Malachi 1:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:2)
+
+
+לפחתך - כמו: פחת יהודה.
+
+
+###### Ibn Ezra on Malachi 1:8:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:3)
+
+
+הירצך - שיאהבך בלבו.
+
+
+###### Ibn Ezra on Malachi 1:8:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:8:4)
+
+
+או הישא פניך - לעשות בקשתך.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Malachi 1:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:9:1)
+
+
+ועתה - משפט כהני צדק היה להתפלל בעד ישראל, ככתוב בספר יואל: יבכו הכהנים ושם כתוב: ויקרא ה' לארצו וטעם חלו נא פני ה' על המארה שאנו נארים כאשר כתוב: ויחננו, כי בעבורכם באה זאת הרעה, וזהו מידכם הייתה זאת לכם.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Malachi 1:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:10:1)
+
+
+מי - יתן אחרים או אחד מכם לו יהיה כן, שאחרים או אחד מכם יסגור דלתי העזרה.
+
+
+###### Ibn Ezra on Malachi 1:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:10:2)
+
+
+ולא תאירו - תבעירו, מגזרת: ראיתי אור והכל מגזרת אור.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Malachi 1:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:11:1)
+
+
+כי ממזרח השמש - מקצה הארץ ועד קצה הארץ כן הוא הישוב ובכל מקום לו צויתי, היו מקריבים לי דבר נכבד מוקטר היה מוגש לפני ומנחה טהורה, או מוקטר שם כמו קטורת והיו שומעים בקולי לגדל את שמי הגדול. אחר כן אמר לי הרב החכם על זה הפסוק פירוש נכון מאד והוא דבק על הענין, כי הנביא על הבזיון ועל הגיאול שהיו מחללין את השם, על כן הוא אומר, כי בכל הישוב ממזרח שמש ועד מבואו, גדול שמי בגוים ונכבד ובכל מקום שבעולם יחשב בעיני הדבר הזה, שהם מכבדים ומגדלים את שמי, כאילו הם בכל מקום יביאו לפני לשמי כל דבר מוקטר ומוגש הראוי לכבודי.
+
+
+###### Ibn Ezra on Malachi 1:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:11:2)
+
+
+ומנחה טהורה – לא כאשר אתם עושים להגיש לפני לחם מגואל ועור ופסח וחולה ואיננו רע בעיניכם, ולמה לא תשימו על לב, גדול שמי בגוים ואתם מחללים אותו:
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Malachi 1:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:12:1)
+
+
+ואתם, מגואל הוא וניבו נבזה אכלו - הטעם כפול וניבו - הוא לחמו מגזרת תנובה. וככה ניב שפתים שהיא פרי השפתים, כי כל דבר יש לו פרי כפי ענינו.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Malachi 1:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:1)
+
+
+ואמרתם, מתלאה - חסר ה"א כמו מזה בידך מה זאת התלאה, בעבור המארה אין לחם לשום בשולחן.
+
+
+###### Ibn Ezra on Malachi 1:13:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:2)
+
+
+והפחתם אותו - שהוא כמו פיח ואין בו כדי.
+
+
+###### Ibn Ezra on Malachi 1:13:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:13:3)
+
+
+והבאתם - הנה השולחן רק ועל המזבח מנחה, איננו כאשר רציתי.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Malachi 1:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:1)
+
+
+וארור נוכל ויש בעדרו - חושב מגזרת בנכליהם דרך מרמה,
+
+
+###### Ibn Ezra on Malachi 1:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:2)
+
+
+זכר - שהוא תמים.
+
+
+###### Ibn Ezra on Malachi 1:14:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/1:14:3)
+
+
+ומשחת - כמו מושלך.
+
+
+
+## Chapter 2
+
+
+### Verse 1
+
+###### Ibn Ezra on Malachi 2:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:1:1)
+
+
+ועתה - דברתי אליכם.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Malachi 2:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:1)
+
+
+אם, וארותי את ברכותיכם - כדרך יגיה חשכי.
+
+
+###### Ibn Ezra on Malachi 2:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:2)
+
+
+וגם ארותיה - מפעלי הכפל והטעם הברכה.
+
+
+###### Ibn Ezra on Malachi 2:2:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:2:3)
+
+
+וגם - ככה עשיתי עד עתה, כי ארותי את הברכה, מפני שלא שמתם על לב.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Malachi 2:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:1)
+
+
+הנני - אגער בזרע שלא יצמח, בעבור היות שלחני ריק.
+
+
+###### Ibn Ezra on Malachi 2:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:2)
+
+
+ומלת חגיכם, כמו: אסרו חג בעבותים. והנה פירוש חגיכם – קרבנותיכם, אזרה אותם על פניכם וטעם ארחיקכם מעל פני, שלא אראה אתכם.
+
+
+###### Ibn Ezra on Malachi 2:3:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:3:3)
+
+
+ונשא אתכם - הנושא הוא האויב אליו.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Malachi 2:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:4:1)
+
+
+וידעתם - אז תדעו אם לא תשמעו אלי. עתה ידבר עם ישראל שהם חייבים לכבד הכהנים משרתי השם, ועשו כאשר יורו אתכם ולא תביאו מנחה בעל מום.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Malachi 2:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:1)
+
+
+בריתי - כרתי ברית עמו, כי בעבור שהוא מקריב קרבני יהיה לישראל החיים והשלום.
+
+
+###### Ibn Ezra on Malachi 2:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:2)
+
+
+וטעם ואתנם על ישראל – שהשם נתנם לו שיראו ממנו והוא ירא השם.
+
+
+###### Ibn Ezra on Malachi 2:5:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:5:3)
+
+
+נחת הוא - מבנין נפעל והשלם ננחת כמו לב נשבר ונדכה מגזרת תראו תחת והטעם כפול. ויש אומרים: כי ואתנם לו - מצוות וחוקים והם תורת כהנים.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Malachi 2:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:1)
+
+
+תורת - אמר יפת: זה נאמר על אהרן. ורבי ישועה אמר: על פנחס. והנכון כי על שניהם אמר ועל בניהם הקדושים, כי ככה ראוי להיות כוהן גדול.
+
+
+###### Ibn Ezra on Malachi 2:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:2)
+
+
+הייתה בפיהו - איננו מקבל שוחד.
+
+
+###### Ibn Ezra on Malachi 2:6:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:3)
+
+
+ועולה - לשאת פנים.
+
+
+###### Ibn Ezra on Malachi 2:6:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:4)
+
+
+בשלום - עם ישראל.
+
+
+###### Ibn Ezra on Malachi 2:6:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:6:5)
+
+
+ומישור - לעשות מצותי.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Malachi 2:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:7:1)
+
+
+כי - דבק כי בהיות הכהן ישר, ירבו הישרים והנה שפתי כוהן דבק עם אשר למעלה כי מלאך שליח השם הוא בינו ובין ישראל.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Malachi 2:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:8:1)
+
+
+ואתם - יוכיח את שלא ישמעו אליהם להביא הגזול.
+
+
+###### Ibn Ezra on Malachi 2:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:8:2)
+
+
+הכשלתם - אתם מורי התורה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Malachi 2:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:9:1)
+
+
+וגם - אתם בזיתם אותי לאמר כי מזבחי בזוי הוא, עתה יוכיח הכהנים שהם נושאים פנים לגדולים.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Malachi 2:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:10:1)
+
+
+הלא - פרשה אחרת להזכיר עון אחר שהיו מגרשים נשותיהם והם בוכות בעבור נשים נכריות, ככתוב בספר עזרא והיה להם לשים לב לאמר הלא אב אחד הוא יעקב, אם כן שאבינו אחד ובוראינו אחד, למה נבגוד איש באחיו או באחותו, כי בעבור זאת הפרשה לחלל ברית אבותינו שקיבלו את התורה.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Malachi 2:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:1)
+
+
+בגדה - קדש השם לישראל בנים ובנות ככתוב מכעס בניו ובנותיו.
+
+
+###### Ibn Ezra on Malachi 2:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:2)
+
+
+ובעל - מגזרת כי יבעל בחור בתולה.
+
+
+###### Ibn Ezra on Malachi 2:11:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:11:3)
+
+
+בת אל נכר - עובדת עכו"ם והטעם שאינה מאב אחד ומאל אחד.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Malachi 2:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:12:1)
+
+
+יכרת, ער ועונה - מטעם הענין בן ונכד. ויפת אמר: כאשר תלין נפשו יהיה בנו ער ועונה כי לא נכרתה משפחתו ואם העושה זאת התועבה כמו אשר יעשנה הוא כוהן, לא יהיה לו בן מגיש מנחה:
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Malachi 2:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:13:1)
+
+
+וזאת - טעם שנית כי האחת הגזול ובעל מום והשני כי מזבחי מכוסה דמעה בכי ואנקה, בעבור בנות ישראל הבוכות ולא אפנה עוד אל מזבחותיכם, ואין לי רצון בה.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Malachi 2:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:14:1)
+
+
+ואמרתם - והתשובה על כי השם היה עד בינך ובין כל אחד ואחד ובין אשת נעוריו.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Malachi 2:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:15:1)
+
+
+ולא אחד - מכם עשה כדת ונשארה רוחו לו ואם תאמרו מה האחד הוא מבקש, זרע אלוהים במצוות השם. וטעם ונשארה רוחו לו שלא להתערב עם בת אל נכר, על כן כתוב: ונשמרתם ברוחכם ובאשת נעוריך אל יבגוד רוחכם.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Malachi 2:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:16:1)
+
+
+כי שנא - השם ישנא שישלח איש את אשתו הטהורה ושנא אשר יכסה, או השם יראה חמסו שהוא בסתר.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Malachi 2:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/2:17:1)
+
+
+הוגעתם - פרשה אחרת ידענו כי השם הנכבד לא ייגע ואיך יגיעהו מעשיו רק הוא כלשון בני אדם שלא יסבול עוד כל עושי רע, לולי שהוא טוב בעיניו לא היה מניחו לעשות, ואם תאמרו עוד יעשה משפט, מתי היה זה ואיה הוא, למה לא יעשה משפט?! וזאת הנבואה לעתיד ובתחלה יבא אליהו, כאשר הוא כתוב בסוף הספר.
+
+
+
+## Chapter 3
+
+
+### Verse 1
+
+###### Ibn Ezra on Malachi 3:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:1:1)
+
+
+הנני שולח מלאכי - יתכן להיותו משיח בן יוסף:
+
+
+###### Ibn Ezra on Malachi 3:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:1:2)
+
+
+האדון - הוא הכבוד הוא מלאך הברית, כי הטעם כפול.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Malachi 3:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:1)
+
+
+ומי מכלכל - כפול כמו יכיל מטלטלך ויטילו.
+
+
+###### Ibn Ezra on Malachi 3:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:2)
+
+
+כי הוא כאש מצרף - הנה זאת הנבואה בנבואת זכריה: והבאתי את השלישית באש.
+
+
+###### Ibn Ezra on Malachi 3:2:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:2:3)
+
+
+וכבורית - סמוך של מכבסים.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Malachi 3:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:3:1)
+
+
+וישב מצרף ומטהר כסף - מכל פסול.
+
+
+###### Ibn Ezra on Malachi 3:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:3:2)
+
+
+וטהר את בני לוי - הם הכהנים ולא יעשו כאשר הם עושים עתה.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Malachi 3:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:4:1)
+
+
+וערבה, כימי עולם - בהיותם בבית ראשון.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Malachi 3:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:5:1)
+
+
+וקרבתי אליכם - שיהיו בימים ההם.
+
+
+###### Ibn Ezra on Malachi 3:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:5:2)
+
+
+והייתי עד - שאגלה לכל מה עשו ומטי משפט גר.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Malachi 3:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:6:1)
+
+
+כי לא שניתי - לא יקרה לי שינוי, כמו: שונות מכל עם.
+
+
+###### Ibn Ezra on Malachi 3:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:6:2)
+
+
+ואתם בני יעקב לא כליתם - כי אם מת האב נשאר הבן.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Malachi 3:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:7:1)
+
+
+למימי - הלמ"ד נוסף כמו: השלישי לאבשלום בן מעכה.
+
+
+###### Ibn Ezra on Malachi 3:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:7:2)
+
+
+שובו - אומר לדור ההוא שהוא בזמנו ותשובת במה נשוב.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Malachi 3:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:8:1)
+
+
+היקבע - הנה הוא המעשר והתרומה, כי תאמרו איך נתן עין יפה מזה המעט, וזה לא טוב שאתם קובעים אותי מפני המאירה והחסרון אשר אתם נארים וחסרים, כי אם כה תעשו.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Malachi 3:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:1)
+
+
+הביאו את כל המעשר, והריקותי לכם ברכה - ולא ישחת עוד.
+
+
+###### Ibn Ezra on Malachi 3:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:2)
+
+
+ופירש קובעים – כמו משכון ממשכנים ומעכבים אתם את הראוי לי.
+
+
+###### Ibn Ezra on Malachi 3:10:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:3)
+
+
+היקבע – הנה הוא המעשר והתרומה שלא יתנו בעין רעה.
+
+
+###### Ibn Ezra on Malachi 3:10:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:4)
+
+
+במארה – הוא ראוי שתתיסרו ולא תקבעו אותי, ועתה הביאו אפתח ארובות השמים והריקותי לכם, דרך משל על רוב ברכות.
+
+
+###### Ibn Ezra on Malachi 3:10:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:10:5)
+
+
+עד בלי די - לא די לבדו רק יותר.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Malachi 3:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:11:1)
+
+
+וגערתי לכם באוכל - שלא יבוא עליו מין קללה כמו ארבה וצלצל.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Malachi 3:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:12:1)
+
+
+ואשרו - כי אני חפץ בכם ובארצכם.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Malachi 3:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:13:1)
+
+
+חזקו - זאת הנבואה לעתיד, כי עתה דבק כי הנה יום בא.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Malachi 3:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:14:1)
+
+
+אמרתם, קדורנית - כמו: קודר שחותי מיראת השם.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Malachi 3:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:1)
+
+
+אז נדברו יראי ה' - המשכילים.
+
+
+###### Ibn Ezra on Malachi 3:16:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:2)
+
+
+וטעם ויכתב - כתוב בשמים מכתב לא ימחק.
+
+
+###### Ibn Ezra on Malachi 3:16:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:3)
+
+
+ליראי השם - הם הצדיקים.
+
+
+###### Ibn Ezra on Malachi 3:16:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:16:4)
+
+
+ולחושבי שמו - הם חכמי לב, יודעי סוד השם הנכבד והנורא,
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Malachi 3:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:17:1)
+
+
+והיו - מלת סגולה דבקה עם והיו לי:
+
+
+###### Ibn Ezra on Malachi 3:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:17:2)
+
+
+אשר אני עושה - משפט.
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Malachi 3:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:18:1)
+
+
+ושבתם - לאנשי הדור ההוא, כי זה הוא סוף כל הנבואות.
+
+
+
+### Verse 19
+
+###### Ibn Ezra on Malachi 3:19:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:19:1)
+
+
+זדים וכל עושי רשעה - הטעם כפול.
+
+
+###### Ibn Ezra on Malachi 3:19:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:19:2)
+
+
+ולהט - כמו: ואת להט החרב.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Malachi 3:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:1)
+
+
+וזרחה - עיקר היום הוא השמש, כחם היום השמש והיום רד מאד השמש וככה היום הבא וזאת השמש לא תזיק אנשי השם רק מרפא.
+
+
+###### Ibn Ezra on Malachi 3:20:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:2)
+
+
+טעם בכנפיה - האור היוצא מהשמש הפרוש על פני הארץ, כמו כנפים.
+
+
+###### Ibn Ezra on Malachi 3:20:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:3)
+
+
+ויצאתם - לאור השמש.
+
+
+###### Ibn Ezra on Malachi 3:20:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:20:4)
+
+
+ופשתם - פרשתיו.
+
+
+
+### Verse 21
+
+###### Ibn Ezra on Malachi 3:21:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:21:1)
+
+
+ועסותם - מגזרת עסיס על שם שמעסים הענבים ברגל, או בכל דבר המעסה, כי אז תגבר יד הצדיקים על הרשעים.
+
+
+###### Ibn Ezra on Malachi 3:21:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:21:2)
+
+
+ביום אשר אני עושה - זה שהזכיר שמש צדקה.
+
+
+
+### Verse 22
+
+###### Ibn Ezra on Malachi 3:22:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:22:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:22:1)
+
+
+זכרו תורת משה עבדי - ושמרום כי היא תלמדכם דרך יראת השם ובבוא היום הנזכר אז תמלטו.
+
+
+
+### Verse 23
+
+###### Ibn Ezra on Malachi 3:23:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:23:1)
+
+
+הנה - דברי השם ויום הוא הנזכר.
+
+
+
+### Verse 24
+
+###### Ibn Ezra on Malachi 3:24:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:24:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Malachi/r/3:24:1)
+
+
+והשיב - כדרך יהיה לי עליכם לבב אחר והפך זה, בן מנבל אב והנה כולם יהיו לב אחד לשוב אל השם אבות ובנים בטרם בא יום הגדול. ועתה אחתום פירוש זה הספר בדבר אליהו מצאנו שהיה בימי אחזיהו אחד לשוב אל השם אבות ובנים, בנו של אחאב ומצאנו כתוב כי יהורם בן אחאב ויהושפט שאלו אלישע הנביא וכתוב שם פה אלישע בן שפט אשר יצק מים על ידי אליהו וזה לאות כי כבר עלה בסערה השמימה כי לא אמר הכתוב יוצק מים. ועוד: כי לא נפרד אלישע מעל אליהו אחר ששרתו עד עלותו והנה מצאנו אחרי מות יהושפט בימי אחזיהו בנו, כתוב: ויבא אליו מכתב מאליהו הנביא וזה יורה כי אז כתבו ושלחו אליו ואילו היה כתוב לפני עלותו היה כתוב וימצא או ויובא אליו מכתב שהניח אליהו, ואין ספק כי בימי חכמינו הקדושים נראה וה' ברחמיו יחיש את נבואתו וימהר קץ ביאתו.
+
+
+
+---
+
+# Ibn Ezra on Zechariah
+
+אבן עזרא על זכריה
+
+Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah)
+
+פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
+
+12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
+
+Sections: Chapter-Verse-Comment
+
+Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Ibn Ezra on Zecharia -- Daat (Segments: 345, License: Public Domain)
+
+Version (En): Sefaria Community Translation (Segments: 4)
+
+
+## Chapter 1
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 1:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:1:1)
+
+
+מעלות הנבואה רבים ואין דרך לספרם, כי כח הנשמות המקבלות כח רוח הקדש להנביא, איננו על דרך אחד ובהיות הכבוד עם ישראל בטרם שגלו, אין צורך לפרש הנבואה כמו: הנה בן נולד לבית דוד יאשיהו שמו והיה הדבר מתבאר מעצמו, ואחר הגלות הן מראות וצריכות פירוש כמראות דניאל, כי לולי שהמלאך היה מפרש לא היה דניאל יודעם ואף כי אחרים וככה מראות זכריה ואשר פירש המלאך הדובר בי, כי במראות הלילה הם ידועות אשר לא פירש, הן סתומות ונעלמות מעיני המשכילים, ואילו היינו מוצאים ספר קדמון שהיה מספר מה שהתחדש בימים ההם ממלחמות, היינו ממששים כעורים קיר לומר, אולי בעבור זה היתה הנבואה ועתה אין לנו על מה נשען. וראיתי ספרי חכמים שהיה בצרפת שפירשו המראות שראה זכריה אחורנית, על דבר שכבר עבר בימי זה הנביא כמו האיפה, כי בעבורה גלה יהודה אל בבל ושני המקלות פירשו, שהם ישראל ויהודה והכתוב אמר: רעה את צאן ההריגה והנה הנבואה לעתיד היתה בימי הנביא, ועתה אחל לפרש:
+
+
+The level of prophecy are many and there is no way to count them. Because the strength of the souls that receive the Holy Spirit to prophesize are not on the level and path of the honor of Israel before the exile. Prophecies before the exile were clearer and didn't need to be explained as much, for example, "Behold a son will be born to the House of King David and Josiah will be his name," is a very easy to understand prophecy that is self-explanatory. But after the exile they are visions that need explanations, like the visions of Daniel. Because if the angel didn't explain to Daniel, he would not have known and neither would those after him. And the visions of Zechariah are similar to that of the angel who explained through him. Because visions at night are known not to have explanations. They are closed and sealed off from the eyes of the educated. And if we found in earlier books that told that what the prophecy was speaking of would be from the wars, it would be a blind guess, we would be like blind people feeling for the walls saying, "Maybe this is what the prophecy referred to," but we don't have anything to rely on. And, I saw in the book of French scholars explained what Zechariah saw is backwards. It's about things that already happened in by the time of this prophecy, like the reason that Judah was sent to exile in Babylon. The explanation of the two sticks is they are Israel and Judah and about them the pasuk says, "see my slaughtered sheep," this is a prophecy about the future that was already in the times of the prophet. And now I will begin to explain.
+
+
+###### Ibn Ezra on Zechariah 1:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:1:2)
+
+
+בחדש, לאמר - לישראל, והנכון לאמר לנביא.
+
+
+...בחדש; the word "laomer" means "to Israel" and it's the right thing for the prophet to say
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 1:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:2:1)
+
+
+קצף - כי הנביא כנגד כל ישראל, וידבר השם אליו כאילו מדבר לכל ישראל, כמו מה תצעק אלי, כי ישראל היו צועקים כמו שכתוב למעלה: ויצעקו בני ישראל אל ה' על כן.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 1:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:3:1)
+
+
+ואמרת - כה אמר: הזכיר השם שלשה פעמים בזה הפסוק.
+
+
+###### Ibn Ezra on Zechariah 1:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:3:2)
+
+
+והטעם שובו – והשם יוכיחכם ויזהירכם פעמים רבות.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 1:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:4:1)
+
+
+אל - תעשו אתם עמי כאשר עשו אבותיכם, שקראו אליהם נביאים רבים ולא שמעו.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 1:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:5:1)
+
+
+אבותיכם - הנה מתו המוכחים והמוכיחים ואתם תדעו כי דברי ונבואתי השיגו אבותיכם, והטעם שבאו להם והם הודו.
+
+
+###### Ibn Ezra on Zechariah 1:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:5:2)
+
+
+וטעם כאשר זמם – שידע מעשיהם לפני עשותם. ויפת אמר: כי הטעם דעו כי תפסק הנבואה וזה טעם הלעולם יחיו, רק דברי התורה וחקים הלא השיגוה אבותיכם, כי בתורה כתוב אם תשוב אל השם ישיב שבותך על כן וישובו ויודו:
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 1:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:7:1)
+
+
+ביום - עתה יחלו מראות הנבואה.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 1:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:1)
+
+
+ראיתי - כתוב בתורה: הוא ישלח מלאכו לפניך, וילכו שני המלאכים סדומה. וכתוב: המלאך הגואל אותי, וישלח מלאך, הנה אנכי שולח מלאך, ומלאך פניו הושיעם. ובספר דניאל מפורש: שר יון ושר מלכות פרס ושר השרים הוא מיכאל. והנה הכלל: כל מעשה השם הנכבד על ידי המלאכים הם שהם עשי דברו, והנה המשל שיבינו בני האדם למלך יושב על כסאו וישלח שלוחיו, מהם רוגלים ומהם רוכבים על סוסים, שיבואו מהרה ויודיעוהו הדברים שהם בממלכתו, וככה זה.
+
+
+###### Ibn Ezra on Zechariah 1:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:2)
+
+
+והנה איש - מלאך, כמו: והאיש גבריאל.
+
+
+###### Ibn Ezra on Zechariah 1:8:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:3)
+
+
+על סוס אדום - ככה ראה ואין צורך לבקש טעם למה אדום וככה לא נבקש טעם למה צליל שעורים ולא חטים והמפרש כי שעורים מדרך סערה, ואדום כמו הדם לשפוך דמים, ואלה כדברי דרש הם וזה האיש הרוכב הוא שר ופירוש במצולה קשה. ויפת אמר: כי הוא שם מקום ונפתח הבי"ת כמו וזבח וצלמנע בקרקר. אף על פי שאין דרך להפתח על שם מקום, כי לא יאמר בציון בשמרון כי אם בשבא או בחירק. ורבי משה הכהן אמר: כי במצולה בריכת מים וסביבותיה הדסים.
+
+
+###### Ibn Ezra on Zechariah 1:8:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:8:4)
+
+
+ואחריו סוסים - ואין איש רוכב עליהם ואלה כדברי יחזקאל ופני שור מהשמאל. ומלת שרוקים מגזרת שורקה במראה שורק ואלה הסוסים הם רבים על ג' עינים, פירוש גוונים.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 1:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:9:1)
+
+
+ואומר אלי המלאך הדובר בי - ואיננו העומד בין ההדסים כפי פי' יפת. ולפי דעתי: כי המלאך הדובר בי - הוא הרוכב על סוס אדום, כי הוא השר.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 1:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:10:1)
+
+
+ויען - עתה פירש כי הוא העומד בין ההדסים, אלה הסוסים שלוחי השם לשוט בארץ, כמו שטן איוב שגם הוא מלאך.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 1:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:11:1)
+
+
+ויענו את מלאך ה' - הוא האיש הנזכר שהוא אחד השרים, ואלה הסוסים - שלוחיו במצות השם.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 1:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:12:1)
+
+
+ויען - כמו: וענית ואמרת ויען איוב הראשון או הטעם שיענה לשם ששלחו, והוא הנכון. והנה הטעם בהתעורר מלחמות, אז יבנה בית השם על יד זרובבל כאשר התנבא חגי, ושמתיך כחותם.
+
+
+###### Ibn Ezra on Zechariah 1:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:12:2)
+
+
+זה שבעים שנה - בארתיו באר היטב בספר דניאל.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 1:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:13:1)
+
+
+ויען - עתה הזכיר מה שענה השם בדרך כלל, כאשר שמע זה הנביא והמלאך הוסיף לפרש לו.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 1:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:14:1)
+
+
+ויאמר - כל קנאה קשורה עם למ"ד איננה כמו קשורה בבי"ת, והנה זה כמו: המקנא אתה לי והטעם בעבור, כמו: ויקנא השם לארצו - בעבור ארצו והיא קנאה לטוב לאותו הנזכר וכשהיא קשרה בבי"ת, כמו ויקנאו בו פלשתים - היא להפך.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 1:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:15:1)
+
+
+וקצף - זה לאות על מלחמות רבות וצרות קשות על הגוים בימים ההם.
+
+
+###### Ibn Ezra on Zechariah 1:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:15:2)
+
+
+קצפתי מעט - על ישראל והם הוסיפו.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 1:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:16:1)
+
+
+לכן, וקו - משקולת הבונים.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 1:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/1:17:1)
+
+
+עוד תפוצינה - בכל צד מרוב הטובה יגדל היישוב.
+
+
+
+## Chapter 2
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 2:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:1:1)
+
+
+ואשא - גם זה במראה.
+
+
+###### Ibn Ezra on Zechariah 2:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:1:2)
+
+
+ארבע קרנות - מארבע פאות ירושלם.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 2:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:2:1)
+
+
+ואומר - והנה טעם קרנות האויבים שהיו סביבות ירושלם הבאים לזרותה, כדרך: וקרני ראם קרניו בהם עמים ינגח יחדיו.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 2:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:3:1)
+
+
+ויראני - הזכיר השם, כי זה סוד המראה הראשונה וחרשים חרשי משחית.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 2:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:1)
+
+
+ואמר - אל המלאך הדובר בי, אע"פ שלא הזכירו כי תפש דרך קצרה.
+
+
+###### Ibn Ezra on Zechariah 2:4:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:2)
+
+
+וטעם כפי איש - על בני יהודה כל אחד כפי מעלתו.
+
+
+###### Ibn Ezra on Zechariah 2:4:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:3)
+
+
+לא נשא ראשו - אחד מהם כנגד אלה הקרנות.
+
+
+###### Ibn Ezra on Zechariah 2:4:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:4)
+
+
+ויבואו אלה - האנשים.
+
+
+###### Ibn Ezra on Zechariah 2:4:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:4:5)
+
+
+לידות את קרנות - להשליכם ממקומם, כמו: ידו גורל. והנה הטעם: שיסורו כל השוטנים ויבנו הבית.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 2:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:5:1)
+
+
+ואשא - גם זאת במראות הלילה.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 2:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:6:1)
+
+
+ואומר - למוד מפעלי הכפל, כמו לחוג לרוס לבוז, והנה ראה כי השם צוה וגזר שתהיה בנויה, ככה באורך וברוחב לפנים מהחומות.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 2:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:7:1)
+
+
+והנה, יוצא - מבין ההדסים והנה מלאך אחר יוצא והנה שליח אחר מהשם אל המלאך הדובר בי.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 2:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:8:1)
+
+
+ויאמר, הלז - כמו הלזה, אותו העומד והנה שלשה נתנבאו והם נערים: זכריה שמואל וירמיה.
+
+
+###### Ibn Ezra on Zechariah 2:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:8:2)
+
+
+פרזות - מחוץ לחומה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 2:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:9:1)
+
+
+ואני, חומת אש - לשמור ירושלים.
+
+
+###### Ibn Ezra on Zechariah 2:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:9:2)
+
+
+והפרזות – סביב להשחית כל הקרב אליהם, להרע להם.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 2:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:10:1)
+
+
+הוי - לשון קריאה, ציווי השם על יד הנביא לנשארים בבבל לבוא אל ירושלים, לעזור לבנות הבית ולעשות המצות שהם תלויות בארץ.
+
+
+###### Ibn Ezra on Zechariah 2:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:10:2)
+
+
+מארץ צפון - היא בבל ועילם ומלכות פרס ומדי. וטעם: כי בארבע רוחות כאשר לא יתחבר רוח אל רוח, ככה הייתם עד עתה.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 2:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:11:1)
+
+
+הוי, יושבת עם בת בבל - והטעם שובי אל ארצך ואל תשכני עם זרים.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 2:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:12:1)
+
+
+כי - אחר שילוח כבודו אלי שלחני, והטעם לומר ליושבי בבבל, כי אין להם פחד כל אויב בדרך, לשוב אל ציון.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 2:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:13:1)
+
+
+כי - אני מניף ידי להכות כל מבקש לשלול אתכם.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 2:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:14:1)
+
+
+רני, ושכנתי - על תנאי, אם התחברו ישראל מכל הגוים והנה לא עשו כן כאשר פירשתי במגילת שיר השירים, וככה מראות האיפה כאשר אפרש.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 2:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:15:1)
+
+
+ונלוו - אם ישראל יבואו.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 2:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:16:1)
+
+
+ונחל - יקחנו לחלקו כמו ונחלתינו, או הפועל יוצא, כמו: אשר ינחלו לכם.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 2:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:17:1)
+
+
+הס - על דרך: ידמו כאבן.
+
+
+###### Ibn Ezra on Zechariah 2:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/2:17:2)
+
+
+ומלת נעור – מבנין נפעל כמו נכון וזה הבנין יבוא בלשון הווה פועל, גם בלשון עבר כמו נכונו ללצים שפטים והממלכה נכונה גם זה נעור לשון עבר והעתיד אשר יעור משנתו, ובא קמץ קטן תחת גדול, אולי היה כן בעבור אות הגרון, והמפרש כי הוא כמו: נערו כגורי אריות סברא נכונה, חשב בעבור מלת הס.
+
+
+
+## Chapter 3
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 3:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:1:1)
+
+
+ויראני השם - כדרך מראות הלילה.
+
+
+###### Ibn Ezra on Zechariah 3:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:1:2)
+
+
+והשטן - אויב כמו שעשה סנבלט וכאשר עשו צרי יהודה, ושם כתוב כתבו שטנה והם היו שטן ליהושע, כי לא ירצו שהבית יבנה ויהיה יהושע כהן גדול.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 3:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:2:1)
+
+
+ויאמר - שהשם יסיר כל שטן שוטן שלא יבנה הבית ותבנה עבודת בית המקדש שלימה.
+
+
+###### Ibn Ezra on Zechariah 3:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:2:2)
+
+
+וטעם הלא – דרך משל, די לאלה צערם שנמלטו מהגלות, או איך תוכל לשטנו והאש לא הזיקו, דרך משל איך תוכל לשטנו, אחרי שהוא מצל מהגלות.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 3:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:3:1)
+
+
+ויהושע - יש אומרים: כי הבגדים הצואים אחד מבני בניו היה חתן לסנבלט, וזה העון אינו על יהושע כי לא היה זה בימיו. והנכון: כי לא היה לו בגדי כבוד ותפארת, כי לא היה להם רק מזבח להקריב העולות, ואין להם בית ולא פרכת וכפרת ומזבח הזהב ובגדי זהב, והנה הבגדים משל שאין לו כבוד והדר.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 3:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:1)
+
+
+ויען - זה המלאך אל העומדים לפני זה המלאך, והוא שר עליהם כי יעשו מה שיצום. ויש אומרים: כי לפניו שב אל יהושע וזה רחוק, כי למה יעמדו אנשים לפניו ומה מעלה יש לו כי הוא לבוש בגדים צואים. ודע כי לבוש פועל יוצא, ובאומרו לובש הוא לובש עצמו ולבוש אחר שם עליו, אלה הבגדים הצואים. ומלת עונך כדרך גדול עוני מנשוא מנשוא גדול עונשי וצערי, על כן אמר אחריו: הן גרשת אותי וגם זה עונך ככה.
+
+
+###### Ibn Ezra on Zechariah 3:4:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:2)
+
+
+העברתי מעליך - עונשך וצערך וחרפתך כדרך ונקה האיש מעון. וכן: והאשה תשא את עונה.
+
+
+###### Ibn Ezra on Zechariah 3:4:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:4:3)
+
+
+מחלצות - כמו את חליצתו – חליפתו, דבר שהוא נחלץ ממנו ומחלצות - שחלץ אחרים תחתיהן.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 3:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:5:1)
+
+
+ואומר - א"ר מרינוס: כי הוא תחת ויאמר, וכזה לא ימצא בלשון הקדש. והנכון: שהנביא אמר אחר שהסירו הבגדים הצואים וילבישוהו בגדי תפארת, כמה היה נאה אילו היה צניף טהור על ראשו, או מלת ואומר זה בלבי ככה חשבתי בלבי וראיתי שנתקיימה מחשבתי, והנה הושם הצניף הטהור על ראשו, וכבר הלבישוהו בגדים כמו: וירם תולעים ויבאש וכבר באש כי כל דבר יבאש תחלה ואחר כן ירום תולעים.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 3:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:6:1)
+
+
+ויעד - נפתח העי"ן בעבור היותו מהגרון, כמו: וישב את כל הרכוש.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 3:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:7:1)
+
+
+כה - טעם וגם אם היית טוב כאביך יהוצדק שהיה כהן גדול בבית ראשון, וי"ו ונתתי כפ"ה רפה בלשון ישמעאל, וכמוהו: והאבן הזאת אשר שמתי מצבה. וככה: והחרמתי את עריהם. והנה שכרו, שיהלך בין העומדים שהם המלאכים.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 3:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:1)
+
+
+שמע נא, אתה - ראיתי מפרש, כי הכהן הגדול שב אל יהוצדק לא אל יהושע, כי אמר ששמש בטנוף ולא פירש נכון, כי אז הראיתי לו דברי המלאך ליהושע הפסוק הזה שקראו לעצמו הכהן הגדול.
+
+
+###### Ibn Ezra on Zechariah 3:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:2)
+
+
+ורעיך - הם שאר הכהנים שהם ראוים לשבת לפניו, כי הוא הכהן הגדול.
+
+
+###### Ibn Ezra on Zechariah 3:8:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:3)
+
+
+כי אנשי מופת - ראוים הם שיעשה להם מופת.
+
+
+###### Ibn Ezra on Zechariah 3:8:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:8:4)
+
+
+צמח - הוא זרובבל, כאשר יאמר צמח שמו, וסוף הפרשה מוכיח לפני זרובבל. ומפרשים רבים אמרו: כי זה צמח הוא המשיח ונקרא זרובבל, כי הוא מזרעו כמו: ודוד עבדי נשיא להם לעולם. גם אני עשיתי דרך דרש, כי צמח בגימטריא מנחם והוא בן עמיאל.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 3:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:1)
+
+
+כי - זאת האבן היא אבן המשקולת כאשר יפרש עוד, שתהיה ביד זרובבל בהחלו ליסד הבית, וזה יהיה לפני יהושע. וכן פי' הפסוק האבן אשר נתתי - ביד זרובבל לפני יהושע.
+
+
+###### Ibn Ezra on Zechariah 3:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:2)
+
+
+ומשתי - הנה זאת המלה מהפעלים היוצאים כמלת שב, שתמצא על שנים דרכים: שב הוא בעצמו. גם ושב אחר כמו והשיב. וככה: לא משו מקרב המחנה.
+
+
+###### Ibn Ezra on Zechariah 3:9:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:9:3)
+
+
+ומשתי את עון הארץ - וטעם עון העונש והרע והגלות.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 3:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/3:10:1)
+
+
+ביום - שיוסד ההיכל, אז תשכנו לבטח והנה דברי זכריה כדברי חגי הנביא.
+
+
+
+## Chapter 4
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 4:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:1:1)
+
+
+וישב - בעבור שאמר: ויעירני והוא ישן.
+
+
+###### Ibn Ezra on Zechariah 4:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:1:2)
+
+
+וטעם יעור – ולא יוער ע"י אחר רק מעצמו, בלט כאילו מעצמו נעור.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 4:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:2:1)
+
+
+ויאמר, וגלה - כמו גלות עליות ועתה אומר לך בדרך קצרה דבר זאת המטרה, כי הזכיר זה הנביא אחר כן כל דבריה היו שנים זתים אילנות מימין, הגלה משמאלה ושבלה ושבלי הזתים נופלים מהאילנים על שני צנתרות זהב ומאיליהם נפלו ונדרכו ונעשה שמן זך כזהב והם מריקים אל הגלה ובגלה היו שבעה מוצקות שבעה נרות ושבעה מוצקות והנה שבעה פעם אחרת, כמו אל החצר החיצונה אל העם, והמלאך פירש טעם זאת המראה.
+
+
+###### Ibn Ezra on Zechariah 4:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:2:2)
+
+
+לא בחיל ולא בכח - כאשר ראיתי השמן נעשה מאליו ודולק, ככה יבנה הבית לא בכח גדול שיש לזרובבל ולא ברוב חילו, כי אם ברוח השם וסיועו.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 4:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:3:1)
+
+
+ושנים - עוד יפרש מה טעם הזתים שהיו שנים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 4:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:4:1)
+
+
+ואען - ידע הנביא כי זה במראה הנבואה, על כן שאל.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 4:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:5:1)
+
+
+ויען - שאלו אם יש בו טעם חכמה, להבין טעם המראה.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 4:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:6:1)
+
+
+ויען - הנה דבר ה' יבנה הבית. וכן תירגם יונתן: נביא דה' מסעדין להון.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 4:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:7:1)
+
+
+מי - הנביא ידבר אל כל שר ומלך אם אתה נחשב בעיניך כהר פלוני הגדול למישור, תשוב לפני זרובבל ובהוציאו את האבן הראשה היא האבן הבדיל שתנתן ביד זרובבל והיא האמורה למעלה, אשר נתתי לפני יהושע.
+
+
+###### Ibn Ezra on Zechariah 4:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:7:2)
+
+
+תשואות - שאון רב יהיה לה, שאון חן חן לה - שהכל ישמח כמו תשואות מלאה.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 4:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:8:1)
+
+
+ויהי - עתה יפרש דברי המנורה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 4:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:1)
+
+
+ידי, יסדו - פועל עבר.
+
+
+###### Ibn Ezra on Zechariah 4:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:2)
+
+
+תבצענה - תשלמנה, כמו: כי יבצע ה' את כל מעשהו.
+
+
+###### Ibn Ezra on Zechariah 4:9:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:3)
+
+
+וידעת - לזרובבל ידבר, שהוא במקום כל ישראל.
+
+
+###### Ibn Ezra on Zechariah 4:9:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:9:4)
+
+
+שלחני אליכם - לו ולכל ישראל.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 4:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:1)
+
+
+כי קטנות - תואר והמתואר חסר, כמו: וידבר אתם קשות.
+
+
+###### Ibn Ezra on Zechariah 4:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:2)
+
+
+ומלת בז מן עלומי העי"ן, כמו: לא יבוזו לגנב והנה הוא: כי מי בז ליום נחמות, או ישועות קטנות וזהו חסרון המתואר, כמו: וידבר אתם מלות קשות, כאשר יראו אבן המשקולת שהיא אבן הבדיל ביד זרובבל לבנות הבית, הנה שבעה עינים ישמרוה, שלא יקרב איש להפילה. ויתכן: שבעה עינים הרבה שומרים. ופירש אחר: כמו שפירש המלאך שבעה אלה עיני השם ופירש המלאך, כי השבעה הם עיני השם שהם משוטטים בכל הארץ.
+
+
+###### Ibn Ezra on Zechariah 4:10:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:10:3)
+
+
+וטעם שבעה כדרך ויקרא אותה שבעה ושבועה מגזרת שבעה, כמו שאמר: כי שם נשבעו שניהם על דרך שהזכיר בעל ספר יצירה, והיכל הקודש מכוון באמצע וצריך פירוש ארוך, כי שם כתוב שש פאות הם מעלה ומטה פנים ואחור ימין ושמאל, והיכל הקדש מכוון באמצע וזה קצת הפירוש, כי לכל דבר יש השש פאות שהזכיר והיכל הקדש הוא הדביר, אשר לו הפאות האלה והוא מכוון באמצע, וקראו היכל הקודש הוא הנכבד האמצעי והוא בעל הפאות, כי ממנו הם ולו הפאות ודבר זה כולל כל הנוצרים, ועל הנכבד יותר הזכיר היכל קדש.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 4:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:12:1)
+
+
+ואען - שבלים לשון נקבה, כמו נשים פילגשים:
+
+
+###### Ibn Ezra on Zechariah 4:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:12:2)
+
+
+ואומר - גם שאל על שתי השבלים שנכרתו משני הזתים המריקים מעליהם, הם הצנתרות שנדרכו בהם הזתים, והם מריקים מעליהם השמן הטוב הזך כזהב יריקו אל הגלה ובגלה מוצקות אשר מהם יוצק השמן לנרות, אשר על ראש המנורה.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 4:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/4:14:1)
+
+
+ויאמר - הטעם זרובבל בן יצהר שהוא השמן, כי הוא משיח לשבת על כסא ישראל, כאשר הוא כתוב ומשל על כסאו ויהושע משוח כי הוא כהן גדול. וכתוב: ועצת שלום תהיה בין שניהם ולא יקנאו זה בזה.
+
+
+
+## Chapter 5
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 5:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:1:1)
+
+
+ואשוב, עפה - כאלו תעוף על כן כתוב: היוצאת על פני כל הארץ. ויש מפרש שאמר:כפולה מגזרת ארמית ואין טעם לפירושו. ויפת אמר: פרושה, כמו: ועפו בכתף פלשתים.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 5:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:2:1)
+
+
+ויאמר - ראה כאילו זאת המגלה יוצאה מבית השם שבנה שלמה על האולם, על כן מדת הארך והרחב כמו האולם.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 5:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:1)
+
+
+יאמר, זאת האלה - המארה.
+
+
+###### Ibn Ezra on Zechariah 5:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:2)
+
+
+וטעם היוצאת על פני כל הארץ – כי היא כוללת היהודים שהיו בירושלים ואשר נשארו בבבל ובארץ פרס.
+
+
+###### Ibn Ezra on Zechariah 5:3:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:3)
+
+
+וטעם מזה כמוה – כי היה כתוב במגלה מזה הצד הגונב נקה מצד שני הנשבע נקה או מזה ומזה, כי הגנב והנשבע נקה והוא נכון.
+
+
+###### Ibn Ezra on Zechariah 5:3:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:3:4)
+
+
+וטעם נקה – שיחשוב כל אחד הגובה והנשבע כי השם נקהו.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 5:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:4:1)
+
+
+והוצאתיה, ולנה - לשון נקבה, כמו ולנה והיא מלה זרה. והנה הטעם שיוכיח הנביא, אלה העושים אלה השתים עבירות.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 5:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:5:1)
+
+
+ויצא - ממערכת מלאכים אחרים והנה יוצאת אחרת אחרי היוצאת בראשונה והיא האלה, עתה שב להוכיח העומדים בבבל ולא באו לבנות הבית ולדור בארץ הקדושה, למלאת מצות השם, כי היא תחלת המראות הקרנות בניין ירושלם, גם אחר המראות כבוד השם שצוה לעשות לבאי מהגולה המתנדבים. והנה במראה הראשונה ראה מגילה, ועתה לא ידע מה היא, כי האלה נראית לאשר נמצאת בידו הגנבה, או ליודע שהוא נשבע לשקר, וזאת היוצאת היא נסתרה ונעלמת בלב.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 5:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:6:1)
+
+
+ואמר, זאת האיפה - וטעם איפה - כי השם ימוד לאנשי הרשע כפי מחשבתם.
+
+
+###### Ibn Ezra on Zechariah 5:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:6:2)
+
+
+ויאמר זאת עינם - השם יגלה הנסתר עד שיראוהו הכל.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 5:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:7:1)
+
+
+והנה, עופרת - שהיא כבידה ומלת נשאת תואר מבנין נפעל והשלם ננשאה, כמו: רוח נשברה והעופרת היתה נשואה באיפה.
+
+
+###### Ibn Ezra on Zechariah 5:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:7:2)
+
+
+וזאת אשה - משפחה מישראל.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 5:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:8:1)
+
+
+ויאמר זאת הרשעה - מחשבת רשע שיש בלב האשה.
+
+
+###### Ibn Ezra on Zechariah 5:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:8:2)
+
+
+וטעם וישלך – כמו וכל עולה קפצה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 5:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:9:1)
+
+
+ואשא - המראה הראשונה לא נשלמה, רק עם זאת.
+
+
+###### Ibn Ezra on Zechariah 5:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:9:2)
+
+
+וטעם שתים נשים – שני שרי ארתחשסתא שהיה מלך בבל, שיעשה חמס למשפחות ישראל העומדים בבבל שנשארו ולא שמעו אל מצות ה' ביד נביאו, לבוא לבית שני והנה אלה לא יניחו האשה, שהיא משפחת ישראל היושבת בתוך האיפה, שתברח משם.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 5:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:10:1)
+
+
+וטעם אנה המה מוליכות את האיפה – המדה שגזר השם לגמול עליהם.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 5:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:1)
+
+
+ויאמר, לבנות - לאשה שהיא בתוך האיפה.
+
+
+###### Ibn Ezra on Zechariah 5:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:2)
+
+
+בית בארץ שנער - כי שם יעכבוה בעל כרחה, בעבור העון שלא רצתה לבוא לבנין הבית.
+
+
+###### Ibn Ezra on Zechariah 5:11:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/5:11:3)
+
+
+ומלת והניחה מורכבת מן והונחה והניחה, כמו: יושבת בלבנון מקוננת בארזים, צמתותוני ורבים ככה.
+
+
+
+## Chapter 6
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 6:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:1)
+
+
+ואשוב - כאשר נשלמה זאת המראה.
+
+
+###### Ibn Ezra on Zechariah 6:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:2)
+
+
+והנה ארבע מרכבות - המרכבה ארבעה סוסים ככתוב בספר מלכים.
+
+
+###### Ibn Ezra on Zechariah 6:1:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:3)
+
+
+וטעם מבין שני ההרים על הגזרות, על דרך וכל צבא השמים עומדים עליו מימינו ומשמאלו
+
+
+###### Ibn Ezra on Zechariah 6:1:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:1:4)
+
+
+ונחשת – שהם עומדים.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 6:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:2:1)
+
+
+במרכבה - ואלה הסוסים שבראש הספר במראה הראשונה.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 6:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:3:1)
+
+
+ובמרכבה - הנה במרכבות השלש הזכיר הסוסים, עין אחד להם וזה משונה מזה אדום שחור ולבן, רק ברביעית הזכיר שני גוונים ברודים גם אמוצים, מגזירת אמיץ והוא גוון התקיף ונראה למרחוק יותר מכל הגוונים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 6:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:4:1)
+
+
+ואען - גם זאת המראה היתה בעוד המלאך עומד.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 6:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:5:1)
+
+
+ויען - אלה הגזרות היוצאות לארבע קצות הארץ.
+
+
+###### Ibn Ezra on Zechariah 6:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:5:2)
+
+
+ומהתיצב – כמו: להתיצב על ה'.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 6:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:1)
+
+
+אשר - הזכיר המראה השנית, כי היא עיקר המראה על היהודים אשר נשארו אל ארץ צפון בבל ופרס.
+
+
+###### Ibn Ezra on Zechariah 6:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:2)
+
+
+והלבנים יצאו אל אחריהם - ולא חשש לדעת את הארץ אשר יצאו שם.
+
+
+###### Ibn Ezra on Zechariah 6:6:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:3)
+
+
+והברדים - הם המרכבה הרביעית.
+
+
+###### Ibn Ezra on Zechariah 6:6:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:6:4)
+
+
+יצאו - אל דרום, הפך המרכבה השנית שיצאת אל ארץ צפון.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 6:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:7:1)
+
+
+והאמצים - הם האדומים לבדה שהיה במרכבה הראשונה.
+
+
+###### Ibn Ezra on Zechariah 6:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:7:2)
+
+
+ויבקשו ללכת להתהלך בארץ - למזרח ולמערב במצות אדון כל הארץ, על כן ויאמר לכו.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 6:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:8:1)
+
+
+ויזעק, וידבר - המלאך הדובר בו על פי השם, כי השחורים היוצאים אל ארץ צפון עשו נקמת השם בצפון וזה טעם הניחו את רוחי, כמו ומשל ברוחו. וטעם זאת המראה שהודיע הנביא לישראל, כי כל היושב מהם בארץ צפון וירושלם תשכן לבטח.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 6:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:9:1)
+
+
+ויהי - זאת נכתבה לפאר כל הבית לפאר בית השם, וזה הנביא התנבא לפני בואם כאשר אפרש.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 6:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:1)
+
+
+לקוח - שם הפועל תחת ציווי, כמו זכור את יום השבת.
+
+
+###### Ibn Ezra on Zechariah 6:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:2)
+
+
+ובאת אתה - בעצמך ביום ההוא.
+
+
+###### Ibn Ezra on Zechariah 6:10:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:3)
+
+
+בית יאשיה בן צפניה - שהיה בירושלם.
+
+
+###### Ibn Ezra on Zechariah 6:10:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:10:4)
+
+
+אשר באו מבבל - שב אל חלדי וטוביה וידעיה, כמו על שפת הים שב אל ישראל.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 6:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:11:1)
+
+
+ולקחת כסף וזהב - שיביאו נדבה לבית השם ועשה מהם עטרות ושים אותם בראש יהושע כאשר הושם העטרה על ראש המלך, וככה אומר והיה כהן על כסאו. גם זאת יתכן היותך בדרך נבואה גם בהקיץ על יד המלאך.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 6:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:1)
+
+
+ואמרת אליו - אל יהושע.
+
+
+###### Ibn Ezra on Zechariah 6:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:2)
+
+
+צמח שמו - הוא זרובבל.
+
+
+###### Ibn Ezra on Zechariah 6:12:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:12:3)
+
+
+ומתחתיו - ממקומו כמו מאליו.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 6:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:13:1)
+
+
+והוא - וכאשר יבנה הבית אז ישא הוד מלכות והכהן הגדול יהושע, גם הוא ישב על כסאו ולא תהיה ביניהם קנאה, בעבור שני כסאות.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 6:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:14:1)
+
+
+והעטרות, לחלם - הוא חלדי, כמו אחימות הוא נחת בדברי הימים ולחן הוא יאשיהו, כמו עמינדב הוא יצהר ורבים ככה.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 6:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/6:15:1)
+
+
+ורחוקים - הם מישראל.
+
+
+
+## Chapter 7
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 7:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:1:1)
+
+
+ויהי בשנת ארבע - בהבנות הבית.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 7:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:2:1)
+
+
+וישלח בית אל - שם שר הוא משרי ישראל שהיו בבבל, וככה שראצר ורגם מלך - שמות שרים והעד ואנשיו אנשי רגם מלך. ויפת אמר: שהוא כמו שרי יהודה רגמתם הגדולים.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 7:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:3:1)
+
+
+לאמר, בחדש החמשי - הזכיר זה הצום, בעבור כי הבית נשרף בעשור לחדש החמשי ואל יהיה ספק בלבך, בעבור שתמצא כי בשבעה לחדש נשרף, כי הטעם נשרף קצהו וירושלם חרבה פעם שנית בימי טיטוס בט' באב, ועל אותו חרבן שני אנו מתענין.
+
+
+###### Ibn Ezra on Zechariah 7:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:3:2)
+
+
+הנזר - שינזרו מכל מעדנים ומאכל, רק יבכו והנה הכהנים לא ידעו להשיב, כי אין זה הצום כתוב בתורה, רק הם קבלו עליהם בראותם חרבן בית ראשון, והנה הנביא התנבא והשיב בסוף הפרשה.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 7:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:4:1)
+
+
+ויהי - זה היה אחר ששאלו.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 7:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:1)
+
+
+אמור אל כל עם הארץ - הם אנשי בבל גם אנשי ירושלם כי הנבואה כוללת הכל, גם אל הכהנים שלא ידעו להשיב.
+
+
+###### Ibn Ezra on Zechariah 7:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:2)
+
+
+וספוד - שם הפועל וככה הוא וספדתם ספוד והנה אחז דרך קצרה.
+
+
+###### Ibn Ezra on Zechariah 7:5:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:3)
+
+
+בחמישי - הוא הנזכר והוסיף גם בשביעי הבא אחריו, והוא צום גדליה והזכיר זה שבעים שנה לא חשש להזכיר שתים שנים נוספות או אחת, כי בשנת שתים לדריוש המלך שלמו לחרבות ירושלם שבעים שנה וזו הנבואה היתה בשנת ארבע ומקצת מן השלישית נכנסה, כאשר שלמו השבעים ובנבואה הזאת כבר נכנסה קצת מן הרביעית, על כן לא דקדק כל כך בחשבון שבעים, כי קרוב הוא.
+
+
+###### Ibn Ezra on Zechariah 7:5:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:4)
+
+
+ומלת צום – מהפעלים העומדין.
+
+
+###### Ibn Ezra on Zechariah 7:5:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:5:5)
+
+
+על כן צמתוני – צמתם בעבורי או לכבודי, כי אני לא צויתי אתכם לצום.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 7:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:6:1)
+
+
+וכי - הטעם אתם האוכלים ואתם הצמים, מה תתנו לי או מה תפעלו בי, והנה אני לא צויתי אתכם את הדבר הזה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 7:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:7:1)
+
+
+הלא - רק צויתי הדברים ביד הנביאים, ומה הוא שהתנבא על פי להתענות.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 7:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:8:1)
+
+
+ויהי - גם הנבואה הזאת דבקה רק היתה נבואה אחרת, יפרש הדברים אשר קרא השם ביד נביאיו הראשונים ואלה הם: כה, אלמנה וגר ויתום:
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 7:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:11:1)
+
+
+וימאנו - אבותיכם.
+
+
+###### Ibn Ezra on Zechariah 7:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:11:2)
+
+
+כתף סוררת - כמו: קשה עורף ואפילו לשמוע לא אבו.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 7:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:1)
+
+
+ולבם - השמיר אין כח ברזל לעשות בו פתוחים.
+
+
+###### Ibn Ezra on Zechariah 7:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:2)
+
+
+את התורה - תורת משה ואת הדברים ביד הנביאים להוכיחם.
+
+
+###### Ibn Ezra on Zechariah 7:12:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:12:3)
+
+
+ויהי קצף גדול - על אבותיכם.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 7:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:13:1)
+
+
+ויהי - גמולם השיב בראשונה.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 7:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:14:1)
+
+
+ואסערם - מלה קשה בדקדוק, כי תראה שהיא מהפעלים היוצאים והיה נכון שיאמר ואסרם או ואסערם קניין הכבד. ורבי מרינוס אמר: ואסער. וזה אינו נכון, בעבור על כל הגוים. והנכון בעיני: ואסער להם בסערת רוחי והיא תפיץ אותם על כל הגוים.
+
+
+###### Ibn Ezra on Zechariah 7:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/7:14:2)
+
+
+והזכיר והארץ נשמה – הפך והנגב והשפלה ישב.
+
+
+
+## Chapter 8
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 8:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:1:1)
+
+
+ויהי - בעבור שהזכיר שממות הארץ, נחם אותם.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 8:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:2:1)
+
+
+כה, קנאתי לציון - כמו: ויקנא ה' לארצו.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 8:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:3:1)
+
+
+כה, שבתי אל ציון - על תנאי כאשר הזכרתי.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 8:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:4:1)
+
+
+כה - הטעם שתהיה העיר מליאה ושם זקנים רבים וילדים, והנה הטעם שיאריכו ימים כל השוכנים בירושלים.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 8:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:5:1)
+
+
+ורחבת העיר - הפך וישימו ארץ חמדה לשמה.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 8:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:6:1)
+
+
+כה - אמר רבי יהודה הלוי: מ"כ כי ה"א התימה חסר כאילו כתוב הגם בעיני יפלא כמו אתה תעשה מלוכה על ישראל שהוא חסר ה"א התימה כאילו הוא האתה. ולפי דעתי אין צורך, כי הכתוב איננו שיפלא ממנו כי אז יראה תמה כמו הממני יפלא, רק כאן כתוב גם בעיני יפלא וכאשר יפלא הדבר הזה שאני עושה בעיני העם הזה, גם בעיני הוא עשיתי פלא גדול, רק בעיני יפלא, כמו: היא נפלאת בעינינו והטעם שאעשה פלא לא עשיתי כמוהו וראיתי דרך משל.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 8:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:7:1)
+
+
+כה, מזרח - בבל ופרס.
+
+
+###### Ibn Ezra on Zechariah 8:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:7:2)
+
+
+ומבא השמש – מצרים ואשור.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 8:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:8:1)
+
+
+והבאתי - גם זאת הנבואה דבקה היא.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 8:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:9:1)
+
+
+מפי הנביאים - הם חגי זכריה.
+
+
+###### Ibn Ezra on Zechariah 8:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:9:2)
+
+
+בית ה' - הוא ההיכל.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 8:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:1)
+
+
+כי לפני הימים ההם - טרם שיבנה לא ימצא השכיר מה יעשה.
+
+
+###### Ibn Ezra on Zechariah 8:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:2)
+
+
+ומלת איננה – על השכר, כי מלות רבות תמצאנה על לשון זכרים גם נקבות. ור' משה אמר: כי איננה שב אל הבהמה, אין שכר הבהמה כי איננה מן הצר הצורר.
+
+
+###### Ibn Ezra on Zechariah 8:10:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:10:3)
+
+
+ואשלח - לעשות מריבה.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 8:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:11:1)
+
+
+ועתה - לא אשלח איש ברעהו, רק יהיה שלום.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 8:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:12:1)
+
+
+כי - הטעם יזרעו ויקצרו איש בשלום.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 8:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:13:1)
+
+
+והיה כאשר הייתם קללה - אומר חרפת רעב, הטעם אם תבא קללה יהיו אומרים כי בעבורכם היתה.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 8:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:14:1)
+
+
+כה - גם זאת הנבואה דבקה וזממו השם, הם הגזירות.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 8:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:15:1)
+
+
+כן - הזכיר את בית יהודה, כי הם רבים גם בעבור המלכות.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 8:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:16:1)
+
+
+אלה, דברו אמת - בסתר ושפטו בגלוי.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 8:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:17:1)
+
+
+ואיש - הנה אסור לחשוב רע בלב, גם בפה להשבע בשקר.
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Zechariah 8:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:18:1)
+
+
+ויהי - עתה ישיב תשובה על שאילת הצום. והזכיר, צום הרביעי - והוא היה בתשעה לחדש, כי אז נבקעה העיר.
+
+
+
+### Verse 19
+
+###### Ibn Ezra on Zechariah 8:19:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:1)
+
+
+וצום החמישי -כאשר הזכרתי בעשור לחדש.
+
+
+###### Ibn Ezra on Zechariah 8:19:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:2)
+
+
+וצום השביעי - אין כתוב מספר ימי החדש, והחולקים אמרו: כי הוא יום שהתענו בסוף חג הסוכות בעזרא והם תועים, כי אז התענו בעבור מעל הגולה ואין שם כתוב כי רע בא על ישראל.
+
+
+###### Ibn Ezra on Zechariah 8:19:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:3)
+
+
+בחדש השביעי - רק דבר גדליה. וכתוב: ויהי בחדש השביעי ובעבור שלא הזכיר ימי החדש יתכן להיותו בתחלת החדש בחדש הלבנה, כמו חדש ושבת בחדש השלישי לצאת בני ישראל, ובאומרו הכתוב באחד לחדש נאמר כן לחזוק שלא יעלה על לב השומע, כי איננו היום הראשון, כי הכתוב הוא חדשיכם ומועדיכם ואין טענה ממלת ובראשי חדשיכם כי הם חדשי ניסן, וכתוב שם: עולת חדש בחדשו ומדברי קבלה נקבל וביום שמחתכם ובמועדיכם ובראשי חדשיכם, אם כן נהרג גדליה בראש השנה על כן קבעוהו ביום השלישי, או קיבלו ככה מפי האבות הקדושים.
+
+
+###### Ibn Ezra on Zechariah 8:19:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:19:4)
+
+
+וצום העשירי – כתוב ביחזקאל: כתוב לך את שם היום. והנה חכמינו ז"ל הניחו צום השביעי ועשירי כאשר היו לפנים ובעבור כי בי"ז בתמוז נהרגו הכהנים בבית השם, וה' דברים קרנו בו קבעוהו בתענית ולא הטריחו על הציבור להתענות בתשיעי, וביום תשעה באב נלכדה ירושלם גם בפעם השנית, גם נשרף בו הבית הראשון קבעוהו ולא הזכיר הכתוב תענית אסתר, וכבר עבר זמן אחשורוש כי אין כתוב במגלה קבועת יום התענית, כי כל ישראל התענו שלשה ימים בניסן, ובדברי הכתוב: דברי הצומות וזעקתם, אין פירושו כאשר חשבו רבים וככה פירושו שקיימו וקבלו על נפשם ימי הפורים לשמוח בהם, אף על פי שלא צוום הנביאים רק הבנים הם חייבים לעשות מה שקבלו אבותם, כאשר קבלו על נפשם דברי הצומות אלה הארבעה הנזכרים, ולא היו מפי נביא. והנה התשובה שישימו אלה הימים שהיו בוכים וסופדים בהם: ימי ששון ושמחה וישמרו מצות השם על פי הנביאים וזהו: והאמת והשלום אהבו כאשר כתו: אמת ומשפט שלום וזאת התשובה שהשיב הנביא היא כנגד השואלים האבכה בחדש החמישי, שלא היו שומרים התורה שצום השם והיו שואלים אם ישמרו מה שקבלו אבות על עצמם, והנה השיב הנביא יותר טוב הייתם עושים אם הייתם שומעים דברי השם ותניחו דברי האבות, מאשר תשמרו דברי האבות ותניחו דברי השם, הם הצדיקים הגמורים.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Zechariah 8:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:20:1)
+
+
+עוד - גם זאת הנבואה דבקה.
+
+
+
+### Verse 21
+
+###### Ibn Ezra on Zechariah 8:21:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:21:1)
+
+
+והלכו יושבי - עיר אחת אלכה גם אני ובאו להתפלל אל הבית.
+
+
+
+### Verse 23
+
+###### Ibn Ezra on Zechariah 8:23:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:23:1)
+
+
+כה, עשרה - סך חשבון.
+
+
+###### Ibn Ezra on Zechariah 8:23:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:23:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/8:23:2)
+
+
+והטעם רבים – כמו מעשרה בנים. אמר יפת: כי זאת לעתיד. והנכון: כי הנבואה דבקה.
+
+
+
+## Chapter 9
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 9:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:1)
+
+
+משא, חדרך - שם מלכות אדם או שם מלך. ומנוחת המשא תהיה בדמשק, כי שם תתקיים גם זאת הנבואה דביקה בבית שני.
+
+
+###### Ibn Ezra on Zechariah 9:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:2)
+
+
+וטעם כי לה' עין אדם – שישובו לעבוד ה' רבים מאנשי דמשק ולסור אל משמעת ישראל, שהיו בירושלם והם יהודה ובנימן ואשר שבו מאשור, ככתוב בעזרא כי שמחם ה' והסב לב מלך אשור.
+
+
+###### Ibn Ezra on Zechariah 9:1:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:1:3)
+
+
+ולמ"ד לה' – תשרת בעבור אחרת כמ"ם מאל אביך שהיא תשרת בעבור מ"ם אחרת. ואת שדי ומאת שדי וככה הוא וכל שבטי ישראל עיניהם לשם לעבדו ולאשר יורום ישראל.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 9:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:2:1)
+
+
+וגם - היא בעצמה חמת תשים גבול בה לישראל וככה צור וצידון.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 9:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:3:1)
+
+
+ותבן - הטעם אחר שנבנתה הנה השם יורישנה את ישראל.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 9:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:5:1)
+
+
+תרא, מבטה - שהיתה מבטת אליו להושיעה ואלה המקומות הם סביבות ירושלם, על כן הזכירם הכתוב והטעם כי ירושלם תשב לבטח.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 9:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:6:1)
+
+
+וישב - אמר ר' יהודה בן בלעם: כי הוא שם לגוי. ולפי דעתי: שהוא ממזר מהעריות יהיו לבדד סמוכים לירושלם, והטעם השפלים והנבזים שבישראל, הם ישבו בדד בערי פלשתים, שלא יתחשבו בין הכשדים והפלשתים יכרת גאונם מעליהם, כי מעם ישראל הם.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 9:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:1)
+
+
+והסירותי דמיו - שהיה אוכל דם הרוגים ישוב לעבודת השם.
+
+
+###### Ibn Ezra on Zechariah 9:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:2)
+
+
+ושקוציו - הטומאה שהיה עם פלשתים אוכל, או רמז לעכו"ם.
+
+
+###### Ibn Ezra on Zechariah 9:7:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:3)
+
+
+ונשאר גם הוא - הטעם לא ישאר מפלשתים רק מי שיעבוד השם יתברך בפרהסיא.
+
+
+###### Ibn Ezra on Zechariah 9:7:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:4)
+
+
+כאלוף ביהודה - כמובחר שביהודה לעבודת השם.
+
+
+###### Ibn Ezra on Zechariah 9:7:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:7:5)
+
+
+ועקרון כיבוסי - תתן מס כיבוסי שהיה בירושלם בימי דוד ואחריו, שנתנו מס למלכי יהודה.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 9:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:8:1)
+
+
+וחניתי, מצבה - בה"א תחת אל"ף והטעם אחנה ואנוח מצבא שיבוא ומעובר והטעם אין איש שיבוא להרע לירושלם, כי כל סביבותיה עובדי השם ועובדי ישראל. וטעם כי עתה הוא דברי הנביא שראה זה עתה במראות בעיני הנבואה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 9:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:9:1)
+
+
+גילי - זאת תחלת הפרשה והמפרשים התחלקו בה. יש אומרים: כי זה המלך הוא משיח בן דוד. ויש אומרים: משיח בן יוסף. ורבי משה הכהן אומר: כי הוא נחמיה התרשתא וכתוב בעזרא עליו מלך ביהודה ע"כ אמר: עני ורוכב על חמור, כי אם הבהמה לא הזכיר סוס מבלי יכולת כי עני הוא. ולא דבר נכונה, כי פחה היה ולא בקש לחם הפחה מישראל ובכל יום יאכלו רבים על שולחנו ואיך לא היה לו סוס?! ועוד: מה טעם על בניך יון ובזמן נחמיה לא משלו יונים על ירושלם. ולפי דעתי: כי זה המלך יהודה בן חשמונאי שהיה גבור, ככתוב: ושמתיך כחרב גבור וידו גברה על היונים ובתחלתו לא היה לו לא עושר ולא סוסים, וכתוב בדברי קדמונינו דבר המנודה, כי בעוני נעשה עד שהעשירו.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 9:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:1)
+
+
+והכרתי - שלא היה להם סוס בהיותם תחת מלכות יון.
+
+
+###### Ibn Ezra on Zechariah 9:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:2)
+
+
+וטעם מאפרים – הם הבאים מאשור כאשר פירשתי ואמר על זה המלך, שיהיה באחרונה דובר שלום לגוים.
+
+
+###### Ibn Ezra on Zechariah 9:10:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:3)
+
+
+ומשלו - ממשלתו על ים סוף ועד ים פלשתים.
+
+
+###### Ibn Ezra on Zechariah 9:10:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:4)
+
+
+ומנהר - פרת.
+
+
+###### Ibn Ezra on Zechariah 9:10:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:10:5)
+
+
+עד אפסי ארץ - הוא המדבר שלום לגוים וזה גבול ארץ ישראל. גם אמר בתחלה על זה המלך כי הוא צדיק ועל כן הוא נושע, ושב ואמר לישראל.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 9:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:11:1)
+
+
+גם - בעבור דם הברית אשר כרת השם עם יוצאי מצרים. ויש אומרים: בעבור מצות המילה והטעם שיצאו האשורים מכל מקום להתחבר אל החשמונים, בהתגברם על יון.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 9:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:1)
+
+
+שובו - אומר הנביא שובו לירושלם, שהוא בצרון כי שם החשמונים.
+
+
+###### Ibn Ezra on Zechariah 9:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:2)
+
+
+גם היום מגיד - אחר מגיד, זהו משנה.
+
+
+###### Ibn Ezra on Zechariah 9:12:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:12:3)
+
+
+אשיב לך - והטעם כשליח בא לראות מה יגיד המגיד.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 9:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:1)
+
+
+וה' - וכבוד השם יראה על יהודה ואפרים.
+
+
+###### Ibn Ezra on Zechariah 9:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:2)
+
+
+וטעם כברק חצו – בעבור שהזכיר: קשת מלאתי אפרים.
+
+
+###### Ibn Ezra on Zechariah 9:14:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:3)
+
+
+וטעם בשופר – שישמע זה שיקבץ ישראל אל החשמונים:
+
+
+###### Ibn Ezra on Zechariah 9:14:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:4)
+
+
+בסערות תימן - רוח דרומית.
+
+
+###### Ibn Ezra on Zechariah 9:14:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:14:5)
+
+
+וה' עליהם - על החשמונים.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 9:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:1)
+
+
+וכבשו - מבצרים ולא יועילו להם לאויבים אבני קלע במבצריהם.
+
+
+###### Ibn Ezra on Zechariah 9:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:2)
+
+
+וטעם אבני קלע – שרי יון.
+
+
+###### Ibn Ezra on Zechariah 9:15:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:15:3)
+
+
+וטעם ושתו – שישפכו דמי הקולעים במזרק שבו יזרק הדם על המזבח בזויות, והטעם כפול.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 9:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:16:1)
+
+
+והושיעם, כצאן עמו - ביד משה בעמדו על הים, שנאמר: נחית כצאן עמך ביד משה וכו' ובעבור שהזכיר אבני קלע אמר, כי אלה החשמונים הם אבני נזר ותפארת.
+
+
+###### Ibn Ezra on Zechariah 9:16:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:16:2)
+
+
+מתנוססות - שהם נראות כנס על אדמת השם. גם נכון הוא להיות אבני רמז להיותם כהנים גדולים.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 9:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:17:1)
+
+
+כי - אז ישמחו הבחורים והבתולות לנגן ולשתות יין אחרי סעודתם, וזהו כי: מה טובו שב אל ביום ההוא הנזכר למעלה.
+
+
+###### Ibn Ezra on Zechariah 9:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/9:17:2)
+
+
+דגן בחורים ותירוש ינובב בתולות - מגזרת: ינובון בשיבה. והנכון: מגזרת ניב שפתים והפועל יוצא, כמו שובב יקומם:
+
+
+
+## Chapter 10
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 10:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:1:1)
+
+
+שאלו, עושה חזיזים - כמו לחזיז קולות, הטעם בהתגבר יד החשמונים, יהיה להם שבע גדול.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 10:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:2:1)
+
+
+כי - האומרים לא יבוא מושיע לישראל הבל ינחמו צרי ישראל, על כן נסעו ישראל וברחו מירושלם לפני מלחמות החשמונים ויענו לשואלים, למה תברחו כי אין רועה לישראל, מישראל.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 10:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:3:1)
+
+
+על - הפרשה דביקה היא והרועים הם מלכי יון שהיו מושלים על ישראל.
+
+
+###### Ibn Ezra on Zechariah 10:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:3:2)
+
+
+כסוס - נודע שיראה הודו.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 10:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:4:1)
+
+
+ממנו - המשיל יהודה לעץ חזק שממנו פנה ויתד וקשת. והטעם: כי לא ימשול זר בהם.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 10:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:5:1)
+
+
+והיו כגבורים - רוכבי סוסים, כי הם לא היו רגילין לרכוב על סוס, כאשר הזכיר כי יכרת הסוס מירושלם.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 10:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:6:1)
+
+
+וגברתי - יהודה ויוסף הם הבאים מאשור אל בית שני.
+
+
+###### Ibn Ezra on Zechariah 10:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:6:2)
+
+
+והושבותים - מלה מורכבת מן והשיבותים והושבתים כמו כמו שבועות ימים מן שבעת ושבוע ורבות ככה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 10:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:7:1)
+
+
+והיו - בני אפרים יהיו כגיבור יין כמו ביין והבית חסרה כמו: כי ששת ימים.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 10:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:1)
+
+
+אשרקה - לנשארים באשור ובמצרים.
+
+
+###### Ibn Ezra on Zechariah 10:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:2)
+
+
+ורבו - בגלותם בארץ נכריה.
+
+
+###### Ibn Ezra on Zechariah 10:8:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:3)
+
+
+כמו רבו - בימים קדמונים בארצם והנה זה כמו בגאון ישראל.
+
+
+###### Ibn Ezra on Zechariah 10:8:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:8:4)
+
+
+ומלת כמו רבו – זרה כי המשפט כאשר רבו.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 10:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:9:1)
+
+
+ואזרעם - ארבה זרעם.
+
+
+###### Ibn Ezra on Zechariah 10:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:9:2)
+
+
+את בניהם - עם בניהם ישבו אל ארצם.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 10:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:10:1)
+
+
+והשבותים, ולא ימצא להם - לא יספיק להם הישוב, כי רבים יהיו.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 10:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:1)
+
+
+ועבר - רוח.
+
+
+###### Ibn Ezra on Zechariah 10:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:2)
+
+
+צרה - הטעם כי יבש הים גם יאור מצרים, להיות דרך לעבור גאולים מאשור, כי בים יבואו אל היאור אל מצרים ומשם אל ארץ ישראל, וככה אמר ישעיהו והחרים ה' את לשון ים מצרים והניף ידו על הנהר זהו יאור מצרים ושם כתוב: והיתה מסלה לשאר עמו אשר ישאר מאשור.
+
+
+###### Ibn Ezra on Zechariah 10:11:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:11:3)
+
+
+והורד גאון אשור - שלא ימשלו בישראל כי יפיל פחד החשמונים עליהם וככה מצרים.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 10:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/10:12:1)
+
+
+וגברתים - יתן גבורה לאלה הבאים ויתברכו בשמו בלי פחד, זאת תחלת פרשת מקונן על החשמונים שתאבד מלכותם, והטעם כי החשמונים הם הארזים.
+
+
+
+## Chapter 11
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 11:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:1)
+
+
+הילל ברוש - שרי ישראל.
+
+
+###### Ibn Ezra on Zechariah 11:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:2)
+
+
+כי נפל ארז - מלכי החשמונים.
+
+
+###### Ibn Ezra on Zechariah 11:2:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:3)
+
+
+אלוני בשן - הנותנים פרי.
+
+
+###### Ibn Ezra on Zechariah 11:2:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:2:4)
+
+
+כי ירד יער הבציר - שהוא נכבד מהם.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 11:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:3:1)
+
+
+קול, הרועים - הם המלכים ואדרתם הם החשמונים.
+
+
+###### Ibn Ezra on Zechariah 11:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:3:2)
+
+
+קול שאגת כפירים - כי הכפיר הוא מלך החיות ומלת כפירים תשרת בעבור אחרת, כמו: כסאך אלהים שהוא כסאך כסא אלהים וככה זה כי שדד כפיר שהירדן היה מתגאה בו, שלא יוכל אדם לעבור את הירדן מפחדו, ואם פירשנוהו כי יבש הירדן אין לו טעם. ויפת אמר: כי שדד גאון ישראל מעבר לירדן. גם נכון הוא בעיני.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 11:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:4:1)
+
+
+כה - עתה יחל פרשה אחרת לספר איך יהיו ישראל אחרי קום החשמונים, ואמר אלהי - בעבור כי יראה במראות נבואה כי הוא יהיה הרועה, ופירוש טעם צאן ההריגה.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 11:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:1)
+
+
+אשר, ולא יאשמו - כפי מחשבתם.
+
+
+###### Ibn Ezra on Zechariah 11:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:2)
+
+
+ואעשיר - תנועת האל"ף שבה אל הוי"ו על כן נעלמת כהתעלם אל"ף, ואענה את זרע דוד.
+
+
+###### Ibn Ezra on Zechariah 11:5:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:5:3)
+
+
+ורועיהם - הם מלכי הגוים. והנכון בעיני: כי רועיהם הוא השם הנכבד וזה הנכון, והעד כי לא אחמול עוד. ואל תתמה על רועיהם לשון רבים, כי כמוהו: ישמח ישראל בעושיו, אם בעליו עמו.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 11:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:6:1)
+
+
+ממציא - כמו וימציאו.
+
+
+###### Ibn Ezra on Zechariah 11:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:6:2)
+
+
+וכתתו את הארץ - לכדוה ולא אציל מידם. או וכתתו האויבים את יושבי הארץ.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 11:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:1)
+
+
+וארעה - הנה הטעם כי השם ירעה אותם עתה לפני בא עת עמידת החשמונים, ועתה יספר דרך משל. גם נכון הוא שקראן צאן ההרגה, כי כן היו בגלותם אל בבל על כן יספר הרעות שעברו עליהם ועתה בשובם לירושלם ירעם.
+
+
+###### Ibn Ezra on Zechariah 11:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:2)
+
+
+וטעם לכן עניי הצאן – בעבור שיש בצאן עניים הוצרכתי לקחת שני מקלות ואלה הם זרובבל פחת יהודה ונחמיה התרשתא, וכתוב על נחמיה: אחרי מות זרובבל גם אותי צוה להיות פחה בארץ יהודה וקראו נועם, מגזרת נעים, וחובלים מגזרת תחבולות, ונקראו מקלות ולא רועים, כי לא היו מלכים.
+
+
+###### Ibn Ezra on Zechariah 11:7:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:3)
+
+
+והנה ארעה את הצאן - בראשונה, כי ישראל עם זרובבל באו.
+
+
+###### Ibn Ezra on Zechariah 11:7:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:7:4)
+
+
+וטעם וארעה את הצאן – עד זמן ידוע שמתו שלשה רועים.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 11:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:1)
+
+
+ואכחיד - מנהג הרועה להיות תחת ידו רועים קטנים ואלה השלשה שמתו בירח אחד, אולי רמז לכהן גדול שהוא יהושע והכהן משוח מלחמה וכהן משנה, או שמתו חגי זכריה ומלאכי ונפסקה הנבואה, כי הנביא כמו רועה.
+
+
+###### Ibn Ezra on Zechariah 11:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:2)
+
+
+ותקצר נפשי - בצאן להושיעם.
+
+
+###### Ibn Ezra on Zechariah 11:8:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:3)
+
+
+ומלת בחלה בי – אין לה חבר ופי' כמו קצרה נפל.
+
+
+###### Ibn Ezra on Zechariah 11:8:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:8:4)
+
+
+מלת ותקצר – והעד מלת וגם.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 11:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:9:1)
+
+
+ואומר - בלבי לא ארעה אתכם אחרי מות הנביאים, או הכהנים החסידים.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 11:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:10:1)
+
+
+ואקח - אז מת זרובבל שהוא נועם שהיה לו ברית את כל הגוים סביבות ירושלם ברית שלום, וזהו ואגדע אותו.
+
+
+###### Ibn Ezra on Zechariah 11:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:10:2)
+
+
+וטעם בריתי בעבור שהארץ שנשבעו הגוים לזרובבל, היא ארץ השם.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 11:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:11:1)
+
+
+ותופר - הברית במות זרובבל, אז ידעו עניי הצאן אלה דברי הנביא.
+
+
+###### Ibn Ezra on Zechariah 11:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:11:2)
+
+
+השומרים אותו - והטעם אם יקום דברו.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 11:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:1)
+
+
+ואומר - הנה ראינו בעלות נחמיה לירושלם, היתה בחרפה על דרך המתה תמות, ועתה יבקש שכר וירעה אותה על יד המקל השני, ואלה השלשים כסף, אולי היו שלשים צדיקים שבאו עמו, או ששמשו בימי נחמיה שלשים כהנים בין גדולים ומשוחי מלחמה ומשנים, על כן כתוב השליכהו הכסף אל יוצר וכתוב כי שם בית ה' הוא אדר היקר, יקר הוא תואר כמו חכם נבון יקר, הוא שם דבר וששון ויקר.
+
+
+###### Ibn Ezra on Zechariah 11:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:2)
+
+
+ומלת אל תשרת בעבור אחרת, אל אדר היקר.
+
+
+###### Ibn Ezra on Zechariah 11:12:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:12:3)
+
+
+וטעם אשר יקרתי הבית היקר ששכן שם כבודי בתחילה, וזהו אשר יקרתי מעליהם, שסר הכבוד מעליהם בבית שני.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 11:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:14:1)
+
+
+ואגדע את מקלי - הוא נחמיה והנה נשחתו ישראל ושבו להריב זה עם זה ולהרע, כי אין להם פחה, וזהו להפר את האחוה בין יהודה.
+
+
+###### Ibn Ezra on Zechariah 11:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:14:2)
+
+
+ואחוה - שם מגזרת אח כמו שלוה:
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 11:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:1)
+
+
+ויאמר - תחלת פרשה, כי מלך ירושלם הוא ארתחשסתא של נחמיה, הוא הנקרא בלשון פרס דריוש, הוא שהרגו אלכסנדרוס ועתה החל מלכות יון שהיא נמשכת עד היום כאשר פירשתי בספר דניאל, כי יון הגלה ירושלם אל אדום וזהו: כלי רועה אוילי.
+
+
+###### Ibn Ezra on Zechariah 11:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:2)
+
+
+אוילי - כמו אכזרי ובעבור זה שנפסקה מלכות ובאה על מלכות יון, על כן כתוב: בארץ על ארץ ישראל.
+
+
+###### Ibn Ezra on Zechariah 11:15:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:15:3)
+
+
+והנצבה - שלא תוכל ללכת לרעות והנה כל זה ימי הגלות עד היום.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 11:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:16:1)
+
+
+הנער - שה אובד הקטן לא יבקש.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 11:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:17:1)
+
+
+הוי - הגלות תארך ותעמוד עד כרות זו מלכות יון, עד בא קיצה.
+
+
+###### Ibn Ezra on Zechariah 11:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/11:17:2)
+
+
+חרב על זרועו על עין ימינו - וטעם זרוע הכח שיסור והעין עין חכמה, והעצה והנה יאבדו גבוריו וחכמיו.
+
+
+
+## Chapter 12
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 12:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:1:1)
+
+
+משא - זאת הפרשה דבקה היא, בעבור שהזכיר חרב על זרועו הזכיר מתי יהיה זה ואנה יהיה, ועתה יפרש כי זה יהיה בשוב ישראל עם משיח בן יוסף אל ירושלם, ועתה זאת הנבואה על ישראל וטעם להזכיר עתה נוטה שמים ויוסד ארץ, כי לולי ישראל לא נבראו, וטעם ויוצר רוח אדם בקרבו שהוא עולם קטן כנגד שמים וארץ, וזה הדבר צריך פירוש ארוך.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 12:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:1)
+
+
+הנה - בהתחבר ישראל יעלו יונים להלחם עליה:
+
+
+###### Ibn Ezra on Zechariah 12:2:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:2)
+
+
+סף - כמו: מן הדם אשר בסף, משכב וספות.
+
+
+###### Ibn Ezra on Zechariah 12:2:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:2:3)
+
+
+וגם על יהודה - שהגוים יכריחו ישראל העומדים בארצם שהם רחוקים מירושלם ולא באה גאולתם ללכת עמהם לצור על ירושלם, והנה צרה תעבור עליהם בלכתם.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 12:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:3:1)
+
+
+והיה - המשל ידוע כי להרע לנפשו יקח אבן מעמסה, שיפול תחתיה.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 12:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:1)
+
+
+ביום, אכה כל סוס - של גויי הארץ.
+
+
+###### Ibn Ezra on Zechariah 12:4:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:2)
+
+
+ועל בית יהודה - שהלכו עמהם בעל כרחם אפקח עיני לשומרם ולהצילם.
+
+
+###### Ibn Ezra on Zechariah 12:4:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:4:3)
+
+
+וסוס העמים - לא סוס היהודים שיהיה במחנה אכה בעורון והנה מיד יכשל בסוס.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 12:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:5:1)
+
+
+ואמרו אלופי יהודה - גדוליהם שהם במחנה האויב.
+
+
+###### Ibn Ezra on Zechariah 12:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:5:2)
+
+
+אמצה לי - תפילת ירושלם, כי הם התפללו בעבורנו תפלה חזקה והנה כל אחד יאמר אמצה לי בעבורי, כמו: אמרי לי אחי הוא.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 12:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:6:1)
+
+
+ביום - אז יתקיים חרב על זרועו ועל עין ימינו והנה הוא עור גם סוסו, על כן יאכלום ככיור אש - ככירת אש.
+
+
+###### Ibn Ezra on Zechariah 12:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:6:2)
+
+
+וישבה - הטעם: וישבו אנשיה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 12:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:1)
+
+
+והושיע, את אהלי יהודה - הבאים עם האויב, כי כן דרך המחנות שוכנים באהלים סביב העיר.
+
+
+###### Ibn Ezra on Zechariah 12:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:2)
+
+
+בית דוד - עוד היום בעיר בגדא"ד עיר מלכות ישמעאל והם ראשי הגלות, משפחה רבה וגדולה ולה ספר היחס משנים קדמוניות, וככה פירושו: כי בראשונה קודם ישועת ירושלם יושיע השם אהלי יהודה שהם מחוץ לעיר עם מחנות האויב, כדרך שאמר למעלה: ועל בית יהודה אפקח את עיני וכל סוס העמים אכה בעורון. ולמה בראשונה אושיע את אהלי יהודה?
+
+
+###### Ibn Ezra on Zechariah 12:7:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:7:3)
+
+
+למען לא תגדל - בעבור שלא יוכלו להתפאר בית דוד ויושב ירושלם שהם בתוך העיר עם המשיח ולא תגדל תפארתם על בני יהודה, ידינו הושיעה אתכם.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 12:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:8:1)
+
+
+ביום, הנכשל בהם - גיבור כדוד.
+
+
+###### Ibn Ezra on Zechariah 12:8:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:8:2)
+
+
+כאלהים - מלאכים וככה פירושו כמלאך ה' לפניהם במלחמה.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 12:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:9:1)
+
+
+והיה ביום ההוא - כאשר אבקש להשמיד את כל הגוים.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 12:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:10:1)
+
+
+ושפכתי - אשפוך רוח חן ותחנונים על יושבי ירושלם, טרם זה תעבור עליהם בתחלה צרה, כי משיח בן יוסף יהרג, אז יכעס השם וישמיד את כל הגוים הבאים על ירושלם, וזהו והביטו אלי- אז יביטו כל הגוים אלי לראות מה אעשה לאלה אשר דקרו משיח בן יוסף.
+
+
+"And I will pour out" — I will pour out a spirit of grace and supplication upon the inhabitants of Jerusalem. Before this, trouble will come upon them, because Messiah ben Joseph will be killed. Then God will become angry and destroy all the nations that come against Jerusalem, and this is the meaning of 'And they will look to Me' — then all the nations will look to Me to see what I will do to those who pierced Messiah ben Joseph.
+
+
+###### Ibn Ezra on Zechariah 12:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:10:2)
+
+
+וספדו עליו - אנשיו.
+
+
+"And they will mourn for him" — his people.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 12:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:11:1)
+
+
+כמספד הדדרימון - מספד אדם גדול היה בימים קדמונים.
+
+
+###### Ibn Ezra on Zechariah 12:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:11:2)
+
+
+בבקעת מגדון - ואנחנו לא ידענו כל הקורות ולהיותו רמז לאחאב ויאשיה, דרך דרש הוא זה.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 12:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/12:12:1)
+
+
+וספדה - הזכיר משפחת בית דוד הנכבדת ומשפחת בית נתן, בדרך נבואה ידע כי גם זאת בימים ההם תהיה ידועה ולהיות בית נתן אחי שלמה אין צורך, כי בית דוד שם כולל לשניהם וככה בית השמעי אינו מהלוים, או הוא קצתם מבית לוי בפנים ומקצתם בחוץ, כמו בית דוד ויהודה שהם בפנים ובחוץ.
+
+
+
+## Chapter 13
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 13:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:1:1)
+
+
+ביום - גם זה הכתוב לאות כי הנבואה לעתיד ויהיה מקור נפתח כמשמעו. ורבי משה הכהן אמר: כי הוא דרך משל כמו: וזרקתי עליכם מים טהורים וטהרתם על כן אחריו ורוח הטומאה הפך לרוח הקודש.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 13:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:2:1)
+
+
+והיה - הטעם כל ככה יהיו אוהבי השם, כי על אהבתו ידקרו האבות הבנים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 13:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:4:1)
+
+
+והיה, אדרת שער - להראות האדם שהוא עובד השם ומתאבל על עונו וחוגר שק, למען לא יכירוהו.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 13:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:5:1)
+
+
+ואמר - לשואלו מה מלאכתך.
+
+
+###### Ibn Ezra on Zechariah 13:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:5:2)
+
+
+כי אדם הקנני מנעורי - הנחילני אדמה ומנעורי אני עובד אותה ואם ישאלוהו מה המכות שדקרוהו אביו ואמו, אז יאמר בית מאהבי שחקתי והוכיתי שם, על דרך שחוק.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 13:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:7:1)
+
+
+חרב - ותנבא עוד על מלחמות רבות תהיינה בכל הארץ במות משיח בן יוסף.
+
+
+###### Ibn Ezra on Zechariah 13:7:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:7:2)
+
+
+וטעם רועי – כל מלך מהגוים שהמשילו השם על הארץ והוא חושב על עצמו שהוא כאלהים, על כן ועל גבר עמיתי הך את הרועה, השם יכרית כל מלך ותפוצינה צאנו, על כן כתוב בפרשה האחרת הדבקה בזאת, והיה ה' למלך על כל הארץ. אמר יפת: כי הצוערים הפך הרועים והם צעירי הצאן והנה צוערים תואר, כמו אובדים יצערו בניו. ולא ידע.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 13:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/13:8:1)
+
+
+והיה - שתי שלישיות העולם יכלו, גם השלישית יבחן והנמלט הוא יהיה עובד השם הוא, שיבוא מדי שנה בשנה ועתה יפרש איך יכרתו פי שנים בכל הארץ.
+
+
+
+## Chapter 14
+
+
+### Verse 1
+
+###### Ibn Ezra on Zechariah 14:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:1:1)
+
+
+הנה - בבא היום שיתקבצו אל ירושלם כל הגוים, אחרי מות הנדקר הנזכר.
+
+
+###### Ibn Ezra on Zechariah 14:1:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:1:2)
+
+
+וחלק - עם ירושלים ידבר והאומה כי שלל האויב יחולק, אם כן למה אחריו ויצא חצי העיר בגולה ועוד ונשסו הבתים מפעלי הכפל, כמו: ונמקו כל צבא השמים, כמו נסבו מן סבב:
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Zechariah 14:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:2:1)
+
+
+תשכבנה - דרך כבוד, כי תשגלנה כנוי המעשה וככה שגל המוכנת למטה.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Zechariah 14:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:3:1)
+
+
+ויצא - כאשר יצא חצי העיר בגולה, אז יצא השם ממקומו מהשמים דרך משל, כי יקנא לעמו.
+
+
+###### Ibn Ezra on Zechariah 14:3:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:3:2)
+
+
+ביום קרב - שבאו המצרים אחרי ישראל להרגם בים, ושם כתוב: כי ה' נלחם להם במצרים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Zechariah 14:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:4:1)
+
+
+ועמדו - הנה אות ומופת יעשה השם ביום ההוא ועד היום לא היה מכל זה כלום.
+
+
+###### Ibn Ezra on Zechariah 14:4:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:4:2)
+
+
+הר הזיתים - מזרח לירושלם. ונקבע ההר מזרחו ומערבו ותהיה ביניהם גיא כמו: ונשב בגיא.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Zechariah 14:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:5:1)
+
+
+ונסתם, אל אצל - שם מקום. ויונתן בן עזיאל תירגם: ונסתם גיא הרי - ויסתתים וכל אנשי מזרח קוראים ונסתם כמו נסתם ארץ והנה רעש גדול יהיה.
+
+
+###### Ibn Ezra on Zechariah 14:5:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:5:2)
+
+
+וטעם ובא – אז תבא השכינה הקדושים שהם המלאכים ותשכן בירושלם וזהו פירוש עמך עם ירושלם, כי עמה ודבר תחלת הפרשה.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Zechariah 14:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:1)
+
+
+והיה לא יהיה - ישרת בעבור אחרת.
+
+
+###### Ibn Ezra on Zechariah 14:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:2)
+
+
+ומלת יקרות – תואר והמתואר הם עבות וככה לא יהיה אור ולא יהיה עבות יקרות.
+
+
+###### Ibn Ezra on Zechariah 14:6:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:6:3)
+
+
+וקפאון - דבר עב, כדרך לא יום ולא לילה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Zechariah 14:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:7:1)
+
+
+והיה - לא ידעו בני האדם בבואו יום השם, אם יום הוא או לילה וסמוך לערב יתברר זה. והמפרשים אותו דרך משל על הגלות הישועה, איננו נכון רק הוא כמשמעו.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Zechariah 14:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:8:1)
+
+
+והיה - זה אות לעתיד ובעבור זה נבקע ההר שמחציו יצאו מים חיים דרך הגיא ולא יעכבם מעתה ההר כי יבקע.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Zechariah 14:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:9:1)
+
+
+והיה, למלך - ישרת בעבור המלה האחרת וככה הוא ביום ההוא יהיה ה' למלך אחד.
+
+
+###### Ibn Ezra on Zechariah 14:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:9:2)
+
+
+ושמו אחד - הוא השם הנכבד הנודע על יד משה עבדו, ויקרא בפי כל ככתבו.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Zechariah 14:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:10:1)
+
+
+יסוב - הישוב אל"ף וראמה נוסף ומצאנו אל"ף נוספה באמצע המלה והאזניחו נהרות, או היא תחת אות הכפל, כמו: אשר בזאו נהרים.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Zechariah 14:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:11:1)
+
+
+וישבו בה - לבטח עם השכינה, אז בא משיח בן דוד כאשר יפרש.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Zechariah 14:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:1)
+
+
+וזאת - שב לפרש מה היא המלחמה שילחם השם עם הגוים שהוציאו חצי העיר בגולה.
+
+
+###### Ibn Ezra on Zechariah 14:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:2)
+
+
+המק - שם הפועל מהבניין הכבד בניין כבד כל מלות הבאות בלשון הפעיל, והבאות בלשון דבר שבר יקראו בנין הדגוש.
+
+
+###### Ibn Ezra on Zechariah 14:12:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:12:3)
+
+
+תמקנה - מבנין נפעל ושניהם מפעלי הכפל והעד ימקו בעונם, כמו: וימסו אסוריו.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Zechariah 14:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:13:1)
+
+
+והיה. ועלתה - כמשמעו, או כמו ונכרתה וככה יצועי עלה הכרת ופסק:
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Zechariah 14:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:14:1)
+
+
+וגם יהודה - הם יתר העם שנשארו תעשה מלחמה בירושלם עם האויב להכרית זכרו, אז ימצאו אנשי ירושלם זהב וכסף ובגדים מאוספים, וזהו טעם ואספתי את כל הגוים בירושלם.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Zechariah 14:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:15:1)
+
+
+וכן תהיה מגפת הסוס - המק בשרו ועיניו.
+
+
+
+### Verse 16
+
+###### Ibn Ezra on Zechariah 14:16:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:16:1)
+
+
+והיה כל הנותר - זהו השלישית שהזכיר בעבור שאמר למלך בשוא תחת הלמ"ד ולא נפתח הלמ"ד, נראה כי הוא סמוך השם הוא המשיח כדרך ואני נסכתי מלכי וכתיב וישתחוו לו כל הגוים על שלמה או על המשיח בנו.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Zechariah 14:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:17:1)
+
+
+והיה - וי"ו ולא עליהם יהיה הגשם כפ"ה רפה בלשון ישמעאל וכמוהו: ביום השלישי וישא אברהם את עיניו, ויעזוב את עבדיו, והאבן הזאת ואין יכולת באדם לפרש זאת בלשון אחרת, כי לא ימצא זה הלשון כי אם בלשון ישמעאל ובלשון הקודש.
+
+
+###### Ibn Ezra on Zechariah 14:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:17:2)
+
+
+וטעם הגשם בסוכות – כאשר העתיקו חכמים להזכיר גבורות גשמים ולבקש רחמים עליהם.
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Zechariah 14:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:1)
+
+
+ואם - הזכיר משפחת מצרים, בעבור שלא ירד שם גשם לעולם כי היאור ישקה אדמתם ולא יחושו אם לא עליהם יהיה הגשם, אף על פי שלא יחושו לעצירת הגשם, מפני האור תבוא עליהם מגפת כל העמים.
+
+
+###### Ibn Ezra on Zechariah 14:18:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:2)
+
+
+ולא עליהם - יהיה הגשם פורענות תבוא לאשר לא יעלה.
+
+
+###### Ibn Ezra on Zechariah 14:18:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:18:3)
+
+
+ומלת עליהם תשרת בעבור אחרת, עליהם תהיה המגפה המק בשרו:
+
+
+
+### Verse 19
+
+###### Ibn Ezra on Zechariah 14:19:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:19:1)
+
+
+זאת, חטאת - עונש כמו מחטאת סדום.
+
+
+###### Ibn Ezra on Zechariah 14:19:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:19:2)
+
+
+וחטאת כל הגוים - שיהיה להם נהרות שישקו אדמתם לא ינצלו מן המגפה, גם אני ראיתי ארצות ככה.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Zechariah 14:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:20:1)
+
+
+ביום, מצלות - מגזרת תצלינה. צלצלים תלוים בצואר הסוסים העולים לחוג יעשו הכהנים מהם סירות לבשל בהם ויהיו רבים כמזרקים לפני המזבח לזרוק הדם.
+
+
+
+### Verse 21
+
+###### Ibn Ezra on Zechariah 14:21:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Zechariah/r/14:21:1)
+
+
+והיה - כנעני סוחר, וטעם שלא ימכר אחד מן הסירות. והמפרש כנעני ממש, אין לו טעם כי זאת המשפחה איננה ידועה היום והנה כל אלה הפרשיות שהם בסוף זה הספר הן לעתיד. והאומר כי כבר עבר, יראנו המים החיים היוצאים מירושלים בקיץ ובחורף.
+
+
+
+---
+
+# Ibn Ezra on Haggai
+
+אבן עזרא על חגי
+
+Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai)
+
+פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
+
+12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
+
+Sections: Chapter-Verse-Comment
+
+Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
+
+Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
+
+Version (He): Ibn Ezra on Haggai -- Daat (Segments: 58, License: Public Domain)
+
+
+## Chapter 1
+
+
+### Verse 1
+
+###### Ibn Ezra on Haggai 1:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:1:1)
+
+
+בשנת - זה דריוש הפרסי שאמרו קדמונינו ז"ל, שהוא בן אסתר המלכה. אמר רבי משה: כי בחדש תחלת החדש בכל מקום. ואם כן למה כתב ביום אחד לחדש? והוא זרובבל בן רפיה אחי שאלתיאל מבני יכניה ובעבור שגדלו דודו שאלתיאל, קראו על שמו בנו, כמו ויהי לה לבן וככה ואלה בני מיכל בת שאול כי לא היה לה ולד רק גדלה אותם ויהוצדק אבי יהושע היה כהן גדול בבית ראשון כאשר נשרף, כי כן כתוב על כן ירש בנו מעלתו בצאת ישראל מגלות בבל, על כן לא שמש עזרא דודו בכהונה גדולה בימי יהושע גם בימי בנו ונכדו, ככתוב בספר עזרא.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Haggai 1:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:2:1)
+
+
+כה, עת בא עת - כדרך: ואני אנה אני בא.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Haggai 1:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:3:1)
+
+
+ויהי, לאמר - במקום הזה לאמר לעם הזה מה שאין כן בתורה, כי וידבר השם אל משה לאמר פירושו דבר למשה לאמר לו הענין, על כן אחריו דבר אל בני ישראל ואמרת להם.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Haggai 1:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:4:1)
+
+
+העת - לבנות ולשבת בבתים ספונים ,כמו וספון בארז.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Haggai 1:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:5:1)
+
+
+ועתה. דרכיכם - בצרכי העולם.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Haggai 1:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:1)
+
+
+זרעתם, והבא - דגן אל הבית מעט.
+
+
+###### Ibn Ezra on Haggai 1:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:2)
+
+
+אכול - אתם אוכלים.
+
+
+###### Ibn Ezra on Haggai 1:6:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:3)
+
+
+לשכרה - כמו לשבעה כדרך ואכלתם ולא תשבעו כי יש זמן שבני אדם אוכלים הרבה ואינם שבעים וככה שתה הרבה ואין שכרות, לא שיעבור החוק להשתכר. ודע כי מלת חם קשה, כי הנה כתוב: חם לבי בקרבי והוא האמת, וחם להם צריך להיות האויר מחמם וככה ואין לחום לו - וחום במשקל קור מפעלי הכפל וזה פרושי מפיו, ואם הוא מן חמם והפתח יוכיח כי כל פעלי הכפל נפתחין כשנחסר אות הכפל, כמו: אם תם הכסף שהוא תמם ולא נוכל לומר שהוא כמו שב, שפעמים שהוא פועל עומד שהוא שב בעצמו, ופעמים שהוא פועל יוצא, כמו ושב את שבותך כי ושב הוא קמוץ וחם הוא פתוח.
+
+
+###### Ibn Ezra on Haggai 1:6:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:6:4)
+
+
+צרור - כמו צרור הכסף, ואם היה נקוב לא ימצא בו מאומה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Haggai 1:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:7:1)
+
+
+כה, שימו - אחר שתעשו מה שאצוה אליכם עלו.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Haggai 1:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:1)
+
+
+פנה - עד עתה פניתם אל הרבה והבאתם אותו אל בתיכם.
+
+
+###### Ibn Ezra on Haggai 1:9:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:2)
+
+
+ונפחתי בו - באותו המעט ואין בו ברכה ועתה דעו, יען מה – והטעם למה היה כן? בעבור ביתי שהוא חרב.
+
+
+###### Ibn Ezra on Haggai 1:9:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:9:3)
+
+
+ואתם רצים - כל אחד מכם הולך ואין איש שם על לב חרבן ביתי לבנותו.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Haggai 1:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:10:1)
+
+
+על כן טעם עליכם - בעבור השמים, כדרך והיו שמיך אשר על ראשך נחשת, או עליכם לבדכם לא על יושבי הארץ.
+
+
+###### Ibn Ezra on Haggai 1:10:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:10:2)
+
+
+כלאו - מלתת הטל.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Haggai 1:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:1)
+
+
+ואקרא חורב - דרך צחות, כדרך: יען ביתי אשר הוא חרב.
+
+
+###### Ibn Ezra on Haggai 1:11:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:2)
+
+
+וטעם ואקרא - ואגזור על הארץ עד היותה כנחושה.
+
+
+###### Ibn Ezra on Haggai 1:11:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:3)
+
+
+ועל ההרים - מגד ההרים כמו ומראש הררי קדם.
+
+
+###### Ibn Ezra on Haggai 1:11:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:4)
+
+
+וממגד - גבעות עולם.
+
+
+###### Ibn Ezra on Haggai 1:11:5
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:11:5)
+
+
+ועל כל יגיע כפים - כי לא יצליח ויגעו לריק המשקים ממי באר לא יועילו.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Haggai 1:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:12:1)
+
+
+וישמע בקול - שהם חייבים לבנות בית השם, אפילו לא התנבא על כן.
+
+
+###### Ibn Ezra on Haggai 1:12:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:12:2)
+
+
+ועל דברי - ועוד על דברי.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Haggai 1:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:13:1)
+
+
+ויאמר, מלאך ה' - שליח.
+
+
+###### Ibn Ezra on Haggai 1:13:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:13:2)
+
+
+במלאכות - בשליחות ה' ומלאך מלה רביעית או המ"ם נוסף ומגזרתו מלאכה.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Haggai 1:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:14:1)
+
+
+ויער - היה ראוי שיאמר ויער כמו ויקח וישב, רק נפתח מפני העי"ן.
+
+
+###### Ibn Ezra on Haggai 1:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:14:2)
+
+
+פחת - כמו: הקריבהו נא לפחתך. וכמוהו להיות פחם, ובלשון פרס פחת נקרא התרשתא.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Haggai 1:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/1:15:1)
+
+
+ביום עשרים - דבק עם ויעשו מלאכה, אף על פי שיש הפסק.
+
+
+
+## Chapter 2
+
+
+### Verse 1
+
+###### Ibn Ezra on Haggai 2:1:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:1:1)
+
+
+בשביעי - בחדש השביעי.
+
+
+
+### Verse 2
+
+###### Ibn Ezra on Haggai 2:2:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:2:1)
+
+
+אמר נא - לעולם חולקים כבוד למלכות על הכהונה ועל הנבואה, כמו יהושע לפני כלב רק בדברי השם הדבר הפוך, כלב קודם ואף על פי שהיה יהושע גדול מכלב בשנים, הקדימו השם בדברו בו בעבור: ויהס כלב ולא ויהס יהושע וכתוב: אחרי שאול ואחרי שמואל המה יסד דוד ושמואל וככה זרובבל לפני יהושע, שהוא מבני יהויכין.
+
+
+
+### Verse 3
+
+###### Ibn Ezra on Haggai 2:3:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:3:1)
+
+
+מי בכם - אתם הזקנים.
+
+
+
+### Verse 4
+
+###### Ibn Ezra on Haggai 2:4:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:4:1)
+
+
+ועתה, ועשו - דבק עם תחלת הפסוק הבא אחריו והוא את הדבר והטעם דברי התורה לשמור ולעשות.
+
+
+
+### Verse 5
+
+###### Ibn Ezra on Haggai 2:5:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:5:1)
+
+
+ורוחי - נבואתי.
+
+
+
+### Verse 6
+
+###### Ibn Ezra on Haggai 2:6:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:6:1)
+
+
+כי עוד אחת - פליאה אעשה.
+
+
+###### Ibn Ezra on Haggai 2:6:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:6:2)
+
+
+מעט היא - בעיני לעשותה, או למעט ימים תהיה.
+
+
+
+### Verse 7
+
+###### Ibn Ezra on Haggai 2:7:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:7:1)
+
+
+טעם להרעיש דרך משל, או כמשמעו שישמע רעם ורעש וירגזו כל האדם, שהם ביבשה גם בספינות הים ויביאו מנחות לביתי.
+
+
+
+### Verse 8
+
+###### Ibn Ezra on Haggai 2:8:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:8:1)
+
+
+לי - בכל מקום שלי הוא ואני אעשה פלא לשום בלב הכל, להביא הזהב אל ביתי.
+
+
+
+### Verse 9
+
+###### Ibn Ezra on Haggai 2:9:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:9:1)
+
+
+גדול - אמר יפת: כי הבית הראשון עמד ארבע מאות שנה ועשר שנים והבית השני עמד ארבע מאות וכ' היה בימי הורודוס כאשר כתב בספר יוסף בן גוריון. ורבי משה אמר: כי זה היה על תנאי, אילו היו צדיקים גמורים כאשר אמר זכריה: והיה אם שמוע תשמעו.
+
+
+
+### Verse 10
+
+###### Ibn Ezra on Haggai 2:10:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:10:1)
+
+
+בעשרים - אמר ר' ישועה: כי זה תשיעי הוא להתחלת מלכות דריוש ולא ידענו מתי היה תחילת חדש מלכותו. ולא דבר נכונה, כי הנה כתוב בנבואת זכריה לחדש התשיעי בכסליו והנה החשבון מניסן, וככה חודש זיו הוא חדש אייר, כי החדש השני אינו דבוק עם למלוך שלמה רק למלוך דבק עם בשנה הרביעית, כי אין מנהג ישראל למנות לחדשים כי אם לשנים, וככה הוא בשנה הרביעית למלוך שלמה על ישראל בחודש זיו הוא החודש השני שהוא אייר.
+
+
+
+### Verse 11
+
+###### Ibn Ezra on Haggai 2:11:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:11:1)
+
+
+כה - הכהנים הם מורי התורה ובימי חגי היו מקריבים העולות על המזבח תשע עשרה שנה טרם נבנה הבית, ובספר דניאל נתבאר זה בפירוש ועתה שם היה בכלל הכהנים יהושע שהוא הכהן גדול ותורה יבקשו מפיהו ולא יטעה להשיב וראינו על דרך הפשט, כי חגי לא אמר לכהנים שלא הורו תורת אמת, רק אמר כן העם הזה.
+
+
+
+### Verse 12
+
+###### Ibn Ezra on Haggai 2:12:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:12:1)
+
+
+הן בשר קדש - כמשמעו, קודש ממש והפך יקדש יטמא, ואם יקדש יטמא למה ישנה, כי זה הכתוב אחר זה וכתוב: ולא תטמאו והייתם קדושים והיא מתקדשת מטומאתה. ומלת פן תקדש את המלאה קדש ממש, כי יתערב הכל וישוב קדש אם לא יוציאו הקדש בזמנו כאשר באר זה מנחם בן סרוק הספרדי באר היטב, ומלת קדשה מתקדשת ומזמנת עצמה לכל חפץ, ואין פירוש המלה טמאה. גם מלת קדש כמעשה המצרים בדברי הבתולות כי תולדת המצרים היא רפה מפני היאור המרבה לחה שלהם, על כן אין בהם כח כשהם קרוב לארבעים או יותר לבעול הבתולה, עד שיביאו נער וישכב עמה מעט עד שיהיה הפתח פתוח והוא נקרא קדש דרך זנות אומנותו בכך, ועל כן צוה הכתוב כמעשה ארץ מצרים וגו'. והנה השאלה על בשר קדש שכתוב וכל אשר יגע בבשרה יקדש אם נגע הכלי הוא הכנף ששם הבשר הוא הקדש אל הלחם, או לאחד הנזכרים היקדש? אז ענו הכהנים ואמרו לא, ונכונה דברו אחרי שלא נגע בכל אלה לבד הכנף ולא בשר הקדש ממש נגע בהם, והוא הדין כי לא נגעו בבשר קדש.
+
+
+
+### Verse 13
+
+###### Ibn Ezra on Haggai 2:13:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:13:1)
+
+
+ויאמר - טעם בכל אלה באחד מאלה, כמו בן אתונות ורבים כמוהו: ויקבר בערי גלעד.
+
+
+
+### Verse 14
+
+###### Ibn Ezra on Haggai 2:14:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:14:1)
+
+
+ויען - הטעם ישראל המביאים קרבן חטאת על שגגתם מזידים אשמים בדברים קשים, שהם חמורים ולא היו נזכרים מהם ויביאו קרבן על דבר שנעלם והם עושים שלא כהוגן בדעתם בזדון, גם הכהנים דבר הטהרה והטומאה, על כן אמר חגי: כן העם הזה - הם הכהנים, וכן הגוי הזה - הם ישראל זה וכן כל מעשה ידיהם.
+
+
+###### Ibn Ezra on Haggai 2:14:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:14:2)
+
+
+ואשר יקריבו - במזבח לפני וזהו שם טמא הוא. והנה התברר כי אין כח בקודש לקדש מה שלא היה קדש על ידי מגע אמצעי, ככח טמא נפש לטמא, וזה היה דרך משל דרך נתן אל דוד שתפסו בדבריו ואמר לו: אתה האיש ויען גם נכון הוא להיות המשל, בעבור שהם בונים בתים לשבתם ובית השם חרב על כן אחריו.
+
+
+
+### Verse 15
+
+###### Ibn Ezra on Haggai 2:15:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:1)
+
+
+ועתה שימו נא לבבכם - וטעם ומעלה - היום הבא אחר זה, כמו: מבן עשרים שנה ומעלה ותחסר מלת כי.
+
+
+###### Ibn Ezra on Haggai 2:15:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:2)
+
+
+מטרם שום אבן - וטרם ישרת בעבור אחר, וכן הוא מטרם היותם האבנים יסוד ההיכל כל בא אל ערמת דגן ויחשבו המחשבים שיהיו בה עשרים מדה והנה חציה, כי המארה היתה בה.
+
+
+###### Ibn Ezra on Haggai 2:15:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:15:3)
+
+
+מלת לחשוף - מים מגבא כמו לדלות והנה המארה שימצאו בה, פחות מהחצי שיחשבו.
+
+
+
+### Verse 17
+
+###### Ibn Ezra on Haggai 2:17:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:1)
+
+
+הכיתי - כבר הזכרתי בספר עמוס כי מכת השדפון בקמה כמו: שדופות קדים.
+
+
+###### Ibn Ezra on Haggai 2:17:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:2)
+
+
+וירקון - שמוריק והעד כי כן הוא שהזכיר הברד.
+
+
+###### Ibn Ezra on Haggai 2:17:3
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:3)
+
+
+וטעם את כל מעשה ידיכם – כי מאירת ה' כללה הכל הפך: וברכך ה' אלהיך בכל מעשה ידיך אשר תעשה.
+
+
+###### Ibn Ezra on Haggai 2:17:4
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:17:4)
+
+
+ואין אתכם אלי - הטעם לא שבתם אלי והנה התברר כי ה' יסרם אולי ישובו מדרכם הרעה ולא שבו, על כן נתן להם המשל הנזכר.
+
+
+
+### Verse 18
+
+###### Ibn Ezra on Haggai 2:18:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:18:1)
+
+
+שימו - הנה הזכיר למעלה יעשו מלאכה בששי, וזה היה להביא האבנים ולהיותם מגוררות ומתוקנות ובתשיעי החלו לשום אבן אל אבן ליסד הבית, ולמ"ד למן היום נוסף כלמ"ד השלישי לאבשלום.
+
+
+
+### Verse 19
+
+###### Ibn Ezra on Haggai 2:19:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:19:1)
+
+
+העוד - הה"א לתימא ובעבור אות הגרון נפתח כמשפט וזה כמו: העוד אביכם חי והנה היה הזרע זרוע בארץ והטעם אין לכם אחר המגורה מקומות, שישימו שם הדגן בבתים כמו נהרסו ממגורות, כי בעבור שהכם בברד לא היה להם רק מעט. והנה הטעם אם אכה אתכם זאת השנה, תמותו והנה החלותם ליסד הבית, אז תחל הברכה בכל.
+
+
+###### Ibn Ezra on Haggai 2:19:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:19:2)
+
+
+מן היום אשר יסד ההיכל - אברך וזהו מן היום הזה ומעלה האמור למעלה והזכיר מפרי העץ, הנזכרים הגפן והתאנה והרמון והזית וטעם לא נשא ציץ ולא עלה, ואף כי פרי עד עתה לא נשא.
+
+
+
+### Verse 20
+
+###### Ibn Ezra on Haggai 2:20:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:20:1)
+
+
+ויהי, שנית - כי ביום אחד התנבא פעמים.
+
+
+
+### Verse 21
+
+###### Ibn Ezra on Haggai 2:21:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:21:1)
+
+
+אמור, מרעיש - דרך משל כאשר אומרים בימים האלה בארץ ישמעאל, בבוא שמועות רעות ממלחמות נהפך העולם.
+
+
+
+### Verse 22
+
+###### Ibn Ezra on Haggai 2:22:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:22:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:22:1)
+
+
+והפכתי - כי מלחמות רבות היו עתידות בימי הנביא בהנבאו להיותה, וידענו כי כן היה רק לא מצאנו ספרים הקדמונים, לדעת המלחמות שהיו בימי דריוש זה הפרסי ובימי ארתחשסתא המולך אחריו, ובימיהם זרובבל הנשיא ליהודה, כי הוא ששבצר בראיות גמורות מן המקרא.
+
+
+
+### Verse 23
+
+###### Ibn Ezra on Haggai 2:23:1
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:23:1)
+
+
+ביום אקחך - כדרך ישלח ממרום יקחני.
+
+
+###### Ibn Ezra on Haggai 2:23:2
+
+[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:23:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Haggai/r/2:23:2)
+
+
+ושמתיך - שמור כאילו היית חותם על יד ימיני וזה דרך משל.
+
+
+
+---
+
 # Ibn Ezra on Zephaniah
 
 אבן עזרא על צפניה
@@ -33883,6289 +38885,6 @@ Version (En): Sefaria Community Translation (Segments: 3)
 
 
 אין כהה - מגזרת: ותכהין עיניו שלא יתפשטו הפך פשה הנגע אז יחל להרפא. ויש אומרים: כמו חשכה ומלת נחלה מבנין נפעל מגזרת חלי והפועל עבר, או הוא תואר ותחסר מלת היא, כי הזקן מתוך שהעור נקמט סביב העי,ן וגם ככה בת עין לא תתפשט, כאמור אז ותכהין עיניו וככה הנגע, כאשר היא כהה שעור הנגע נקמט ולא פשה, אז יחל להרפא.
-
-
-
----
-
-# Ibn Ezra on Micah
-
-אבן עזרא על מיכה
-
-Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah)
-
-פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
-
-12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
-
-Sections: Chapter-Verse-Comment
-
-Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Ibn Ezra on Micah -- Daat (Segments: 200, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 1:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:1:1)
-
-
-זה הנביא היה נזכר בספר ירמיהו ונבואתו על כל ישראל.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 1:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:1)
-
-
-שמעו - זאת המלה מופלאה בלשונינו, כי לפי דעתינו לאמר כלכם, וככה כלם תשובו ובואו נא, וגם מיכיהו הנביא אמר בדבר אחאב: שמעו עמים כולם. ועל דרך סברא, כי מיכה איננו מיכיהו בן ימלא, כי דורות רבים ביניהם.
-
-
-###### Ibn Ezra on Micah 1:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:2)
-
-
-הקשיבי - דרך משל, כי מלואה הם העומדים עליה.
-
-
-###### Ibn Ezra on Micah 1:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:2:3)
-
-
-לעד - כי הזהרתי אתכם והודעתי אתכם.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 1:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:3:1)
-
-
-כי, יוצא - שהיה בהיכל קדשו והם השמים, על כן וירד. וטעם זאת הפרשה, להביא גזירותיו כדרך שירת דוד כאשר פירשתי.
-
-
-###### Ibn Ezra on Micah 1:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:3:2)
-
-
-ויש אומרים: כי במתי ארץ - רמז לשליטים וככה: ונמסו ההרים ואין צורך, רק הטעם כי בכל מושל ויעשה חפצו וימסו ההרים ברצונו.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 1:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:4:1)
-
-
-ונמסו ההרים כדונג מפני האש - אש השם והוא חרונו, ותתבקענה העמקים כמים מוגרים.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 1:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:5:1)
-
-
-מי - מי נופל על אדם לא על בהמה ושם דבר, והטעם: מי שמך ומי אתה או מי שמך, דרך קצרה וככה זה: מי גרם ליעקב פשע זה. ורבי מרינוס אמר: כי מי את בתי חסר עם מי היית וזה מי פשע מי עשה ומי היה שרש פשע יעקב והדבר שוה.
-
-
-###### Ibn Ezra on Micah 1:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:5:2)
-
-
-הלא שומרון - הטעם יושב שומרון וככה ירושלם.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 1:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:1)
-
-
-ושמתי - על ידי אשור.
-
-
-###### Ibn Ezra on Micah 1:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:2)
-
-
-לעי - כמו לעיים חפירות.
-
-
-###### Ibn Ezra on Micah 1:6:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:3)
-
-
-למטעי כרם - שלא תשב.
-
-
-###### Ibn Ezra on Micah 1:6:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:4)
-
-
-והגרתי - לארץ אבני חומותיה, שלא יראו עוד כי הבנין יהרס.
-
-
-###### Ibn Ezra on Micah 1:6:5
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:6:5)
-
-
-ויסודיה אגלה - עד שלא יהיה ניכר מקום שומרון.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 1:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:1)
-
-
-וכל. יכתו - מפעלי הכפל.
-
-
-###### Ibn Ezra on Micah 1:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:2)
-
-
-אתנניה - שנתנו לעכו"ם לזנות תחת השם. אמר הנגיד: כי קבצה היה ראוי להיות קו"ף בשורק וכמוהו: ופתחו שעריך תמיד, ויישם בארון, על בשר אדם לא ייסך. ולפי דעתי: כי קבצה שומרון ופתחו המפתחים כמו אשר ילדה אותם ויאמר ליוסף וככה ויישם אותו המשים וככה לא ייסך הכהן.
-
-
-###### Ibn Ezra on Micah 1:7:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:7:3)
-
-
-וטעם עד אתנן זונה ישובו – הזהב והכסף של עצבים לאלילי אשור.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 1:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:1)
-
-
-על - דברי הנביא מה שיספדו בימים ההם עובדי השם.
-
-
-###### Ibn Ezra on Micah 1:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:2)
-
-
-שולל - כמו אדם ששללו בגדיו ונשאר ערום, או הזכיר שולל, כי המשוגע שהוא מטורף מדעתו, דרכו ללכת שולל וערום והוא מגזרת שובב. וכן טעם: מוליך יועצים שולל.
-
-
-###### Ibn Ezra on Micah 1:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:8:3)
-
-
-וערום - מבלי לבוש ולא יקרא ערום בלבושת שק, כי אם בהסירו השק, כמו שאמר בישעיה: ופתחת השק מעל מתניך ונעלך תחלץ ויעש כן הלך ערום ויחף:
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 1:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:9:1)
-
-
-כי אנושה - כל אחת ממכותיה. וכמוהו: אנוש לשברך מגזרת ויאנש.
-
-
-###### Ibn Ezra on Micah 1:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:9:2)
-
-
-אנושה - הוא תואר, כמו עצומה ברוכה כי באה המכה עד יהודה, כי סנחריב תפש ערי יהודה הבצורות.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 1:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:1)
-
-
-בגת - לפלשתים מקונן הנביא על ישראל ובוכה על נקמת פלשתים ושמחתם על ישראל. ויש אומרים: כי זאת הנבואה על יום ירושלם, כאשר לכדוה כשדים.
-
-
-###### Ibn Ezra on Micah 1:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:2)
-
-
-בבית לעפרה - עיר בארץ כנען.
-
-
-###### Ibn Ezra on Micah 1:10:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:3)
-
-
-ופירוש בבית – בכל בית.
-
-
-###### Ibn Ezra on Micah 1:10:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:10:4)
-
-
-התפלשי - כמו: והתפלשי באפר. וכתיב: התפלשתי, דברי הנביא.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 1:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:1)
-
-
-עברי, שפיר - שם עיר.
-
-
-###### Ibn Ezra on Micah 1:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:2)
-
-
-עריה, בשת - בגלות ובשבי.
-
-
-###### Ibn Ezra on Micah 1:11:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:3)
-
-
-צאנן - שם עיר.
-
-
-###### Ibn Ezra on Micah 1:11:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:4)
-
-
-לא יצאה - לספוד.
-
-
-###### Ibn Ezra on Micah 1:11:5
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:5)
-
-
-מספד בית האצל - שם עיר. והטעם: יצא בית האצל לספוד ולא מעיר לעזור לשכיניה, כי במקומו יעמוד ויקח מוסר מכל אלה העיירות ההולכות בשבי.
-
-
-###### Ibn Ezra on Micah 1:11:6
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:6](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:11:6)
-
-
-יקח - ילמוד כמו: כי לקח טוב, שיעמוד במקומו.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 1:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:1)
-
-
-כי, מרות - שם עיר. ויש אומרים: מגזרת תרגום: מרי שמיא או מגזרת מרי, ואין לפירוש זה טעם, כי יושבת לאות, על שם עיר וטעם הנזכרות שלא יצאו לספוד שהם במצור ובמצוק, כאשר נלכדה עפרה, ושפיר.
-
-
-###### Ibn Ezra on Micah 1:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:2)
-
-
-וטעם כי חלה – מגזרת חיל.
-
-
-###### Ibn Ezra on Micah 1:12:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:3)
-
-
-וטעם לטוב – כלמ"ד אמרי לי בעבור שנעדר.
-
-
-###### Ibn Ezra on Micah 1:12:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:12:4)
-
-
-כי ירד רע - הפך הטוב שהיה לה.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 1:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:13:1)
-
-
-רתם - היה ראוי על דרך הלשון להיותו רתמי, והטעם קשור, וכן דרך עוברי דרכים לקשר רתם. או הטעם אמרי לרותם רתום. יש אומר: שילכו בשבי וההולך בגלות אינו על מרכבה. ולפי דעתי: איה דבריך לכיש שהיית אומרת בימי שלותך רתום המרכבה?!
-
-
-###### Ibn Ezra on Micah 1:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:13:2)
-
-
-כי בך נמצאו - זאת לכיש היתה ליהודה סמוכה לשבטים והיא למדה מדרכיה וממנה למדה בת ציון.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Micah 1:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:1)
-
-
-לכן תתני שלוחים - מנחות כמו שלוחים לבתו והטעם תני עוד מנחות לפלשתים, כאשר היה מנהגך אולי יעזרוך.
-
-
-###### Ibn Ezra on Micah 1:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:2)
-
-
-מורשת גת - עיר בארץ פלשתים.
-
-
-###### Ibn Ezra on Micah 1:14:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:14:3)
-
-
-בתי אכזיב - אמר יפת: עיר. ולפי דעתי: כי האל"ף נוסף והיא כמו והיה בכזיב אולי היתה ליהודה ולא יכלו לעזור לישראל, בעת רעתו ואל"ף לאכזב נוסף, כמו אקדח ודרך צחות לדבר ככה, כמו גם מדמן תדמי וערער תתערער וככה רבים:
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Micah 1:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:15:1)
-
-
-עוד היורש - הוא האויב ואין טעם לפרש שהוא מבני שם שירש הארץ והיא עילם, רק הוא האויב שירש הארץ. ויתכן: שזה הנביא היה מזאת העיר. ואל תתמה בעבור שנוי התנועות שאמר היורש, כנגד מרשה ואין הלשון מדוקדק יפה להיות זה כנגד זה, כי לא ישמרו בשמות כאשר ישמרו בפעלים להיותם על מתכונת אחת, כמו השולמית מתיחסת אל שלם, שהיא ירושלם והיה לו לומר השלימית.
-
-
-###### Ibn Ezra on Micah 1:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:15:2)
-
-
-עד עדלם - עיר בארץ כנען והיורש ישרת בעבור אח' וככה הוא יורש כבוד ישראל.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Micah 1:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:16:1)
-
-
-קרחי - כמו: מלכי עלינו.
-
-
-###### Ibn Ezra on Micah 1:16:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/1:16:2)
-
-
-וגוזי - לגוז השער. וככה ויגז את ראשו, זה דבר הנביא לכל עיר ועיר.
-
-
-
-## Chapter 2
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 2:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:1:1)
-
-
-הוי חושבי און - בלילה בהתבודדם בנפשם.
-
-
-###### Ibn Ezra on Micah 2:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:1:2)
-
-
-לאל ידם - כח ולא תואר וככה מלת טוב וגם רע, כי פעמים שהוא תואר שם הקודש ופעמים שם דבר שהוא כח, וככה טוב ורע פעמים שהוא אדם שהוא טוב או רע, והוא תואר, ופעמים שהוא דבר רע או דבר טוב, שהוא שם דבר.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 2:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:1)
-
-
-וחמדו, וגזלו - בחזקה.
-
-
-###### Ibn Ezra on Micah 2:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:2)
-
-
-ונשאו - ולקחו לנפשם.
-
-
-###### Ibn Ezra on Micah 2:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:2:3)
-
-
-ועשקו - בדרך פתוי והונאה ומרמה, כי העושק את חבירו ידמה אותו לערב ולהחזיק בממונו אשר הלוהו, או בשכרו אשר השכירו.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 2:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:3:1)
-
-
-לכן, רומה - שם דבר, כמו: טובה לא תלכו בקומה זקופה, כי עת רעה היא לא ראיתם כמוה.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 2:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:1)
-
-
-ביום, ישא - המושל.
-
-
-###### Ibn Ezra on Micah 2:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:2)
-
-
-ונהה - כמו וגבה ונהה אשר יהיה בימים ההם.
-
-
-###### Ibn Ezra on Micah 2:4:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:3)
-
-
-ונהיה - כמו שכר האדם לא נהיה, וככה הוא מי שנהיה בעת ההיא ינהה נהי. ויש אומרים: כי נהיה כמו חולה מגזרת נחלתי ונהייתי.
-
-
-###### Ibn Ezra on Micah 2:4:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:4:4)
-
-
-נשדנו – בנין נפעל מפעלי הכפל.,והמקונן יאמר: חלק עמי ימיר השם להיותו לנכרי, איך ימר מה שהיה לי וכאשר קוינו לשובב שישוב שדינו אלינו, אז יחלקנה הנכרי, כי מלת יחלק זרה, להזכיר נגד השם. והזכיר נגד השם והזכיר שדינו, כנגד שאמר וחמדו שדות.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 2:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:5:1)
-
-
-לכן - יאמר לכל איש מהמשפחה הרעה הגוזלים השדות. הטעם: בעבור שעשית זה, החמס לא ישאר לך בן שישליך חבל בגורל.
-
-
-###### Ibn Ezra on Micah 2:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:5:2)
-
-
-בקהל ה'- בשוב ה' שבות עמו.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 2:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:6:1)
-
-
-אל - יספר הנביא מה שהיו אומרם המשפחה הרעה לנביאי השם, לא תנבאו - לא תטיפו, ככה יטיפון היו מטיפין להם אל תטיפון.
-
-
-###### Ibn Ezra on Micah 2:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:6:2)
-
-
-ומלת יסג בסמ"ך כשי"ן, ובא על משקל קל תחת כבד, לומר ישג במקום ישיג, כי מי שלא יטיף למשפחה הזאת, לא תשיגנו כלימה.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 2:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:1)
-
-
-האמור - הדבר הוא זה שיהיה אמור בלשון תמה: אתם בית יעקב?! ורבי ישועה אמר: כאילו כתב שמע אתה הקרוא בית יעקב ובעבור האל"ף שהוא מאותיות הגרון תבוא הה"א בפתח קטן כמו: החזק הוא הרפה.
-
-
-###### Ibn Ezra on Micah 2:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:2)
-
-
-הקצר רוח ה' - היא הנבואה. וטעם: הלא לעולם רוח השם תדבר אמת, כי למה יעשה השם רע?!
-
-
-###### Ibn Ezra on Micah 2:7:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:7:3)
-
-
-אם אלה מעלליו - וכי מנהגו לעשות רע לבריותיו על חנם?! רק ידבר להטיב לכם, ויבא טוב עם הולך דרך ישר. והטעם: דברו הטוב יקיים עם מעשיהם - אם יהיו טובים.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 2:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:1)
-
-
-ואתמול - מלה אחת כמו כי ערוך מאתמול תפתה. והטעם: כי דברי יטיבו לטוב לא כאשר הוא מאתמול.
-
-
-###### Ibn Ezra on Micah 2:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:2)
-
-
-לאויב יקומם - יקום עמי כאויב איש את רעהו.
-
-
-###### Ibn Ezra on Micah 2:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:8:3)
-
-
-ממול שלמה - בעבור שלמה ואדר שיפשיטו, אדר עוברי בטח, וכאשר ימלטו שלא יהרגום, שלא נשאר להם רק מה שעליהם, יחשבו נפשם כי הם שובי מלחמה וישמחו בהמלטם מידכם, כאשר ישמחו שובי מלחמה בשלום, ככה תעשו מחוץ לעיר לשלול שלל ולבוז בז, ובעיר תעשו חמס אחר.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 2:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:1)
-
-
-נשי - כל אחת מנשי עמי.
-
-
-###### Ibn Ezra on Micah 2:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:2)
-
-
-תענוגיה - שהיתה מתענגת עם בעלה.
-
-
-###### Ibn Ezra on Micah 2:9:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:9:3)
-
-
-תקחו הדרי - להפרד האב מהאם.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 2:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:1)
-
-
-קומו - בעבור זה לא תנוחו בארצכם, בעבור שטמאה הארץ במעשיכם, כי היא תחבל אתכם כמו: וחבל את מעשה ידך.
-
-
-###### Ibn Ezra on Micah 2:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:2)
-
-
-וחבל - כמו צירים וחבלים.
-
-
-###### Ibn Ezra on Micah 2:10:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:10:3)
-
-
-נמרץ - גמור תהי ארצכם לכם.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 2:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:11:1)
-
-
-לו איש - הנה אתם תצוו לנביאי השם שלא יטיפו להוכיחכם, אולי תשובו אל השם ולא תתגרשו מארצכם כאשר תגרשו אתם הנשים, והנה אם יבוא איש שיתנבא בדברי כזב ויאמר לכם: שתו ושמחו, יאמר השם: כי תנוחו במקומכם ואשר נדו ונעו ישובו למקומם, כמו שכתוב אחריו אסוף אאסוף ותתקבצו כולכם, אז יהיה מטיף העם הזה לכם, באמרו ככה פסוק זה.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 2:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:1)
-
-
-אסוף, כצאן בצרה - אולי יש בעיר הזאת.
-
-
-###### Ibn Ezra on Micah 2:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:2)
-
-
-בתוך הדברו - למקום שנהגו העדר כמו דוברות בים, לשון וינהג את הצאן וככה הקורות היו נוהגות, או נהוגות.
-
-
-###### Ibn Ezra on Micah 2:12:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:12:3)
-
-
-ככה תהימנה הערים מרוב אדם, כמו המון אדם.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 2:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:13:1)
-
-
-עלה - אם תפרץ אחת הצאן ותצא ראשונה כולם תפרצנה ותצאנה זו אחר זו, וככה יעשו ישראל בדברי הנביא השקר,כמו הצאן שילכו לרעות.
-
-
-###### Ibn Ezra on Micah 2:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/2:13:2)
-
-
-ויעבור מלכם - וכבוד השם בתחלה, על כן כתיב: כה אמר ה' על הנביאים המתעים שאמרו אסוף אאסוף.
-
-
-
-## Chapter 3
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 3:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:1:1)
-
-
-ואומר - הראשים והקצינים הם החייבים ליישר המעוות והנה שנאי אדם טוב וגזלי עורם, משל לממונם ויגיעם.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 3:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:1)
-
-
-ואשר, שאר עמי - הצדיקים.
-
-
-###### Ibn Ezra on Micah 3:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:2)
-
-
-פצחו - קראו, כמו: פצחו רנה. ויש אומרים: שברו ופרשו, כמו: פרוס לרעב לחמך והשי"ן תחת סמ"ך והטעם שברו.
-
-
-###### Ibn Ezra on Micah 3:3:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:3:3)
-
-
-קלחת - כמו סיר או כמו צלחת.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 3:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:4:1)
-
-
-אז - אל הקצינים התגברו על הדלים, והנה יד השם תגבר עליהם ויצעקו אל השם, ולא יענם כאשר היו צועקים הדלים.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 3:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:5:1)
-
-
-כה - טעם הנושכים בשיניהם - שדבור לשונם יתעה ישראל וינשכם.
-
-
-###### Ibn Ezra on Micah 3:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:5:2)
-
-
-ואשר לא יתן - להם מה שיאכלו ויבקשו.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 3:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:6:1)
-
-
-לכן לילה - יבא לכם מזה החזון וחשך יהיה שלא תוכלו לקסום בלילה.
-
-
-###### Ibn Ezra on Micah 3:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:6:2)
-
-
-וקדר עליהם היום - הטעם: כי יבא להם יום אידם, יום חשך ענן וערפל.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 3:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:7:1)
-
-
-ובשו החוזים - שלכם.
-
-
-###### Ibn Ezra on Micah 3:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:7:2)
-
-
-כי אין מענה אלהים - בפיכם רק כזבים.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 3:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:8:1)
-
-
-ואולם, מלאתי כח - מן רוח השם ומשפט אמת בפי וגבורה לדבר ולא אפחד מהקצינים והראשים, כי יאמן דברי ולא אבוש.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 3:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:9:1)
-
-
-שמעו המתעבים, משפט - שאדבר. וכל מלה ישרה שיצאה מפי יעקשו, או פירושו שיעשו עולה לכל.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 3:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:10:1)
-
-
-בונה - כל אחד מהנזכרים אחרי כן הוא בונה ציון, בגזלו בית עני והנה פירש זה הטעם.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 3:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:1)
-
-
-ראשיה - הם ראשי ירושלם הם המלכים.
-
-
-###### Ibn Ezra on Micah 3:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:2)
-
-
-בשוחד ישפוטו וכהניה במחיר - שיקחו.
-
-
-###### Ibn Ezra on Micah 3:11:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:3)
-
-
-ונביאיה - הם נביאי השקר בעבור כסף שיתנו להם. יקסומו - ומלת קסם ישמעאל כמו חותך שככה יהיה וקרוב אליה גוזרים, והנה קוסם קסמים שם כולל למלאכות הנזכרות אחר כן.
-
-
-###### Ibn Ezra on Micah 3:11:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:11:4)
-
-
-וטעם הלא השם בקרבנו, כמו: היכל ה' היכל ה':
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 3:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:12:1)
-
-
-לכן ציון שדה - תשוב כשדה, שתחרש, נו"ן עיין כמו נו"ן קץ הימין בחיין חטין.
-
-
-###### Ibn Ezra on Micah 3:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/3:12:2)
-
-
-והר הבית - ששם כבוד השם, יהיה לבמות יער.
-
-
-
-## Chapter 4
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 4:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:1:1)
-
-
-והיה - אין ספק כי זאת הנבואה לעתיד, על כן אמר: באחרית הימים. והטעם: בעבור שהזכיר למעלה כי הר הבית יהיה לבמות יער, שב לנחם ישראל כי עוד ישוב כבוד הבית, וידוע כי הר הבית איננו גבוה והנה הטעם שיצא שמו עד למרחוק, ומכל הפאות ישובו אליו במנחות, כאילו יהיה בראש כל ההרים, ויהיה נשא מגבעות, עד שיראוהו כל יושבי הארץ.
-
-
-###### Ibn Ezra on Micah 4:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:1:2)
-
-
-ונהרו - ירוצו מגזרת נהר, כי הוא רץ לעולם.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 4:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:1)
-
-
-והלכו, ואמרו - אלה לאלה.
-
-
-###### Ibn Ezra on Micah 4:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:2)
-
-
-נעלה - לגודל מעלתו.
-
-
-###### Ibn Ezra on Micah 4:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:2:3)
-
-
-כי מציון תצא תורה - לכל הגוים כאשר הוא כתוב לקרא כולם בשם ה' ולעבדו שכם אחד.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 4:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:3:1)
-
-
-ושפט - השופט הוא המשיח. ויפת אמר: השם הנכבד ודבר ה'. ואחרים אמרו: אנשי ירושלם, כאילו אמר ושפט עמה ועד היום לא עבר דור שלא היתה בו מלחמה, ואם שקט מקום זה לא שקט אחר, והכתוב אמר: ולא ישא גוי אל גוי חרב ולא ילמדו עוד מלחמה.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 4:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:4:1)
-
-
-וישבו - כל אנשי העולם.
-
-
-###### Ibn Ezra on Micah 4:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:4:2)
-
-
-כי פי השם דבר – זה ואמת הוא בלי ספק.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 4:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:5:1)
-
-
-כי - אלה דברי הנביא מוכיח ישראל ומנחם אותם, אם הבית חרב לא נניח תורת אלהינו שהבטיחנו והשמיענו כזאת, או הטעם צאת ישראל מהגלות, על כן מלת: ואנחנו נלך והוא הטעם, כי בהבנות הבית אז יביאו הגוים את ישראל המפוזרים מנחה לה' ובהליכתם ילכו איש בשם אלהיו, עד שיורום אנשי בית המקדש, על כן אחריו.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 4:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:6:1)
-
-
-ביום, הצולעה - מישראל שלא תוכל ללכת במהרה וככה: הנדחה.
-
-
-###### Ibn Ezra on Micah 4:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:6:2)
-
-
-ואשר הרעותי - להם ששמתיה לחרפה בגוים.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 4:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:7:1)
-
-
-ושמתי, והנהלאה - שהיתה רחוקה מהלאה לארצם, אז ימלוך השם לבדו עליהם, מגזרת הלאה ולא מתלאה, כי תלאה שורשו תלא.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 4:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:1)
-
-
-ואתה - אמר יפת: מגדל דוד. והנכון: ירושלם, שהוא כמגדל לעדר שהם ישראל.
-
-
-###### Ibn Ezra on Micah 4:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:2)
-
-
-עופל - כמו: עופל ובחן. ויש אומרים: כי כמוהו ויעפילו עלו לעופל גבוה וככה כתוב: לעלות אל ראש ההר - הגביהו עצמם לעלות.
-
-
-###### Ibn Ezra on Micah 4:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:8:3)
-
-
-עדיך תאתה - וזאת המלה דבוקה עם ובאה. והטעם: הממשלה. וכמוהו: כלו תפילות דוד בן ישי, שאף על פי שמלת תפלות היא באתנח, דבוקה היא למלת דוד וככה זה.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 4:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:9:1)
-
-
-עתה למה תריעי ריע - תרימי צעקה ותגביהי קול כתרועה, כמו: וישמע יהושע את קול העם ברעה והנה הרע נופל על ענות גבורה ועל חלושה גם זה תריעי ריע נופל על לשון צעקה ובכי.
-
-
-###### Ibn Ezra on Micah 4:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:9:2)
-
-
-המלך אין בך - הטעם: למה תצעקי כאילו אין לך מושיע ויועץ, ובעבור זה החזיקך חיל כיולדה, הלא השם מלכך ויועצך האומר לך אל תצעקי, כי אם חולי וגוחי, מלשון כי חלה וגם ילדה, כי אם עתה תצאי והלכת בגלות ובאת עד בבל, שם תנצלי, שם יגאלך - מלכך ויועצך הוא השם.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 4:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:1)
-
-
-חולי - בעבור שהזכיר חיל כיולדה, אמר: חולי וגוחי הוציא הולד, כמו: כי אתה גוחי מבטן.
-
-
-###### Ibn Ezra on Micah 4:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:2)
-
-
-מקריה - היא ירושלם וכל הקריות סביבותיה. והטעם: היישוב.
-
-
-###### Ibn Ezra on Micah 4:10:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:3)
-
-
-ושכנת בשדה - בלכתך בגולה.
-
-
-###### Ibn Ezra on Micah 4:10:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:10:4)
-
-
-ובאת עד בבל - גלות נבוכדנצר שם אגאלך.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 4:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:11:1)
-
-
-ועתה - דעת מפרשים רבים: כי זה לעתיד בימי המשיח, והעד: ואתה בית לחם אפרתה. ור' משה הכהן אמר: כי ידבר על בית שני והמושל הוא זרובבל, וטעם קומי ודושי כמו: מי אתה הר הגדול, כי זרובבל היה מבני יכניה וכתוב עליו: ומושל על כסאו.
-
-
-###### Ibn Ezra on Micah 4:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:11:2)
-
-
-תחנף - כמו הארץ החנפה לא תוכל לסבול.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 4:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:12:1)
-
-
-והמה - לא מצאנו זאת המלחמה מתי היתה, כי איך זה כתוב, על כן הוא לעתיד, כמו: הנה יום בא לה'.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 4:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:13:1)
-
-
-קומי, קרנך אשים ברזל - דרך משל, כי העמים כעמיר בגרן.
-
-
-###### Ibn Ezra on Micah 4:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:13:2)
-
-
-בצעם - כמו בצע. והטעם כמו הונם, כי הוא כפל המלה.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Micah 4:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/4:14:1)
-
-
-עתה תתגודדי בת גדוד - דרך צחות. והטעם קהלת הגדוד ששם המצור על ירושלם והיו בארצם מכים שופט ישראל. והנכון בעיני: כי שופט ישראל הוא המשיח או זרובבל, על כן אחריו: ואתה בית לחם אפרתה והכתוב דבר כפי מחשבתם, כדרך יחלקו בגדי להם וכתב על בלק וילחם בישראל, בעבור שאמר: אולי אוכל להלחם בו והוא לא נלחם רק כפי מחשבתו דבר הכתוב, כדרך שאמר: אולי אוכל להלחם בו וככה האנשים רדפו אחריהם עד הירדן, ועדיין המרגלים ביריחו.
-
-
-
-## Chapter 5
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 5:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:1)
-
-
-ואתה - חבר השני שמות אפרת היא בית לחם, כמו: ולא עשו עם בית ירובעל גדעון.
-
-
-###### Ibn Ezra on Micah 5:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:2)
-
-
-וטעם צעיר – שהיא קטנה.
-
-
-###### Ibn Ezra on Micah 5:1:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:1:3)
-
-
-ממך - כל זה בעבור דוד שהוא ראש המלוכה, על כן ומוצאותיו מקדם - על דוד, והנה ידבר עם בית לחם אפרתה, כי מבני בניך הראשונים, יבא מושיע לישראל.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 5:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:2:1)
-
-
-לכן - יתן השם ישראל שיעמדו בצרה בעת יולדה, עד שיתחבר זה המושל וקרוביו עם בני ישראל. ויפת אמר: כי יתנם המשיח והטעם יניחם, כדרך: על כן לא נתתיך.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 5:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:3:1)
-
-
-ועמד ורעה - יהיה רועה ישראל, בעוז השם וישבו לבטח.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 5:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:4:1)
-
-
-והיה זה שלום - לא יפחד אנוש מאשור אם יבא בארצנו. ועוד: הקמונו עליו - והטעם אם רצה אשור לבוא בארצנו יקומו שרי זה המושל רבים.
-
-
-###### Ibn Ezra on Micah 5:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:4:2)
-
-
-שבעה - גם שמנה, כדרך: תן חלק לשבעה וגם לשמונה והטעם כפול, כי נסיכים כמו רועים, והנה אינה חמשה עשר.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 5:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:1)
-
-
-ורעו - דרך משל, כי ימלכו עליכם בחזקה.
-
-
-###### Ibn Ezra on Micah 5:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:2)
-
-
-וארץ נמרוד - היא בבל.
-
-
-###### Ibn Ezra on Micah 5:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:5:3)
-
-
-בפתחיה - על החרב, כמו והמה פתיחות. יש אומרים: בפתחי הארץ והנה יצילו מאשור.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 5:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:6:1)
-
-
-והיה שארית יעקב - אותם שלא יכלו, שהתחברו עם בית הלחמים, כי יהיה מקומם רחוק כי עודם בגלות.
-
-
-###### Ibn Ezra on Micah 5:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:6:2)
-
-
-כטל מאת ה' - והטעם שיבטחו על השם לבדו ולא על מלכי הגוים שהם בארצם, כמו הטל שאינה ברשות אדם רק ביד השם, או ילמד ישראל העמים לקרוא בשם ה' ויהיו בקרבם, כדרך: אהיה כטל לישראל, וכל גוי לא יקוה לאיש.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 5:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:7:1)
-
-
-והיה - ברצותם לבוא בבית המקדש.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 5:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:8:1)
-
-
-תרם - גבורתם תראה על הכל והאויבים השם יכריתם.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 5:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:9:1)
-
-
-והיה והכרתי סוסיך - לעשות מלחמה, כי אין צורך.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 5:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:10:1)
-
-
-והכרתי ערי ארצך - מוקפות החומה, כי לולי פחד אויב טוב לאדם לשבת בפרזות שהאויר רחב. והטעם: שיהיה שלום בארץ ואין צורך למבצרים.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 5:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:11:1)
-
-
-והכרתי כשפים - מעשה התולדות, כי מן התולדות יבאו הכשפים.
-
-
-###### Ibn Ezra on Micah 5:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:11:2)
-
-
-ומעוננים - מסתכלים בעננים לדעת העתידות.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 5:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:12:1)
-
-
-והכרתי פסיליך - עץ ואבן:
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 5:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/5:13:1)
-
-
-ונתשתי - והשמדתי. הערים שהיו האשרים בהם שלא יזכרו. ורבי מרינוס אמר: כי עריך, כמו: ויהי ערך.
-
-
-
-## Chapter 6
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 6:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:1:1)
-
-
-שמעו - ידבר עם ישראל בעד השם. וככה אמר לי: קום ריב - עם ישראל בהרים.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 6:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:2:1)
-
-
-שמעו - הטעם: כמו האזינו, בעבור היותם עומדים. וככה: כי היא שמעה.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 6:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:3:1)
-
-
-עמי - מה הרעותי לך ומה הלאיתיך. הטעם: מה דבר בקשתי מאתך שתלאה לעשותו?!
-
-
-###### Ibn Ezra on Micah 6:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:3:2)
-
-
-ענה בי - העד בי.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 6:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:4:1)
-
-
-כי - רק טובה רבה עשיתי לך אשר העליתיך והוצאתיך על ידי אדם שתוכל לדבר עמו ולומר לו כל צרכיך, ושיודיעך דרכי, והם: משה - שבא אל פרעה ואהרן - שהתנבא על ישראל לפני בא משה, ומרים - שהתנבאה לנשים. גם התורה נתנה על יד משה ואהרן שהיה לו לפה ושניהם למדו המצות לאנשים ומרים לנשים, אשר דבר השם עמו פנים אל פנים, כאשר ידבר איש אל רעהו פה אל פה ולא בחלום במראה ולא בחידות והיא טובה גדולה ונפלאה, כי הדברים ברורים כאב לבנו ורב לתלמידו.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 6:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:1)
-
-
-עמי - הזכיר החסד שעשה השם עם ישראל על דבר עצת בלעם כשיעץ להשמיד הכל.
-
-
-###### Ibn Ezra on Micah 6:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:2)
-
-
-וטעם: ומה ענה אותו – שלא הנחתי בלעם לקללכם וציויתיו והתנבא כי נתתי עליו רוחי בעבור כבודכם. וכתוב הוא וכל אשר ענה אותו, שבירך אתכם. ויהושע אמר: בדבר בלעם ואציל אתכם מידו.
-
-
-###### Ibn Ezra on Micah 6:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:5:3)
-
-
-וטעם מן השטים - כי לא היה בין השטים שחטאו שם ישראל ובין הגלגל, רק מעט דרך ומעבר הירדן והזכיר הגלגל - כי הוא תחלת ארץ ישראל. והנה הטעם כאשר הייתם קרובים להכנס אל הארץ, אז חטאתם חטאה גדולה שהייתם כולכם בני מות וחמלתי עליכם ובאתם אל הארץ ועזרתי אתכם וכל זה עשיתי, אולי תכירו הטוב שעשיתי לכם וזהו: למען דעת צדקות ה'.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 6:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:6:1)
-
-
-במה - ואם כל אחד מכם יאמר במה אתרצה אל אלהי שעשה עם אבותי זה החסד, וזהו הטעם במה אקדם ומלת אכף מפעלי הכפל כדרך אשתחוה, כמנהג המביא מנחה לאדוניו.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 6:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:7:1)
-
-
-הירצה - אם אוכל להקריב לו פרים רבים, כי רצונו באלפים רבים ושמן לקרבן רבבות נחלים, או אם ארצה אתן לו בכורי, בעבור פשעי שיסלח לי והטעם שאקריבנו לפניו, שאין לי במה אתרצה כי אם בבהמות או בבני.
-
-
-###### Ibn Ezra on Micah 6:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:7:2)
-
-
-פרי בטני - הטעם כפול ובי"ת ברבבות ישרת בעבור שנים אחריו וככה הוא האתן בכורי בפשעי פרי בטני, בעבור חטאת נפשי, כמו: ויעבד ישראל באשה.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 6:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:8:1)
-
-
-הגיד - זאת היא תשובת הנביא ככה הגיד לך - אתה האדם האומר במה אקדם ה' מה טוב בעיניו שתעשה והוא איננו מבקש אילים ולא בנך, רק עשות משפט, שלא תעשה עול בעמיתך ולא תוננו בדיבור או בהון רק תעשה חסד עמו בכל יכולתך והצנע לכתך עם השם לבדו, שתלך בדרכיו בתם לבב הפך קשי עורף.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 6:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:1)
-
-
-קול - בעבור שהזכיר שתעשה משפט החל להוכיח ישראל על שאינם עושים משפט במשקל במדה, וטעם לעיר שומרון או לירושלם.
-
-
-###### Ibn Ezra on Micah 6:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:2)
-
-
-ותושיה - חסר איש כמו ואני תפלה ויראה בלב זה השם הקורא וכן הוא ואיש תושיה יראה, וידע השם הנזכר. ויפת אמר: כי ה"א תחת יו"ד והטעם כי תושיה ילמדו יראי השם וזהו הבל.
-
-
-###### Ibn Ezra on Micah 6:9:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:9:3)
-
-
-שמעו מטה - שיביא השם לייסר את המעוותים ודעו מי יעדה ולא יאחר ומטה לשון נקבה, גם זכר ושמות רבות ככה.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 6:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:10:1)
-
-
-עוד האש - הנכבד בעיר עודהו מחזיק ברשעתו אחר ששמע קול הקריאה, יש בביתו כבית רשע איפת אוצרות רשע, ממון שקבץ ברשע ובאיפת רזון חסרה שהיא זעומה לשם ולא יאמר בלבו איננו ירא מלפני השם, שיאמר בלבו האזכה במאזני רשע.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 6:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:12:1)
-
-
-אשר עשיריה - עיר הנזכרת לעיר יקרא.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 6:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:13:1)
-
-
-וגם - הטעם מדבר אל האיש הנזכר, עוד האיש לכל אחד מעשירי העיר, אם אתה עשית חמס והחלית לבב עשוקים, גם אני החליתיך עת הכיתיך והשממתיך.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Micah 6:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:14:1)
-
-
-אתה, וישחך - שם דבר כמו: וישעך תתן לנו. והטעם: הפך גאותך.
-
-
-###### Ibn Ezra on Micah 6:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:14:2)
-
-
-ותסג - אשתך והסמ"ך כשי"ן תשיג אל הריון ולא תלד את כל זה בעבור החמס שעשיתם איש לרעהו, העשיר לעני.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Micah 6:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:1)
-
-
-וישתמר - כל אחת מחוקות עמרי.
-
-
-###### Ibn Ezra on Micah 6:16:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:2)
-
-
-וכל מעשה בית אחאב - הם המשתמרים וחוקותי לא ישתמרו.
-
-
-###### Ibn Ezra on Micah 6:16:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/6:16:3)
-
-
-וטעם: וחרפת עמי – מה שהייתם מחרפים עובדי השם תשאו הגמול, או הטעם חרפת עמי תשאו עליכם, כדרך: וחרפה לא נשא על קרובו.
-
-
-
-## Chapter 7
-
-
-### Verse 1
-
-###### Ibn Ezra on Micah 7:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:1:1)
-
-
-אללי - דבר הנביא על לשון המשכיל בעת ההוא, והוא עמי הנזכר.
-
-
-###### Ibn Ezra on Micah 7:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:1:2)
-
-
-כאספי קיץ - כמו: קדשי, מה שיאספו הדלים מהפרי הנמשך וזה דרך משל כאין צדיק.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Micah 7:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:2:1)
-
-
-אבד, חרם - כמו רשת משטח חרמים.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Micah 7:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:3:1)
-
-
-על - אמר רבי מרינוס: ותהי להם הלבנה לאבן תחת אבן וככה על הרע כפים תחת היטיב.
-
-
-###### Ibn Ezra on Micah 7:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:3:2)
-
-
-מלת ויעבתוה – מגזרת עבותים.והטעם: אם הגדול יחל לדבר הות מלבו הות כמו הוות בקרבה יעבתוה השומעים. והטעם: יוסיפו עליהם.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Micah 7:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:1)
-
-
-טובם - תואר, כמו: מעל פני מתו, שהוא סמוך והוא פועל עומד.
-
-
-###### Ibn Ezra on Micah 7:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:2)
-
-
-ישר ממסוכה - קשה יותר ממשוכת חדק, והסמ"ך כשי"ן.
-
-
-###### Ibn Ezra on Micah 7:4:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:3)
-
-
-וטעם יום מצפיך – הנה בא היום שמצפיך קוראים פקדתך באה עתה תהיה מהרה.
-
-
-###### Ibn Ezra on Micah 7:4:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:4:4)
-
-
-מבוכתם - מבוכה שלהם, והמ"ם שב אל השר והשופט והגדול.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Micah 7:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:5:1)
-
-
-אל - יזהיר הנביא אנשי אותו הדור. אמר יפת: אל תבטחו בגדול. ולפי דעתי: כי לנשים ידבר אל תבטחו באלוף נעוריה, כי יזהיר האלוף משוכבת חיקך.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Micah 7:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:6:1)
-
-
-כי בן מנבל אב - פועל קודם, כמו: ורב יעבד צעיר.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Micah 7:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:7:1)
-
-
-ואני - דברי הנביא על לשון המשכיל, או על לשון ישראל.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Micah 7:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:8:1)
-
-
-אל - אם ישראל הלכו בגלות עוד יקומו מנפילתם, אך יש עליהם לסבול בעבור כי חטאו ויודו.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Micah 7:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:9:1)
-
-
-זעף, יריב ריבי - מהגוים.
-
-
-###### Ibn Ezra on Micah 7:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:9:2)
-
-
-יוציאני לאור - הפך כי אשב בחשך. וטעם אראה כאשר יאור לבי, אז אבין כי צדיק השם על כל הבא עלי, או אראה בצדקתו שיקח נקמתי מאויבתי.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Micah 7:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:10:1)
-
-
-ותרא, איו ה' - איה הוא.
-
-
-###### Ibn Ezra on Micah 7:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:10:2)
-
-
-תראינה - שתהיה מרמס.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Micah 7:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:11:1)
-
-
-יום - כאשר יבא יום שהשם יבנה גדריך, אז ירחק חק המס, שהיית נותנת.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Micah 7:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:12:1)
-
-
-יום, ועדיך יבא - אתה. כל גוי שוכן למני אשור ועד נהר פרת. ורבי ישועה אמר: וים מים - שמערב ארץ ישראל תחרב, מפאת ים והר פלוני שהיה כולו יישוב, שב כמו הר. ולפי דעתי: כי מלת ועד נהר מושכת אחרת ועד ים מים והר ועד ההר והנה ים מים כמו הים הקדמוני והים האחרון וכן הר דרומי אל צפוני:
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Micah 7:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:13:1)
-
-
-והיתה - ביום ההוא.
-
-
-###### Ibn Ezra on Micah 7:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:13:2)
-
-
-מפרי מעלליהם - שהרעו לישראל.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Micah 7:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:14:1)
-
-
-רעה - תפלת הנביא בהיות הארץ שממה, שירעה עמו בשבטו וישכנהו לבדד כיער בתוך כרמל.
-
-
-###### Ibn Ezra on Micah 7:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:14:2)
-
-
-וירעו בשן – מעבר לירדן מזרחה, והתשובה אמר השם לנביא.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Micah 7:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:15:1)
-
-
-כימי צאתך - והטעם: כימי צאת אבותיך מארץ מצרים.
-
-
-###### Ibn Ezra on Micah 7:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:15:2)
-
-
-אראנו נפלאות - הטעם עמי, כאשר הזכיר עמך.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Micah 7:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:16:1)
-
-
-יראו - דברי השם, אז יהיה כן.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Micah 7:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:1)
-
-
-ילחכו - להשתחות לישראל.
-
-
-###### Ibn Ezra on Micah 7:17:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:2)
-
-
-כזוחלי - הרמשים שיפחדו בני אדם מהם, כדרך האמים מגזרת זחלתי ואירא.
-
-
-###### Ibn Ezra on Micah 7:17:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:17:3)
-
-
-ממסגרותיהם - הם ארמוניהם.
-
-
-
-### Verse 18
-
-###### Ibn Ezra on Micah 7:18:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:18:1)
-
-
-מי - אז יאמרו הגוים, או ידבר על לשון אנשי הגלות המבקשים ה' לסלוח להם, אין אל שיעשה טוב לנחלתו כמוך.
-
-
-
-### Verse 19
-
-###### Ibn Ezra on Micah 7:19:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:19:1)
-
-
-ישוב - מלת הוא משרת אחרת והוא ישוב ירחמנו.
-
-
-###### Ibn Ezra on Micah 7:19:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:19:2)
-
-
-וטעם יכבוש הפוך דברי עונות גברו מני, שלא ימשלו בנו עוד ומ"ם חטאתם שבה אל שארית נחלתו והוא הזכיר עון ופשע וחטאת.
-
-
-
-### Verse 20
-
-###### Ibn Ezra on Micah 7:20:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Micah/r/7:20:1)
-
-
-תתן - יעקב הוא אבינו לכולנו לבדנו, כי לא יתערבו גוים אחרים עמנו, על כן כתוב אלהי ישראל אבינו לכולנו ולא הזכיר יצחק, כי גם הוא אבי אדום, ובעבור כי אברהם החל לקרא בשם השם הפך אבותיו הקרובים אליו, והשם כרת עמו ברית בתחלה, על כן הזכיר לאברהם ולא הוצרך להזכיר יצחק והטעם תתן אמתך ליעקב ומה היא אשר נשבעת לאבותינו מימי קדם.
-
-
-
----
-
-# Ibn Ezra on Jonah
-
-אבן עזרא על יונה
-
-Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah)
-
-פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
-
-12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
-
-Sections: Chapter-Verse-Comment
-
-Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Ibn Ezra on Jonah -- Daat (Segments: 75, License: Public Domain)
-
-Version (En): Sefaria Community Translation (Segments: 23)
-
-
-## Chapter 1
-
-
-### Verse 1
-
-###### Ibn Ezra on Jonah 1:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:1:1)
-
-
-זה הנביא התנבא על ירבעם בן יואש. וכן כתיב הוא: אשר דבר ה' ביד עבדו יונה בן אמתי אשר מגת החפר. יש לתמוה איך יעלה על לב חכם שידע השם ומעשיו, שיחשוב לברוח מפניו והוא בידו והכל מלא כבודו, ואיך יתנבא מורה פי השם והוא כתוב כי הוא הנביא?! והגאון אמר: כי הלך אל נינוה וקרא עליה, ולא הזכיר זה הכתוב, כמו: קראן לו ויאכל לחם. ואני אומר: כי אין זה כמו זה, כי אין טעם להזכיר אם אכל אם לא אכל אם לא קראו לו, רק פגע בו ודבר עמו. ועוד: אם יונה מלא דבר השם למה היה בורח, והוא אמר: על קדמתי לברוח תרשישה?! ועתה הנה ראינו שלא היה משה רוצה ללכת בשליחות השם, להוציא עמו ואף כי יונה שילך להשיב אל נינוה. וככה אמרו חכמינו: שתבע כבוד הבן. ועתה ארמוז לך סוד: יש עושה חרוזים בתולדתו בלי למוד, ויש שהוא צריך לימוד, וכאשר יקבל ככה יוכל שלא לקבל, ונקל הוא האחרון מן הראשון וכל הנביאים לבד ממשה, אחר עבור כבוד השם על פניו נבואתם כולם במראות הם, גם בחלום על כן אמרתי על אברהם אבינו בנבואה, על נסיון האלהים ולקח המאכלת, ואזנו נוטה לשמוע מהרה וכאשר חיפשתי בכל המקרא לא מצאתי מלת בריחה, רק דביקה.
-
-
-###### Ibn Ezra on Jonah 1:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:1:2)
-
-
-על מלת פני – כמו: ומפניך אברח, ויברח יפתח מפני אחיו. והנה לא מצאתי בנבואה, יונה שברח מפני השם רק מלפני השם. וכתוב: חי ה' אשר עמדתי לפניו. והנה כל זמן שהוא מקבל, הוא מלפני לפני השם, וככה: ויצא קין מלפני ה' על כן אחריו: ומפניך אני אסתר כי פני האדמה לפני ה'. ועוד כתוב: לבוא בנקרת הצורים ובנקיקי הסלעים, מפני פחד ה', וכתב: לבוא עמהם תרשישה מלפני ה', והמשכילים יבינו.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Jonah 1:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:2:1)
-
-
-קום, נינוה - בית מלכות אשור והיא היום חריבה. וחכמי ישראל בארץ יון אומרים: כי היא הנקראת אורטי"ה ואנכי לא ידעתי, ועתה לא ציוהו שיאמר: עוד ארבעים יום, רק כי עלתה רעתם לפני. והמפרש: כי פחד שיקרא נביא שקר בהנחם השם מהרעה לא דבר נכונה, כי זאת הטעם לא אמר לו רק בפעם השנית, כי שם כתוב: את הקריאה אשר אני דובר אליך והוא עוד מ' יום. ועוד: איך ימרה הנביא פי השם בעבור פחדו שיקראוהו אנשי נינוה נביא השקר, ומה יזיקהו זה, כי לא ידור עמהם?! ועוד: כי אנשי נינוה לא היו טפשים, כי למה שלח ה' נבואה עליהם רק שישובו אל השם, ואם לא ישובו תתקיים הגזירה עליהם ולולי שידעו זה האמת, שאם ישובו אל השם ינחם על הרעה והנה איך יקראוהו נביא השקר?! והנכון מה שאמרו קדמונינו ז"ל: כי חרה לו שימלטו בעבור ישראל. והנה מצאנו כתוב: היתה עיר גדולה לאלהים שהיו יראים השם מקדם. והמפרש: כי היתה עיר גדולה ויקרה בעיני השם להשחיתה, אין זה דרך הלשון, כי כתוב: תגדל נפשי בעיני השם ולא לשם, והנה כתוב לאלהים, וכתיב: כל הגוים כאין נגדו, ולא יחוש אם הם רבים, ופירוש לאלהים, כי היו יראים השם הימים הקדמונים, רק עתה בימי יונה החלו לעשות רע, ולולי זה שהיו בתחילה אנשי השם לא היה שולח נביאו אליהם. והנה ראינו ששב תשובה גמורה אין כמוה ולא תמצא כתוב ששברו מזבחות בעלים, או גדעו פסילים והנה מזה נלמוד שלא היו עכו"ם.
-
-
-Nineveh - the royal seat of Assyria, which is a ruin today. And the sages of Israel in Greece say that it is the city called Ortei [Ortygia, Sicily?], but I do not know. Note that God did not command Jonah to say "In forty days..." only that "their evil has come before Me." And those who explain that Jonah feared that he would be called a false prophet - by God forgiving them their evil - are incorrect, because God did not say this reason until the second time, where it says: 'the proclamation that I speak to you," - and that is when God says it will be forty days. Moreover, how could a prophet rebel against God's command out of his fear that the people of Nineveh would call him a false prophet? How would that harm him? Would he dwell among them? Further, the people of Nineveh weren't stupid. Why would God send a prophet to them for them to repent, and if they refused, the decree against them would be fulfilled - if they knew that this was so, that if they repent, God would forgive their evil - why would they then call Jonah a false prophet?! Our sages of blessed memory were correct when they said that Jonah was distressed, for Israel's sake, that the people of Nineveh would escape [their fate]. [...] The people of Nineveh had once been God-fearing, and had only begun to do evil in Jonah's time. And were it not that they used to be God-fearing, God would not have sent a prophet to them. We see that they did a complete, even unparalleled teshuvah, and we do not find any text that says they tore down their altars to Baal or their idols. And so we learn that they were not idolaters.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Jonah 1:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:3:1)
-
-
-ויקם, וירד יפו - אמר הגאון: כי תרשישה תרסוס. ורבי מבשר אומר: שהוא עיר תונ"ס באפריקי.
-
-
-He went and fled to Jaffa: The gaon said that Tarshish is Tarsus. But Rabbi Mevaser says that it is Tunis in Africa.
-
-
-###### Ibn Ezra on Jonah 1:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:3:2)
-
-
-ויתן שכרה - לא כל שכרה רק מה שהוא חייב ליתן בחלקו.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Jonah 1:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:4:1)
-
-
-וה' הטיל - השליך דרך משל, והטעם שהשליכו מהיבשה, על כן לא יכלו להשיב אל היבשה כי לא היה זה רק במקום התחברות הים עם הנהר, והוא סמוך אל היבשה, כי לעולם הוא קשה על הספינות. והעד שככה היה, שאמר: ותשליכני מצולה בלב ימים נהר יסובבני.
-
-
-###### Ibn Ezra on Jonah 1:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:4:2)
-
-
-והאניה חשבה - כמו: ארץ כי תחטא לי.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Jonah 1:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:1)
-
-
-ויראו המלחים - יועצי הספינה, כמו: מלחיך וחובליך. ויפת אמר: כי מלח היו מוליכים.
-
-
-###### Ibn Ezra on Jonah 1:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:2)
-
-
-אל ירכתי הספינה - אל אחת ירכתי הספינה, כמו: ויקבר בערי גלעד.
-
-
-###### Ibn Ezra on Jonah 1:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:5:3)
-
-
-וישכב וירדם - מצער הים ומזעפו, אולי לא נכנס קודם זה בספינה.
-
-
-He lay down and slept - from seasickness, and perhaps this was his first time on a ship.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Jonah 1:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:6:1)
-
-
-ויקרב רב החובל - הגדול, שהיו חובלים הוא מרימי החבלים חבלי התורן. ורבי משה אמר: מגזרת תחבולות.
-
-
-###### Ibn Ezra on Jonah 1:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:6:2)
-
-
-יתעשת - כמו: אבדו עשתונותיו וכמוהו: עשתי עשר, בעבור שזה המספר הוא, כמו שנים חשבונות כלל ופרט, וכמוהו: אלהים יחשוב לי.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Jonah 1:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:7:1)
-
-
-ויאמרו - יש אומרים: כי היו שם ספינות אחרות ויוכלו לצאת וזאת לבדה בצרה, על כן אמרו: לכו ונפילה גורלות.
-
-
-###### Ibn Ezra on Jonah 1:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:7:2)
-
-
-בשלמי - בעבור מי וכמוהו על השל.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Jonah 1:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:8:1)
-
-
-ויאמרו - המפרש: שבקשו לדעת מאי זה עם הוא, ומאי זה הארץ, שמא נגזר עליהם מהשמים מות, לא דבר נכונה, כי אם גזר השם על עם, אם לא היה בעיר אחד מהם שנגזר עליו, רק במקום אחר עם אחרים, למה יפחדו האחרים, כאילו יתערבו על שגזר עליו לבדו למות. ומנהג רוב האדם לחיות ממלאכתם ומלאכת האדם תורה על דברו, ולמה נכנס ללכת למקום אחד, ויש ארצות שרוב אנשיה טובים וככה היום ידוע.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Jonah 1:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:9:1)
-
-
-ויאמר - השיב להם על האחרון שהוא מבני עבר הנקראים שהם על אמונת עבר הראשון, שהוא אבי כל בני עבר, ואין לו יראה רק מהשם שברח מלפניו, והזכיר השמים והארץ והים, והטעם כי אדע כי הוא עושה ועל הכל ימשול.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Jonah 1:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:10:1)
-
-
-וייראו - כנגד שאמר אני ירא. ויאמרו לו: מה זאת והטעם איך עשית זה לברוח מלפני השם, כי הוא גילה סודו להם.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Jonah 1:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:11:1)
-
-
-ויאמרו, מה נעשה - והטעם: תן לנו עצה מה נעשה.
-
-
-###### Ibn Ezra on Jonah 1:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:11:2)
-
-
-וישתוק הים - כמו: וישמחו וישתקו.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Jonah 1:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:12:1)
-
-
-ויאמר - מתאוה ומבקש למות ולא תשוב נינוה לשם, ולא היה אומר להם ככה, לולי ששמע מפיהם כי ישליכוהו.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Jonah 1:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:13:1)
-
-
-ויחתרו - פירושו וכבר חתרו.
-
-
-###### Ibn Ezra on Jonah 1:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:13:2)
-
-
-ומלת ויחתרו – בעבור שבעלי המשוטות דומים לחותרים.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Jonah 1:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:1)
-
-
-ויקראו - האמינו כולם בשם הנכבד ושבו לקרא אליו.
-
-
-###### Ibn Ezra on Jonah 1:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:2)
-
-
-בנפש - בעבור כמו: ויעבד יעקב ברחל.
-
-
-###### Ibn Ezra on Jonah 1:14:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:14:3)
-
-
-כאשר חפצת - שהתברר להם, כי בעבורו הים סוער.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Jonah 1:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:15:1)
-
-
-וישאו, מזעפו - דרך משל, כמו: זועפים.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Jonah 1:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/1:16:1)
-
-
-וייראו, ויזבחו - אחרי צאתם.
-
-
-
-## Chapter 2
-
-
-### Verse 1
-
-###### Ibn Ezra on Jonah 2:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:1:1)
-
-
-וימן - כמו זמון.
-
-
-###### Ibn Ezra on Jonah 2:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:1:2)
-
-
-ויהי יונה - אין כח באדם לחיות במעי הדגה כפי שעה, ואף כי זה המספר רק במעשה נס.
-
-
-and Jonah remained: no one can survive in the belly of a fish even for an hour, so if this is the duration, it must have been a miracle.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Jonah 2:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:2:1)
-
-
-ויתפלל - המפרשים רצו לפרש חדוש והוציאו הכתוב מפשוטו, כי יונה לא התפלל רק אחרי צאתו אל היבשה, בעבור שמצאו ממעי ולא אמר במעי, והלא ראו שם כתוב מבטן שועתי וככה ממעמקים קראתיך ה'. ועוד: כי מלת שועתי, לאות כי התפלל ושוע אל השם טרם שיקיאנו הדג, וככה: ותבא אליך תפילתי. והנה למה לא היה כתוב ויתפלל יונה אחרי צאתו ממעי הדגה?! ועוד: כי אחר תפלתו כתוב: ויאמר ה' לדג והביאם בצרה הזאת, בעבור ותעל משחת ותבוא אליך תפלתי. ועתה שים לבך וראה כל תפילת נביא וברכתו היא ברוח נבואה. ויעקב אמר: לקחתי מיד האמורי, כי דבר שנגזר להיות ידבר לשון עבר. וככה: ויט שכמו לסבול, דרך כוכב מיעקב, וישמן ישורון ויבעט, וירא ה' וינאץ, וישכן ישראל בטח בדד. ובתפילת דוד בברחו: ויענני מהר קדשו סלה כי הכתוב אמר: בברחו ולא אמר ברחו, ובתפילתו אך אוסיף להביט אל היכל קדשך - שהוא השמים וה' בהיכל קדשו ורבים ככה. ושם כתוב: ישועתה לה' שהיה מקוה, כמו ישועתה לה' לבקש. ויש מי שאומר: כי דגה בלעה הדג ואין צורך, כי דגה ודג שם המין, כמו: צדק וצדקה.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Jonah 2:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:3:1)
-
-
-ויאמר שאול - מקום עמוק, הפך שמים שהוא מרום.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Jonah 2:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:4:1)
-
-
-ותשליכני, ימים - כמו: על יאוריהם. ויפת אמר: כי ים סוף מתערב עם ים יפו, וסוף כמו: ותשם בסוף, בעבור היותו קרוב.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Jonah 2:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:5:1)
-
-
-ואני, נגרשתי מנגד עיניך - הם השמים.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Jonah 2:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:6:1)
-
-
-אפפוני. עד נפש - עד הגיעה נפשי למות.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Jonah 2:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:1)
-
-
-לקצבי - מקומות שיכרתו שם ההרים מגזרת ויקצב עץ:
-
-
-###### Ibn Ezra on Jonah 2:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:2)
-
-
-והארץ - סגרה בריחיה בעדי - שלא אוכל לצאת להיות על הארץ.
-
-
-###### Ibn Ezra on Jonah 2:7:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:7:3)
-
-
-ותעל משחת חיי - דרך משל על נשמתו שהיא באמת חיתו.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Jonah 2:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:8:1)
-
-
-בהתעטף - כמו: כי יעטף.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Jonah 2:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:9:1)
-
-
-משמרים - פועל יוצא והטעם על אנשי הספינה שהיו קוראים אליו ויוכיח זה את זה.
-
-
-###### Ibn Ezra on Jonah 2:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:9:2)
-
-
-ומלת חסדם – שהיו חושבים כי חסד היו עושים, או פירושו כמו: חסד הוא.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Jonah 2:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:10:1)
-
-
-ואני, אשר נדרתי - במעי הדג.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Jonah 2:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/2:11:1)
-
-
-ויאמר - דרך משל שהכריחוהו לעשות חפץ השם.
-
-
-Commanded: this is a metaphor. God caused it to do God's will.
-
-
-
-## Chapter 3
-
-
-### Verse 1
-
-###### Ibn Ezra on Jonah 3:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:1:1)
-
-
-ויהי - פעם שנית.
-
-
-"And it was"- [for] a second time.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Jonah 3:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:2:1)
-
-
-קום - הוא יורה כי לא הלך דרך שתרחק נינוה, אם ישלחהו שנית ילך.
-
-
-"Get up"- He [God] is showing him [Yonah] that he did not go a way that distanced him from Nineveh [since the fish spat him out on the shore of Nineveh], [therefore] if He sends him a second time, he will go.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Jonah 3:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:3:1)
-
-
-ויקם - אמר רבי ישועה: כי הלכו אנשי הספינה אל נינוה והגידו דבר יונה, על כן האמינו ומלת לאלהים פירשתיה.
-
-
-"And he got up": Rabbi Yeshuah said that the sailors went to Nineveh and spoke about [or, spoke the message of] Yonah. This is why they believed him, and the word "to god" explains this [to be the case].
-
-
-###### Ibn Ezra on Jonah 3:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:3:2)
-
-
-מהלך שלשה ימים - וסביב המדינה והוא מהלך יום אחד, מן הקצה אל הקצה, או לא הלך לקרא רק מהלך יום אחד על כן.
-
-
-"a three-day walk"- [to walk] around the city is a one day, [if one is only traveling] from one end to the other [and not throughout the entire city, as we might assume Yonah did], or [maybe] he did not walk [three days into the city] to call out, [rather he] only [walked] one day's walk because of this.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Jonah 3:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:4:1)
-
-
-ויחל - יש אומרים:
-
-
-"And he started"- Some say:
-
-
-###### Ibn Ezra on Jonah 3:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:4:2)
-
-
-כי נהפכת – שנהפכה ממעשיה הרעים וזה דרש איננו נכון, רק הדבר, כמו: רגע אדבר.
-
-
-that "overturned" [means] that it would overturn [itself] from [doing] it's evil actions, and this interpretation is not correct; [rather] the [interpretation of the] matter is only like [the verse]: "For a moment I speak [of a nation to be destroyed and smashed...]" (Jeremiah 18:7)
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Jonah 3:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:5:1)
-
-
-ויאמינו - כמו: ויאמן העם.
-
-
-"And they believed"- [this case is] like [it says in the verse]: "and the people believed" (Shemot 4:31).
-
-
-###### Ibn Ezra on Jonah 3:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:5:2)
-
-
-והטעם: באלהים – בדבר אלהים.
-
-
-and the essence of [the meaning of the word]: "in God" is [that the believed] "in the word of God."
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Jonah 3:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:1)
-
-
-ויגע - זה לפני לבוש השקים.
-
-
-"And it reached"- this [was] before the donning of the sackcloth.
-
-
-###### Ibn Ezra on Jonah 3:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:2)
-
-
-ויעבר - הסיר.
-
-
-"And he took off"- [this word ויעבר means] remove.
-
-
-###### Ibn Ezra on Jonah 3:6:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:6:3)
-
-
-ויכס - בשרו שק, כי הוא פועל יוצא.
-
-
-"And he covered"- his flesh[himself] in sackcloth, [and this is not meant to be read that he simply "covered"], for this a transitive verb [which requires an object on which to act in the sentence, thus he covered himself].
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Jonah 3:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:7:1)
-
-
-ויזעק, מטעם - מעצתו ודעתו ושכלו, כמו בשנותו את טעמו.
-
-
-"And he cried" - [the understanding of this phrase stems] from the reasoning [that he screamed] from his counsel, knowledge, and intellect, like [it says in the verse] "[A Psalm of David,] when he changed his sanity [before Avimelech, and he drove him out and he left...]"(Tehillim 34:1).
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Jonah 3:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:8:1)
-
-
-ויתכסו, ויקראו - האדם מי שהוא בן דעת, או מי שהוא שידע שעשה רע, או כמו אולי.
-
-
-"And they shall cover themselves," "and they shall call out [to God]"- [The king's proclamation said:] "Any man who is a knowledgeable person, or someone who knows they have done evil," or [the decree was saying] like [that which it says when Avraham entreated God regarding Sodom] "Perhaps [there are ten good men to be found there?]" (Bereshit 18:32).
-
-
-###### Ibn Ezra on Jonah 3:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:8:2)
-
-
-ומלת ושב – על השם הנכבד.
-
-
-And the word "and he will return" is [going] on the glorious name [of God].
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Jonah 3:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:10:1)
-
-
-וירא האלהים - שיאמינו בו. וככה ביתרו: לפני האלהים.
-
-
-"And God saw" - that they believed in him. And it [the people's belief] is like this [episode] in [Parshat] Yitro: "before God." (Shemot 18:12).
-
-
-###### Ibn Ezra on Jonah 3:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/3:10:2)
-
-
-וינחם - דברה תורה כלשון בני אדם.
-
-
-"And he relented"- [In describing God with human attributes, the Torah here employs the principle] "The torah spoke like the language of human beings."
-
-
-
-## Chapter 4
-
-
-### Verse 1
-
-###### Ibn Ezra on Jonah 4:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:1:1)
-
-
-וירע - שנחם השם.
-
-
-"And it displeased him..."- that God relented.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Jonah 4:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:2:1)
-
-
-ויתפלל - פירשתיו.
-
-
-###### Ibn Ezra on Jonah 4:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:2:2)
-
-
-ונחם - תואר, כי על כן הוא קמ"ץ, כמשפט כל בניין נפעל.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Jonah 4:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:3:1)
-
-
-ועתה - בעבור ראותו כי ישראל לא עשו תשובה יפחד שתבוא הרעה עליהם, על כן יתפלל קח נא את נפשי, כדרך: מחני נא וכאשר עשה אלישע במשחו חזאל.
-
-
-Now: seeing that Israel had not repented, he feared that harm would come to them, and so he prayed, "please take my life," like Moses said "erase me [from Your book]...
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Jonah 4:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:4:1)
-
-
-ויאמר, ההיטב - כמו: ואכות אותו טחון היטב והטחון טחינה שלימה גמורה.
-
-
-###### Ibn Ezra on Jonah 4:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:4:2)
-
-
-והטעם: למה חרה לך על ככה – ויפת אמר: היחר לך שאיטב אני למי שארצה. וזה הבל הוא:
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Jonah 4:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:5:1)
-
-
-ויצא - שב להזכיר דברי יונה ואשר קרהו לפני מלאת ארבעים יום, כדרך: ויפגע במקום. גם: ויקח יוסף את שניהם:
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Jonah 4:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:6:1)
-
-
-וימן, קיקיון - חכמי ספרד אומרים: דלעת או קרה. ואין צורך לדעת מהו.
-
-
-###### Ibn Ezra on Jonah 4:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:6:2)
-
-
-להציל לו מרעתו - מרוב חום השמש. ויש אומרים: כי בעבור שעמד במעי הדג זמן ארוך, עור בשרו רך ולא יוכל לסבול החום.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Jonah 4:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:7:1)
-
-
-וימן, למחרת - יום שמחתו בקיקיון.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Jonah 4:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:1)
-
-
-ויהי, רוח קדים - ממזרח.
-
-
-###### Ibn Ezra on Jonah 4:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:2)
-
-
-חרישית - אמר רבי מרינוס: שהיתה חזקה ומשמעת שאון, עד שתחרשנה האזנים.
-
-
-###### Ibn Ezra on Jonah 4:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:8:3)
-
-
-ויתעלף - כמו: תתעלפנה, ותכס בצעיף ותתעלף - שהתעלף בבגדיו.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Jonah 4:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:9:1)
-
-
-ויאמר - השם שם משל לנביאו, בעבור שחרה לו כי נחם השם.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Jonah 4:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:10:1)
-
-
-ויאמר - הכתוב דבר דרך שיבינו השומעים, כי השם לא יעמול בכל הבריאות. והנה הטעם אתה חסתה על דבר לא עשית ואיך לא אחוס אני על מעשי?!
-
-
-###### Ibn Ezra on Jonah 4:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:10:2)
-
-
-ומלת בן – בחירק כמו בן נון והיה אם בן הכות הרשע והנה לא שמח בקיקיון רק יום אחד, מהבקר עד הערב והנה היה מתחילת הלילה החל שיגדל עד הבקר, ולערב החל ליבש וכעלות השחר כולו יבש, על כן אמר: שבן לילה היה ובן לילה אבד.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Jonah 4:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Jonah/r/4:11:1)
-
-
-ואני, שתים עשרה רבוא - שלא חטאו גם בהמות והנה דרך סברא, כי נהפכת כמהפכת סדום, כי הדבר הזה ידוע בכל העולם.
-
-
-
----
-
-# Ibn Ezra on Amos
-
-אבן עזרא על עמוס
-
-Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos)
-
-פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
-
-12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
-
-Sections: Chapter-Verse-Comment
-
-Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Ibn Ezra on Amos -- Daat (Segments: 226, License: Public Domain)
-
-
-## Chapter 1
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 1:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:1:1)
-
-
-זה הנביא היה בימי הושע וכל נבואתו על ירבעם בן יואש. ורובי המפרשים אמרו: כי הרעש היה בהכנס עוזיה להקטיר קטרת ואין ראיה מהמקרא רק מהקבלה, כי הכתוב אומר כי בימי עוזיהו היה הרעש ודבר גדול היה ולחשבון הזה הוא ובעוד ששים וחמש שנה, כי אם היתה זאת הנבואה בתחילת מלכות אחז, הנה אחר עשרים ושתים שנה יחת אפרים מעם אשור, כי כן כתוב וטעם הרעש להזכירו כי התנבא לפני היותו שיבוא רעש ויכה בית החורף על בית הקיץ.
-
-
-###### Ibn Ezra on Amos 1:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:1:2)
-
-
-ומלת נוקדים – רועים, כמו: ומישע מלך מואב היה נוקד.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 1:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:2:1)
-
-
-ויאמר, ישאג - רעם גדול שיהיה ואז ימנע הגשם ויהיה להם חסרון לחם ומים כאשר יזכיר, או הטעם ששמע זה הנביא קול השם בדרך נבואה, קול גדול כשאגת אריה והנה הקול כמו גזירה שנגזרה מהשם, על כן אמר: ואבלו נאות הרעים, כי הצאן תמות בלי מרעה.
-
-
-###### Ibn Ezra on Amos 1:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:2:2)
-
-
-ויבש ראש הכרמל - העצים הנראים בראש והמפרש נאות הרעים על המלכים, איננו מטעם הפרשה.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 1:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:3:1)
-
-
-כה - אמר אליהוא: הן כל אלה יפעל אל פעמים שלש עם גבר והטעם כי יזהירנו ואם לא ישמע יענישנו בפעם הרביעית. ויפת אמר: על הדור הרביעי, אם היו כל הדורות רשעים. והגאון אמר: שלשה עונות סלחתי לו וזאת הרביעית לא אסלח והנה בדמשק ועזה וצור ואדום ובני עמון לעולם הרביעית שהרעו ליעקב, ובמואב שהרעו לעשו ושניהם בני יצחק, על כן הזכירו פעמים בנבואתו. ולא מצאנו ככה בספרי כל הנביאים הנמצאים.
-
-
-###### Ibn Ezra on Amos 1:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:3:2)
-
-
-על דושם - זה הכתוב על חזאל שהרע לישראל וישימם כעפר לדוש. וטעם את הגלעד יושביה או שברחו ישראל ממנה, והוא היה חורש את הגלעד. וכתוב: ויכם חזאל.. את כל ארץ גלעד.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 1:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:4:1)
-
-
-ושלחתי - בבית חזאל. בני בניו אולי רצין היה מהם, שהמיתו מלך אשור.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 1:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:1)
-
-
-ושברתי - כי נלכדה בהלכד שומרון.
-
-
-###### Ibn Ezra on Amos 1:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:2)
-
-
-והכרתי - בקעת און שם עיר בארם.
-
-
-###### Ibn Ezra on Amos 1:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:3)
-
-
-ותומך שבט - כמו מטה עוז שבט למשול.
-
-
-###### Ibn Ezra on Amos 1:5:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:5:4)
-
-
-קירה - אל קיר שם עיר באשור, וככה כתוב: ויגלם קירה.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 1:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:6:1)
-
-
-כה - שהגלו ישראל בדרך שלום, והסגירום לאדום.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 1:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:7:1)
-
-
-ושלחתי - האויב נמשל לאש, כי אש יצאה מחשבון.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 1:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:8:1)
-
-
-והכרתי, ותומך שבט - כמו: לא יסור שבט מיהודה.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 1:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:9:1)
-
-
-כה - יש אומרים: כי ברית אחים על דבר שלמה שכרת ברית עם חירם מלך צור והוא קראו אחי ואין זה פשט, רק דרש הדורש כי לא היו אחים כלל ואיננו שב, רק אדום שהוא אחי ישראל באמת מאב ואם והטעם שראה צור כי אדום היה מבקש רעת ישראל יותר מכל הגוים ולא היה זוכר ברית אחים, על כן הסגיר ישראל לאדום להנקם מהם.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 1:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:11:1)
-
-
-כה ושחת רחמיו - שהיו ברחם אחד.
-
-
-###### Ibn Ezra on Amos 1:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:11:2)
-
-
-וה"א שמרה – נחה וכמוהו: ויקרא לה נבח וכמוה רבים:
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 1:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:1)
-
-
-הרות - כמו הרים כמו שנות שנים, אולי משתנה מלת הרות בעבור אות הגרון. ואחרים אמרו: שמלת הרות, כמשמעה שלא תלדנה בנים ולא יפחדו להרחיב גבולם.
-
-
-###### Ibn Ezra on Amos 1:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:2)
-
-
-וטעם בתרועה – כי תתפש רבה בכח.
-
-
-###### Ibn Ezra on Amos 1:13:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/1:13:3)
-
-
-וטעם בסער – ברוח סערה, בעבור שהזכיר והצתי אש.
-
-
-
-## Chapter 2
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 2:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:1:1)
-
-
-כה, עצמות מלך אדום לשיד - דרך בזיון והוא מבני יצחק. ויש אומרים: על דבר ויעלהו עולה ואחר כך שרפו, או אז שרפו.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 2:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:2:1)
-
-
-ושלחתי, הקריות - שם מקום.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 2:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:3:1)
-
-
-והכרתי - שופט הוא מלך והעד וכל שריה אהרוג עמו.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 2:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:4:1)
-
-
-כה, על מאסם - והנה הכהנים מורי התורה עמהם.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 2:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:5:1)
-
-
-ושלחתי - זה נבוכדנצר והזכיר ירושלם בית מלכות יהודה.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 2:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:6:1)
-
-
-כה, על מכרם - על השופטים ידבר והעד צדיק בריבו בהשפטו והנו נחשב כאילו מכרוהו.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 2:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:7:1)
-
-
-השואפים - הטעם תשאפו מתי תסחבו ראש דלים על עפר ארץ ודי להם שפלותם.
-
-
-###### Ibn Ezra on Amos 2:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:7:2)
-
-
-ודרך ענוים יטו - מני אורח ישר שהוא אורחם, עד שהסירו הענוה מישראל, עד שלא יבוש ללכת איש עם אביו עם נערה ידוע.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 2:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:8:1)
-
-
-ועל - ולקחת חבול מהאביון יטו משפט וזה יעשה בפרהסיא במקום התחברם למזבח הבעל, וככה ויין ענושים ישתו, שיענשו מי שאין עליו עונש והם שותים.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 2:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:9:1)
-
-
-ואנכי - כתוב כי השם פוקד עון הארץ על כן גזר להכחידם, כי חקותיהם ללכת איש ואביו לזנות והזכיר האמורי, כי הוא חזק מהשבעה וככה: כי לא שלם עון האמורי עד הנה. והנה משה הרג שני מלכי האמורי המזרחיים, ויהושע אמר לתת אותנו ביד האמורי המערבי, והנה ממנו יפחד.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 2:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:10:1)
-
-
-ואנכי - הטעם שהולכתי אתכם ארבעים שנה עד שתלמדו חוקותי, ואחר כן תירשו האמורי.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 2:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:1)
-
-
-ואקים - גם שמתי רוחי על בניכם והתנבאו ללמדכם חוקותי והזכיר הבנים, כי אם יתנבא הזקן החכם אין לתמוה.
-
-
-###### Ibn Ezra on Amos 2:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:2)
-
-
-ומבחוריכם - שתולדותם לאהוב התענוג והשמחה, קדשתים להוכיחכם ולקדשכם.
-
-
-###### Ibn Ezra on Amos 2:11:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:11:3)
-
-
-האף אין זאת - תוכלו לכחש כי לא עשיתי זאת, ובעבור כי השלים בדברי הנזירים, החל מהם כמשפט הלשון.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 2:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:12:1)
-
-
-ותשקו - הכרחתם אותם עד שנטמאו ושתו יין.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 2:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:13:1)
-
-
-הנה - הגאון אמר: כי מלת מעיק, מן הפועלים העומדים זה דרך משל, שאין כח לסבול. וחכמי ספרד אומרים: כי הוא פועל יוצא והנה מעיק מגזרת עקת רשע והנו כמו מציק.
-
-
-###### Ibn Ezra on Amos 2:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:13:2)
-
-
-ותחתיכם - במקומכם, והטעם שתהיו כבדים ולא תוכלו לברוח על כן אחריו.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Amos 2:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:14:1)
-
-
-ואבד מנוס מקל - יאמץ כחו במחשבתו ומאכלו כלי המלחמה.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Amos 2:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:15:1)
-
-
-ותפש - טעם לא יעמוד כי הכל יפחד לגעת אליו.
-
-
-###### Ibn Ezra on Amos 2:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:15:2)
-
-
-וקל ברגליו - ורוכב לאות, כי הקל הוא הסוס וכתיב: על קל נרכב.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Amos 2:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:16:1)
-
-
-ואמיץ לבו - זהו שמחשבתו שינצח ולא יוכל איש להזיקו והפך זה: הירא ורך הלבב ירא מהכל ורך לב להשחית.
-
-
-###### Ibn Ezra on Amos 2:16:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/2:16:2)
-
-
-ערום - שיכבדו עליו בגדיו בברחו.
-
-
-
-## Chapter 3
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 3:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:2:1)
-
-
-רק אתכם - כאומר ידעתי מכאוביכם והצלתי אתכם ותחת שתעבדוני מרדתם בי, על כן אפקוד. והנכון: כדרך: בקרובי אקדש וככה דרך המלכים לכעוס על עבדיהם העומדים לפניהם, שידעו מנהגם יותר מן הכפריים.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 3:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:3:1)
-
-
-הילכו - הזכיר למעלה ועל הנביאים ציויתם לאמר לא תנבאו.
-
-
-###### Ibn Ezra on Amos 3:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:3:2)
-
-
-והנה אפקד עליכם – אודיעכם זאת ביד נביאי אולי תשובו אלי ולולי שנודעתי לנביא וגליתי סודי לו להוכיחכם, לא היה מתנבא מלבו, כי איך ידע מה שאני עתיד לעשות וככה אין דברו דרך מקרה וראו היתכן להיות שילכו שנים אנשים ברגע אחד למקום אחד בעבור דבר אחד אם לא נועד זה עם זה?! וכאשר תראו שהיה אמת דבר הנביא, דעו כי אני שלחתיו. ואיך יכול למרות את פי שלא ינבא כי אתם אומרים להם לא תנבאו?!
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 3:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:4:1)
-
-
-הישאג - משל אחר היש מנהג באריה שישאג רק על טרפו, ואני שאגתי חנם! ועוד: הראיתם אריה שעלה מסובכו בתתו קולו על טרפו, שיוכל להמלט מידו כי פחדו יעמידנו, אם כן איך תוכלו להמלט מגזירתי?!
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 3:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:5:1)
-
-
-התפול - והנה משל אחר עוף השמים שאין ממשלת לאדם לעוף לתפשו, התפול הצפור על פח שהוא בארץ אם איננו למוקש?! והנה הטעם כי האדם יוכל בתחבולותיו ובערמותיו להפיל הצפור שהיא למעלה ממנו, והנה אני למעלה מכם ואתם למטה בידי ואין לכם חכמה נגדי, איך תוכלו להנצל מהמוקש שגזרתי שתתפשו בו, והמוקש הוא האויב שאצוה לבוא עליכם. ואל תחשבו כי אחרי באי יעלה מעליכם עד הנקמו מכם, וזהו היעלה פח והטעם אני אעמידנו להצר לכם.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 3:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:6:1)
-
-
-אם - כבר הזכיר יחזקאל דבר הצופה, כי הנביא דומה לו והטעם איך לא תחרדו מדברי הנביא, או תחשבו כי יש רעה באה לעיר אם אני לא גזרתי להיותה, וזהו: וה' לא עשה, כי גם השם לא יעשה רעה עד שיגלה סודו להודיעכם על יד הנביא, אולי תשובו מדרכיכם הרעים, על דרך: רגע אדבר על גוי וממלכה והנה משאגת האריה יחרד כל שומע ואף כי כאשר אתן קולי ואדבר אל הנביא, איך לא יפחד ממנו למלאת אשר צויתיו.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 3:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:1)
-
-
-השמיעו - זהו המוקש שיתחברו אויביכם עליכם.
-
-
-###### Ibn Ezra on Amos 3:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:2)
-
-
-וטעם ארמנות – מקום המלכים, על כן מלת ואמרו דברי המלכים והנה השם הנכבד נתן להם רשות לבוא לארצו.
-
-
-###### Ibn Ezra on Amos 3:9:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:9:3)
-
-
-וטעם וראו – לקחת הדין מהם כאשר עשו, כן עשו להם.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 3:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:10:1)
-
-
-ולא ידעו, נכוחה - תואר לדרך.
-
-
-###### Ibn Ezra on Amos 3:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:10:2)
-
-
-האוצרים - הון שנלקח בחמס ושוד.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 3:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:11:1)
-
-
-לכן, צר - שיצור על שמרון וסביב הארץ יהיה, שלא ימלט כל היוצא ממנה.
-
-
-###### Ibn Ezra on Amos 3:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:11:2)
-
-
-והוריד - הצר ותפל המגדל עוז ויבוזו אנשי הצר כל הארמונות הנזכרות, שהם מלאות מחמס.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 3:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:1)
-
-
-כה - משל לאשר כתוב בתורה: ואם טרוף יטרף יביאהו עד.
-
-
-###### Ibn Ezra on Amos 3:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:2)
-
-
-בדל אזן - אין ריע לו. וחכמי ספרד אמרו: אזן אחת, והנה לא ימלט רק מי שהוא חולה שלא הלך למלחמה, וזהו והשוכב בפאת מטה.
-
-
-###### Ibn Ezra on Amos 3:12:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:3)
-
-
-וטעם בפאת - כי מנהג האדם לשום המטה בבית בצד אחד שישימו מסך שלא יראה, והחולה צריך לשכב במקום שאין שם אור גדול, כי לא יוכל לסובלו ודע כי הדל"ת אינה מהאותיות שהם לשרת, על כן לא תהיה נוספת לא בראשית מלה ולא באחריתה.
-
-
-###### Ibn Ezra on Amos 3:12:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:12:4)
-
-
-וידענו כי בדמשק ערש - כמו בפאת מטה, כי ערש כמו מטה והנה הטעם כפול, על כן היה דמשק כמו בפאת, או המלה מורכבת משתים, כמו לפלמוני אשר עדן לא היה וככה פירושו ובדמשק כמו: ובן משק ביתי, שהוא שוקד ואינו זז.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 3:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:13:1)
-
-
-שמעו - דברי השם לנביאים. והטעם: כי רעש יהיה, או האויב יגדע הקרנות.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Amos 3:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/3:15:1)
-
-
-והכיתי בית החרף - ככה מנהג השרים בארץ ישמעאל וכמוהו בעליית המקרה. אמר רבי מרינוס: כי בית השן היה אחד שעשה אחאב וחבר לו בתים נכבדים כמו וכסיליהם שאחד הוא כסיל בשמים. ואני אומר: אם כסיל אחד בשמים, רבים הם בארץ והוא אחד מהם, ובפסוק עושה כימה וכסיל אפרש זה, ואם עשה אחאב בית שן אחד, עשו אחרים אחריו בתים רבים.
-
-
-
-## Chapter 4
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 4:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:1:1)
-
-
-שמעו, פרות - הם נשי השרים דימה אותן לפרות הבשן.
-
-
-###### Ibn Ezra on Amos 4:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:1:2)
-
-
-העושקות, הרוצצות - כמו: את מי עשקתי ואת מי רצותי, כמו: סבותי אני והגזרה מקנה רצון והנה פירוש: איך הם עשקות באומרים לבעליהם.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 4:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:1)
-
-
-נשבע, בקדשו - בשמים, כמו: כי אשא אל שמים ידי:
-
-
-###### Ibn Ezra on Amos 4:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:2)
-
-
-בצנות - כמו: ולצנינים, צנים פחים.
-
-
-###### Ibn Ezra on Amos 4:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:3)
-
-
-ואחריתכן - הבן שיעמוד אחרי כן, כמו: ולא לאחריתו, שהוא בנו.
-
-
-###### Ibn Ezra on Amos 4:2:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:4)
-
-
-בסירות - כמו: סירים סבוכים.
-
-
-###### Ibn Ezra on Amos 4:2:5
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:5)
-
-
-דוגה – כמו דג.
-
-
-###### Ibn Ezra on Amos 4:2:6
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:6](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:2:6)
-
-
-ונשא - שיצוה האויב הוא הצר הנזכר, למי שישא אתכם.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 4:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:3:1)
-
-
-ופרצים - תעשינה פרצים בחומה.
-
-
-###### Ibn Ezra on Amos 4:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:3:2)
-
-
-אשה נגדה, והשלכתנה - אחריתם שהוא הבן אל ההר שלא תראינה עת ירטש, כדרך: ותשלך את הילד, או מרוב הרעב והצמא כאשר הוא כתוב אחריו, אולי ההרמונה שם מקום אחרי חומת שומרון. והנה הודעתי אתכם זאת הרעה העתידה לבא עליכם, על כן לכו עבדו הבעל אולי יושיעכם כדרך שהתל אליהו בעובדיו, ואל תוציאו המעשר מקצה ג' שנים, רק לשלשת ימים.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 4:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:5:1)
-
-
-וקטר מחמץ - שתהפכו מה שצויתי לכם, שתעשו לי.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 4:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:6:1)
-
-
-וגם - הטעם לא הבאתם זבחים לי ולא מעשרותיכם והנה מזבחי נקי, אין עולה ואין מעשר למקריביה, על כן טעם וגם אני - אם אתם עשיתם כן - גם אני שלמתי גמולכם בראשיכם.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 4:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:7:1)
-
-
-וגם - טעם בעוד שלשה חדשים לקציר, כי אז זמן צורך הגשם ולא חששתם לשוב אלי, אולי לא תמותו ברעב.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 4:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:8:1)
-
-
-ונעו, ישבעו - כמו: ארץ שבעה מים.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 4:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:9:1)
-
-
-הכיתי - השדפון בשבלים כמו: שדופות קדים מכה בהם, שמוריקות השבלים.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 4:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:1)
-
-
-שלחתי - הרגתי בחוריכם ונשבו סוסיכם.
-
-
-###### Ibn Ezra on Amos 4:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:2)
-
-
-באש מחניכם - באף העוברים.
-
-
-###### Ibn Ezra on Amos 4:10:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:10:3)
-
-
-ובאפכם - הנשארים מהם.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 4:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:11:1)
-
-
-הפכתי - אש הורדתי עליכם מהשמים.
-
-
-###### Ibn Ezra on Amos 4:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:11:2)
-
-
-כאוד - כמו: זנבות האודים.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 4:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:12:1)
-
-
-לכן - דעת מפרשים רבים: כי הכון לשוב אל השם. ולפי דעתי: כי הוא כדרך: בואו בית אל. והטעם: הנה הבאתי עליך רעה אחר רעה ועתה הכון והכון לך שתצא לקראת אלהיך להלחם. והטעם לקראתי, שהייתי אלהיך על כן אחריו.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 4:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:1)
-
-
-כי - הטעם הוא יוצר הרים שהם עומדים לנצח. והטעם: שהוא תקיף.
-
-
-###### Ibn Ezra on Amos 4:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:2)
-
-
-ובורא רוח - שאיננו עומד על דרך אחד ומרוב תוקף, השם ירעיש וירגיז הרוח שיבא שאינו נראה, כמו בניינים ועצים עומדים.
-
-
-###### Ibn Ezra on Amos 4:13:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:3)
-
-
-ומגיד - הטעם הנה הגיד לכם.
-
-
-###### Ibn Ezra on Amos 4:13:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/4:13:4)
-
-
-מה שיחו- מה רצונו לעשות והוא יהפך השחר עליכם וישוב חשך, כמו: ארץ עיפתה כמו אופל וידרוך על במותי ארצכם ולא תראוהו. ויפת אמר: יוצר הרים שהם נראים ובורא רוחות בגויות ומגיד לאדם מה שיחו מה שישיח בלבו. ועל דרך המפרשים: כי השם יעשה כרצונו דבר והפכו, על כן אם תשובו אליו - יהפך הגזירות הרעות לטובות.
-
-
-
-## Chapter 5
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 5:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:1:1)
-
-
-שמעו את הדבר הזה - וקוננו אותו.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 5:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:2:1)
-
-
-נפלה, בתולת ישראל - מלכות בית יהוא, במות ירבעם בן יואש.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 5:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:3:1)
-
-
-כי, היוצאת - פועל עומד. ואל תתמה על בני יצאוני ואינם, כי פירושו יצאו ממני, או תהיה זאת המלה כמלת שב, שהיא במקומות עומדת ובמקומות יוצאה והוצרכתי לומר ככה, בעבור מלת תשאיר, והטעם כי איך תקום המלוכה ולא נשארו מאנשי החלק העשירית?!
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 5:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:4:1)
-
-
-כי - הטעם דרשוני, וחיו ולא ימותו הרבים הנזכרים.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 5:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:5:1)
-
-
-ואל תדרשו בית אל - ששם העגל והוא מקום ממלכת ירבעם.
-
-
-###### Ibn Ezra on Amos 5:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:5:2)
-
-
-יהיה לאון - וי"ו תחת יו"ד, כמו ואתה הוה להם למלך. הנה יד ה' הויה. או הוא כמשמעו, שסופו להקרא כן.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 5:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:6:1)
-
-
-דרשו, יצלח - יבקע, כמו: וצלחו את הירדן ובית יוסף פעול והוא ירבעם שהוא מאפרים, כאשר אפרש עוד.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 5:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:7:1)
-
-
-ההופכים - המלכים הם השופטים.
-
-
-###### Ibn Ezra on Amos 5:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:7:2)
-
-
-וצדקה לארץ הניחו - לעשותה. ויפת אמר: הניחוה לאנשי הארץ ואיך שכחו השם שהוא.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 5:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:1)
-
-
-עושה כימה - נאם אברהם המחבר: דע כי שנים מקומות יש בגלגל והם הסדנים ועש, שהוא העגלה הוא הנקרא הדוב, הוא קרוב מהסדן הצפוני, על כן יראה עש לעולם בקיץ ובחורף בכל היישוב הצפוני, ויש סמוך לסדן הדרומי כוכב גדול אדום יקרא ובלשון ישמעאל סהיל. ויש כוכבים קטנים קרובים אליו ואלה יראו פעמים לכל מי שידור קרוב מהקו השוה והצפוניים לא יראו אחד מאלה, על כן קראם הכתוב: חדרי תימן, ונקראו אלה חדרי תימן, בעבור שהם ביישוב אינן נראין ונקרא עש מגזרת עושו, שהם שבעה שאינם מתפרדים.
-
-
-###### Ibn Ezra on Amos 5:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:2)
-
-
-והנה נשאר לפרש כסיל וכימה – ודעת קדמונינו: שכימה הוא זנב טלה וראש שור והם ששה כוכבים נראים, אע"פ שהם קטנים וידוע בראיות גמורות שגלגל המזלות מתחבר עם הגלגל העליון בשנים מקומות, ובשניהם יקראו נקודת ההשתנות ומשם נוטה גלגל המזלות לצד צפון עשרים ושלש מעלות וחצי, מעלה וחצי ששיתם וככה לצד דרום והנה הם ג' נקודות והשמש הולכת בדרך גלגל המזלות, ע"כ יתהפך הבקר לצלמות ויום ללילה תחשיך בכל היישוב.
-
-
-###### Ibn Ezra on Amos 5:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:3)
-
-
-וטעם לקרוא הנקודה כימה - כי שם היתה כימה בימים קדמונים, כי בכל מאה שנה יתגלגל גלגל המזלות ממערב למזרח קרוב ממעלה וחצי והנה בימי בלטמיוס החכם ואין לו רק אלף שנים מצא לב האריה על שתים מעלות, והנה היום על שמנה עשרה וידוע כי לעולם הוא לב האריה על תשע מעלות כנגד הצורה, רק לא כנגד נקודה המחברת. והנה כסיל הוא לנוכח כימה ואיננו אחד, רק רבים ולב העקרב מהם ולאלה הדברים צריך פירוש.
-
-
-###### Ibn Ezra on Amos 5:8:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:8:4)
-
-
-וטעם הקורא למי הים – הם העבים העולים ואחר כך ישפכם על הארץ והמפרש כי על טביעת פרעה איננו פשט ולא דרש, כי פרעה לא טבע ביבשה. וטעם להזכיר אלה הדברים, שהיה ראוי למלך שהוא שופט לדעת חכמת השם וגבורתו ואיך יהפוך היום ללילה ויעלה בכחו המים מהים שהן למטה וישפכם על הארץ, ואיך לא יפחדו, כי השם יהפך מלכות השופט ויבא צר בצווי השם וגזירתו עליו להשחית ממלכתו על כן אחריו.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 5:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:9:1)
-
-
-המבליג שוד על עז - ולא יועיל המבצר על כן: ושוד על מבצר יבוא.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 5:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:10:1)
-
-
-ואם נביא יוכיח השופט ישנאהו הוא ושריו, על כן כתיב: שנאו בשער מוכיח.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 5:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:11:1)
-
-
-לכן, בושסכם - אין ריע לו, כי הבי"ת שורש כי לא יתכן היותו משרת עם שם הפועל, כי אם אפס משקלו וטעמו לעשות חמס לדל.
-
-
-###### Ibn Ezra on Amos 5:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:11:2)
-
-
-ומשאת בר - שעמל בה תקחו ממנו בחזקה, וזה תגמולכם בתי גזית בניתם.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 5:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:1)
-
-
-כי ידעתי - אם תעשו זה בסתר אני ידעתיו.
-
-
-###### Ibn Ezra on Amos 5:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:2)
-
-
-צוררי צדיק - במשפט.
-
-
-###### Ibn Ezra on Amos 5:12:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:12:3)
-
-
-בשער - בפרהסיא.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 5:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:13:1)
-
-
-לכן - יש מהמשכילים שידום ולא יוכיח בעבור פחד המלך.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Amos 5:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:14:1)
-
-
-דרשו - טוב שם דבר, או תואר הטובה, דרך הטוב או החק או הדבר.
-
-
-###### Ibn Ezra on Amos 5:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:14:2)
-
-
-כאשר אמרתם - בלבבכם.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Amos 5:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:15:1)
-
-
-שנאו רע - תואר והוא אדם רע, וככה אהבו טוב שהוא המוכיח ודובר תמים.
-
-
-###### Ibn Ezra on Amos 5:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:15:2)
-
-
-שארית יוסף - כי המלך מבני יוסף.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Amos 5:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:1)
-
-
-לכן - אם לא תשמעו תבוא עליכם הרעה בכל רחובות מספד יהיה.
-
-
-###### Ibn Ezra on Amos 5:16:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:2)
-
-
-הו הו - חסר יו"ד, כמו הוי.
-
-
-###### Ibn Ezra on Amos 5:16:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:16:3)
-
-
-וקראו אכר אל אבל - כי לא יקצרו מה שזרעו כאשר לא ישתו יין כרמיהם, על כן.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Amos 5:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:17:1)
-
-
-ובכל כרמים מספד - טעם כי אעבר - דרך משל על חרונו ואפו והם הגזירות שיעברו עליהם.
-
-
-
-### Verse 18
-
-###### Ibn Ezra on Amos 5:18:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:18:1)
-
-
-הוי - על דרך האומרים: ימהר יחישה:
-
-
-###### Ibn Ezra on Amos 5:18:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:18:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:18:2)
-
-
-יום ה' - להנקם מהם.
-
-
-
-### Verse 19
-
-###### Ibn Ezra on Amos 5:19:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:19:1)
-
-
-כאשר - הטעם אם ימלט מרעה אחת לא ימלט מרעה אחרת כאשר ינוס, כי הוה על הוה תבוא והנמלט מהארי - יפגענו הדוב, ואם עוד ימלט ובא הבית ובטח כי נמלט - ישכנו נחש.
-
-
-
-### Verse 20
-
-###### Ibn Ezra on Amos 5:20:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:20:1)
-
-
-הלא - הטעם איך תתאוו לבוא היום והנה חשך והאור הוא תאוה לעינים, לא האפילה.
-
-
-
-### Verse 21
-
-###### Ibn Ezra on Amos 5:21:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:1)
-
-
-שנאתי - אם תאמרו כל הימים שאנחנו מקריבים עולות, לא נראה רע, על כן אמר: שנאתי.
-
-
-###### Ibn Ezra on Amos 5:21:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:2)
-
-
-חגיכם - כבשיכם אסרו חג בעבותים חגים ינקופו.
-
-
-###### Ibn Ezra on Amos 5:21:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:21:3)
-
-
-ולא אריח - ריח ביום עצרת שלכם, כי אם תעלו עולות שאין אתם חייבים ומנחות לרצות אותי, לא אריח.
-
-
-
-### Verse 22
-
-###### Ibn Ezra on Amos 5:22:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:22:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:22:1)
-
-
-ושלם - יחיד, כי משלמים השם לשון רבים יאמר שלם לשון יחיד.
-
-
-###### Ibn Ezra on Amos 5:22:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:22:2)
-
-
-ומריאכם - כדברי רבינו האיי זכרונו לברכה: מלשון משנה דחלבו אסור. ואינו מין בפני עצמו, כדברי הגאון רבי סעדיה זכרונו לברכה שאמר: שחלבו מותר ופירש בו בלשון ישמעאל גאמו"ס. ואיננו במקומות אלה והוא גדול מהשור ודומה לו:
-
-
-
-### Verse 23
-
-###### Ibn Ezra on Amos 5:23:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:23:1)
-
-
-הסר - שירות הלוים ומלת המון בעבורם כאילו אמר הסר אסיפת הלוים המשוררים, או היא מגזירת המית ים, המית השירים.
-
-
-
-### Verse 24
-
-###### Ibn Ezra on Amos 5:24:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:24:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:24:1)
-
-
-ויגל - מגזרת גולות עליות והוא מפעלי הכפל, כמו ימס ככה דעת כל מדקדקי ספרד. והטעם עשו משפט ולא זבח ושיר, כי אין לי חפץ בהם, רק במשפט.
-
-
-
-### Verse 25
-
-###### Ibn Ezra on Amos 5:25:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:25:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:25:1)
-
-
-הזבחים - יראה בדרך הפשט כי ה"א הזבחים ה"א התימה והנה הטעם שלא הגישו. וקדמונינו זכרונם לברכה אמרו: כי הלוים הקריבו ואם היא קבלה קבלנו, כי על דרך הפשט לא הקריבו, והמפרש כי כבש אחד בבקר ואחד בערב לא יגיע לאחד מכם שוה פרוטה, אין לו טעם כי השם לא צוה להקריב יותר והנה עולת תמיד עשו ישראל בהר סיני חמשים יום והיו ישראל בישוב, כי באחד בניסן בשנה השנית הוקם המשכן ובחדש השני בעשרים לחדש נסעו מסיני הרי נ' יום וכל זמן שהיו בסיני היו בישוב, ויין היה להם בעמדם במדבר סיני כמו שנה, והיה להם יין נסך ואחר כך נסעו והוליכו יין עמהם, עד שתעבר יום הכיפורים כי כן כתוב בפרשת אחרי מות, ויעש כאשר צוה ה' את משה ובאו לארץ ערבה ושוחה ואין מרעה לצאנם ואין להם יין, רק בשנת הארבעים שללו המדיינים ואמוריים וככה בבאם אל קדש ביישוב בשנת המ' שללו המדיינים וקנו בהמות. והנה על דרך סברא לא הקריבו ואין טענה מחשבון ארבעים יום, כי יום אחד בשנה חשוב שנה והנה הטעם כאשר הולכתי אתכם במדבר שנים רבות לא הגשתם לי עולות, רק צויתי אתכם לעשות משפט וכן כי חסד חפצתי ולא זבח. וכן בירמיה הוא אומר: כי לא דברתי את אבותיכם ולא צויתים על דברי עולה וזבח.
-
-
-###### Ibn Ezra on Amos 5:25:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:25:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:25:2)
-
-
-והנה טעם ויגל כמים – שלא יפסק כדרך ויהי כנהר שלומך:
-
-
-
-### Verse 26
-
-###### Ibn Ezra on Amos 5:26:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:1)
-
-
-ונשאתם, סכות - מגזרת הסכת ושמע ושרשו סכת והטעם סבלות רצון וכן בלשון ישמעאל, אומר אדם לחבירו: סבתל"י והוא שיאמר לו סבול דברי וקבל ברצון.
-
-
-###### Ibn Ezra on Amos 5:26:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:2)
-
-
-ומלת כיון – ידועה בלשון ישמעאל גם כי הוא כיוא"ן והיא שבתי כי עשו לו צלם: אשר עשיתם. שב אל צלמיכם.
-
-
-###### Ibn Ezra on Amos 5:26:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:26:3)
-
-
-וכוכב – סמוך כוכב של אלהיכם, עשיתם דמותו לעובדו.
-
-
-
-### Verse 27
-
-###### Ibn Ezra on Amos 5:27:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:27:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:27:1)
-
-
-והגליתי - זה יום החשך הבא עליהם.
-
-
-###### Ibn Ezra on Amos 5:27:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:27:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/5:27:2)
-
-
-דמשק - מזרח ארץ ישראל.
-
-
-
-## Chapter 6
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 6:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:1)
-
-
-הוי - זה לאות על גלות נבוכדנצר.
-
-
-###### Ibn Ezra on Amos 6:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:2)
-
-
-נקובי ראשית הגוים - הם ישראל ונקראו גוים, בעבור היותם רבים.
-
-
-###### Ibn Ezra on Amos 6:1:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:1:3)
-
-
-ובאו להם בית ישראל - כי הם ברשותה.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 6:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:2:1)
-
-
-עברו כלנה - שם עיר.
-
-
-###### Ibn Ezra on Amos 6:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:2:2)
-
-
-הטובים - הם בלשון תימה, והטעם כי הטיבותי להם יותר מכם וכלכם מעשה ידי.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 6:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:3:1)
-
-
-המנדים - הזכיר המתאוים, הוי המתאוים, בעבור שהיו בהם אנשים שהדבר שהנביא מתנבא היה להם בספק, אולי לא יקיים דברו. ויש מהם שאומרים: לעתים רחוקות הוא ניבא וזהו המנדים המרחיקים ותקריבו לשפוט חמס, כי שבת, כמו מושב זקנים יושבי שער, ולפי שאתם מנדים ומרחיקים בלבכם יום הפורענות לאמר: עוד לא הגיע העת והזמן אינכם יראים לחטוא ותגישון שבת בשער לשפוט חמס, מרחיקים ליום רע ומקריבים שבת חמס.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 6:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:4:1)
-
-
-השוכבים, וסרוחים - מגזרת וסרח העודף והוא שם התואר, כמו עצומים כדרך מתפשטים כמו שמת"י.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 6:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:5:1)
-
-
-הפרטים - הם שידעו לעשות שירים חתוכים בניגונים בלי חרוז.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 6:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:6:1)
-
-
-השותים - יין הוא הפועל וסמך ולא הזכיר הנסמך, אלא במזרקי כסף או זהב. ורבי מרינוס אמר: כי הבי"ת נוסף כמו לכו לחמו בלחמי ושתו ביין מסכתי.
-
-
-###### Ibn Ezra on Amos 6:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:6:2)
-
-
-על שבר יוסף - מלכות ירבעם:
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 6:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:1)
-
-
-לכן - הם בקשו ראשית הם יגלו בראש.
-
-
-###### Ibn Ezra on Amos 6:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:2)
-
-
-מרזח - כמלת רנה להשמיע קול, כמו אל תבוא בית מרזח והוא המרזח הוא השיר וכשיבא הפורענות אז יסור השיר.
-
-
-###### Ibn Ezra on Amos 6:7:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:7:3)
-
-
-סרוחים - מן: הסרוחים על ערשותם.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 6:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:8:1)
-
-
-נשבע - בנפשו, כמו: בי נשבעתי:
-
-
-###### Ibn Ezra on Amos 6:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:8:2)
-
-
-מתאב - מכלה, כמו תאבתי כליתי ונכספתי.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 6:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:9:1)
-
-
-והיה - זהו דרך הדבר או הריסות, והזכיר עשרה. והטעם רבים, בעבור שהוא סך חשבון.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 6:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:10:1)
-
-
-ונשאו - מלת ומסרפו אין לו חבר. ורבי יהודה בן קרי"ש אמר: כי דודו אחי אביו ומסרפו אחי אמו וזאת הסברא בלי ראיה. והאומר כי פירושו המציל אותו מהשרפה יחליף הסמ"ך בשי"ן ולא ראינו מהמשקל על הבניין הכבד הדגוש, כי אם לגנאי כמו: שרשך מסעף פארה. והנה הטעם שיכנסו אנשים בבית לראות מי מת בדבר, או שנפל הבית עליהם שתרעש הארץ כאשר הזכרתי, וכן אחריו והכה הבית הגדול והנה יבוא דוד אחד מהאנשים שהיו בבית להוציא המתים מהבית לקברים ולשאת משם החי, וכאשר יכיר האיש קרובו וישאנו ויאמר לאשר בירכתי הבית העוד יש שם עצמים ישיב תשובה לומר הס, אל תגיד זאת ולא תשמע קולך פן ירך לב השומעים ואין אחד מהם מצדיק שם שמים, להזכיר השם הנכבד.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 6:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:11:1)
-
-
-כי, מצוה - גוזר, כמו: כי הוא צוה ונבראו.
-
-
-###### Ibn Ezra on Amos 6:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:11:2)
-
-
-רסיסים - מדרך הענין שברים יותר מבקיעים. ורבי משה הכהן אמר: כי רסיסי לילה גשם דק, ודע כי הגשם שהוא גוף גם כן האויר שהוא הרוח, גוף הוא והוא דק מאד. ויש אומרים: כי הטעם הבית הגדול, השר ואנשיו.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 6:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:1)
-
-
-הירוצון - רוכבי סוסים בסלע.
-
-
-###### Ibn Ezra on Amos 6:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:2)
-
-
-אם יחרוש - החורש הסלע בבקרים, הטעם כי תשנו במנהג.
-
-
-###### Ibn Ezra on Amos 6:12:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:12:3)
-
-
-כי הפכתם - המשפט שהוא מתוק לרוש ושוה הוא בוי"ו או באל"ף.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 6:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:13:1)
-
-
-השמחים ללא דבר - שיקום קרנים לנגח בהם.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Amos 6:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/6:14:1)
-
-
-כי, ולחצו אתכם - ואף כי שתנגחו אותם כאשר חשבתם ואמרתם: הלא בחזקנו לקחנו לנו קרנים - לנגח בהם, והנה הדבר הפוך כאשר האויבים ילחצו אתכם.
-
-
-
-## Chapter 7
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 7:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:1)
-
-
-כה - אמר רבי משה: כי יוצר כמו חבור, וכמוהו לפי דעתו יוצר עמל עלי חוק. והנכון: שהוא כמשמעו.
-
-
-###### Ibn Ezra on Amos 7:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:2)
-
-
-וגובי - תרגום ארבה.
-
-
-###### Ibn Ezra on Amos 7:1:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:3)
-
-
-והנה - ראה שהשם היה יוצר ארבה.
-
-
-###### Ibn Ezra on Amos 7:1:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:1:4)
-
-
-הלקש - העשב העולה ברדת המלקוש והנה לקש נגזז לצורך בהמות המלך, קודם עלות הקנה.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 7:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:1)
-
-
-והיה אם כלה - זה הארבה לאכל את עשב הארץ, נמות ברעב. וטעם כלה בעבור גזי, כדרך ירד כמטר על גז שהוא לשון גזיזה.
-
-
-###### Ibn Ezra on Amos 7:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:2)
-
-
-ה' סלח נא - עתה לעון יעקב.
-
-
-###### Ibn Ezra on Amos 7:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:2:3)
-
-
-ומלת יקום – מהפעלים העומדים בעצמם, ולא מן היוצאים על אחר. והטעם: מי יעמד ומי יוכל לקום מפני הצרה הזאת ומי ישרת בעבור אחר, וככה הוא מי יקום כי קטן הוא, מסבול זאת הרעה.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 7:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:3:1)
-
-
-נחם - פועל עבר, על כן החי"ת פתוחה והוא מבנין נפעל.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 7:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:4:1)
-
-
-כה, באש - כמשמעו. לדין את העולם באש, כדרך כי באש ה' נשפט או שיחזק החום, כאילו הוא שורף באש ולא ירד מלקוש.
-
-
-###### Ibn Ezra on Amos 7:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:4:2)
-
-
-ואכלה את החלק - חלקת השדה וזהו שם המין, כמו: ויהי לי שור וחמור.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 7:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:5:1)
-
-
-ואומר - כל זה היה במראות הנבואה.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 7:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:6:1)
-
-
-נחם - הטעם ששמע השם תחנתי פעמים.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 7:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:7:1)
-
-
-כה, אנך - אין ריע לו ובלשון ישמעאל עופרת. והטעם: כי אשים חומת עופרת בקרב עמי ולא אעבר לו לראותו דרך משל. ויש אומרים: כי עבור, כמו: ותפארתו עבור על פשע:
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 7:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:9:1)
-
-
-ונשמו במות ישחק - במות ישראל ואדום.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 7:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:10:1)
-
-
-וישלח, כהן בית אל - כהן הבעל היה.
-
-
-###### Ibn Ezra on Amos 7:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:10:2)
-
-
-בקרב - בגלוי ידבר ולא יוכלו אנשי הארץ להכיל, לסבול והנה אם תמיתהו ושמחו הכל.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 7:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:11:1)
-
-
-כי - אע"פ שלא מצינו כתוב כי ירבעם מת בחרב, ידענו כי דבר השם אמת הוא, או הנביא אמר: בית ירבעם וכזב אמר אמציה, בעבור שיחרה אף המלך עליו להמיתו, והנה ירבעם שתק ולא השיב תשובה לאמציה.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 7:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:12:1)
-
-
-ויאמר לך ברח לך אל ארץ יהודה - כי המלך ירבעם יהרוג אותך.
-
-
-###### Ibn Ezra on Amos 7:12:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:12:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:12:2)
-
-
-וטעם ואכל שם לחם – שהיו נביאי ישראל מתנבאים, בעבור פת לחם.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 7:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:13:1)
-
-
-ובית אל - הנה לאות כי יהוא היה מבית אל, כי הוא בית מלכותו ומקדשו, כי הטעם כפול. ויפת השתבש, בעבור שנמשח יהוא ברמות גלעד והנה אמציהו ויורם נלחמו עם חזאל ברמות גלעד והארמיים הכו יורם, שהיה שומר הוא וכל ישראל ברמות גלעד, כי כך כתוב שב יורם אל יזרעאל בית מלכותו להתרפא והניח כל השרים ברמות גלעד, להיותם שומרים ועמהם היה יהוא בן נמשי, וכאשר משחהו שם נער הנביא ונדע הדבר לשרי יורם שהיו שומרים, אז קשרו כולם עם יהוא, על כן לא יכלו שני המלכים לעמוד לפני יהוא.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Amos 7:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:14:1)
-
-
-ויען - אמר רבי משה הפרסי: לא הייתי נביא השם ולא בן נביא כי שומר בקר או חורש בבקר הייתי ובעבור שהזכיר מאחרי הצאן יורה כי היה רועה כאשר הזכיר בנוקדים.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Amos 7:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:15:1)
-
-
-ויקחני - מוכרח הייתי. ועוד פירש טעם אחר: בעבור שאמר לו: ואכול שם לחם, אמר לו: אינני כמו נביאי השקר המתנבאים בעבור לחם ולא בן נביא שקר, כי אין לי צורך ללחם כי בוקר אנכי.
-
-
-###### Ibn Ezra on Amos 7:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:15:2)
-
-
-ומלת בולס – אין לה חבר ובלשון ישמעאל כמו מיבש ושקמים פרי דומה לתאנים ואיננו במקומות האלה, ובלשון ישמעאל גמין גם שקם והנה לא התנבאתי בעבור צורך ואיך אניח דברי השם שציוני להתנבא, ואשמע אליך שתאמר לא תנבא?!
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Amos 7:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:16:1)
-
-
-תטיף - כמו מדבר ברמז. וכמוהו: והיה מטיף לעם הזה.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Amos 7:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/7:17:1)
-
-
-לכן, בחבל - יחלקוה אויביו, ונבואתי תקום עליך ועל ישראל.
-
-
-
-## Chapter 8
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 8:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:1:1)
-
-
-כה, כלוב - סל.
-
-
-###### Ibn Ezra on Amos 8:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:1:2)
-
-
-קיץ - פרי הקיץ על קיצך ועל קצירך.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 8:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:2:1)
-
-
-ויאמר - הכל בדרך מראות הנבואה כאשר אומר לירמיהו: מה אתה רואה ואמר מקל שקד וענה: כי שוקד אני - שוקד לא אזוז ולא אסור עד עשיתי את דברי, והנה כאשר הפרי לא יבא כי אם בקצו כך בא הקץ, לא אוסיף עוד עבור זה הקץ. ויפת אמר: עבור על עונו.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 8:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:3:1)
-
-
-והילילו, רב הפגר - החללים.
-
-
-###### Ibn Ezra on Amos 8:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:3:2)
-
-
-בכל מקום השליך הס - שלא ירך לב השומעים.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 8:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:4:1)
-
-
-שמעו, השואפים - כמו: שאפני אנוש, שאפה רוח.
-
-
-###### Ibn Ezra on Amos 8:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:4:2)
-
-
-ולשבית - להשבית, כמו: לשמיד ונפתח הלמ"ד, להורות על הה"א וטעם להשבית להכריתם.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 8:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:5:1)
-
-
-לאמר - על אוצרי הבר ידבר, אולי תבוא שנת רעב כאשר יעבור זה החדש ולא ירד מטר, אז נמכור הבר ביוקר ויקטינו האיפה שימודו בה הבר, ויגדלו השקל לקחת יותר, והם דברי מרמה באבן ובמאזנים.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 8:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:6:1)
-
-
-לקנות - הדלים בצערם מוכרים נפשם בכסף לקנות בר ואפילו בעבור דבר קל כמו נעלים, מרוב הדחק.
-
-
-###### Ibn Ezra on Amos 8:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:6:2)
-
-
-ומפל בר נשביר - הנופל מהכברה נמכור.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 8:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:7:1)
-
-
-נשבע, בגאון יעקב - הוא השם הנכבד שלא ידעו גוי, רק יעקב. ויפת אמר: על הארון גאון עזכם, ויתן לשבי עזו.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 8:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:8:1)
-
-
-העל, ועלתה כאר - חסר יו"ד כאילו כתוב כיאור והעד שהוא כופל זה הפסוק בסוף הפרק ושם כתוב עלתה כיאור כולה והטעם ראויה היא הארץ שתרגז ותטבע, כי היא על המים וכן כתוב: לרוקע הארץ על המים.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 8:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:9:1)
-
-
-והיה - אשנה המנהג לבוא השמש בחצי היום, כדרך: וקדר עליהם היום.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 8:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:10:1)
-
-
-והפכתי ושמתיה - הטעם הארץ כי כל יושביה יתאבלו כאבל אב על בן יחיד.
-
-
-###### Ibn Ezra on Amos 8:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:10:2)
-
-
-ואחריתה כיום מר - שלא נראה כמוהו.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 8:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:11:1)
-
-
-הנה, והשלחתי - כמו: משליח בך, בעבור שאמר אמציה לא תטיף התנבא, כי ימותו הנביאים.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 8:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:12:1)
-
-
-ונעו - מים סוף שהוא דרומי לארץ ישראל עד הים הגדול מבוא השמש, ישוטטו ישראל.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 8:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:13:1)
-
-
-ביום - הטעם כאשר לא ימצאו דבר ה' תבכינה הבתולות ואפילו היפות, עד שלא יועיל להם היופי שלהם כי יתגנו מרוב הצער, גם הבחורים כי השם סר מעליהם כמו שאול שלא ענהו השם, גם באורים גם בחלומות גם בנביאים.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Amos 8:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/8:14:1)
-
-
-הנשבעים - ואשר יפחדו ממנו כן יהיה, ונפלו ולא יקומו עוד.
-
-
-
-## Chapter 9
-
-
-### Verse 1
-
-###### Ibn Ezra on Amos 9:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:1)
-
-
-ראיתי - במראות הנבואה ראה כבוד השם נצב על המזבח וצוה לאחד מן המלאכים: הך כפתור פתח בית ה' כי כן המנהג לשום כפתור למעלה מן הפתח והוא כעין תפוח, אשר יסמכו עליו הספים.
-
-
-###### Ibn Ezra on Amos 9:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:2)
-
-
-ובצעם - כמו ופצעם מטעם המקום, כי יפצעו כל אנשי הבית הם הכהנים.
-
-
-###### Ibn Ezra on Amos 9:1:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:1:3)
-
-
-ואחריתם - בניהם, כמו: ולא לאחריתו.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Amos 9:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:2:1)
-
-
-אם יחתרו בשאול - למטה וכתוב ערום שאול נגדו.
-
-
-###### Ibn Ezra on Amos 9:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:2:2)
-
-
-בראש הכרמל - יערו וכרמלו ואם בקרקע הים ישכנו נחש, והוא דג גדול דומה לנחש, וכתוב: נחש בריח, נחש עקלתון.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Amos 9:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:3:1)
-
-
-ואם - כל זה דיבר הנביא להפחיד מי שאין לו לב להבין גבורת השם.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Amos 9:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:4:1)
-
-
-ושמתי עיני - פירוש לראותו והנה נכון הוא לטובה גם לרעה.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Amos 9:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:1)
-
-
-ואדני - הטעם שיגזור גזירה עליה.
-
-
-###### Ibn Ezra on Amos 9:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:2)
-
-
-ותמוג - הפך תולדתה כי היא יבישה.
-
-
-###### Ibn Ezra on Amos 9:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:3)
-
-
-ואבלו כל יושבי בה - כדור המבול.
-
-
-###### Ibn Ezra on Amos 9:5:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:5:4)
-
-
-ועלתה – וטעם ועלתה כיאור - שיעלה בתמוז.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Amos 9:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:1)
-
-
-הבונה - הטעם להזכיר זה, כי הוא ברא הארץ וכל יושביה ואנה יוכלו להסתר ולברוח מפניו, והנה בכל הארץ יגע ומיד תמוג ואף כי חלק מאלפי אלפים הם בני אדם היושבים בה. ושב ואמר: כי הארץ לא תעמוד כי אם בכח שמים, והמעלות הם גלגלי הרוח והקור והאש, כי הם כולם גלגלים זה למעלה מזה, והנה אלה בין הארץ ובין השמים.
-
-
-###### Ibn Ezra on Amos 9:6:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:2)
-
-
-ואגדתו - הם החיים.
-
-
-###### Ibn Ezra on Amos 9:6:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:6:3)
-
-
-על ארץ יסדה - שהם כאגודות והזכיר פעם אחרת: הקורא למי הים, לצורך החיים להוריד מטר. והטעם: כי אני הכינותי לבני האדם כל צרכם והנה איטיב להם - אם ישמעו בקולי, ואם מרדו בי - לא ימלטו כי הכל בידי.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Amos 9:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:7:1)
-
-
-הלא - אמר יפת: נשי הכושים הפקר ואין איש יודע מי אביו ואתם בני אב אחד הייתם אינכם כמו הפלשתים מכפתור וארם מקיר שנתערבו. ויתכן: כי טעם הלא את ישראל העליתי הנה כבר ידוע כי אני אביכם. וכן אמר משה: הלא הוא אביך קנך.
-
-
-###### Ibn Ezra on Amos 9:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:7:2)
-
-
-ומ"ם מארץ – ישרת בעבור אחרת וככה הוא, העליתיך ממצרים ומפלשתים ומכפתור וארם מקיר.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Amos 9:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:8:1)
-
-
-הנה - מי גרם לכם להיותכם כבני כושיים שלא תדעוני? המלכים שלכם, כי כל מלכי ישראל עשו הרע, על כן אשמיד ממלכת ישראל ולא יהיה עליהם מלך עוד בגלות שומרון והשבטים ביד מלך אשור.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Amos 9:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:9:1)
-
-
-והניעותי בכל הגוים - שגלו בחלח וחבור וערי מדי.
-
-
-###### Ibn Ezra on Amos 9:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:9:2)
-
-
-וטעם לא יפול צרור ארצה – כאשר אמר: כי לא ישמיד בית יעקב רק מקצתו לבדו. ויפת אמר: כל ממלכות הארץ ישמיד רק ישראל לבדו ישאר. ופירוש סוכת דוד – על חזקיהו שנמלט מיד סנחריב ויצא שמו עד למרחוק, וכן כתוב:
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Amos 9:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:10:1)
-
-
-בחרב - כאשר יפול מה שאיננו דגן מהכברה שאין בו תועלת, ככה יאבדו רשעי ישראל שהם אומרים בעבור רשעם לא תקריב הרעה לבוא. ורבי ישועה אמר: כי בעדינו כמו אלינו.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Amos 9:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:11:1)
-
-
-ביום - יום יאמר על העת.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Amos 9:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:12:1)
-
-
-למען - זה הפסוק הפוך הוא וככה פירושו למען יירשו ישראל את שארית אדום, וכל הגוים אחרי מות סנחריב ואם על המשיח ברור הדבר הוא.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Amos 9:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:13:1)
-
-
-הנה - עתה יספר שובע הארץ.
-
-
-###### Ibn Ezra on Amos 9:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:13:2)
-
-
-תתמוגגנה - בחלב דרך קצרה.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Amos 9:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Amos/r/9:15:1)
-
-
-ונטעתים - ואני אנטעם על אדמתם כעץ שלא יזוז ממקומו, וככה: תביאמו ותטעמו וככה אשתלנו. נשלם ספר עמוס.
-
-
-
----
-
-# Ibn Ezra on Joel
-
-אבן עזרא על יואל
-
-Link: [https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel)
-
-פירוש פשט המשלב ביאורים המבוססים על דקדוק ובלשנות; חובר במאה ה-12.
-
-12th-century commentary focusing on the simple meaning of the text and incorporating grammar and linguistics.
-
-Sections: Chapter-Verse-Comment
-
-Location: Tanakh/Rishonim on Tanakh/Ibn Ezra/Prophets
-
-Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
-
-Version (He): Ibn Ezra on Joel -- Daat (Segments: 123, License: Public Domain)
-
-Version (En): Sefaria Community Translation (Segments: 1)
-
-
-## Chapter 1
-
-
-### Verse 1
-
-###### Ibn Ezra on Joel 1:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:1:1)
-
-
-אין לנו דרך לדעת דורו ולפי הפשט איננו בן שמואל. ודע, כי כל נביא שיזכיר שם אביו היה נכבד ואם היה אבי אביו נכבד, יזכיר שניהם, כמו: צפניה בן כושי בן גדליה בן אמריה בן חזקיה עד שהגיע אל הנכבד שהוא חזקיה המלך.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Joel 1:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:2:1)
-
-
-שמעו - זה הנביא התנבא על הארבה שיבוא להשחית את הארץ, ובימי משה היה מין ארבה לבדו ועתה עם הארבה גזם וילק וחסיל ואלה ג' מינים אסורין ואמר לזקנים, בעבור ההיתה כזאת.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Joel 1:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:3:1)
-
-
-עליה - מזה הפסוק נשמע, כי הדור איננו מספר ידוע.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Joel 1:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:4:1)
-
-
-יתר הגזם - בא תחילה. אמר יפת: כי גזם כמו גוזז והמ"ם כמו חנם ריקם וילק שילוק בלשונו תרגם כורת וחסיל כמו יחסלנו.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Joel 1:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:5:1)
-
-
-הקיצו - פועל עומד ולא ימצא זה הטעם יוצא.
-
-
-###### Ibn Ezra on Joel 1:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:5:2)
-
-
-עסיס - מגזרת ועסותם רשעים כי ידרכוהו ברגל:
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Joel 1:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:1)
-
-
-שם - דבר הנגזר להיות ידבר בלשון עבר.
-
-
-###### Ibn Ezra on Joel 1:7:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:2)
-
-
-לקצפה - כמו קצף על פני מים שאין בו ממש.
-
-
-###### Ibn Ezra on Joel 1:7:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:3)
-
-
-חשוף חשפה - שקלפה.
-
-
-###### Ibn Ezra on Joel 1:7:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:7:4)
-
-
-הלבינו - פועל עומד כמו הקיץ.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Joel 1:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:8:1)
-
-
-אלי - אמרי אללי לי. ויפת אמר: כי האל"ף תחת ה"א כמו הילילי. ולא דיבר נכונה, ואילו היה אומר כי האל"ף תחת יו"ד יללה, גם הוא נכון והנביא אומר לאדמה אלי, או לנפשו כבתולה שמת בעל נעוריה, בימי שמחתה.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Joel 1:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:9:1)
-
-
-הכרת - כדרך: כי מי נדה לא זורק עליו. והטעם שיאמר לשכורים איך תמצאו אתם יין והנה הכרת מנחה ונסך, שהוא חיוב הציבור והזכיר המנחה, בעבור כי שדד דגן גם הנסוך, אם לא ימצא מעכב.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Joel 1:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:10:1)
-
-
-אבלה אדמה - הטעם אבלו יושביה.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Joel 1:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:11:1)
-
-
-הובישו - אכר תואר והאל"ף שורש ואין כמשקלו.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Joel 1:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:12:1)
-
-
-הגפן הובישה - דרך משל וכן הוביש ששון.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Joel 1:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:13:1)
-
-
-חגרו - שק, והטעם אין לכם במה תתרצו אליו להקריב עולות, כי עולת התמיד אין לכם.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Joel 1:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:1)
-
-
-קדשו - כמו הכינו.
-
-
-###### Ibn Ezra on Joel 1:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:2)
-
-
-עצרה - שלא יעשה אדם מלאכה. ויפת אמר: קהלת, כמו עצרת בוגדים.
-
-
-###### Ibn Ezra on Joel 1:14:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:3)
-
-
-אספו - אתם זקנים.
-
-
-###### Ibn Ezra on Joel 1:14:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:4)
-
-
-כל יושבי - ארץ ישראל.
-
-
-###### Ibn Ezra on Joel 1:14:5
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:5](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:14:5)
-
-
-בית ה' - בחסרון מלת אל.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Joel 1:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:15:1)
-
-
-אהה - מלת זו תאמר בדרך פחד. ויפת אמר: כי האל"ף נוסף.
-
-
-###### Ibn Ezra on Joel 1:15:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:15:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:15:2)
-
-
-וכשוד - הטעם: מי יוכל להמלט משוד שיבא מהשם?! והנגיד ז"ל אמר: כי שוד תואר כמו: עלי לבי דוי רק אמר כי היו"ד תחת אות הכפל, כמו: דליו שוקים מפסח והטעם מתגבר ומנצח על כן אמר: כי במקום הזה איננו שם הנכבד וככה כקול מים רבים כקול שדי וככה: והיה שדי בצריך תקיף והעד: וכסף תועפות לך וכתיב: ושית על עפר בצר. ויפה אמר.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Joel 1:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:16:1)
-
-
-הלא, נכרת - ישרת בעבור אחר נכרת שמחה וגיל, בעבור היין המשמח אלהים והאנשים.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Joel 1:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:17:1)
-
-
-עבשו - אין לו חבר. אמר רבי מרינוס: התעפשו פרודות הם גרגרי החטה והשעורה הזרועים, שהם תחת מגרפותיהם. והטעם העפר וככה יפרש או באגרוף והאל"ף נוסף.
-
-
-###### Ibn Ezra on Joel 1:17:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:17:2)
-
-
-נהרסו ממגורות - מקומות חכורים לדגן, כמו אוצרות, כמו על דגן ותירוש יתגוררו והמלה זרה לתוספת שני ממי"ן.
-
-
-
-### Verse 18
-
-###### Ibn Ezra on Joel 1:18:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:18:1)
-
-
-מה, נבוכו - כמו: נבוכים, כי השורק בא תחת חולם נבוכו על משקל נכונו ללצים שפטים.
-
-
-###### Ibn Ezra on Joel 1:18:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:18:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:18:2)
-
-
-נאשמו - כמו: תאשם שומרון.
-
-
-
-### Verse 19
-
-###### Ibn Ezra on Joel 1:19:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:19:1)
-
-
-אליך - דברי הנביא כי יספר שהיתה שנת בצורות וזהו אכלה נאות כמו נות רועים. ורבי משה הכהן אמר: כי הטעם כמו על עצי השדה אשר שם צפרים יקננו. ויפת אמר: כאילו אכלה אש. ונכון היה לולי, כי יבשו אפיקי מים.
-
-
-
-### Verse 20
-
-###### Ibn Ezra on Joel 1:20:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:1)
-
-
-גם - דרך משל, כי עצי השדה צועקים.
-
-
-###### Ibn Ezra on Joel 1:20:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:2)
-
-
-גם בהמות, תערג - כל אחת ואחת כדרך: בנות צעדה.
-
-
-###### Ibn Ezra on Joel 1:20:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/1:20:3)
-
-
-כי יבשו אפיקי מים - המקומות ששם מים רבים עמוקים, כי אין להם מים לשתות.
-
-
-
-## Chapter 2
-
-
-### Verse 1
-
-###### Ibn Ezra on Joel 2:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:1:1)
-
-
-תקעו - זה הנביא אמר חגרו לפני בא זה היום ובבא היום אמר: תקעו שופר ובעבור זה אמר גם עתה, שבא יום ה' ישובו אל ה', כי הוא יפליא לעשות עמכם.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Joel 2:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:1)
-
-
-יום - כדרך: וכסה את עין הארץ וטעם כשחר רגע אחד הפרוש.
-
-
-###### Ibn Ezra on Joel 2:2:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:2)
-
-
-עם - חבור וכמוהו ארזים לא עממוהו לא התחברו עמו במערכת אחת, וככה קראו גוי.
-
-
-###### Ibn Ezra on Joel 2:2:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:2:3)
-
-
-לא נהיה - לבוא ארבעה מינים יחד.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Joel 2:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:3:1)
-
-
-לפניו - דרך משל על הארבה.
-
-
-###### Ibn Ezra on Joel 2:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:3:2)
-
-
-וגם פליטה - אין דבר שנפלט ממנו.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Joel 2:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:4:1)
-
-
-כמראה - כמרוצה.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Joel 2:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:1)
-
-
-כקול - הטעם כי המרכבה איננה הולכת על מקום גבוה ואלה על ראשי ההרים.
-
-
-###### Ibn Ezra on Joel 2:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:2)
-
-
-בקול להב אש - שיראה למעלה.
-
-
-###### Ibn Ezra on Joel 2:5:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:5:3)
-
-
-ערוך מלחמה - מערכה אחר מערכה.
-
-
-
-### Verse 6
-
-###### Ibn Ezra on Joel 2:6:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:6:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:6:1)
-
-
-מפניו יחילו עמים - רבים, מפני זה העם העצום. ומלת פארור באל"ף מגזרת פאר והרי"ש כפול, כמו סגריר. והטעם שיתקבץ ויתאסף הפך יתפשט, כמו: אספו נגהם. ויפת אמר: לשון שחרות והאל"ף נוסף.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Joel 2:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:7:1)
-
-
-כגבורים, יעבטון - כמו יעותון וככה בלשון ישמעאל.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Joel 2:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:1)
-
-
-ואיש - דרך משל.
-
-
-###### Ibn Ezra on Joel 2:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:2)
-
-
-גבר - מין הזכר ובעבור שהזכיר כגבורים ירוצון.
-
-
-###### Ibn Ezra on Joel 2:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:3)
-
-
-ובעד השלח - כלי מלחמה כמו מעבור בשלח ואין משלחת במלחמה.
-
-
-###### Ibn Ezra on Joel 2:8:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:8:4)
-
-
-לא יבצעו - כמו ולא יפצעו וכמוהו: ובצעם בראש כולם.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Joel 2:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:9:1)
-
-
-בעיר ישקו - מגזרת שוק.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Joel 2:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:10:1)
-
-
-לפניו - רגזו אנשי הארץ.
-
-
-###### Ibn Ezra on Joel 2:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:10:2)
-
-
-שמש וירח - קדר עליהם, כמו: עד אשר לא תחשך השמש.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Joel 2:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:11:1)
-
-
-וה' - הטעם שיש להם קול גדול על כן רגזה ארץ בקול התרועה, שאמר: ירגזו כל יושבי הארץ והמפרש כי פירש השם הודיעכם זה לפני בואו איננו על דרך הלשון, רק הטעם כאילו השם הרעיש הארץ כדרך מציון ישאג ומירושלם יתן קולו והוא מתנבא על הרעש, על כן אמר: שאוג ישאג על נוהו, ואין לתמוה איך הוא קולו כקול הרעש, כי רב מאד מחנהו כמו ושאון לאומים.
-
-
-###### Ibn Ezra on Joel 2:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:11:2)
-
-
-עושה דברו - כמו: כי פי הוא קבצן.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Joel 2:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:12:1)
-
-
-וגם שובו עדי - בלב להנחם ובצום, אולי יכופר העון לענות נפש ובבכי להודות הפשעים, ולבקש תחנה על זאת הרעה שבאה עליהם.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Joel 2:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:13:1)
-
-
-וקרעו - ככה היה מנהגם בבוא עליהם רעה לקרוע בגדיהם, כמו: ויקרע יעקב שמלותיו וככה בדברי דוד וקריעת הלב, כדרך: ומלתם את ערלת לבבכם וכתוב: ואקרע סגור לבם והנה הטעם להסיר מכסה לב לקורעו, כי הוא ימנע שלא יבין הלב והטעם שיבין האמת, ובעבור זה כתוב: כל ערום יעשה בדעת.
-
-
-###### Ibn Ezra on Joel 2:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:13:2)
-
-
-ונחם - שם התואר ולולי אות הגרון היה העי"ן דגוש להתבלע הנו"ן.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Joel 2:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:14:1)
-
-
-מי - הטעם אולי השם ישוב והשאיר זה החיל ברכה, שיעשו ממנו מנחה ונסך.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Joel 2:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:15:1)
-
-
-תקעו - אחר ביאת הארבה.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Joel 2:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:16:1)
-
-
-אספו, יצא חתן - לעשות מספד ובכי.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Joel 2:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:1)
-
-
-בין - אין נכון לבכות בבית השם בהיכל לפניו.
-
-
-###### Ibn Ezra on Joel 2:17:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:2)
-
-
-לחרפה - רעב.
-
-
-###### Ibn Ezra on Joel 2:17:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:17:3)
-
-
-למשל בם גוים - כי הרעבים יברחו אליהם ואם באו אליהם, אין כח בהם להלחם.
-
-
-
-### Verse 18
-
-###### Ibn Ezra on Joel 2:18:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:18:1)
-
-
-ויקנא - בעבור ארצו, כמו: פן יאמרו לי וכבר הזכרתי כי דבר נגזר להיות יאמרוהו הנביאים, על לשון עבר.
-
-
-
-### Verse 19
-
-###### Ibn Ezra on Joel 2:19:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:1)
-
-
-ויען - את הכהנים הבוכים.
-
-
-###### Ibn Ezra on Joel 2:19:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:2)
-
-
-מלת ושבעתם – כמו מלא גם חסר.
-
-
-###### Ibn Ezra on Joel 2:19:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:19:3)
-
-
-ולא אתן אתכם - שיפוצו לבקש לחם כאשר אמרו מצרים נתנו יד.
-
-
-
-### Verse 20
-
-###### Ibn Ezra on Joel 2:20:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:1)
-
-
-ואת הצפוני – חיל הארבה שבא מפאת צפון
-
-
-###### Ibn Ezra on Joel 2:20:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:2)
-
-
-וטעם אל ארץ ציה – שלא ימצא מה יאכל.
-
-
-###### Ibn Ezra on Joel 2:20:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:3)
-
-
-הקדמוני - הוא המזרחי והאחרון המערבי ושניהם כנגד ירושלם, והנה בהיותם בארץ שממה ימות.
-
-
-###### Ibn Ezra on Joel 2:20:4
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:4](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:20:4)
-
-
-צחנתו - כמו באשו ואין ריע לו, רק הטעם כפול.
-
-
-
-### Verse 21
-
-###### Ibn Ezra on Joel 2:21:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:1)
-
-
-אל תראי - כנגד ונורא מאד.
-
-
-###### Ibn Ezra on Joel 2:21:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:2)
-
-
-גילי - כנגד מספד.
-
-
-###### Ibn Ezra on Joel 2:21:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:21:3)
-
-
-כי הגדיל השם לעשות – טוב, כנגד כי הגדיל הארבה להרע.
-
-
-
-### Verse 22
-
-###### Ibn Ezra on Joel 2:22:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:1)
-
-
-אל תראו בהמות שדי - כנגד: גם בהמות שדי תערוג אליך.
-
-
-###### Ibn Ezra on Joel 2:22:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:2)
-
-
-כי דשאו נאות מדבר - הפך: ואש אכלה נאות מדבר.
-
-
-###### Ibn Ezra on Joel 2:22:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:22:3)
-
-
-כי עץ נשא פריו - הפך: כל עצי השדה יבשו.
-
-
-
-### Verse 23
-
-###### Ibn Ezra on Joel 2:23:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:23:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:23:1)
-
-
-ובני - אמר יפת: כי המורה הוא הנביא שהוא מורה אותם בדרך צדק, על כן באה להם הטובה והזכיר מורה ומלקוש כמו: בלחי החמור חמור חמרתים שלשים עיירים ושלשים עיירים המבעיר את הבערה כי יבער איש. ולפי דעתי: שהוא כמו יורה ואמר את המורה לצדקה כמו: שמש צדקה ומרפא בכנפיה.
-
-
-**And the children:** Yefet [ben Ali] said that the instructor (hamoreh) is the prophet that instructs them about the righteous path. And that is why good is coming to them. And it mentioned early rain (moreh) and late rain, as [in] (Judges 15:16), "With the jaw of an ass (chamor), mass (chamor) upon mass"...
-
-
-###### Ibn Ezra on Joel 2:23:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:23:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:23:2)
-
-
-וטעם בראשון – בחדש הראשון כי לעולם יהיו בין זמן היורה שהוא כמו המורה ובין זמן המלקוש ימים רבים, ובחדש ראשון יבאו שניהם וזה במעשה נס וגם הוא: כי הגדיל ה' לעשות.
-
-
-
-### Verse 24
-
-###### Ibn Ezra on Joel 2:24:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:24:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:24:1)
-
-
-ומלאו והשיקו היקבים - כמו משיקות.
-
-
-
-### Verse 25
-
-###### Ibn Ezra on Joel 2:25:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:25:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:25:1)
-
-
-ושלמתי - זה יורה שבכל שנה שעברה בא מין אחד ועתה באו ארבעתן, והיה להם שובע גדול.
-
-
-
-### Verse 26
-
-###### Ibn Ezra on Joel 2:26:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:26:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:26:1)
-
-
-ואכלתם, ולא יבושו - הפך הובישו אכרים והם שנים שרשים והטעם אחד, וכמוהו: יעץ ועוצו עצה.
-
-
-
-### Verse 27
-
-###### Ibn Ezra on Joel 2:27:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:27:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/2:27:1)
-
-
-וידעתם - לולי כבודי שהוא בתוככם לא היה זה, על כן יבטחו בי מהיום והלאה ולא יבושו לעולם.
-
-
-
-## Chapter 3
-
-
-### Verse 1
-
-###### Ibn Ezra on Joel 3:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:1:1)
-
-
-והיה אחרי כן - אמר רבי ישועה: כל זאת הנבואה היא לעתיד. ורבי משה הכהן אמר: אם כן למה אמר אחרי כן רק והיה באחרית הימים? אולי זה הנביא היה בימי יהושפט, על כן יזכור עמק יהושפט, והנביאים ובני הנביאים היו רבים כי רבים יצאו לדבר עם אלישע, ועובדיהו לבדו החביא מהם ק'.
-
-
-###### Ibn Ezra on Joel 3:1:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:1:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:1:2)
-
-
-על כל בשר - בארץ ישראל שהוא מקום ראוי להנבא.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Joel 3:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:2:1)
-
-
-וגם על העבדים - ששבו לתורת השם וככה השפחות.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Joel 3:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:3:1)
-
-
-ונתתי - מנהג אנשי לשון הקודש כאשר יזכרו ב' דברים, יחל לספר דברי השני בתחילה ואחר כן ישוב אל הראשון באחרונה, כמו: לך יום אף לך לילה. ואתן ליצחק את יעקב ואת עשו. וככה זה: ונתתי דם בארץ ובשמים אש ותימרות עשן.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Joel 3:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:4:1)
-
-
-השמש - יספר קדרות שיהיה לשמש בהתחברה עם הירח והירח יקדר ויהיה אדום, זה יהיה בהיותו רחוק מראש התלי וזנבו קרוב משש מעלות, ולעולם הם אותות על מלחמות, והיה לאות כי ימותו עמים רבים.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Joel 3:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:5:1)
-
-
-ובשרידים - הטעם כפול.
-
-
-###### Ibn Ezra on Joel 3:5:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:5:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/3:5:2)
-
-
-וטעם אשר ה' קורא – גוזר.
-
-
-
-## Chapter 4
-
-
-### Verse 1
-
-###### Ibn Ezra on Joel 4:1:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:1:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:1:1)
-
-
-כי - בעבור זה הכתוב חשבו רבים כי הנבואה לעתיד, אולי כן הוא. ורבי משה אמר: מצאנו שנפל פחד השם על כל הגוים שהם סביבות ירושלם בימי יהושפט, ויביאו לו מנחות. והנה בימיו שבו השבויים בימי אבותיהם.
-
-
-
-### Verse 2
-
-###### Ibn Ezra on Joel 4:2:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:2:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:2:1)
-
-
-וקבצתי - זאת היא המלחמה שהתחברו בני מואב ובני עמון ושעיר חיל כבד לרוב מאוד, ויהושפט היה לו מיהודה ומבנימן אלף אלפים ומאה וששים אלף גבורי חיל, ועמק יהושפט - היא עמק ברכה, כי יהושפט קרא שמו כן.
-
-
-
-### Verse 3
-
-###### Ibn Ezra on Joel 4:3:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:1)
-
-
-ואל, ידו - פועל עתיד תחת עבר, והעד: וידו אבן בי. גם נכון הוא להיותו עבר, רק יהיה מפעלי הפעל. והנה מצאנו לידות, שיורה על עלומי הה"א.
-
-
-###### Ibn Ezra on Joel 4:3:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:2)
-
-
-ויתנו - הילד הישראלי במחיר זונה, בעבור זנות.
-
-
-###### Ibn Ezra on Joel 4:3:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:3:3)
-
-
-והילדה מכרו ביין - בדמי יין להשתכר עם הזונה, כי כל זונה במקרא היא כמשמעה, חוץ מן: והזונות רחצו, שהוא כמו אזניך כי האלף נוסף.
-
-
-
-### Verse 4
-
-###### Ibn Ezra on Joel 4:4:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:4:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:4:1)
-
-
-וגם מה אתם לי - מתנבא על צר וצידון ופלשתים שיבא יום אידם, והנה מצאנו כתוב כי הפלשתים היו מביאים ליהושפט מנחה וכסף משא וזה לאות שגברה ידו עליהם.
-
-
-###### Ibn Ezra on Joel 4:4:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:4:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:4:2)
-
-
-וטעם הגמול – כאילו גמלתי לכם רע, או אתם תחלו לגמול לי, כמו: אשר גמלנו אותו.
-
-
-
-### Verse 5
-
-###### Ibn Ezra on Joel 4:5:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:5:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:5:1)
-
-
-אשר כספי וזהבי - שנתנו מלכי יהודה להם שוחד, או לפדיון השבויים ובני שלקחתם במלחמה, או בגניבה.
-
-
-
-### Verse 7
-
-###### Ibn Ezra on Joel 4:7:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:7:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:7:1)
-
-
-הנני - הם ישובו וינקמו מכם.
-
-
-
-### Verse 8
-
-###### Ibn Ezra on Joel 4:8:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:1)
-
-
-ומכרתי - הוסיף על המדה.
-
-
-###### Ibn Ezra on Joel 4:8:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:2)
-
-
-ואת בנותיכם - שאינן יוצאות למלחמה.
-
-
-###### Ibn Ezra on Joel 4:8:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:8:3)
-
-
-שבאים - גוי רחוק שהוא ממלכות שבא.
-
-
-
-### Verse 9
-
-###### Ibn Ezra on Joel 4:9:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:9:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:9:1)
-
-
-קראו - שב עתה להגיד דברי החיל הגדול, הבא על יהושפט.
-
-
-###### Ibn Ezra on Joel 4:9:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:9:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:9:2)
-
-
-קדשו - הכינו.
-
-
-
-### Verse 10
-
-###### Ibn Ezra on Joel 4:10:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:1)
-
-
-כתו אתיכם - כמו: את מחרשתו ואת אתו.
-
-
-###### Ibn Ezra on Joel 4:10:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:2)
-
-
-ומזמרותיכם - שיזמרו בהם הזמורה.
-
-
-###### Ibn Ezra on Joel 4:10:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:10:3)
-
-
-החלש - יתחזק.
-
-
-
-### Verse 11
-
-###### Ibn Ezra on Joel 4:11:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:1)
-
-
-עושו - התקבצו ומגזרת עיש שהם ז' כוכבים, לעולם לא יתפרדו כי הם בגלגל העליון והם נראים בקיץ ובחורף בארץ.
-
-
-###### Ibn Ezra on Joel 4:11:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:2)
-
-
-הנחת - כמו הורד, ואלה דברי הנביא והטעם הוריד השם.
-
-
-###### Ibn Ezra on Joel 4:11:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:11:3)
-
-
-גבוריך - שם, והם המלאכים כנגד העירו הגבורים וזאת המלה ידועה בתרגום, וככה נחת גדודיה על עפר נחת. ויפת אמר: שמה ישבר השם גבוריך אתה האויב הבא כמו ונחתה קשת נחושה.
-
-
-
-### Verse 12
-
-###### Ibn Ezra on Joel 4:12:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:12:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:12:1)
-
-
-יעורו - כמו העירו.
-
-
-
-### Verse 13
-
-###### Ibn Ezra on Joel 4:13:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:13:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:13:1)
-
-
-שלחו מגל - דרך משל, כי כתוב כי העמונים והמואבים השמידו יושבי הר שעיר והחרימום ואח"כ הרג איש אישו ואין פליט.
-
-
-###### Ibn Ezra on Joel 4:13:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:13:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:13:2)
-
-
-השיקו - דרכו, דרך משל ונקרא עמק החרוץ - כי כלה ונחרצה היתה עליהם והמפרש יהושפט כי השם ישפטם, זה דרך דרש הוא, כי על דרך הפשט נכון הוא שיקרא שם אדם בשם עושהו, כמו צורישדי, רק השם הנכבד לא יקרא בשם אדם, ע"כ פירשתי כי שלמה בשיר השירים שהוא חול.
-
-
-
-### Verse 14
-
-###### Ibn Ezra on Joel 4:14:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:14:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:14:1)
-
-
-המונים - יפלו.
-
-
-###### Ibn Ezra on Joel 4:14:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:14:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:14:2)
-
-
-כי קרוב יום ה' - להנקם מהם.
-
-
-
-### Verse 15
-
-###### Ibn Ezra on Joel 4:15:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:15:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:15:1)
-
-
-שמש - קדרו עליהם, כאשר היה לפני בא יום ה'.
-
-
-
-### Verse 16
-
-###### Ibn Ezra on Joel 4:16:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:1)
-
-
-וה' מציון ישאג - רעם גדול, כמו קול רעמך בגלגל כדרך וה' השמיע את מחנה ארם וככה כתוב: נתן ה' מארבים.
-
-
-###### Ibn Ezra on Joel 4:16:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:2)
-
-
-ורעשו - דרך משל, כי הכל יפחדו. והשם יתן מעוז לעמו כדרך: ה' עוז לעמו יתן כאשר פירשתיו.
-
-
-###### Ibn Ezra on Joel 4:16:3
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:3](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:16:3)
-
-
-וטעם מציון – הוא אשר פירש.
-
-
-
-### Verse 17
-
-###### Ibn Ezra on Joel 4:17:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:17:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:17:1)
-
-
-וידעתם כי, שוכן בציון וזרים לא יעברו בה עוד - אם ישמרו תורת השם וככה דברי זכריה: ושכנתי בתוכך וככה אמר בסוף: והיה אם שמוע תשמעו בקול ה', אז יתקיים כל זה.
-
-
-
-### Verse 18
-
-###### Ibn Ezra on Joel 4:18:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:18:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:18:1)
-
-
-והיה, יטפו - יזלו, דרך משל כשמן מחלמיש צור.
-
-
-###### Ibn Ezra on Joel 4:18:2
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:18:2](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:18:2)
-
-
-וכל אפיקי - מקומות חזקים ואינם רבים.
-
-
-
-### Verse 19
-
-###### Ibn Ezra on Joel 4:19:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:19:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:19:1)
-
-
-מצרים, ואדום - היו שממה בימי נבוכדנצאר וזאת מצרים היום איננה הקדמונית.
-
-
-
-### Verse 20
-
-###### Ibn Ezra on Joel 4:20:1
-
-[https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:20:1](https://torahapp.org/share/book/Ibn%20Ezra%20on%20Joel/r/4:20:1)
-
-
-ויהודה לעולם תשב - אם לא תמרה פי השם והכבוד ישכון בקרבה כאשר חתם ספרו, וכל רעה שעשו העכו"ם לישראל לא ינקם מהם, כי רחמיו גדולים על כל מעשיו רק דמיהם ששפכו שאין להם פדיון, לא ינקה.
 
 
 

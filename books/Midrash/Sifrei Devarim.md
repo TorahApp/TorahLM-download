@@ -46576,7 +46576,7 @@ as it is, indeed, stated:
 “From out of them shall come *the cornerstone*, from out of them the tent-peg” (Zekh. 10:4).
 **R. Judah says:**
 **[“He *firmly grounded you*”**⁷⁰ **(Dt. 32:6)—]**
-**this implies that He made you full of *interior conduits****.*⁷¹
+**this implies that He made you full of *interior conduits***.⁷¹
 R. Shimon b. Judah says:
 [“He *firmly* grounded you,”]
 implies that He placed you on a *firm* foundation.

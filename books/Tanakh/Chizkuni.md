@@ -17138,7 +17138,7 @@ Reuven, Shimon; the Torah first mentioned the two oldest sons of Yaakov’s seni
 [https://torahapp.org/share/book/Chizkuni/s/Exodus/r/3:11:1](https://torahapp.org/share/book/Chizkuni/s/Exodus/r/3:11:1)
 
 
-**מי אנכי** משה השיבו להקב״‎ה על ראשון ראשון ועל אחרון אחרון. **כי אהיה עמך** - כנגד **מי אנכי** , **כי אנכי שלחתיך** - כנגד **כי אלך אל פרעה** , **בהוציאך את העם הזה** - כנגד **וכי אוציא את בנ״‎י**.
+**מי אנכי** משה השיבו להקב״‎ה על ראשון ראשון ועל אחרון אחרון. **כי אהיה עמך** - כנגד **מי אנכי**, **כי אנכי שלחתיך** - כנגד **כי אלך אל פרעה**, **בהוציאך את העם הזה** - כנגד **וכי אוציא את בנ״‎י**.
 
 
 ?מי אנכי, “what distinguishes me?” Moses answered G-d point by point in the order of what G-d had said to him. The question of what qualified hm to be chosen for this task was the answer to G-d having said to him: !לכה, “go!” the words: כי אלך אל פרעה, “that I should go,” was the answer to G-d having said to him: ואשלחך אל פרעה, “I am sending you to Pharaoh.” The words: וכי אוציא, “and that I should lead out,” were Moses’ reply to G-d having said to him: והוצא את עמי, “and lead out My people.” G-d in turn, proceeded to answer Moses point by point in order: כי אהיה עמך, “For I will be at your side,” was the answer to Moses’ question: “Why am I qualified etc.” The words: כי אנכי שלחתיך, “for it is I Who have sent you,” is the answer to Moses having said: כי אלך אל פרעה, “that I should go to Pharaoh;” the words: בהוציאך את העם הזה, were the answer to Moses having asked וכי אוציא.
@@ -41571,7 +41571,7 @@ How am I going to do this? ואתכם אזרה בגויים, “I will scatter y
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:28:3](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:28:3)
 
 
-**כל חרם קדש קדשים** . פירש״‎י ללמד שחרמי כהנים חלים כו'. כלומר אם כהן אחד אומר על קדשי קדשים או על קדשים קלים של עצמו הרי עלי חרם לכהן ערך קדשים אלו, החרם חל עליהם, ונותן דמי הערך לכהן אחר כמו שפירש רש״‎י אם נדר כו׳‎ אבל אם החרים קדשי חברו מסברא נותן הדמים בין הן נדר בין הן נדבה, כדמשמע בפרק המקדיש שדהו מחרים אדם את קדשיו בין קדשי קדשים בין קדשים קלים אם נדר נותן דמיהם ואם נדבה נותן את טובתה כיצד שור זה עולה אומדים כמה רוצה אדם ליתן בשור זה להעלותו עולה אף על פי שאינו חייב.
+**כל חרם קדש קדשים**. פירש״‎י ללמד שחרמי כהנים חלים כו'. כלומר אם כהן אחד אומר על קדשי קדשים או על קדשים קלים של עצמו הרי עלי חרם לכהן ערך קדשים אלו, החרם חל עליהם, ונותן דמי הערך לכהן אחר כמו שפירש רש״‎י אם נדר כו׳‎ אבל אם החרים קדשי חברו מסברא נותן הדמים בין הן נדר בין הן נדבה, כדמשמע בפרק המקדיש שדהו מחרים אדם את קדשיו בין קדשי קדשים בין קדשים קלים אם נדר נותן דמיהם ואם נדבה נותן את טובתה כיצד שור זה עולה אומדים כמה רוצה אדם ליתן בשור זה להעלותו עולה אף על פי שאינו חייב.
 
 
 ###### Chizkuni, Leviticus 27:29:1
@@ -41623,7 +41623,7 @@ How am I going to do this? ואתכם אזרה בגויים, “I will scatter y
 [https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:34:1](https://torahapp.org/share/book/Chizkuni/s/Leviticus/r/27:34:1)
 
 
-**אלה המצות** . אין נביא רשאי לחדש עוד דבר מעתה.
+**אלה המצות**. אין נביא רשאי לחדש עוד דבר מעתה.
 
 
 אלה המצות, “these are the commandments;” no future prophet has the authority to either add to them or to cancel any of them. (Sifra)

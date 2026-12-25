@@ -32538,7 +32538,7 @@ It's LIKE one who is carying the object into the public domain > more than 4 amo
 מתחלת ד' לסוף ד' - אמות מצומצמות:
 
 
-4 amos form beginning to end> EXACT? amot
+4 amos form beginning to end EXACT? amot
 
 
 
@@ -32566,7 +32566,7 @@ if he would take it outside the 4 amot and put it here, that's moving it 4 compl
 אצדי ר"ה - מרה"י לר"ה כגון חצר שנפרץ לר"ה דהוי מקום המחיצה צדי ר"ה ופליגי בה ר' אליעזר ורבנן בעירובין בפ' כל גגות ואמרי רבנן דלאו כר"ה דמו ואפ"ה כי אפיק מרה"י לר"ה דרך שם חייב:
 
 
-on the side of the public domain> from private domain to public domain for example a courtyard that is BROKEN UP (open) on one end to public domain that is the place where the wall would have been is considered sides of the public domain. They argued about it rebbi eliezer and the rabbi's in eruvin (perek col gaggot) and the rabbi's say because there is not considered like a reshut harabim and even so where you take out from private domain to public domain that way you are liable.
+on the side of the public domain from private domain to public domain for example a courtyard that is BROKEN UP (open) on one end to public domain that is the place where the wall would have been is considered sides of the public domain. They argued about it rebbi eliezer and the rabbi's in eruvin (perek col gaggot) and the rabbi's say because there is not considered like a reshut harabim and even so where you take out from private domain to public domain that way you are liable.
 
 
 
@@ -32939,7 +32939,7 @@ full fledged (the top of the wall in the beraita is only full fledged private do
 מפסקתן - לפסי ביראות בפרק ב' דעירובין דהקילו חכמים משום עולי רגלים בבור בר"ה והבור עצמה רה"י שהיא עמוקה י' ורחבה ד' והממלא מתוכה ומניח על שפתה חייב והקילו חכמים לעשות ד' פסין וביניהן י' אמות דהוי חללו רה"י למלאות מן הבור וקאמר ר' יהודה אם היתה דרך רה"ר מפסקתן יסלקנה מביניהן דאתו רבים ומבטלי מחיצתה והתם רמינן דרבי יהודה אדרבי יהודה דלעיל דאמר נושא ונותן באמצע דלא אתו רבים ומבטלין מחיצות ורבנן אדרבנן ומשנינן לה:
 
 
-Interposing (went in the middle)> through the LITTLE WALLS in perek B in eruvin the SAGES are mekel because the people went up for the festivals in the waterpit in the public domain and the waterpit a private domain that has a depth of 10 and width of 4 and and if you fill up from it and place the water on the side of the pit you are liable and the sages were mekel to make 4 little corners/walls in between which is 10 amot that is INSIDE a private domain to fill up from the pit and said rabbi yehuda if there was INTERPOSING, you move the public domain where the public comes from from between these walls, because IF YOU NOT It would nulify the walls and over there we are ask a stira on rabbi yehuda above that that you can put and carry in between two houses that over the public would go through and not nullify the walls (even if the public goes through it is still private domain) and we ask a stira from rabannan on rabannan (because here they allow it to carry 4 amot or more as it's a yachid even though the public passes and over there not) and the gemora gives an answer.
+Interposing (went in the middle) through the LITTLE WALLS in perek B in eruvin the SAGES are mekel because the people went up for the festivals in the waterpit in the public domain and the waterpit a private domain that has a depth of 10 and width of 4 and and if you fill up from it and place the water on the side of the pit you are liable and the sages were mekel to make 4 little corners/walls in between which is 10 amot that is INSIDE a private domain to fill up from the pit and said rabbi yehuda if there was INTERPOSING, you move the public domain where the public comes from from between these walls, because IF YOU NOT It would nulify the walls and over there we are ask a stira on rabbi yehuda above that that you can put and carry in between two houses that over the public would go through and not nullify the walls (even if the public goes through it is still private domain) and we ask a stira from rabannan on rabannan (because here they allow it to carry 4 amot or more as it's a yachid even though the public passes and over there not) and the gemora gives an answer.
 
 
 ###### Rashi on Shabbat 6b:3:2
@@ -33152,7 +33152,7 @@ ulla (עולא) > because it says why is it called a private domain etc.? what's
 אטו כולהו - הנך ים ובקעה ואיסטוונית לא זו היא כרמלית דהוזכר במנין רשויות הא קתני אינו לא כרה"י ולא כרה"ר ואין מוציאין כו' ש"מ זו היא רשות שלישי:
 
 
-(אטו כולהו) Aren't they all> these, the sea, the valley and the benches all carmelis that it's mentioned in the counting of domains? But it was taught not like private domain not like public domain, and you can't take out, etc.. we learn from this, it's the third domain
+(אטו כולהו) Aren't they all these, the sea, the valley and the benches all carmelis that it's mentioned in the counting of domains? But it was taught not like private domain not like public domain, and you can't take out, etc.. we learn from this, it's the third domain
 
 
 ###### Rashi on Shabbat 7a:3:2
@@ -33163,7 +33163,7 @@ ulla (עולא) > because it says why is it called a private domain etc.? what's
 לא נצרכה - כרמלית דקתני אלא לאוסופי כרמלית אחריתי כגון קרן זוית שנכנס בו בית לתוכו והניח מקרקעו לרה"ר:
 
 
-(לא נצרכה) we only need to mention> carmelit that is is taught rather to include another kind of carmelis for example keren zavis (corner) that the house enters into (the public domain) and he LEFT OVER some of his ground to be used a public domain
+(לא נצרכה) we only need to mention carmelit that is is taught rather to include another kind of carmelis for example keren zavis (corner) that the house enters into (the public domain) and he LEFT OVER some of his ground to be used a public domain
 
 
 ###### Rashi on Shabbat 7a:3:3
@@ -33305,7 +33305,7 @@ ulla (עולא) > because it says why is it called a private domain etc.? what's
 אילימא דאי איכא מחיצה י' כו' - כגון בקעה המוקפת גדר והיא יתירה על בית סאתים ולא הוקפה לדירה:
 
 
-...if you say that if it has a walls> for example a valley that is surrounded by a fence and has more than two sea contained in it and it's not surrounded for someone to live there
+...if you say that if it has a walls for example a valley that is surrounded by a fence and has more than two sea contained in it and it's not surrounded for someone to live there
 
 
 ###### Rashi on Shabbat 7a:8:4

@@ -25415,7 +25415,7 @@ Isaac (ישחק). Written with a שי״ן (sin) like with a צד״י (tzadi) bec
 **אשר אנו שולחים.** אנו כתיב וקרי אנחנו והענין אחד אלא שמלת אנו לא נמצא במקרא עוד אלא זה אבל הוא נהוג בלשון משנה ובתלמוד:
 
 
-**That we send.** In the verse it is written *Anu*, but we read *anaḥnu*, and this matter is unique, but the word *anu>/i> is not found elsewhere in Tanakh, but is common in the language of Mishnah and Talmud.*
+**That we send.** In the verse it is written *Anu*, but we read *anaḥnu*, and this matter is unique, but the word *anu is not found elsewhere in Tanakh, but is common in the language of Mishnah and Talmud.*
 
 
 

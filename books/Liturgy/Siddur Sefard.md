@@ -46892,7 +46892,7 @@ Remember the one who was born from the announcement of, 'let a little water be t
 [https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Nirtzah/r/13](https://torahapp.org/share/book/Siddur%20Sefard/s/Pesach%20Haggadah,_Nirtzah/r/13)
 
 
-**<(הַיּוֹם יוֹם אֶחָד לָעֹמֶר:)>**
+**(הַיּוֹם יוֹם אֶחָד לָעֹמֶר:)**
 
 
 ###### Siddur Sefard, Pesach Haggadah, Nirtzah 14

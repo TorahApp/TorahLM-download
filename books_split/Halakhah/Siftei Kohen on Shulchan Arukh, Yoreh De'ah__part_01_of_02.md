@@ -1777,7 +1777,7 @@ If it walked on the ground it requires slaughter: From a rabbinic enactment sinc
 [https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/13:11:1](https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/13:11:1)
 
 
-**דחיישינן שמא אינו בן ט'.** ) אבל ודאי כשימתין עד תחלת ח' ללידתו שאז יצא מספק נפל וכדלקמן סי' ט"ו אפילו היתה אמו טריפה ניתר בשחיטת עצמו וכ"כ בפרישה סי"ב:
+**דחיישינן שמא אינו בן ט'.**) אבל ודאי כשימתין עד תחלת ח' ללידתו שאז יצא מספק נפל וכדלקמן סי' ט"ו אפילו היתה אמו טריפה ניתר בשחיטת עצמו וכ"כ בפרישה סי"ב:
 
 
 
@@ -10722,7 +10722,7 @@ They require slaughter rabinically - since they walked on the ground
 [https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/60:2:1](https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/60:2:1)
 
 
-**והמעושנת** . שנכנס עשן בגופה רש"י ור"ן. והרמב"ם פי' שגברה עליה המרה שחורה:
+**והמעושנת**. שנכנס עשן בגופה רש"י ור"ן. והרמב"ם פי' שגברה עליה המרה שחורה:
 
 
 
@@ -26149,7 +26149,7 @@ need kashereing etc: and if you cooked with it bedi'eved and there is majority o
 [https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/119:34:1](https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/119:34:1)
 
 
-**קנה לי גבינה כשרה מן המומחה כו'.** ) נראה דאתי לאשמועינן דל"מ כשאומר לו בסתם קנה לי גבינה ואמר לו מן המומחה קניתי דאינו נאמן אלא אפילו אמר לו קנה לי מן המומחה דה"א מסתמא לא עבר על דבריו ועביד צוויו מכל מקום כיון דאינו אומר מאיש פלוני לא מירתת ומשקר:
+**קנה לי גבינה כשרה מן המומחה כו'.**) נראה דאתי לאשמועינן דל"מ כשאומר לו בסתם קנה לי גבינה ואמר לו מן המומחה קניתי דאינו נאמן אלא אפילו אמר לו קנה לי מן המומחה דה"א מסתמא לא עבר על דבריו ועביד צוויו מכל מקום כיון דאינו אומר מאיש פלוני לא מירתת ומשקר:
 
 
 
@@ -28657,7 +28657,7 @@ The Rema’s opinion disagrees with the initial view regarding lined items.
 [https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/126:12:1](https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/126:12:1)
 
 
-**גת כו'.** ) וה"ה חבי' כדמוכח מתשובת הרשב"א שהביא הב"י ס"ס זה ופשוט הוא:
+**גת כו'.**) וה"ה חבי' כדמוכח מתשובת הרשב"א שהביא הב"י ס"ס זה ופשוט הוא:
 
 
 
@@ -29999,7 +29999,7 @@ The Rema’s opinion disagrees with the initial view regarding lined items.
 [https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/131:11:1](https://torahapp.org/share/book/Siftei%20Kohen%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/131:11:1)
 
 
-**רוכלי כו'.** ) ואפי' בלילה מתירא שמא יחשבוהו לגנב ומ"מ בשבתות וי"ט שאין מתירא מרוכלים נראה שצריך שומרים ר' ירוחם ומביאו ב"י וד"מ ומסיים בה דהא דאמרינן (לעיל סי' קכ"ט ס"ו) דאין אנו בעיניהם בחזקת שומרי שבתות היינו במקום דאיכא פסידא לישראל אבל אין רוכלים מחזרים בעיירות שלהן ולא מרתת מהם ע"כ:
+**רוכלי כו'.**) ואפי' בלילה מתירא שמא יחשבוהו לגנב ומ"מ בשבתות וי"ט שאין מתירא מרוכלים נראה שצריך שומרים ר' ירוחם ומביאו ב"י וד"מ ומסיים בה דהא דאמרינן (לעיל סי' קכ"ט ס"ו) דאין אנו בעיניהם בחזקת שומרי שבתות היינו במקום דאיכא פסידא לישראל אבל אין רוכלים מחזרים בעיירות שלהן ולא מרתת מהם ע"כ:
 
 
 

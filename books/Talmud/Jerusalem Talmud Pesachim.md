@@ -6526,7 +6526,7 @@ footnotes:
 תַּנֵּי. אֵין לָךְ עוֹשֶׂה קֶבֶר תְּהוֹם אֶלָּא הַמֵּת בִּלְבַד. הָא נְבֵלָה לֹא. קַל וָחוֹמֶר. מָה אִם הַמֵּת שֶׁאֵינוֹ עוֹשֶׂה מִשְׁכָּב וּמוֹשָׁב עוֹשֶׂה קֶבֶר תְּהוֹם. נְבֵילָה שֶׁהִיא עוֹשָׂה מִשְׁכָּב וּמוֹשָׁב אֵינוֹ דִין שֶׁתַּעֲשֶׂה קֶבֶר תְּהוֹם. לְאֵי זֶה דָבָר נֶאֱמַר. אֵין לָךְ דָבָר עוֹשֶׂה קֶבֶר תְּהוֹם אֶלָּא הַמֵּת בִּלְבַד. לְהוֹצִיא מִשְׁכָּב וּמוֹשָׁב.
 
 
-It was stated: “Only a corpse creates a grave of the abyss.”¹⁹³ Therefore, not a carcass¹⁹⁴(sub).(/sub) An argument *de minore ad maius.* Since a corpse, which does not cause impurity of couch and seat, creates a grave of the abyss, should a carcasss which causes impurity of couch and seat not create a grave of the abyss? Why was it said that only a corpse creates a grave of the abyss? To exclude couch and seat¹⁹⁵.
+It was stated: “Only a corpse creates a grave of the abyss.”¹⁹³ Therefore, not a carcass¹⁹⁴. An argument *de minore ad maius.* Since a corpse, which does not cause impurity of couch and seat, creates a grave of the abyss, should a carcasss which causes impurity of couch and seat not create a grave of the abyss? Why was it said that only a corpse creates a grave of the abyss? To exclude couch and seat¹⁹⁵.
 
 footnotes:
 ¹⁹³ Which clearly shows that he was not buried by humans but was the victim of an accident. Since the accident was not noticed when it occurred, there is nobody “at the end of the world” who would know of it. Tosephta Zavim 2:9, Babli 80b.

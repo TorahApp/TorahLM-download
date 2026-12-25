@@ -28643,7 +28643,7 @@ The Gemara asks: With regard to **female** animals **with females, what is the r
 רָבִינָא אָמַר: לָא קַשְׁיָא — הָא לְכַתְּחִלָּה, הָא דִּיעֲבַד.
 
 
-§ The Gemara cites another resolution of the apparent contradiction between the mishna, which rules that gentiles are suspected of bestiality, and the *baraita*, which permits an animal purchased from gentiles to be sacrificed as an offering. **Ravina said** that it **is not difficult; this** mishna issues its ruling with regard to the *halakha **ab initio*****,** while **that** *baraita* is referring to the *halakha* **after the fact.**
+§ The Gemara cites another resolution of the apparent contradiction between the mishna, which rules that gentiles are suspected of bestiality, and the *baraita*, which permits an animal purchased from gentiles to be sacrificed as an offering. **Ravina said** that it **is not difficult; this** mishna issues its ruling with regard to the *halakha **ab initio***, while **that** *baraita* is referring to the *halakha* **after the fact.**
 
 
 ###### Avodah Zarah 23a:2

@@ -289,7 +289,7 @@ Version (En): Likutey Halakhot, Breslov Research Institute. Translated and eluci
 [https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Immovable%20Partnerships/r/5:14:1](https://torahapp.org/share/book/Likutei%20Halakhot/s/Choshen%20Mishpat,_Laws%20of%20Immovable%20Partnerships/r/5:14:1)
 
 
-**הלכות מצרנות** :
+**הלכות מצרנות**:
 
 
 ####### Likutei Halakhot, Choshen Mishpat, Laws of Immovable Partnerships 5:14:2

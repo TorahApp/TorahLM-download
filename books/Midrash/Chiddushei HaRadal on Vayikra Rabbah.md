@@ -2572,7 +2572,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 815, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Vayikra%20Rabbah/r/15:2:1](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Vayikra%20Rabbah/r/15:2:1)
 
 
-(ד) **א"ר סימון ב' דברים כו'** . לעיל ספ"ו:
+(ד) **א"ר סימון ב' דברים כו'**. לעיל ספ"ו:
 
 
 ###### Chiddushei HaRadal on Vayikra Rabbah 15:2:2

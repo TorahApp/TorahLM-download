@@ -133,7 +133,7 @@ Let us make man in our image: The image of G-d is free will, without any natural
 [https://torahapp.org/share/book/Meshekh%20Chokhmah/s/Bereshit/r/14](https://torahapp.org/share/book/Meshekh%20Chokhmah/s/Bereshit/r/14)
 
 
-**תרגום** : ע"כ יעזוב בית משכבי אבוהי ואמי' דמכל עריות אדם שוכב עם אמו ואב עם בתו בסוף קידושין.
+**תרגום**: ע"כ יעזוב בית משכבי אבוהי ואמי' דמכל עריות אדם שוכב עם אמו ואב עם בתו בסוף קידושין.
 
 
 ###### Meshekh Chokhmah, Bereshit 15

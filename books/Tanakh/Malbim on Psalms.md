@@ -174,7 +174,7 @@ footnotes:
 **למה,** אחר שבאר אבדן הרשע כי הוא כמוץ אשר תדפנו רוח ואין לו תקוה רק אם הוא שומר את הבר ונוטר את הצדיק, אומר אם כן למה רגשו גוים למרוד במשיח ה' ובישראל עמו, הלא אך בזה יהיה להם קיום אם יעבדו את ה' ואת דוד מלכו. **למה רגשו גוים,** יש הבדל בין גוים ובין לאומים, גוי נקרא הקיבוץ מבלי השקף אם הוא בעל דת או לאו, ובשם לאום נקרא מצד שמתאחד תחת דת מיוחד, ומצייר שהקשר שהתקשרו נגדו היה אלהותיי וגם מדיניי, כמ"ש **על ה' ועל משיחו,** על ה', לפרוק עול הדת ושבע מצות שהכריחם דוד לקיימם, ועל משיחו, לפרוק עול מלכותו ועבודתו, והגוים רגשו ברגש ומרד למרוד במלכות בית דוד, והלאומים מצד ענין הדת הגו מחשבות נגד דת ומצות ה':
 
 
-<(in progress="")>"WHY?" After the Psalmist explained the loss of the wicked person, who is like chaff that is blown away* by the wind and has no hope unless he protects...
+(in progress="")"WHY?" After the Psalmist explained the loss of the wicked person, who is like chaff that is blown away* by the wind and has no hope unless he protects...
 
 
 

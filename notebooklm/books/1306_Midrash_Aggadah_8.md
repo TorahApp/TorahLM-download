@@ -26601,7 +26601,7 @@ Israel was exiled by Sennacherib in three expulsions; they were exiled afterward
 [https://torahapp.org/share/book/Otzar%20Midrashim/s/The%20Ten%20Martyrs,_Addendum%20to%20Midrash%20on%20the%20Ten%20Martyrs/r/5](https://torahapp.org/share/book/Otzar%20Midrashim/s/The%20Ten%20Martyrs,_Addendum%20to%20Midrash%20on%20the%20Ten%20Martyrs/r/5)
 
 
-תם ונשלם>
+תם ונשלם
 
 
 
@@ -28698,7 +28698,7 @@ Midrash Read-but-not-Written
 ג׳) **כאשר ישאל בדבר** (ש״ב ט״ז כ״ג) חיסרו הכתוב ״איש״ בפנים, כי בן אדם מחוסר מאלהים, וכן הוא אומר ותחסרהו מעט מאלהים (תהלים ח׳ ו׳) ולא דברו יקום כדבר אלהים, לכך חיסרו הכתוב מבפנים "איש" ותלה לו הכתוב מבחוץ, אם זיכה מעשיו ועשה לשם שמים – תהיה עצתו כדבר אלהים.
 
 
-**III) Like when [a man] asks of the word** (II Samuel 17:23). The word *man* is removed from within the verse, for a human is removed from God, and thus it says (Psalms 8:6) *You have removed him slightly from God* , and his word will not come about like the word of God, thus the word *man* is removed from within the verse and suspended on the verse from the margin. If he had been meritorious in his deeds and done them for the sake of Heaven, his advice would be as the word of God.
+**III) Like when [a man] asks of the word** (II Samuel 17:23). The word *man* is removed from within the verse, for a human is removed from God, and thus it says (Psalms 8:6) *You have removed him slightly from God*, and his word will not come about like the word of God, thus the word *man* is removed from within the verse and suspended on the verse from the margin. If he had been meritorious in his deeds and done them for the sake of Heaven, his advice would be as the word of God.
 
 
 ###### Otzar Midrashim, Keri & K'tiv, Midrash Keri V'lo Ketiv 6

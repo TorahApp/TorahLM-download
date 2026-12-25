@@ -1863,7 +1863,7 @@ Version (En): Sefaria Community Translation (Segments: 35)
 [https://torahapp.org/share/book/Ralbag%20on%20II%20Kings/r/10:11:1](https://torahapp.org/share/book/Ralbag%20on%20II%20Kings/r/10:11:1)
 
 
-**וכהניו הם כהני הבמות** :
+**וכהניו הם כהני הבמות**:
 
 
 

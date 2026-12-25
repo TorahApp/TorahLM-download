@@ -886,7 +886,7 @@ This is 2 days of Hashem which is 2000 years before the world was created.
 [https://torahapp.org/share/book/Etz%20Yosef%20on%20Bereishit%20Rabbah/r/1:10:15](https://torahapp.org/share/book/Etz%20Yosef%20on%20Bereishit%20Rabbah/r/1:10:15)
 
 
-**שני עוקצין** כזה >ציור<ב:
+**שני עוקצין** כזה ציורב:
 
 
 ###### Etz Yosef on Bereishit Rabbah 1:10:16
@@ -894,7 +894,7 @@ This is 2 days of Hashem which is 2000 years before the world was created.
 [https://torahapp.org/share/book/Etz%20Yosef%20on%20Bereishit%20Rabbah/r/1:10:16](https://torahapp.org/share/book/Etz%20Yosef%20on%20Bereishit%20Rabbah/r/1:10:16)
 
 
-**ה' שמו** פי' שרומזת אל האל"ף שבאחורי הבי"ת. ופי' המת"כ וז"ל האל"ף תחלת אותיות של אדני ושל אהיה ושם של הוי"ה קריאתו אדני. וכן אל אלהים. או יש לומר ה' שמו האל"ף כותבין שני יודי"ן וי"ו באמצע כזה >ציור<א גימטריא שלו כ"ו שם של הוי"ה. ואם נפשך לעיין בזה עיין בפ"ג מחלק היחוד בספר עבודת הקודש. ובספר יצירה בפי' הרמ"ב:
+**ה' שמו** פי' שרומזת אל האל"ף שבאחורי הבי"ת. ופי' המת"כ וז"ל האל"ף תחלת אותיות של אדני ושל אהיה ושם של הוי"ה קריאתו אדני. וכן אל אלהים. או יש לומר ה' שמו האל"ף כותבין שני יודי"ן וי"ו באמצע כזה ציורא גימטריא שלו כ"ו שם של הוי"ה. ואם נפשך לעיין בזה עיין בפ"ג מחלק היחוד בספר עבודת הקודש. ובספר יצירה בפי' הרמ"ב:
 
 
 ###### Etz Yosef on Bereishit Rabbah 1:10:17

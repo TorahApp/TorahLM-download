@@ -234,7 +234,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 245, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Tahorot/r/1:6:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Tahorot/r/1:6:3)
 
 
-**כביצה אוכל ראשון וכביצה אוכל שלישי שבללן זה וזה ראשון** :
+**כביצה אוכל ראשון וכביצה אוכל שלישי שבללן זה וזה ראשון**:
 
 
 ###### Melekhet Shelomoh on Mishnah Tahorot 1:6:4
@@ -17814,7 +17814,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 232, License: Public Doma
 [https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kilayim/r/6:6:1](https://torahapp.org/share/book/Tosafot%20Yom%20Tov%20on%20Mishnah%20Kilayim/r/6:6:1)
 
 
-**ועוד** .פירש הר"ב טפח. לשון הרמב"ם ושיעור טפח הנזכר בכל המשנה בכל הש"ס ובו יהיה השיעור תמיד. הוא ארבע אצבעות בגודל או שש באצבע אשר תחת הגודל ושני השיעורים שוים. ודין מותר פסקי עריס שזכר הר"ב כדלקמן הוא בפרק ז משנה ג:
+**ועוד**.פירש הר"ב טפח. לשון הרמב"ם ושיעור טפח הנזכר בכל המשנה בכל הש"ס ובו יהיה השיעור תמיד. הוא ארבע אצבעות בגודל או שש באצבע אשר תחת הגודל ושני השיעורים שוים. ודין מותר פסקי עריס שזכר הר"ב כדלקמן הוא בפרק ז משנה ג:
 
 
 

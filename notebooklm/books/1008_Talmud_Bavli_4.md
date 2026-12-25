@@ -26438,7 +26438,7 @@ The Gemara relates: **King Shapur,** the monarch of Persia, once **said to Rav �
 דְּלֶיעֱבֵד לֵיהּ אָרוֹן. ״תִּקְבְּרֶנּוּ״! לָא מַשְׁמַע לֵיהּ.
 
 
-The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu*****].”** The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
+The Gemara explains: In that case, King Shapur could have replied that the verse merely proves **that a coffin should be made for** the deceased so that he can be placed in it, not that the deceased should be buried in the ground, as the verse could be understood as instructing that the corpse be placed in some sort of receptacle, not in the ground. The Gemara challenges: Rav Ḥama could still have claimed that the mitzva of burial is derived from the doubled verb “you shall **bury him** [*kavor **tikberennu***].” The Gemara answers: In that case, King Shapur could have replied that **he does not learn** anything from a doubled verb, which seems to be merely a stylistic choice and not the source of a new *halakha*.
 
 
 ###### Sanhedrin 46b:12
@@ -35486,7 +35486,7 @@ The Gemara answers that it is necessary **for that which is taught** in a *barai
 אָמַר לוֹ רַבִּי יִשְׁמָעֵאל: וַהֲלֹא כְּבָר נֶאֱמַר ״וְנִכְרְתָה״! וְכִי שְׁלֹשָׁה עוֹלָמִים יֵשׁ? אֶלָּא ״וְנִכְרְתָה״ – בָּעוֹלָם הַזֶּה, ״הִכָּרֵת״ – לָעוֹלָם הַבָּא, ״תִּכָּרֵת״ – דִּבְּרָה תוֹרָה כִלְשׁוֹן בְּנֵי אָדָם.
 
 
-**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret*****,”** as **the Torah spoke in the language of people.**
+**Rabbi Yishmael said to him: But isn’t it already stated** in the previous verse: “He blasphemes the Lord; that soul **shall be excised [*venikhreta*]”** (Numbers 15:30)? **Are there three worlds** in which the sinner is excised? **Rather,** from the term in the verse **“*venikhreta*”** it is derived that the sinner is excised **in this world,** from the term **“*hikkaret*”** it is derived that the sinner is excised **in the World-to-Come,** and nothing is derived from the doubled verb “*hikkaret **tikkaret***,” as **the Torah spoke in the language of people.**
 
 
 

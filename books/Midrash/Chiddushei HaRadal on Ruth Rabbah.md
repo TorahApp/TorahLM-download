@@ -131,7 +131,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 159, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/s/Petichta/r/2:2](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/s/Petichta/r/2:2)
 
 
-(יד) **בפוצמו ונתעצלו ולעשות גמ"ח וכצ"ל** :
+(יד) **בפוצמו ונתעצלו ולעשות גמ"ח וכצ"ל**:
 
 
 ###### Chiddushei HaRadal on Ruth Rabbah, Petichta 2:3
@@ -408,7 +408,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 159, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/2:1:4](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/2:1:4)
 
 
-(ד) **ההרה לכו עם המלך במלאכתו ישבו מכאן אמרו עשרה כהנים כו' של רחב הזונה היתה וי"א ששרתה עליה רוה"ק רשב"נ כו' כצ"ל** :
+(ד) **ההרה לכו עם המלך במלאכתו ישבו מכאן אמרו עשרה כהנים כו' של רחב הזונה היתה וי"א ששרתה עליה רוה"ק רשב"נ כו' כצ"ל**:
 
 
 ###### Chiddushei HaRadal on Ruth Rabbah 2:1:5
@@ -427,7 +427,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 159, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/2:2:1](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/2:2:1)
 
 
-(ו) **סנהדרין שהיו אורגין עמו בד"ת ר' עזריה ור' יונתן כו' בנקיון כחלב לבית אשבוע כו' ואנשי כוזבא שעשה דברי של הקב"ה כמו כזבים שנאמר ויבן שם דוד מזבח וגו' ויעתר ה' לארץ ותעצר המגפה מעל ישראל יואש שנתייאש כו' כצ"ל** :
+(ו) **סנהדרין שהיו אורגין עמו בד"ת ר' עזריה ור' יונתן כו' בנקיון כחלב לבית אשבוע כו' ואנשי כוזבא שעשה דברי של הקב"ה כמו כזבים שנאמר ויבן שם דוד מזבח וגו' ויעתר ה' לארץ ותעצר המגפה מעל ישראל יואש שנתייאש כו' כצ"ל**:
 
 
 ###### Chiddushei HaRadal on Ruth Rabbah 2:2:2
@@ -1131,7 +1131,7 @@ Version (He): Midrash Rabbah, Vilna, 1878 (Segments: 159, License: unknown)
 [https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/5:12:2](https://torahapp.org/share/book/Chiddushei%20HaRadal%20on%20Ruth%20Rabbah/r/5:12:2)
 
 
-(ט) **א"ל צריכין אתם לשנות כצ"ל** :
+(ט) **א"ל צריכין אתם לשנות כצ"ל**:
 
 
 ###### Chiddushei HaRadal on Ruth Rabbah 5:12:3

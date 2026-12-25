@@ -4235,8 +4235,8 @@ The Emanator is further distinguished from the emanated entities because their l
 Rabbi Shimon further began and said: “See now that I, I am He, and there is no god beside Me” [Deuteronomy 32:39]. He said: Fellows, hear the ancient words which I want to reveal etc. Who is it who said: “See now that I, I am He, and there is no god beside Me”? But this is the cause for all those above, He who is called ‘cause of causes’ above those causes, as no one of these causes can do any deed unless it has received permission from the one that is above it, as I have established above in [the explanation of the verse] “Let Us make a human being” [Genesis 1:26]; “Let Us make” verily, on two it was said [the plural indicates more than one], as this one spoke to the one above it etc., and the one above it cannot do anything until it has received council from its fellow. But He who is called ‘cause on all causes’, above whom there is no one, and no one below [Him] equal to Him, this is what is written: “And with whom do you compare Me and am I equal with? said the Holy One” [Isaiah 40:25]. He said: See now that I, I am He, and there is no god/elohim beside Me” which receives council from Him as how which is said: “And God/Elohim said: ‘Let us make a human being’” End of citation.
 
 footnotes:
-¹ This is a difficult paragraph; to me it appears that the Ramak thinks of a different kind of (causal) time, outside of En Sof, but prior to Emanation<
-² Note that this citation is not in the extant versions of Pirkei DeRabbi Eliezer.<
+¹ This is a difficult paragraph; to me it appears that the Ramak thinks of a different kind of (causal) time, outside of En Sof, but prior to Emanation
+² Note that this citation is not in the extant versions of Pirkei DeRabbi Eliezer.
 
 
 ###### Pardes Rimmonim 3:1:6

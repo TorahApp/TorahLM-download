@@ -138186,7 +138186,7 @@ A man of form — a person of stature, whose words will be heard and accepted, t
 או חברותא או מיתותא – ולא גרסינן הכא כחברי דאיוב אלא בבבא בתרא (דף טז:) גבי מעשה דאיוב אם אין חביריו של אדם נוהגין בו כבוד כבתחילה נוח לו שימות אי נמי משום הנך בריוני לא כתוב בספרינו:
 
 
-**Either friendship or death:** And we do not teach [the version], "like the friends of Iyov," here; but rather [only] in Bava Batra (16b), concerning the story of Iyov. If the friends of a person do not honor him as at first, it is better to him that he should die. "Alternatively, certain hooligans," is not written in our books (in Taanit 23b:7)>
+**Either friendship or death:** And we do not teach [the version], "like the friends of Iyov," here; but rather [only] in Bava Batra (16b), concerning the story of Iyov. If the friends of a person do not honor him as at first, it is better to him that he should die. "Alternatively, certain hooligans," is not written in our books (in Taanit 23b:7)
 
 
 

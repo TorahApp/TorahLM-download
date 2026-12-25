@@ -28158,7 +28158,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 412, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Eruvin/r/3:8:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Eruvin/r/3:8:2)
 
 
-**וכן ביצה וכו'** , פ"ק דביצה דף ג' ומאי דקשה אמתני' מההיא דאין סוחטין את הפירות דבשבת ר"פ חבית נכתב שם:
+**וכן ביצה וכו'**, פ"ק דביצה דף ג' ומאי דקשה אמתני' מההיא דאין סוחטין את הפירות דבשבת ר"פ חבית נכתב שם:
 
 
 ###### Melekhet Shelomoh on Mishnah Eruvin 3:8:3
@@ -37164,7 +37164,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 244, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Shekalim/r/7:5:3](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Shekalim/r/7:5:3)
 
 
-**התקינו וכו'.** ?ע"ש סי' ו' וביד פ"ד דהלכות שקלים סי' ג' ד' ובפ' ששי דהלכות פסולי המוקדשין סי' י"ח:
+**התקינו וכו'.**?ע"ש סי' ו' וביד פ"ד דהלכות שקלים סי' ג' ד' ובפ' ששי דהלכות פסולי המוקדשין סי' י"ח:
 
 
 

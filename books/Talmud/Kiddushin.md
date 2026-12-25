@@ -18052,7 +18052,7 @@ The Gemara asks: **And** according **to those *tanna’im* who expound this** ph
 מֵ״אֶת בְּשָׂרוֹ״, אֶת הַטָּפֵל לִבְשָׂרוֹ. וְאִידַּךְ?
 
 
-The Gemara answers: They derive it **from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro*****].”** The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh,** i.e., the hide. The Gemara asks: **And the other** *tanna*, who derives the prohibition against benefiting from the hide from the verse: “But the owner of the ox shall be clear,” what does he learn from the additional word “*et*”?
+The Gemara answers: They derive it **from** the wording: **“Its flesh** may not be eaten [*velo ye’akhel **et besaro***].” The verse could have been formulated: *Velo ye’akhel besaro*, which already means: And its flesh shall not be eaten. The addition of the word “*et*” teaches that the prohibition applies also to **that which is secondary to the flesh,** i.e., the hide. The Gemara asks: **And the other** *tanna*, who derives the prohibition against benefiting from the hide from the verse: “But the owner of the ox shall be clear,” what does he learn from the additional word “*et*”?
 
 
 
@@ -21888,7 +21888,7 @@ The Gemara discusses the second clause of Rabbi Yoḥanan’s statement: If **th
 וְאֵימָא: אִידֵּי וְאִידֵּי לְבֵן, הָא – לְכַתְּחִילָּה, וְהָא – דִּיעֲבַד.
 
 
-The Gemara challenges this explanation: **But** one can **say** that both **this** verse **and that** verse are referring **to a son** and yet both are necessary, as **this** verse: “Shall not take,” is referring to the *halakha **ab initio*****.** It does not mean that betrothal is ineffective, but merely that one may not marry his father’s wife. **And that** verse: “And becomes another man’s wife,” teaches that even **after the fact,** if the son attempted to betroth his father’s wife, his act is of no consequence.
+The Gemara challenges this explanation: **But** one can **say** that both **this** verse **and that** verse are referring **to a son** and yet both are necessary, as **this** verse: “Shall not take,” is referring to the *halakha **ab initio***. It does not mean that betrothal is ineffective, but merely that one may not marry his father’s wife. **And that** verse: “And becomes another man’s wife,” teaches that even **after the fact,** if the son attempted to betroth his father’s wife, his act is of no consequence.
 
 
 ###### Kiddushin 67b:11
@@ -22271,7 +22271,7 @@ The Gemara expresses surprise at this ruling: **What is the** biblical **derivat
 **גְּמָ׳** אִיבַּעְיָא לְהוּ: רַבִּי טַרְפוֹן לְכַתְּחִילָּה קָאָמַר, אוֹ דִיעֲבַד קָאָמַר? תָּא שְׁמַע: אָמְרוּ לוֹ לְרַבִּי טַרְפוֹן: טִיהַרְתָּ אֶת הַזְּכָרִים, וְלֹא טִיהַרְתָּ אֶת הַנְּקֵיבוֹת.
 
 
-**GEMARA: A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio*****,** i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
+**GEMARA: A dilemma was raised before** the Sages: Did **Rabbi Tarfon state** his *halakha **ab initio***, i.e., a *mamzer* is permitted to marry a maidservant, **or** did **he state** it only **after the fact,** but he does not permit a *mamzer* to marry a maidservant *ab initio*? The Gemara answers: **Come** and **hear** proof from a *baraita*: The other Sages **said to Rabbi Tarfon: You have** thereby **purified the male** offspring of a *mamzer*, **but you have not purified the female** children of *mamzerim*, as your solution does not apply to them.
 
 
 ###### Kiddushin 69a:5

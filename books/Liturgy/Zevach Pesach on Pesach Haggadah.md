@@ -730,7 +730,7 @@ footnotes:
 
 
 ***Baruch Shomer* - Praised is the One who ‘keeps’ His promise**
-**Fortieth Gate**: The statement is “Blessed is the one who kept a promise to Israel.” Yet how can God who keeps His promises be described as “blessed”? God’s essence is truth, as in, “the Lord guards the truth,” (Ps. 31:24), and, “God is not a man to be capricious, or mortal to change His mind. Would He speak and not act, promise and not fulfill?” (Nu. 23:19) How can we bless God for being what God naturally is? Doesn’t the Torah say< “Can the Judge of the earth not act justly, and not keep His word”?
+**Fortieth Gate**: The statement is “Blessed is the one who kept a promise to Israel.” Yet how can God who keeps His promises be described as “blessed”? God’s essence is truth, as in, “the Lord guards the truth,” (Ps. 31:24), and, “God is not a man to be capricious, or mortal to change His mind. Would He speak and not act, promise and not fulfill?” (Nu. 23:19) How can we bless God for being what God naturally is? Doesn’t the Torah say “Can the Judge of the earth not act justly, and not keep His word”?
 
 
 ###### Zevach Pesach on Pesach Haggadah, One Hundred Gates 41

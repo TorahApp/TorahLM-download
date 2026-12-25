@@ -950,7 +950,7 @@ Version (He): Mishnah, ed. Romm, Vilna 1913 (Segments: 412, License: Public Doma
 [https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Eruvin/r/3:8:2](https://torahapp.org/share/book/Melekhet%20Shelomoh%20on%20Mishnah%20Eruvin/r/3:8:2)
 
 
-**וכן ביצה וכו'** , פ"ק דביצה דף ג' ומאי דקשה אמתני' מההיא דאין סוחטין את הפירות דבשבת ר"פ חבית נכתב שם:
+**וכן ביצה וכו'**, פ"ק דביצה דף ג' ומאי דקשה אמתני' מההיא דאין סוחטין את הפירות דבשבת ר"פ חבית נכתב שם:
 
 
 ###### Melekhet Shelomoh on Mishnah Eruvin 3:8:3

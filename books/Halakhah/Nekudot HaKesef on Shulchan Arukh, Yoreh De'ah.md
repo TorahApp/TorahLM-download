@@ -5693,7 +5693,7 @@ Version (He): Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888 (Segment
 [https://torahapp.org/share/book/Nekudot%20HaKesef%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/390:1](https://torahapp.org/share/book/Nekudot%20HaKesef%20on%20Shulchan%20Arukh%2C%20Yoreh%20De%27ah/r/390:1)
 
 
-(בט"ז ס"ק ב) >b>לסרוק ראשו כו'. ובהגהת סמ"ק בשם א"ז מתיר דוקא לאשה:
+(בט"ז ס"ק ב) לסרוק ראשו כו'. ובהגהת סמ"ק בשם א"ז מתיר דוקא לאשה:
 
 
 ###### Nekudot HaKesef on Shulchan Arukh, Yoreh De'ah 390:2

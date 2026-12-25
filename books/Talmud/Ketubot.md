@@ -10162,7 +10162,7 @@ The Gemara asks: **But don’t we see that** even a married woman **has** pain w
 בִּשְׁלָמָא מְפוּתָּה — כְּתִיב: ״אִם מָאֵן יְמָאֵן אָבִיהָ״. אֵין לִי אֶלָּא אָבִיהָ, הִיא עַצְמָהּ מִנַּיִן — תַּלְמוּד לוֹמַר: ״יְמָאֵן״, מִכׇּל מָקוֹם.
 
 
-The Gemara asks: **Granted,** with regard to **a woman who was seduced, it is written: “If her father refuses [*maen yemaen*]** to give her to him” (Exodus 22:16), and the Sages interpreted: **I have only** derived that **her father** can prevent the marriage; **from where do we** derive that **she herself** can do so? **The verse states:** *Maen **yemaen*****,** a double verb indicating that the marriage can be prevented **in any case,** i.e., she too may do so.
+The Gemara asks: **Granted,** with regard to **a woman who was seduced, it is written: “If her father refuses [*maen yemaen*]** to give her to him” (Exodus 22:16), and the Sages interpreted: **I have only** derived that **her father** can prevent the marriage; **from where do we** derive that **she herself** can do so? **The verse states:** *Maen **yemaen***, a double verb indicating that the marriage can be prevented **in any case,** i.e., she too may do so.
 
 
 ###### Ketubot 39b:6
@@ -13203,7 +13203,7 @@ The Gemara responds: The ordinance is necessary **lest you say** that **it is** 
 וְהָא לָא דָּמֵי עִישּׂוּרָא בָּתְרָא לְעִישּׂוּרָא קַמָּא! אָמַר רַב אָשֵׁי: ״אֲעַשְּׂרֶנּוּ״ לְבָתְרָא כִּי קַמָּא.
 
 
-The Gemara asks: **But the latter tenth is not similar to the first tenth,** as it would be one-tenth of what remained after the first tenth had been removed. Consequently, the two-tenths would not equal one-fifth of the original total. The Gemara answers that **Rav Ashi said:** Since the verse could have said: I will surely give one-tenth [*aser a’aser*], and instead stated: **“I will** surely give **a tenth of it [***aser **a’asrenu*****],”** it thereby alludes to the fact **that the latter** tenth is **like the first one.**
+The Gemara asks: **But the latter tenth is not similar to the first tenth,** as it would be one-tenth of what remained after the first tenth had been removed. Consequently, the two-tenths would not equal one-fifth of the original total. The Gemara answers that **Rav Ashi said:** Since the verse could have said: I will surely give one-tenth [*aser a’aser*], and instead stated: **“I will** surely give **a tenth of it [***aser **a’asrenu***],” it thereby alludes to the fact **that the latter** tenth is **like the first one.**
 
 
 ###### Ketubot 50a:5

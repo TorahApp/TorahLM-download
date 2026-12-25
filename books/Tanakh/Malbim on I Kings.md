@@ -381,7 +381,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/1:46:1](https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/1:46:1)
 
 
-ולא תאמר שנמשח למלוך אחרי מות דוד, **כי ישב על כסא המלוכה** :
+ולא תאמר שנמשח למלוך אחרי מות דוד, **כי ישב על כסא המלוכה**:
 
 
 
@@ -4789,7 +4789,7 @@ Version (En): Sefaria Community Translation (Segments: 1)
 [https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/14:6:1](https://torahapp.org/share/book/Malbim%20on%20I%20Kings/r/14:6:1)
 
 
-**למה זה את מתנכרה** שהוא כדי שלא אכין א"ע לנבאת על בית ירבעם, וזה בחנם כי גם בלא הכנתי **אנכי שלוח אליך** בנבואה **קשה** :
+**למה זה את מתנכרה** שהוא כדי שלא אכין א"ע לנבאת על בית ירבעם, וזה בחנם כי גם בלא הכנתי **אנכי שלוח אליך** בנבואה **קשה**:
 
 
 

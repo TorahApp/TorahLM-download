@@ -54885,7 +54885,7 @@ God is close to all who call Him. From whichever people that they may be, provid
 **רצון יראיו.** יקראוהו באמת ויעשה רצונם במה שיבקשו ממנו וישמע שועתם ויושיעם מצרה שתבא בעולם או שתבא להם לכפרת עונותם:
 
 
-**He will fulfil the desire of those who fear him (רצון יראיו)** : He will truly call upon Him and fulfill their desires in what they ask of Him. He will hear their cry and save them from distress that may come upon them in the world or that comes to them to atone for their sins.
+**He will fulfil the desire of those who fear him (רצון יראיו)**: He will truly call upon Him and fulfill their desires in what they ask of Him. He will hear their cry and save them from distress that may come upon them in the world or that comes to them to atone for their sins.
 
 
 
