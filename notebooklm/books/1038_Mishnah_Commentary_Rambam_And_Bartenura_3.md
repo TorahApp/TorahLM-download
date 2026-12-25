@@ -6508,7 +6508,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 580, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 577)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 577)
 
 
 ## Chapter 1
@@ -13217,7 +13217,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 521, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 509)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 509)
 
 
 ## Chapter 1
@@ -31824,7 +31824,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segment
 **דַּם בֵּיצִים.** אִית דִּמְפָרְשֵׁי דָּם שֶׁבְּבֵיצֵי הַזָּכָר בְּשׁוֹר אַיִל וְתַיִשׁ. וְלִי נִרְאֶה, דָּם הַנִּמְצָא בְּבֵיצַת תַּרְנְגֹּלֶת:
 
 
-דם ביצים – there are those who interpret that the blood of the male testicles of a bull, a ram and a he-goat. But to me it appears that it is the blood that is found in the testicles of the chicken.
+דם ביצים – there are those who interpret that the blood of the male testicles of a bull, a ram and a he-goat. But to me it appears that it is the blood that is found in the egg of the chicken.
 
 
 ###### Bartenura on Mishnah Keritot 5:1:5
@@ -35166,7 +35166,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 185, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 184)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 184)
 
 
 ## Chapter 1
@@ -52067,7 +52067,7 @@ Baddan is the name of a place.
 **כְּמִין כִי.** יְוָנִית. שֶׁהִיא כְּמִין כ'‏ הֲפוּכָה שֶׁלָּנוּ. כְּלוֹמַר, לְעוֹלָם הִיא טְמֵאָה עַד שֶׁיִּמְשֹׁךְ הַקָּנִים מִשְּׁלֹשָׁה צְדָדִים. וַהֲלָכָה כַּחֲכָמִים:
 
 
-כמין כי – the Greek [letter]. That is akin to the reverse of our [letter] "כ". Meaning to say, it is always impure util he pulss the reeds from three sides. And the Halakha is according to the Sages.
+כמין כי – the Greek [letter]. That is akin to the reverse of our [letter] "כ". Meaning to say, it is always impure until he surrounds the reeds from three sides. And the Halakha is according to the Sages.
 
 
 ###### Bartenura on Mishnah Kelim 20:7:3

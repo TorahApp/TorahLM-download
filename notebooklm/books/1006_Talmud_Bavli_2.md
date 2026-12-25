@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): William Davidson Edition - Vocalized Aramaic (Segments: 3778, License: CC-BY-NC)
 
-Version (En): William Davidson Edition - English (Segments: 3755)
+Version (En): William Davidson Edition - English; Sefaria Community Translation (Segments: 3755)
 
 > **Note**: Partial section of Shabbat (chapters 274–312 of 312).
 

@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): daat (Segments: 797, License: Public Domain)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 779)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 779)
 
 
 ## Chapter 1
@@ -3912,7 +3912,7 @@ The word is derived from the root תלה, “to hang,” We find it used in this
 גם ברוך יהיה - שמיהר לעובדני וגם ידע שבעצת רבקה עשה הכל והיא הייתה מכרת בו שראוי לברכות.
 
 
-גם בראך יהיה. “Because he carried out my request so promptly.” Also, Yitzchok was aware that Yaakov had done what he did at the advice and request of Rivkah. Clearly, he reasoned, Rivkah had realised that Yaakov was entitled to this blessing.
+גם ברוך יהיה. “Because he carried out my request so promptly.” Also, Yitzchok was aware that Yaakov had done what he did at the advice and request of Rivkah. Clearly, he reasoned, Rivkah had realised that Yaakov was entitled to this blessing.
 
 
 
@@ -10504,7 +10504,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Torah -- Daat (Segments: 788, License: Public Domain)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 769)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 769)
 
 
 ## Chapter 1
@@ -20858,7 +20858,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Leviticus - Daat (Segments: 297, License: Public Domain)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 293)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 293)
 
 
 ## Chapter 1
@@ -24888,7 +24888,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Numbers -- Daat (Segments: 291, License: Public Domain)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 288)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 288)
 
 
 ## Chapter 1
@@ -28853,7 +28853,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Rashbam on Deuteronomy -- Daat (Segments: 331, License: Public Domain)
 
-Version (En): Eliyahu Munk, HaChut Hameshulash (Segments: 319)
+Version (En): Eliyahu Munk, HaChut Hameshulash; Sefaria Community Translation (Segments: 319)
 
 
 ## Chapter 1
@@ -33297,7 +33297,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 1397, License: Public Domain)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 8)
+Version (En): Sefaria Community Translation (Segments: 7)
 
 
 ## Chapter 1
@@ -43463,9 +43463,6 @@ A road, a highway. (35:8) and between Lord and our God I explained the differenc
 
 
 **לציון לירושלם.** ציון מצודת ציון ומציין המלכות והמקדש והסנהדרין, וירושלים שם ישבו העם, ומציין ענין העם וקבוצם וכדומה, כמ"ש למעלה (ב' ג', ד' ג' ד', יו"ד לב, לא ט', לז כב, ולק' נב א' ב' ח' ט', סב א') :
-
-
-To Zion, to Jerusalem – Zion refers to the stronghold of Zion and represents the kingship, the Temple and the Sanhedrin. Jerusalem was the dwelling place of the masses and represents the gathering of the people and the like, as I wrote above.
 
 
 
@@ -70603,7 +70600,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way - new (Segments: 1337, License: unknown)
 
-Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
+Version (En): Sefaria Community Translation (Segments: 1)
 
 
 ## Chapter 1
@@ -71098,7 +71095,7 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
 [https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Psalms/r/6:7:1](https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Psalms/r/6:7:1)
 
 
-**מטתי, ערשי.** כבר התבאר (עמוס ג' י"ב) שמטה כולל על העשוי שיטה אדם עליו על צדו, ושרשו נטה, והערש עשוי בצורה מיוחדת למשכב הקטנים והחולים והנשים, ובכלים (פ"ט ז') המטה והעריסה, ופי' רש"י בסנהדרין (דף כ') עריסה עריסת תיקונות.
+**מטתי, ערשי.** כבר התבאר (עמוס ג' י"ב) שמטה כולל על העשוי שיטה אדם עליו על צדו, ושרשו נטה, והערש עשוי בצורה מיוחדת למשכב הקטנים והחולים והנשים, ובכלים (פ"ט ז') המטה והעריסה, ופי' רש"י בסנהדרין (דף כ') עריסה עריסת תינוקות.
 
 
 ###### Malbim Beur Hamilot on Psalms 6:7:2
@@ -75822,7 +75819,7 @@ Version (En): Rabbi Mike Feuer, Jerusalem Anthology (Segments: 2)
 [https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Psalms/r/49:10:1](https://torahapp.org/share/book/Malbim%20Beur%20Hamilot%20on%20Psalms/r/49:10:1)
 
 
-**לנצח.** מציין תמיד זמן הנצחי של האלהי והנשמה והרוחנים שהם למעלה מן הזמן שנקרא בשם עולם, כמ"ש (ישעיה סי' נ"ז):
+**לנצח.** מציין תמיד זמן הנצחי של האלהי והנשמה והרוחנים שהם למעלה מן הזמן שנקרא בשם עולם, כמ"ש (ישעיה סי' נ"ו):
 
 
 
@@ -84800,9 +84797,6 @@ A sign to gather for war
 
 
 **נדחי ישראל יכנס.** יש הבדל בין אסף ובין כנס, שהכונס הוא לתוך מקום משומר (יחזקאל כ"ב כ"א) ובאמת הקיבוץ והאסיפה של הגליות יהיה קודם בנין ירושלים כמ"ש בכ"מ (וחז"ל נחלקו בזה באמת) רק אחר שיבנה ירושלים יכנס אותם למקום מחיצות עיר חומה דלתים ובריח, שזה ענין הכינוס:
-
-
-He will gather the outcasts of Israel – There is a difference between collect (asaf) and to gather (kanas). Gathering is into a guarded place (as in Ezekiel 22:21) and in truth the ingathering and collection of the exiles will be before the rebuilding of Jerusalem as is written in many places (and in truth the Sages were divided over this.) Only after Jerusalem is rebuilt will they be gathered into a place with walls, a walled city with doors and locks - that is what ‘gather’ means.
 
 
 

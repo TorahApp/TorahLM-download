@@ -2684,7 +2684,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 279, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 279)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 279)
 
 
 ## Chapter 1
@@ -13908,7 +13908,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segment
 [https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Sheviit/r/2:6:3](https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Sheviit/r/2:6:3)
 
 
-**פָּחוֹת מִשְּׁלֹשִׁים יוֹם.** בַּגְּמָרָא בְּמַסֶּכֶת רֹאשׁ הַשָּׁנָה מוֹכִיחַ דַּהֲנָךְ שְׁלֹשִׁים יוֹם דִּקְלִיטָה לְתַנָּא קַמָּא, וּשְׁלֹשָׁה יָמִים דְּרַבִּי יְהוּדָה, וּשְׁתֵּי שַׁבָּתוֹת דְּרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, צְרִיכִין קֹדֶם שְׁלֹשִׁים יוֹם דְּתוֹסֶפֶת שְׁבִיעִית, דְּבָעִינַן שֶׁתִּקְלֹט הַנְּטִיעָה קֹדֶם תּוֹסֶפֶת שְׁבִיעִית, וְכוּלְהוּ סְבִירָא לְהוּ תּוֹסֶפֶת שְׁבִיעִית שְׁלֹשִׁים יוֹם, הִלְכָּךְ לְתַנָּא קַמָּא דְּאָמַר אֵין קְלִיטָה פְּחוּתָה מִשְּׁלֹשִׁים יוֹם צָרִיךְ שְׁלֹשָׁה דִּקְלִיטָה וּשְׁלֹשִׁים דְּתוֹסֶפֶת, לְרַבִּי יְהוּדָה דְּאָמַר בִּשְׁלֹשָׁה יָמִים הֲוֵי קְלִיטָה צָרִיךְ שְׁלֹשִׁים דִּקְלִיטָה וּשְׁלֹשִׁים דְּתוֹסֶפֶת, לְדִבְרֵי רַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן דְּאָמְרֵי שְׁתֵּי שַׁבָּתוֹת צָרִיךְ שְׁתֵּי שַׁבָּתוֹת לִקְלִיטָה וּשְׁלֹשִׁים לְתוֹסֶפֶת. וּפֵרוּשׁ קְלִיטָה שֶׁתְּהֵא הַנְּטִיעָה נִקְלֶטֶת וְנֶאֱחֶזֶת בְּשָׁרָשֶׁיהָ בָּאָרֶץ. וַהֲלָכָה כְּרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן:
+**פָּחוֹת מִשְּׁלֹשִׁים יוֹם.** בַּגְּמָרָא בְּמַסֶּכֶת רֹאשׁ הַשָּׁנָה מוֹכִיחַ דַּהֲנָךְ שְׁלֹשִׁים יוֹם דִּקְלִיטָה לְתַנָּא קַמָּא, וּשְׁלֹשָׁה יָמִים דְּרַבִּי יְהוּדָה, וּשְׁתֵּי שַׁבָּתוֹת דְּרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, צְרִיכִין קֹדֶם שְׁלֹשִׁים יוֹם דְּתוֹסֶפֶת שְׁבִיעִית, דְּבָעִינַן שֶׁתִּקְלֹט הַנְּטִיעָה קֹדֶם תּוֹסֶפֶת שְׁבִיעִית, וְכוּלְהוּ סְבִירָא לְהוּ תּוֹסֶפֶת שְׁבִיעִית שְׁלֹשִׁים יוֹם, הִלְכָּךְ לְתַנָּא קַמָּא דְּאָמַר אֵין קְלִיטָה פְּחוּתָה מִשְּׁלֹשִׁים יוֹם צָרִיךְ שְׁלֹשִׁים דִּקְלִיטָה וּשְׁלֹשִׁים דְּתוֹסֶפֶת, לְרַבִּי יְהוּדָה דְּאָמַר בִּשְׁלֹשָׁה יָמִים הֲוֵי קְלִיטָה צָרִיךְ שְׁלֹשָׁה דִּקְלִיטָה וּשְׁלֹשִׁים דְּתוֹסֶפֶת, לְדִבְרֵי רַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן דְּאָמְרֵי שְׁתֵּי שַׁבָּתוֹת צָרִיךְ שְׁתֵּי שַׁבָּתוֹת לִקְלִיטָה וּשְׁלֹשִׁים לְתוֹסֶפֶת. וּפֵרוּשׁ קְלִיטָה שֶׁתְּהֵא הַנְּטִיעָה נִקְלֶטֶת וְנֶאֱחֶזֶת בְּשָׁרָשֶׁיהָ בָּאָרֶץ. וַהֲלָכָה כְּרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן:
 
 
 פחות ל' יום – In the Gemara of Tractate Rosh Hashanah [10b] , it proves that these thirty days of [a graft] taking root, according to the first Tanna/teacher and three days, according to Rabbi Yehuda, and two weeks according to Rabbi Yossi and Rabbi Shimon, that we need prior to thirty days of the addition/supplement of the Seventh Year, that we require that the sapling should take root prior to the supplement/addition to the Seventh Year, and all of them hold that the supplement/addition to the Seventh Year is thirty days, therefore, according to the first Tanna/teacher who stated that there is no taking root less than thirty days, it needs thirty days of taking root and thirty [days] of supplement/addition; according to Rabbi Yehuda who stated that taking root is three days, one needs three days of taking root and another thirty of supplement; to the words of Rabbi Yossi and Rabbi Shimon who stated two weeks, one requires two weeks for taking root and thirty for supplement. And the explanation of taking root is that the sapling takes root and its roots take hold in the ground. And the Halakha is according to Rabbi Yossi and Rabbi Shimon.
@@ -18954,7 +18954,7 @@ Concerning that which is הפקר/ownerless, it is written (Deuteronomy 14:29): 
 **מִפְּנֵי שֶׁהוּא מַאֲכַל פּוֹלִיטִיקִין.** בְּצָלִים שֶׁל בְּנֵי הַמְּדִינָה הוּא מַאֲכָל לַאֲנָשִׁים חֲשׁוּבִים, וְהֵם יָפִים יוֹתֵר מֵאוֹתָן שֶׁל בְּנֵי הַכְּפָרִים. פּוֹלִיטִיקִין, בְּנֵי פַּלְטְרִין שֶׁל מְלָכִים:
 
 
-מפני שהא מאכל פולטיקין – onions of the people of the city people which is the food for important people, and they are better/choicest produce than those of the villagers. פולטיקין/city people, the members of the residence of kings.
+מפני שהא מאכל פולטיקין – onions of the city people, which is the food for important people, and they are better/choicest produce than those of the villagers. פולטיקין/city people, the members of the residence of kings.
 
 
 
@@ -31344,7 +31344,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 124, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 123)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 123)
 
 
 ## Chapter 1
@@ -32833,7 +32833,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 148, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 127)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 127)
 
 
 ## Chapter 1
@@ -34550,7 +34550,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 886, License: Public Domain)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 869)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 869)
 
 
 ## Chapter 1
@@ -44757,7 +44757,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 454, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 448)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 448)
 
 
 ## Chapter 1
@@ -50074,7 +50074,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 436, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 433)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 433)
 
 
 ## Chapter 1
@@ -56282,7 +56282,7 @@ Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segment
 [https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Shekalim/r/4:1:4](https://torahapp.org/share/book/Bartenura%20on%20Mishnah%20Shekalim/r/4:1:4)
 
 
-**שׁוֹמֵר חִנָּם.** וְאַף עַל גַּב דְּקָנָה אוֹתָם מִן הַהֶפְקֵר כְּשׁ?ֶשּׁוֹמְרָם חִנָּם וֶהֱבִיאָם וַהֲרֵי הֵן שֶׁלּוֹ, רַבִּי יוֹסֵי סָבַר דְּקָרְבַּן יָחִיד מִשְׁתַּנֶּה לְקָרְבַּן צִבּוּר:
+**שׁוֹמֵר חִנָּם.** וְאַף עַל גַּב דְּקָנָה אוֹתָם מִן הַהֶפְקֵר כְּשֶׁשָּׁמְרָם חִנָּם וֶהֱבִיאָם וַהֲרֵי הֵן שֶׁלּוֹ, רַבִּי יוֹסֵי סָבַר דְּקָרְבַּן יָחִיד מִשְׁתַּנֶּה לְקָרְבַּן צִבּוּר:
 
 
 שומר חנם – and even though he acquired them for that which was ownerless, for when he guarded them for free and brought them, they are his. Rabbi Yosi holds that an individual sacrifice is different from the community sacrifice.
@@ -58383,7 +58383,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 274, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 273)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 273)
 
 
 ## Chapter 1
@@ -68618,7 +68618,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Torat-Emet (Segments: 131, License: CC-BY-NC)
 
-Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020 (Segments: 131)
+Version (En): Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020; Sefaria Community Translation (Segments: 131)
 
 
 ## Chapter 1

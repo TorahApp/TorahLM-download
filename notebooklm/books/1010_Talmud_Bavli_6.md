@@ -754,7 +754,7 @@ Levi **said to him: It was** in **the locale** of **Rabbi Yehuda ben Beteira, an
 [https://torahapp.org/share/book/Chullin/r/116b:1](https://torahapp.org/share/book/Chullin/r/116b:1)
 
 
-אִם יֵשׁ בְּנוֹתֵן טַעַם – הֲרֵי זוֹ אֲסוּרָה. כְּשֵׁרָה שֶׁיָּנְקָה מִן הַטְּרֵפָה – קֵבָתָהּ אֲסוּרָה. טְרֵפָה שֶׁיָּנְקָה מִן הֶכְשֵׁרָהּ – קֵבָתָהּ מוּתֶּרֶת, מִפְּנֵי שֶׁכָּנוּס בְּמֵעֶיהָ.
+אִם יֵשׁ בְּנוֹתֵן טַעַם – הֲרֵי זוֹ אֲסוּרָה. כְּשֵׁרָה שֶׁיָּנְקָה מִן הַטְּרֵפָה – קֵבָתָהּ אֲסוּרָה. טְרֵפָה שֶׁיָּנְקָה מִן הַכְּשֵׁרָה – קֵבָתָהּ מוּתֶּרֶת, מִפְּנֵי שֶׁכָּנוּס בְּמֵעֶיהָ.
 
 
 **if** the measure of the skin is enough **to impart flavor** to the milk, **that** cheese **is prohibited.** In the case of **a kosher** animal **that suckled** milk **from a *tereifa*,** the milk in **its stomach is prohibited,** as the milk is from the *tereifa*. If it was **a *tereifa* that suckled** milk **from a kosher** animal, the milk in **its stomach is permitted,** as the milk is from the kosher animal. In both cases, the milk that an animal suckles has the status of the animal from which it was suckled, and not that of the animal which suckled, **because** the milk **is collected in its innards** and is not an integral part of its body.
@@ -1712,7 +1712,7 @@ Rav Yehuda bar Yishmael asks: **And why** does the protrusion join together with
 אָמַר רַב חִיָּיא בַּר אָשֵׁי, אָמַר רַב: יֵשׁ יָד לְטוּמְאָה, וְאֵין יָד לְהֶכְשֵׁר.
 
 
-§It is written: “And if anything falls from their carcass upon any sowing seed that is sown, it is pure. But if water is put upon the seed, and any of the carcass falls on it, it is impure for you” (Leviticus 11:37–38). Previously, the Gemara derived from this verse that an appendage that serves as a handle both imports impurity to and exports impurity from the food. In addition, the simple understanding teaches that food can become impure only after first being rendered susceptible to impurity by coming into contact with liquid. With regard to these two *halakhot*, **Rav Ḥiyya bar Ashi says** that **Rav says: There is** significance to **a handle with regard to** importing and exporting **impurity,** i.e., a handle imports impurity to and exports impurity from to the attached food, **but there is no** significance to **a handle with regard to rendering** the attached food **susceptible** to impurity. Rather, the food itself must come into contact with liquid directly.
+§It is written: “And if anything falls from their carcass upon any sowing seed that is sown, it is pure. But if water is put upon the seed, and any of the carcass falls on it, it is impure for you” (Leviticus 11:37–38). Previously, the Gemara derived from this verse that an appendage that serves as a handle both imports impurity to and exports impurity from the food. In addition, the simple understanding teaches that food can become impure only after first being rendered susceptible to impurity by coming into contact with liquid. With regard to these two *halakhot*, **Rav Ḥiyya bar Ashi says** that **Rav says: There is** significance to **a handle with regard to** importing and exporting **impurity,** i.e., a handle imports impurity to and exports impurity from the attached food, **but there is no** significance to **a handle with regard to rendering** the attached food **susceptible** to impurity. Rather, the food itself must come into contact with liquid directly.
 
 
 ###### Chullin 118b:13
@@ -1869,7 +1869,7 @@ The Gemara answers: **If you wish, say** that Rav interprets the *baraita* as di
 אִיבָּעֵית אֵימָא בְּיָד, וְהוּא דְּאָמַר כְּרַבִּי יְהוּדָה בֶּן נָקוֹסָא, וְאִיבָּעֵית אֵימָא בְּשׁוֹמֵר, וְהוּא דְּאָמַר כְּתַנָּא קַמָּא.
 
 
-The Gemara explains its answers: **If you wish, say** that the *baraita* is discussing the case of a bone that constitutes **a handle, and** Rav **stated** his opinion **in accordance with** the opinion of **Rabbi Yehuda ben Nekosa,** who maintains that the house does not become impure because he holds that a handle that is attached to less than an olive-bulk of flesh does not impart impurity. **And If you wish, say** that the *baraita* is discussing the case of a bone that constitutes **protection, and** Rav **stated** his opinion **in accordance with** the opinion of **the first *tanna*,** who maintains that the house is impure because he holds that protection attached to less than an olive-bulk of flesh imparts impurity if the flesh measures at least a bean-bulk.
+The Gemara explains its answers: **If you wish, say** that the *baraita* is discussing the case of a bone that constitutes **a handle, and** Rav **stated** his opinion **in accordance with** the opinion of **Rabbi Yehuda ben Nekosa,** who maintains that the house does not become impure because he holds that a handle that is attached to less than an olive-bulk of flesh does not impart impurity. **And if you wish, say** that the *baraita* is discussing the case of a bone that constitutes **protection, and** Rav **stated** his opinion **in accordance with** the opinion of **the first *tanna*,** who maintains that the house is impure because he holds that protection attached to less than an olive-bulk of flesh imparts impurity if the flesh measures at least a bean-bulk.
 
 
 ###### Chullin 119a:5
@@ -1924,7 +1924,7 @@ The Gemara answers: **If you wish, say** that the *baraita* is discussing the ca
 וְרַבִּי יוֹחָנָן אָמַר: כּוּלַּהּ בְּשׁוֹמֵר, וְהוּא דְּאָמַר כַּאֲחֵרִים.
 
 
-**And Rabbi Yoḥanan** could have **said** that **the entire** *baraita* is referring to case of a femur that constitutes **protection, and** Rabbi Yoḥanan **stated** his opinion **in accordance with** the opinion referred to as: **Aḥerim** says, according to which even protection that is attached to a bean-bulk of flesh imparts impurity.
+**And Rabbi Yoḥanan** could have **said** that **the entire** *baraita* is referring to the case of a femur that constitutes **protection, and** Rabbi Yoḥanan **stated** his opinion **in accordance with** the opinion referred to as: **Aḥerim** says, according to which even protection that is attached to a bean-bulk of flesh imparts impurity.
 
 
 ###### Chullin 119a:10
@@ -2188,7 +2188,7 @@ The Gemara asks: **Granted,** the grains located **higher** on the stem **need**
 [https://torahapp.org/share/book/Chullin/r/119b:13](https://torahapp.org/share/book/Chullin/r/119b:13)
 
 
-מִי אִיכָּא כְּבֵיצָה אֳכָלִין בְּחַד דָּרָא בְּחִטֵּי דְּשִׁמְעוֹן בֶּן שָׁטַח?
+וּמִי אִיכָּא כְּבֵיצָה אֳכָלִין בְּחַד דָּרָא? בְּחִטֵּי דְּשִׁמְעוֹן בֶּן שָׁטַח.
 
 
 The Gemara asks: **Is there** a volume of **an egg-bulk of food in one row** of grain? The Gemara answers: Yes, this *baraita* is stated **with regard to** large grains of **wheat,** such as those grown in the time **of Shimon ben Shataḥ.**
@@ -2436,7 +2436,7 @@ The Gemara answers: **That** *halakha* **which they say in the West,** Eretz Yis
 אֵיתִיבֵיהּ רַבִּי יוֹחָנָן לְרֵישׁ לָקִישׁ: עוֹר שֶׁיֵּשׁ עָלָיו כְּזַיִת בָּשָׂר, הַנּוֹגֵעַ בְּצִיב הַיּוֹצֵא מִמֶּנּוּ, וּבְשַׂעֲרָה שֶׁכְּנֶגְדּוֹ – טָמֵא. מַאי לָאו מִשּׁוּם שׁוֹמֵר? לָא, מִשּׁוּם יָד.
 
 
-**Rabbi Yoḥanan raised an objection to** the opinion of **Reish Lakish** opinion from the mishna taught later (124a): In the case of the **hide** of an animal carcass **upon which there is an olive-bulk of flesh, one who touches a strand** of flesh **emerging from** the flesh **or** touches **a hair that is** on the side of the hide **opposite** the flesh **is ritually impure,** even though he did not touch an olive-bulk of the flesh. **What** is the reason that one who touches the strand of flesh or the hair becomes impure? **Is it not because** they constitute **protection** for the flesh? The Gemara answers: **No,** it is **because** the hair constitutes **a handle** for the flesh.
+**Rabbi Yoḥanan raised an objection to** the opinion of **Reish Lakish** from the mishna taught later (124a): In the case of the **hide** of an animal carcass **upon which there is an olive-bulk of flesh, one who touches a strand** of flesh **emerging from** the flesh **or** touches **a hair that is** on the side of the hide **opposite** the flesh **is ritually impure,** even though he did not touch an olive-bulk of the flesh. **What** is the reason that one who touches the strand of flesh or the hair becomes impure? **Is it not because** they constitute **protection** for the flesh? The Gemara answers: **No,** it is **because** the hair constitutes **a handle** for the flesh.
 
 
 ###### Chullin 120a:7
@@ -3911,7 +3911,7 @@ The mishna states that the skin must be trodden upon for the period required for
 [https://torahapp.org/share/book/Chullin/r/122b:20](https://torahapp.org/share/book/Chullin/r/122b:20)
 
 
-רַבִּי אֲבָהוּ מִשּׁוּם דְּרֵישׁ לָקִישׁ אָמַר: לְגַבָּל.
+רַבִּי אֲבָהוּ מִשּׁוּם דְּרֵישׁ לָקִישׁ אָמַר: לְגַבָּל,
 
 
 §Since the period of time it takes to walk four *mil* was mentioned, the Gemara lists *halakhot* that employ this period of time. **Rabbi Abbahu says in the name of Reish Lakish: With regard to** a professional **kneader** who is careful to maintain the ritual purity of the dough that he kneads for others, he must walk up to four *mil* in order to purify the vessel he is using by immersing it in a ritual bath. He is not required to walk farther than this unless the person hiring him pays for him to do so.
@@ -4385,7 +4385,7 @@ Reish Lakish responded to Rabbi Yoḥanan: **When I said that** a torn hide is *
 עַד שֶׁיְּהֵא בָּאָרֶץ. רַבִּי מֵאִיר אוֹמֵר: אֵינוֹ צָרִיךְ לֹא לִגְרוֹר אֶת הַטְּפֵילָה וְלֹא עַד שֶׁיְּהֵא בָּאָרֶץ, אֶלָּא מְמַעֲטוֹ מִבִּפְנִים (מארבע) [מֵאַרְבָּעָה] טְפָחִים.
 
 
-**until** the oven itself merely rests **on the ground** and is not held in place by plaster.Breaking the oven in such a manner renders the oven pure because it is no longer considered a vessel. **Rabbi Meir says: It is unnecessary to scrape off the** layer of **plaster, and** it is certainly **not** necessary to remove it **until** the oven rests **on the ground. Rather, one** makes cuts in the oven itself, **reducing** its size **from within** the layer of plaster, i.e., without removing the layer of plaster, until the unbroken part is less **than four handbreadths.**
+**until** the oven itself merely rests **on the ground** and is not held in place by plaster. Breaking the oven in such a manner renders the oven pure because it is no longer considered a vessel. **Rabbi Meir says: It is unnecessary to scrape off the** layer of **plaster, and** it is certainly **not** necessary to remove it **until** the oven rests **on the ground. Rather, one** makes cuts in the oven itself, **reducing** its size **from within** the layer of plaster, i.e., without removing the layer of plaster, until the unbroken part is less **than four handbreadths.**
 
 
 ###### Chullin 124a:2
@@ -4718,7 +4718,7 @@ The reference is **to a thin** layer of flesh attached to the hide. **Here, too,
 רַבִּי יִשְׁמָעֵאל – הָא דַּאֲמַרַן; רַבִּי דּוֹסָא בֶּן הַרְכִּינָס – דִּתְנַן: כָּל הַמְטַמְּאִין בְּאֹהֶל, שֶׁנֶּחְלְקוּ וְהִכְנִיסָן לְתוֹךְ הַבַּיִת – רַבִּי דּוֹסָא בֶּן הַרְכִּינָס מְטַהֵר, וַחֲכָמִים מְטַמְּאִים.
 
 
-The statement of **Rabbi Yishmael is that which we said:** Two instances of contact do not join together to constitute contact with the requisite measure of impurity. The statement of **Rabbi Dosa ben Harkinas is** that **which we learned** in a mishna (*Oholot* 3:1): With regard to **any** part of a corpse that **imparts impurity in a tent,** i.e., that imparts impurity to any other item that is under the same roof, if that body part was **divided** into two pieces, each measuring less than an olive-bulk, but together they constitute an olive-bulk, **and one placed** both pieces **inside the house,Rabbi Dosa ben Harkinas** rules that the two pieces do not join together to constitute the requisite measure of an olive-bulk. Therefore, he **deems** everything inside the house **pure. And the Rabbis** rule that the two pieces of the corpse join together to constitute an olive-bulk, and therefore they **deem** everything inside the house **impure.**
+The statement of **Rabbi Yishmael is that which we said:** Two instances of contact do not join together to constitute contact with the requisite measure of impurity. The statement of **Rabbi Dosa ben Harkinas is** that **which we learned** in a mishna (*Oholot* 3:1): With regard to **any** part of a corpse that **imparts impurity in a tent,** i.e., that imparts impurity to any other item that is under the same roof, if that body part was **divided** into two pieces, each measuring less than an olive-bulk, but together they constitute an olive-bulk, **and one placed** both pieces **inside the house, Rabbi Dosa ben Harkinas** rules that the two pieces do not join together to constitute the requisite measure of an olive-bulk. Therefore, he **deems** everything inside the house **pure. And the Rabbis** rule that the two pieces of the corpse join together to constitute an olive-bulk, and therefore they **deem** everything inside the house **impure.**
 
 
 ###### Chullin 124b:6
@@ -5150,7 +5150,7 @@ According to Rabbi Yoḥanan, overlying is referred to as touching in the mishna
 אֶלָּא אִי אָמְרַתְּ תְּרֵי שְׁמֵי נִינְהוּ – מִי מִצְטָרֵף? וְהָתְנַן: זֶה הַכְּלָל, כֹּל שֶׁהוּא מִשֵּׁם אֶחָד – מִצְטָרֵף וְטָמֵא, מִשְּׁנֵי שֵׁמוֹת – טָהוֹר!
 
 
-**But if you say** that **they are two concepts,** how **can they join together? But didn’t we learn** in that mishna (*Oholot* 3:1): **This is the principle: Any** impure items lacking the requisite volume to have impure status on their own **that are of one concept join together and are impure;** if they are **of two concepts,** they do not join together and remain **pure?**Apparently, touching and overlying a corpse create the same type of impurity, and therefore overlying is referred to as touching in the mishna here.
+**But if you say** that **they are two concepts,** how **can they join together? But didn’t we learn** in that mishna (*Oholot* 3:1): **This is the principle: Any** impure items lacking the requisite volume to have impure status on their own **that are of one concept join together and are impure;** if they are **of two concepts,** they do not join together and remain **pure?** Apparently, touching and overlying a corpse create the same type of impurity, and therefore overlying is referred to as touching in the mishna here.
 
 
 ###### Chullin 125a:20
@@ -7515,7 +7515,7 @@ The Gemara relates that **Rav Pappa was sitting and saying this *halakha*** in t
 כּוּלָּן אֵין בָּהֶם טוֹבַת הֲנָאָה לַבְּעָלִים, וַאֲפִילּוּ עָנִי שֶׁבְּיִשְׂרָאֵל מוֹצִיאִין מִיָּדוֹ.
 
 
-The *baraita* elaborates: With regard to **all of** these gifts, **the owner** of the produce **does not have the benefit of discretion.** This is the benefit accrued from giving a gift to an individual of one’s choice, e.g., giving *teruma* or tithes to whichever priest or Levite that one chooses. Instead, poor person who takes possession of these gifts becomes their rightful owner. **And even a poor person of Israel** who owns a vineyard, field, or tree must leave these gifts for all other poor people; and if he does not do so, **the court removes** them **from his possession.**
+The *baraita* elaborates: With regard to **all of** these gifts, **the owner** of the produce **does not have the benefit of discretion.** This is the benefit accrued from giving a gift to an individual of one’s choice, e.g., giving *teruma* or tithes to whichever priest or Levite that one chooses. Instead, a poor person who takes possession of these gifts becomes their rightful owner. **And even a poor person of Israel** who owns a vineyard, field, or tree must leave these gifts for all other poor people; and if he does not do so, **the court removes** them **from his possession.**
 
 
 ###### Chullin 131a:13
@@ -9087,7 +9087,7 @@ The Gemara above cited a source for the *halakha* that the right foreleg is give
 אֵיזֶהוּ לֶחִי – מִן הַפֶּרֶק שֶׁל לְחִי וְעַד פִּיקָּה שֶׁל גַּרְגֶּרֶת, וְהָתַנְיָא: נוֹטְלָהּ וּבֵית שְׁחִיטָה עִמָּהּ?
 
 
-§ The mishna taught: **What is** definition of **the jaw?** It is **from the joint of the jaw** beneath the temples and below **until the upper ring of the windpipe.** The Gemara objects: **But isn’t it taught** in a *baraita* that when one removes the jaw from the animal to give to the priest, **he removes it and the area of slaughter** on the throat **with it?** The area of slaughter is beyond the upper ring of the windpipe.
+§ The mishna taught: **What is** the definition of **the jaw?** It is **from the joint of the jaw** beneath the temples and below **until the upper ring of the windpipe.** The Gemara objects: **But isn’t it taught** in a *baraita* that when one removes the jaw from the animal to give to the priest, **he removes it and the area of slaughter** on the throat **with it?** The area of slaughter is beyond the upper ring of the windpipe.
 
 
 ###### Chullin 134b:22
@@ -11625,7 +11625,7 @@ The two sides of the dilemma are explained: **Do we say: Since if those** fledgl
 בָּעֵי רַבִּי יִרְמְיָה: מַטְלֵית מַהוּ שֶׁתָּחוֹץ? כְּנָפַיִם מַהוּ שֶׁיָּחוֹצּוּ?
 
 
-§ **Rabbi Yirmeya raises a dilemma:** In a case where **a rag** is lying in the nest between the mother bird and the eggs, **what is** the *halakha*? Does **it interpose**between them,such that the mother is not considered to be resting upon the eggs? If so, one would be exempt from sending away the mother. Similarly, if feathers are detached from a bird’s **wings** and are lying between the mother bird and the eggs, **what is** the *halakha*? Do **they interpose** between the eggs and the mother?
+§ **Rabbi Yirmeya raises a dilemma:** In a case where **a rag** is lying in the nest between the mother bird and the eggs, **what is** the *halakha*? Does **it interpose** between them, such that the mother is not considered to be resting upon the eggs? If so, one would be exempt from sending away the mother. Similarly, if feathers are detached from a bird’s **wings** and are lying between the mother bird and the eggs, **what is** the *halakha*? Do **they interpose** between the eggs and the mother?
 
 
 ###### Chullin 140b:6
@@ -12225,7 +12225,7 @@ The man **sent** away the bird, **and Rava** then **surrounded her with nets [*p
 תָּנוּ רַבָּנַן: יוֹנֵי שׁוֹבָךְ וְיוֹנֵי עֲלִיָּיה – חַיָּיבוֹת בְּשִׁלּוּחַ, וַאֲסוּרוֹת מִשּׁוּם גָּזֵל מִפְּנֵי דַּרְכֵי שָׁלוֹם.
 
 
-§ **The Sages taught** in a *baraita*: **Pigeons of a dovecote and pigeons of an attic are subject to the obligation of sending** away the motherbird,because they are ownerless and therefore not considered readily available. **But** nevertheless, **they are subject to the prohibition of robbery due** to a rabbinic ordinance to maintain **the ways of peace.**
+§ **The Sages taught** in a *baraita*: **Pigeons of a dovecote and pigeons of an attic are subject to the obligation of sending** away the motherbird, because they are ownerless and therefore not considered readily available. **But** nevertheless, **they are subject to the prohibition of robbery due** to a rabbinic ordinance to maintain **the ways of peace.**
 
 
 ###### Chullin 141b:15
@@ -12327,7 +12327,7 @@ The Gemara asks: **For what** purpose did Shmuel tell Rav Yehuda to do this? **I
 בְּעוֹמֵד וְאוֹמֵר ״זֶה וְזֶה אֲנִי נוֹטֵל״ סַגִּיא! הָנְהוּ פֵּירֵי חַדְתֵי הֲווֹ, דְּלֵוִי בַּר סִימוֹן גּוּפֵיהּ לָא הֲוָה קָנֵי לְהוּ, וְהָכִי קָאָמַר לֵיהּ: זִיל וּטְרוֹף אַקַּן, דְּלִיתְגַּבְהוּ וְנִיקְנִינְהוּ לֵוִי בַּר סִימוֹן, וַהֲדַר לַיקְנִינְהוּ נִיהֲלָךְ בְּסוּדָר.
 
 
-because **by standing** on the eve of the Festival **and saying: This** bird **and that** bird **I will take** on the Festival, he would have effected **sufficient** preparation for their use on the Festival. The Gemara responds: **These,** the offspring and the eggs, **were new produce, which Levi bar Simon himself had not** yet **acquired. And this** is what Shmuel was **saying to him: Go and bang on the nest** so **that** the mothers **will rise up, and Levi bar Simon will** have then **acquired** the young in the nest,**and** consequently, **he** may **then transfer ownership to you through** acquisition by means of **a cloth.**
+because **by standing** on the eve of the Festival **and saying: This** bird **and that** bird **I will take** on the Festival, he would have effected **sufficient** preparation for their use on the Festival. The Gemara responds: **These,** the offspring and the eggs, **were new produce, which Levi bar Simon himself had not** yet **acquired. And this** is what Shmuel was **saying to him: Go and bang on the nest** so **that** the mothers **will rise up, and Levi bar Simon will** have then **acquired** the young in the nest, **and** consequently, **he** may **then transfer ownership to you through** acquisition by means of **a cloth.**
 
 
 ###### Chullin 142a:2

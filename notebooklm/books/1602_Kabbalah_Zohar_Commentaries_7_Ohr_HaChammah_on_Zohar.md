@@ -16,6 +16,8 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Ohr Hachama, Peremyshl, 1896-1898 (Segments: 19757, License: Public Domain)
 
+Version (En): Sefaria Community Translation (Segments: 38)
+
 > **Note**: Partial section of Ohr HaChammah on Zohar (chapters 718–1178 of 1496).
 
 ### Daf 115a

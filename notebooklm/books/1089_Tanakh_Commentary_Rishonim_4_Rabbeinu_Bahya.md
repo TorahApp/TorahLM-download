@@ -14,9 +14,9 @@ Location: Tanakh/Rishonim on Tanakh/Rabbeinu Bahya
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Al alazar hakohen  (Segments: 5567, License: unknown)
+Version (He): Rabbeinu Behaye, Rimini, 1524 (Segments: 5567, License: unknown)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5453)
+Version (En): Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.; Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5453)
 
 > **Note**: Partial section of Rabbeinu Bahya (chapters 3–3 of 6).
 

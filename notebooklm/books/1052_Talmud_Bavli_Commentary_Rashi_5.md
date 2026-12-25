@@ -14,7 +14,7 @@ Location: Talmud/Bavli/Rishonim on Talmud/Rashi/Seder Nezikin
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Vilna Edition (Segments: 5865, License: Public Domain)
+Version (He): Vilna Edition (Segments: 5868, License: Public Domain)
 
 Version (En): Sefaria Community Translation (Segments: 236)
 
@@ -16735,7 +16735,15 @@ Since from the time of the disciples of Shammai and Hillel, three generations be
 [https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/37b:4:6](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/37b:4:6)
 
 
-אמר ר"ע מודה אני בזה - אע"פ שאני משל ב"ש ואומר בשאר הנפילות יחלוקו בזו אני מודה לב"ה שהנכסים בחזקתן ופליגי אמוראי בחזקת מי והתם מפרש טעמא. שמא ושמא שניהם מכח שמא באים הלכך נכסים בחזקתן:
+אמר ר"ע מודה אני בזה - אע"פ שאני משל ב"ש ואומר בשאר הנפילות יחלוקו בזו אני מודה לב"ה שהנכסים בחזקתן ופליגי אמוראי בחזקת מי והתם מפרש טעמא:
+
+
+###### Rashi on Bava Metzia 37b:4:7
+
+[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/37b:4:7](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/37b:4:7)
+
+
+שמא ושמא - שניהם מכח שמא באים הלכך נכסים בחזקתן:
 
 
 
@@ -31325,6 +31333,25 @@ Even though she was being taken to be burnt, she did not say to them, “I had r
 
 
 
+### Line 14
+
+###### Rashi on Bava Metzia 67a:14:1
+
+[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/67a:14:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/67a:14:1)
+
+
+וביתומים - אם שדה זו של יתומים היא:
+
+
+###### Rashi on Bava Metzia 67a:14:2
+
+[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/67a:14:2](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/67a:14:2)
+
+
+אכל טפי מפקינן מיניה - שב"ד שבעיר אביהן של יתומים והרי הם שליטים לעשות משפט והם לא מחלו על העודף שאכל והוה ליה כמאן דסלקוה משעתא דאכל שיעור זוזי:
+
+
+
 ### Line 15
 
 ###### Rashi on Bava Metzia 67a:15:1
@@ -45038,14 +45065,25 @@ What about him singeing it in fire - [that is, singeing] the ears, where the fir
 
 
 
-### Line 10
+### Line 8
 
-###### Rashi on Bava Metzia 94a:10:1
+###### Rashi on Bava Metzia 94a:8:1
 
-[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:10:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:10:1)
+[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:8:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:8:1)
 
 
 אפילו תימא - רישא דקתני מתנה שומר חנם להיפטר משבועה ר"מ והאי לאו מתנה על מה שכתוב בתורה הוא אלא שאמר לו אי אפשי להיות שומר שלך אלא בכך ושומר לא נחית לשמירה עד דמשיך לבהמה והאי כי משיך כבר פירש על מנת שאין לו עליו שבועה ולא שיעבד נפשיה לירד בתורת שומרין אלא למקצת ולמה שירד ירד אבל המקדש את האשה מכי אמר לה הרי את מקודשת לי איתקדשה לה וכי אמר לה על מנת שאין ליך עלי מתנה על מה שכתוב בתורה דאין אישות לחצאין וכי תפיס קדושין לגמרי תפיס והוה מתנה על מה שכתוב בתורה:
+
+
+
+### Line 9
+
+###### Rashi on Bava Metzia 94a:9:1
+
+[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:9:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:9:1)
+
+
+בדברים - בתמיה:
 
 
 
@@ -45054,14 +45092,6 @@ What about him singeing it in fire - [that is, singeing] the ears, where the fir
 ###### Rashi on Bava Metzia 94a:11:1
 
 [https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:11:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:11:1)
-
-
-בדברים - בתמיה:
-
-
-###### Rashi on Bava Metzia 94a:11:2
-
-[https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:11:2](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/94a:11:2)
 
 
 זו דברי רבי יהודה בן תימא - דקתני דאפשר לקיומי הא אי אפשר לקיומי תנאו בטל:
@@ -46631,7 +46661,7 @@ What about him singeing it in fire - [that is, singeing] the ears, where the fir
 [https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/98b:3:1](https://torahapp.org/share/book/Rashi%20on%20Bava%20Metzia/r/98b:3:1)
 
 
-ואמאי מה שטוענו לא הודה לו - אע"ג דאוקימנא בכופר ומודה ה"מ לר"נ מיהו מתני' לרב הונא ורב יהודה. כדקתני ואמאי ישבע הרי אין כאן הודאה במקצת:
+ואמאי מה שטוענו לא הודה לו - אע"ג דאוקימנא בכופר ומודה ה"מ לר"נ מיהו מתני' לרב הונא ורב יהודה כדקתני ואמאי ישבע הרי אין כאן הודאה במקצת:
 
 
 
@@ -56766,7 +56796,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Vilna Edition (Segments: 6189, License: CC-BY-SA)
 
-Version (En): Artscroll Talmud Bavli Sanhedrin 24b (Segments: 96)
+Version (En): Sefaria Community Translation; Artscroll Talmud Bavli Sanhedrin 24b; Rabbi Yonah Bookstein (Segments: 97)
 
 
 ## Daf 2a
@@ -72613,11 +72643,11 @@ Neither one of them [became] a nazirite - Two men were sitting and a man passed 
 
 
 
-### Line 10
+### Line 11
 
-###### Rashi on Sanhedrin 34b:10:1
+###### Rashi on Sanhedrin 34b:11:1
 
-[https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/34b:10:1](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/34b:10:1)
+[https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/34b:11:1](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/34b:11:1)
 
 
 ריבים - אפי' גמר דין משמע:
@@ -79523,14 +79553,6 @@ Rav Ashi says - decomposition of the flesh is not needed, rather a little of the
 [https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:17:1](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:17:1)
 
 
-שם שם - במרים כתיב (במדבר כ׳:א׳) ותמת שם מרים ותקבר שם ובע"ז כתיב (דברים י״ב:ב׳) אשר עבדו שם הגוים:
-
-
-###### Rashi on Sanhedrin 47b:17:2
-
-[https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:17:2](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:17:2)
-
-
 עגלה ערופה בהזמנה מיתסרא - דקי"ל ירידתה לנחל איתן היא אוסרתה בקידושין (דף נז.) ובכריתות (כה.):
 
 
@@ -79540,6 +79562,14 @@ Rav Ashi says - decomposition of the flesh is not needed, rather a little of the
 ###### Rashi on Sanhedrin 47b:18:1
 
 [https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:18:1](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:18:1)
+
+
+שם שם - במרים כתיב (במדבר כ׳:א׳) ותמת שם מרים ותקבר שם ובע"ז כתיב (דברים י״ב:ב׳) אשר עבדו שם הגוים:
+
+
+###### Rashi on Sanhedrin 47b:18:2
+
+[https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:18:2](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/47b:18:2)
 
 
 ע"ז בהזמנה לא מיתסרא - להדיוט דתניא במס' ע"ג (דף מד:) האומר בית זה לע"ז שור זה לע"ז מותר שאין הקדש לע"ז:
@@ -100317,7 +100347,7 @@ Do you [really] think that a wayward and rebellious son, on account of his sin, 
 [https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/86b:1:1](https://torahapp.org/share/book/Rashi%20on%20Sanhedrin/r/86b:1:1)
 
 
-להלקותו באנו - ולא הועדנו להמיתו שלא ידענו שסופו לחזור ולקלקל:
+להלקותו באנו - ולא העדנו להמיתו שלא ידענו שסופו לחזור ולקלקל:
 
 
 
@@ -107672,6 +107702,9 @@ Do you [really] think that a wayward and rebellious son, on account of his sin, 
 
 
 אין להם משיח לישראל - אלא הקב"ה ימלוך בעצמו ויגאלם לבדו:
+
+
+There is no Moshiach for Israel - The Holy One, Blessed be He, will reign Himself and redeem them Himself.
 
 
 
@@ -129306,15 +129339,23 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 גמ' מתני' - דקתני הרי זה גואל מיד דמשמע אפי' בו ביום שמכרה מותר לגאול דלא כרבי:
 
 
+###### Rashi on Arakhin 31a:5:2
 
-### Line 7
-
-###### Rashi on Arakhin 31a:7:1
-
-[https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:7:1](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:7:1)
+[https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:5:2](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:5:2)
 
 
 ימים תהיה גאולתו ואין ימים פחותין משנים - דלא תשהא ביד לוקח פחות משני ימים:
+
+
+
+### Line 8
+
+###### Rashi on Arakhin 31a:8:1
+
+[https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:8:1](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:8:1)
+
+
+ורבנן - אין הכי נמי דההיא ודאי מיבעי ליה להכי דממכרו ולא שנת מנין עולם וימים מיבעי ליה למעת לעת שאם מכרה באחד בניסן בחצי היום אין מונין לו שנה עד שיגיע חצי היום של אחד בניסן הבא:
 
 
 
@@ -129344,7 +129385,7 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:1](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:1)
 
 
-ורבנן - אין הכי נמי דההיא ודאי מיבעי ליה להכי דממכרו ולא שנת מנין עולם וימים מיבעי ליה למעת לעת שאם מכרה באחד בניסן בחצי היום אין מונין לו שנה עד שיגיע חצי היום של אחד בניסן הבא:
+מתני' ר' יהודה היא - דאמר צד אחד ברבית מותר דרבית הבאה ע"י מכר קרי צד אחד משום דאין בא לידי רבית משני צדדין שאם לא יגאלנה ותיחלט לו אין כאן רבית אבל הלואה ודאי באה לידי רבית שאינה נחלטת לעולם:
 
 
 ###### Rashi on Arakhin 31a:11:2
@@ -129352,7 +129393,7 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:2](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:2)
 
 
-מתני' ר' יהודה היא - דאמר צד אחד ברבית מותר דרבית הבאה ע"י מכר קרי צד אחד משום דאין בא לידי רבית משני צדדין שאם לא יגאלנה ותיחלט לו אין כאן רבית אבל הלואה ודאי באה לידי רבית שאינה נחלטת לעולם:
+ועשה לו שדהו מכר - שמשכן לו שדהו על אותו מנה וכתב לו אם לא אתן לך מנה מיכן ועד שלש שנים הרי היא שלך:
 
 
 ###### Rashi on Arakhin 31a:11:3
@@ -129360,20 +129401,12 @@ Women and servants - And they pay after the time [of their vow] when the woman g
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:3](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:3)
 
 
-ועשה לו שדהו מכר - שמשכן לו שדהו על אותו מנה וכתב לו אם לא אתן לך מנה מיכן ועד שלש שנים הרי היא שלך:
+בזמן שהמוכר אוכל פירות - כל אותן שנים מותר:
 
 
 ###### Rashi on Arakhin 31a:11:4
 
 [https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:4](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:4)
-
-
-בזמן שהמוכר אוכל פירות - כל אותן שנים מותר:
-
-
-###### Rashi on Arakhin 31a:11:5
-
-[https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:5](https://torahapp.org/share/book/Rashi%20on%20Arakhin/r/31a:11:5)
 
 
 לוקח אוכל פירות אסור - שמא יגאלנה בתוך שלש ונמצא שאכלם ברבית:
@@ -142875,7 +142908,7 @@ he's happy for another time - for tomorrow
 [https://torahapp.org/share/book/Rashi%20on%20Avodah%20Zarah/r/15a:3:1](https://torahapp.org/share/book/Rashi%20on%20Avodah%20Zarah/r/15a:3:1)
 
 
-כיון דזבנה קנייה - ואינה של ישראל. ומשום לפני עור לא תתן מכשול לא קעבר דבני נח לא נצטוו על השביתה אבל גבי רביעה ליכא למימר הכי משום דהתם קעבר אלפני עור לא תתן מכשול (ויקרא י״ט:י״ד) לפני שבני נח נצטוו על הרביעה אבל על השבת לא נצטוו בני נח ומה שאסור לישראל לומר לעובד כוכבים עשה לי כך זהו משום ממצוא חפצך ודבר דבר (ישעיהו נ״ח:י״ג) דבור אסור:
+כיון דזבנה קנייה - ואינה של ישראל. ומשום לפני עור לא תתן מכשול לא קעבר דבני נח לא נצטוו על השביתה אבל גבי רביעה ליכא למימר הכי משום דהתם קעבר אלפני עור לא תתן מכשול (ויקרא י״ט:י״ד) לפי שבני נח נצטוו על הרביעה אבל על השבת לא נצטוו בני נח ומה שאסור לישראל לומר לעובד כוכבים עשה לי כך זהו משום ממצוא חפצך ודבר דבר (ישעיהו נ״ח:י״ג) דבור אסור:
 
 
 ###### Rashi on Avodah Zarah 15a:3:2

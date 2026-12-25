@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): On Your Way (Segments: 316, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 10)
+Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 10)
 
 
 ## Chapter 1
@@ -11488,7 +11488,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Four commentaries on Rashi. Warsaw, 1862 (Segments: 5297, License: Public Domain)
 
-Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 14)
+Version (En): Sefaria Community Translation (Segments: 12)
 
 > **Note**: Partial section of Mizrachi (chapters 1–2 of 5).
 
@@ -12644,18 +12644,12 @@ Version (En): Publicado em 5784, Saymon Pires da Silva [pt] (Segments: 14)
 **השיאני הטעני.**לא מלשון הסתה ופתוי כמו השיאוך יכלו לך דאם כן אין זאת תשובה לדברי השם:
 
 
-Os que propõem a explicação de "השיאני הטעני" (induzir e enganar). Não é do termo instigação e sedução, como em "השיאוך יכלו לך", pois, caso contrário, esta não seria uma resposta às palavras do Nome [Divino]:
-
-
 ###### Mizrachi, Genesis 3:13:2
 
 [https://torahapp.org/share/book/Mizrachi/s/Genesis/r/3:13:2](https://torahapp.org/share/book/Mizrachi/s/Genesis/r/3:13:2)
 
 
 **כמו אל ישיא אתכם חזקיהו.**שהוא מלשון הטעאה גם יתכן שהגזר' הזאת בכל מקום הוא מלשון הטעאה ומה שהביא אל ישיא אתכם חזקיהו לראיה שהוא מלשון הטעאה ולא משאר המקראות אינו רק להיותו יותר מבואר ואיך שיהי' הוא חולק עם הרד"ק ז"ל שפירש הכל מלשון הסתה ופתוי. אך יש לתמוה ממה שכתב גבי כי עשית זאת מכאן שאין מהפכין בזכותו של מסית אלמא השאה זאת לשון הסתה ופתוי הוא ולא לשון השעאה שהרי גבי מסית כתוב בפי' כי יסיתך ושמא יש לומר שההסת' עצמה אינה אלא ע"י הטעאה ומה שפירש גבי כי יסיתך אין הסתה אלא גירוי שמשיאו לעשות כן הוא מפני שהגירוי אינו בא אלא מדברים מטעים ופירוש שמשיאו לעשות כן מטעהו לעשות כן וכן מה שאמרו משיאו עצה פירוש מטעהו בעצה שאינה הוגנת לו:
-
-
-Assim como em "אל ישיא אתכם חזקיהו" (Que Chizkiyahu não vos engane), que deriva do termo engano. Também é possível que essa raiz {השא} em todos os lugares seja do termo engano. E o fato de ele ter trazido "אל ישיא אתכם חזקיהו" como prova de que se trata de engano, e não das outras passagens das Escrituras, ocorre apenas porque ali está mais explicitamente claro. E de qualquer forma, ele discorda do Radak, que explicou tudo como sendo do termo instigação e sedução. Contudo, é surpreendente o que ele escreveu sobre "כי עשית זאת" (porque fizeste isso), de onde se aprende que não se absolve em favor do incitador — afinal, aqui fica evidente que "השאה" (induzir) refere-se ao termo instigação e sedução, e não ao termo engano, pois quanto ao incitador está escrito claramente "כי יסיתך" (quando ele te incitar). Talvez se possa dizer que a própria instigação ocorre apenas por meio de engano. E o que foi explicado sobre "כי יסיתך" (quando ele te incitar) — que instigação significa induzir alguém a agir assim — ocorre porque a motivação para agir só vem através de coisas enganosas. A explicação de "שמשיאו לעשות כן" (que induz a fazer isso) é que na verdade "מטעיו לעשות כן" (ele engana para fazer isso). Da mesma forma, o que eles disseram, "משיאו עצה" (dá-lhe conselho), significa "מטעהו בעצה" (engana-o com um conselho inadequado para ele).
 
 
 ###### Mizrachi, Genesis 3:14:1
@@ -23653,7 +23647,7 @@ Assim como em "אל ישיא אתכם חזקיהו" (Que Chizkiyahu não vos eng
 [https://torahapp.org/share/book/Mizrachi/s/Genesis/r/47:29:4](https://torahapp.org/share/book/Mizrachi/s/Genesis/r/47:29:4)
 
 
-**חסד שעושין עם המתים הוא חסד של אמת ב"ר.**ואינו ר"ל שאין חסד של אמת אלא החסד שעושין עם המתים שהרי אליעזר אמר ללבן ובתואל ועתה אם ישכם עושים חסד ואמת את אדני והיה קיים וכן המרגלים אמרו לרחב והיה בתת יי' לנו את הארץ ועשינו עמך חסד ואמת אלא הכי פירושא החסד שעושים עם המתים שאינו מצפה לתשלום גמול נקרא חסד של אמת ולפיכך כל מקום שאינו מצפה לתשלום גמול נקרא חסד של אמת ובהיות שלבן ובתואל לא היו מצפין מאברהם שום תשלום גמול לרוב המרחק שביניהם עד שאמר לבן ליעקב בלכתו אל ארץ מגורי אביו יצף יי' ביני וביניך כי נסת' איש מרעהו אמר להם אליעזר ועתה אם ישכם עושים חסד ואמת את אדני וכן מה שאמרו המרגלים לרחב ועשינו עמך חסד ואמת הוא מפני שהחסד ההוא לא יהיה אלא אחר כבוש הארץ כדכתיב והיה בתת יי' לנו את הארץ ועשינו עמך חסד ואמת ואחר כבוש הארץ שוב אינם מצפים ממנה תשלום גמול ואעפ"י שבעת שנדרו לה לעשות עמה חסד ואמת עשת' להם חסד ותטמנם בפשתי העץ מ"מ בעת עשותם לה החסד לאחר כבוש הארץ אינם מצפים ממנה תשלום גמול ולכן מפני שהחסד שעשתה היא להם ותטמנם בפשתי העץ לא היה אלא לתשלום גמול כדי שיעשו לה גם הם תשלום גמול אמרה להם כי עשיתי עמכם חסד ולא אמרה חסד ואמת וגם אמרה להם שישבעו לה שיעשו עמה חסד ולא חסד ואמת מפני שלא בקשה זה אלא לתשלום גמול שעשת' היא להם ומעתה תו ליכא לאקשויי ממה ששלם יעקב ליוסף על אודות שנשבע לו להוליכו לקוברו בארץ ואמר לו ואני הנה נתתי לך שכם אחד על אחיך ופרש"י אתה טורח להתעסק בקבורתי גם אני הנה נתתי לך נחלה שתקבר בו ועם כל זה אמר לו יעקב ועשית עמדי חפד ואמת אל נא תקברני במצרים ולא לתרוצי עלה שבשעה שאמר לו יעקב ועשית עמדי חסד ואמת עדיין לא היה בדעתו לתת לו שכם אחד על אחיו משום דבשעת עשיית החסד הזה ליעקב להוליכו לארץ לקוברו שהוא אחר מיתתו לא היה מצפה לתשלום גמול דמאי דהוה הוה שהרי לא נתן לו את שכם על תנאי שאם לא יטרח לקוברו שלא יזכה בה:
+**חסד שעושין עם המתים הוא חסד של אמת ב"ר.**ואינו ר"ל שאין חסד של אמת אלא החסד שעושין עם המתים שהרי אליעזר אמר ללבן ובתואל ועתה אם ישכם עושים חסד ואמת את אדני והיה קיים וכן המרגלים אמרו לרחב והיה בתת יי' לנו את הארץ ועשינו עמך חסד ואמת אלא הכי פירושא החסד שעושים עם המתים שאינו מצפה לתשלום גמול נקרא חסד של אמת ולפיכך כל מקום שאינו מצפה לתשלום גמול נקרא חסד של אמת ובהיות שלבן ובתואל לא היו מצפין מאברהם שום תשלום גמול לרוב המרחק שביניהם עד שאמר לבן ליעקב בלכתו אל ארץ מגורי אביו יצף יי' ביני וביניך כי נסת' איש מרעהו אמר להם אליעזר ועתה אם ישכם עושים חסד ואמת את אדני וכן מה שאמרו המרגלים לרחב ועשינו עמך חסד ואמת הוא מפני שהחסד ההוא לא יהיה אלא אחר כבוש הארץ כדכתיב והיה בתת יי' לנו את הארץ ועשינו עמך חסד ואמת ואחר כבוש הארץ שוב אינם מצפים ממנה תשלום גמול ואעפ"י שבעת שנדרו לה לעשות עמה חסד ואמת עשת' להם חסד ותטמנם בפשתי העץ מ"מ בעת עשותם לה החסד לאחר כבוש הארץ אינם מצפים ממנה תשלום גמול ולכן מפני שהחסד שעשתה היא להם ותטמנם בפשתי העץ לא היה אלא לתשלום גמול כדי שיעשו לה גם הם תשלום גמול אמרה להם כי עשיתי עמכם חסד ולא אמרה חסד ואמת וגם אמרה להם שישבעו לה שיעשו עמה חסד ולא חסד ואמת מפני שלא בקשה זה אלא לתשלום גמול שעשת' היא להם ומעתה תו ליכא לאקשויי ממה ששלם יעקב ליוסף על אודות שנשבע לו להוליכו לקוברו בארץ ואמר לו ואני הנה נתתי לך שכם אחד על אחיך ופרש"י אתה טורח להתעסק בקבורתי גם אני הנה נתתי לך נחלה שתקבר בו ועם כל זה אמר לו יעקב ועשית עמדי חסד ואמת אל נא תקברני במצרים ולא לתרוצי עלה שבשעה שאמר לו יעקב ועשית עמדי חסד ואמת עדיין לא היה בדעתו לתת לו שכם אחד על אחיו משום דבשעת עשיית החסד הזה ליעקב להוליכו לארץ לקוברו שהוא אחר מיתתו לא היה מצפה לתשלום גמול דמאי דהוה הוה שהרי לא נתן לו את שכם על תנאי שאם לא יטרח לקוברו שלא יזכה בה:
 
 
 ###### Mizrachi, Genesis 47:29:5
@@ -30549,7 +30543,7 @@ Gods of silver come to warn about the cherubim that you make to stand with Me, t
 [https://torahapp.org/share/book/Mizrachi/s/Exodus/r/22:20:1](https://torahapp.org/share/book/Mizrachi/s/Exodus/r/22:20:1)
 
 
-**כי גרים הייתם אם הוניתו אף הוא יכול להונות' ולומר לך אף אתה מגרים באת.**וזה אינו נופ' רק באונאת דברים ולא בגזלת ממון ולכן יהיה כי גרים הייתם שב אל לא תונו לבדו כאילו אמר וגר לא תונה כי יאמר גם אתה גר היית במצרים אבל אין לפרש כי גרים הייתם מפני שהייתם גרים כמו לא תתעב אדומי כי אחיך הוא שפירושו מפני שהוא אחיך. כי אין גרותכ' סבה שלא תוננו ולא תלחצנו כמו שאחוזתכ' סבה שלא תתעבנו:
+**כי גרים הייתם אם הוניתו אף הוא יכול להונות' ולומר לך אף אתה מגרים באת.**וזה אינו נופ' רק באונאת דברים ולא בגזלת ממון ולכן יהיה כי גרים הייתם שב אל לא תונו לבדו כאילו אמר וגר לא תונה כי יאמר גם אתה גר היית במצרים אבל אין לפרש כי גרים הייתם מפני שהייתם גרים כמו לא תתעב אדומי כי אחיך הוא שפירושו מפני שהוא אחיך. כי אין גרותכ' סבה שלא תוננו ולא תלחצנו כמו שאחוותכם סבה שלא תתעבנו:
 
 
 ###### Mizrachi, Exodus 22:22:1

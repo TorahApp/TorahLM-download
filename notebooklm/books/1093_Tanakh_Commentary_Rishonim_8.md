@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Gur Aryeh, Machon Yerushalyim, 1989-1995 (Segments: 968, License: Public Domain)
 
-Version (En): Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 9)
+Version (En): Sefaria Community Translation; Yalkut, Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 9)
 
 
 ## Chapter 1
@@ -9873,9 +9873,9 @@ Location: Tanakh/Acharonim on Tanakh/Siftei Chakhamim
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Siftei Chachamim. Frankfurt, 1712 (Segments: 5882, License: unknown)
+Version (He): Sifsei Chachomim Chumash, Metsudah Publications, 2009 (Segments: 5882, License: CC-BY)
 
-Version (En): Sefaria Community Translation (Segments: 5810)
+Version (En): Sifsei Chachomim Chumash, Metsudah Publications, 2009; Sefaria Community Translation (Segments: 5810)
 
 > **Note**: Partial section of Siftei Chakhamim (chapters 1–2 of 5).
 

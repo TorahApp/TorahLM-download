@@ -16,7 +16,7 @@ Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://tor
 
 Version (He): Sefaria vocalized edition (Segments: 2707, License: unknown)
 
-Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg (Segments: 2701)
+Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg; Sefaria Community Translation (Segments: 2701)
 
 
 ## Chapter 1
@@ -90,7 +90,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:3:1)
 
 
-**קֹנֵהוּ.** מְתַקְּנוֹ בַּחֲרִישָׁה בַּיּוֹם, וּמֵאַחַר שֶׁהִרְגִּילוֹ בְּכָךְ יוֹדֵעַ בּוֹ. אֲבָל חֲמוֹר אָטוּם אֵינוֹ מֵבִין בְּעָלָיו עַד שֶׁיַּאֲכִילֶנּוּ. וְיִשְׂרָאֵל לֹא נִתְפַּקַּח לֵידַע כְּשׁוֹר, כְּשֶׁקְּרָאתִיו ״יִשְׂרָאֵל יִהְיֶה שְׁמֶךָ״ (בראשית לה:י), וְהוֹדַעְתִּיו קְצָת חֻקּוֹתַי וְהֵם עֲזָבוּנִי, כִּדְמְפוֹרָשׁ (יחזקאל כ:לט) וְאוֹמֵר ״אִישׁ אֶת גִּלּוּלֵי וְגוֹ׳״. וְאַף לְאַחַר שֶׁהוֹצֵאתִים מִמִּצְרַיִם וְהֶאֱכַלְתִּים אֶת הַמָּן וְקָרָאתִי אוֹתָם ״עַמִּי בְּנֵי יִשְׂרָאֵל״, לֹא הִתְבּוֹנְנוּ כַּחֲמוֹר (סא"א). דָּבָר אַחֵר: **יָדַע שׁוֹר קֹנֵהוּ.** מַכִּיר הַשּׁוֹר קוֹנֵהוּ לִהְיוֹת מוֹרָאוֹ עָלָיו, לֹא שִׁנָּה מַה שֶׁגָּזַרְתִּי עָלָיו לוֹמַר אֵינִי חוֹרֵשׁ הַיּוֹם, וַחֲמוֹר לֹא אָמַר לִבְעָלָיו אֵינִי טוֹעֵן הַיּוֹם. וּמָה אֵלּוּ שֶׁנִּבְרְאוּ לְשַׁמֶּשְׁכֶם, וְאֵינָם לֹא לְקִבּוּל שָׂכָר אִם יִזְכּוּ וְלֹא לְשִׁלּוּם פֻּרְעָנוּת אִם חוֹטְאִים, לֹא שִׁנּוּ אֶת מִדָּתָם שֶׁגָּזַרְתִּי עֲלֵיהֶם, וְיִשְׂרָאֵל שֶׁאִם זוֹכִים מְקַבְּלִים שָׂכָר וְאִם חוֹטְאִים מְקַבְּלִים פֻּרְעָנוּת:
+**קֹנֵהוּ.** מְתַקְּנוֹ בַּחֲרִישָׁה בַּיּוֹם, וּמֵאַחַר שֶׁהִרְגִּילוֹ בְּכָךְ יוֹדֵעַ בּוֹ. אֲבָל חֲמוֹר אָטוּם אֵינוֹ מֵבִין בְּעָלָיו עַד שֶׁיַּאֲכִילֶנּוּ. וְיִשְׂרָאֵל לֹא נִתְפַּקַּח לֵידַע כְּשׁוֹר, כְּשֶׁקְּרָאתִיו ״יִשְׂרָאֵל יִהְיֶה שְׁמֶךָ״ (בראשית לה:י), וְהוֹדַעְתִּיו קְצָת חֻקּוֹתַי וְהֵם עֲזָבוּנִי, כִּדְמְפוֹרָשׁ (יחזקאל כ:לט) וְאוֹמֵר ״אִישׁ אֶת גִּלּוּלֵי וְגוֹ׳״. וְאַף לְאַחַר שֶׁהוֹצֵאתִים מִמִּצְרַיִם וְהֶאֱכַלְתִּים אֶת הַמָּן וְקָרָאתִי אוֹתָם ״עַמִּי בְּנֵי יִשְׂרָאֵל״, לֹא הִתְבּוֹנְנוּ כַּחֲמוֹר (סא״א). דָּבָר אַחֵר: **יָדַע שׁוֹר קֹנֵהוּ.** מַכִּיר הַשּׁוֹר קוֹנֵהוּ לִהְיוֹת מוֹרָאוֹ עָלָיו, לֹא שִׁנָּה מַה שֶׁגָּזַרְתִּי עָלָיו לוֹמַר אֵינִי חוֹרֵשׁ הַיּוֹם, וַחֲמוֹר לֹא אָמַר לִבְעָלָיו אֵינִי טוֹעֵן הַיּוֹם. וּמָה אֵלּוּ שֶׁנִּבְרְאוּ לְשַׁמֶּשְׁכֶם, וְאֵינָם לֹא לְקִבּוּל שָׂכָר אִם יִזְכּוּ וְלֹא לְשִׁלּוּם פֻּרְעָנוּת אִם חוֹטְאִים, לֹא שִׁנּוּ אֶת מִדָּתָם שֶׁגָּזַרְתִּי עֲלֵיהֶם, וְיִשְׂרָאֵל שֶׁאִם זוֹכִים מְקַבְּלִים שָׂכָר וְאִם חוֹטְאִים מְקַבְּלִים פֻּרְעָנוּת:
 
 
 **his owner** Heb. קֹנֵהוּ [is] like מְתַקְּנוֹ, the one who affixes him to the plowshare for plowing by day, and since he has accustomed him to this, he knows him. The dull donkey, however, does not recognize his master until he feeds him. Israel was not intelligent like the ox, to know, when I called him and said, “Israel will be your name” (Gen. 35:10), and I informed them of several of My statutes, yet they deserted Me, as is related in Ezekiel (20:39): “Let each one go and worship his idols.” Even after I took them out of Egypt and fed them the manna and called them, “My people, the children of Israel,” they did not consider even as a donkey. Another explanation is: **An ox knows its owner** An ox recognizes his owner so that his fear is upon him. He did not deviate from what I decreed upon him, by saying, I will not plow today. Neither did a donkey say to his owner, I will not bear burdens today. Now, these [creatures,] who were created to serve you, and are not destined to receive reward if they merit, or to be punished if they sin, did not change their manner, which I decreed upon them. Israel, however, who, if they merit receive reward, and if they sin are punished.
@@ -126,7 +126,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:4:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:4:2)
 
 
-**עַם כֶּבֶד עָוֹן.** כְּבֵדוּת עָוֹן. כָּבֵד אָדָם שֶׁהוּא כָּבֵד, פישנ״ט בְּלַעַ״ז. כֶּבֶד שֵׁם דָּבָר שֶׁל כְּבֵדוּת, פישנטומ״א בְּלַעַ״ז, וְדָבוּק עִם תֵּיבַת עָוֹן:
+**עַם כֶּבֶד עָוֺן.** כְּבֵדוּת עָוֹן. כָּבֵד אָדָם שֶׁהוּא כָּבֵד, פישנ״ט בְּלַעַ״ז. כֶּבֶד שֵׁם דָּבָר שֶׁל כְּבֵדוּת, פישנטומ״א בְּלַעַ״ז, וְדָבוּק עִם תֵּיבַת עָוֹן:
 
 
 **a people heavy with iniquity** The heaviness of iniquity. The word denotes a person who is heavy, pesant in French, ponderous. The word כֶבֶד is a substantive of heaviness, pesantoma in French, and is in the construct state, and is connected with the word עָוֹן, iniquity.
@@ -547,7 +547,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:17:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:17:4)
 
 
-**רִיבוּ אַלְמָנָה.** הִשְׁתַּדְּלוּ בְּרִיבָהּ לְהִתְוַכֵּחַ בַּעֲדָהּ, שֶׁאֵינָהּ יוֹצֵאת לַחֲזוֹר אַחֲרֵי בַּעֲלֵי דִינָהּ (סא"א):
+**רִיבוּ אַלְמָנָה.** הִשְׁתַּדְּלוּ בְּרִיבָהּ לְהִתְוַכֵּחַ בַּעֲדָהּ, שֶׁאֵינָהּ יוֹצֵאת לַחֲזוֹר אַחֲרֵי בַּעֲלֵי דִינָהּ (סא״א):
 
 
 **plead the case of the widow** Endeavor in their quarrel to plead for her, for she cannot go out to pursue her opponents.)
@@ -968,7 +968,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:30:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/1:30:1)
 
 
-**נֹבֶלֶת עָלֶה.** הֶעָלֶה שֶׁלָּהּ נוֹבֶלֶת, כָּמוּשׁ, פלישטיישנ״ט בְּלַעַ״ז. בְּבֹא עָלָיו שָׁרָב אוֹ קֶרַח הוּא כָּמֵשׁ, וְלִחְלוּחוֹ אָבַד וְכָלֶה. וְאֵין ׳נוֹבֵל׳ לְשׁוֹן רִקָּבוֹן כְּמוֹ ׳בָּלֶה׳ (איכה ג:), שֶׁאֵין נוּ״ן נוֹפֶלֶת בְּאוֹתוֹ לָשׁוֹן, אֶלָּא ׳נוֹבֵל׳ לְשׁוֹן דָּבָר הַנִּלְאֶה וְכָלֶה, כְּמוֹ מִגִּזְרַת ״נָבֹל תִּבֹּל״ (שמות יח:ח), כְּמוֹ ׳תִּנְבּוֹל׳, וּמְתַרְגְּמִינָן: מֵילָאָה תֵּילָאָה:
+**נֹבֶלֶת עָלֶהָ.** הֶעָלֶה שֶׁלָּהּ נוֹבֶלֶת, כָּמוּשׁ, פלישטיישנ״ט בְּלַעַ״ז. בְּבֹא עָלָיו שָׁרָב אוֹ קֶרַח הוּא כָּמֵשׁ, וְלִחְלוּחוֹ אָבַד וְכָלֶה. וְאֵין ׳נוֹבֵל׳ לְשׁוֹן רִקָּבוֹן כְּמוֹ ׳בָּלֶה׳ (איכה ג:), שֶׁאֵין נוּ״ן נוֹפֶלֶת בְּאוֹתוֹ לָשׁוֹן, אֶלָּא ׳נוֹבֵל׳ לְשׁוֹן דָּבָר הַנִּלְאֶה וְכָלֶה, כְּמוֹ מִגִּזְרַת ״נָבֹל תִּבֹּל״ (שמות יח:ח), כְּמוֹ ׳תִּנְבּוֹל׳, וּמְתַרְגְּמִינָן: מֵילָאָה תֵּילָאָה:
 
 
 **whose leaves wilt** Its leaf ([Other editions read:] whose leaf) wilts, becomes wilted [flatisant in O. F.]. When heat or cold comes upon it, it wilts and its moisture is lost and destroyed. [The word] נבל is not an expression of decay like בלה, for no ‘nun’ is found in that expression, but נבל [is an expression of something that becomes fatigued and its strength is curtailed, from the root of] נָבֹל תִּבֹּל (Exod. 18: 18), which Onkelos renders: You will surely be exhausted.
@@ -1443,7 +1443,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/2:20:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/2:20:1)
 
 
-**לְהִשְׁתַּחֲוֹת לַחְפֹּר פֵּרוֹת.** גִּלּוּלִים בִּדְמוּת חֲפַרְפָּרוֹת, מִינֵי שְׁרָצִים שֶׁחוֹפְרִין הָאָרֶץ, שֶׁקּוֹרִין טלפ״ש בלע״ז:
+**לְהִשְׁתַּחֲוֺת לַחְפֹּר פֵּרוֹת.** גִּלּוּלִים בִּדְמוּת חֲפַרְפָּרוֹת, מִינֵי שְׁרָצִים שֶׁחוֹפְרִין הָאָרֶץ, שֶׁקּוֹרִין טלפ״ש בלע״ז:
 
 
 **to prostrate himself to moles** Heb. לַחְפֹּר פֵּרוֹת, idols in the likeness of moles, a species of rodents who dig in the earth, called talpes in O.F. [taupes in modern French].
@@ -1704,7 +1704,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:8:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:8:3)
 
 
-**לַמְרוֹת עֵינֵי כְבוֹדוֹ.** לְהַקְנִיט לִפְנֵי כְּבוֹדוֹ. דָּבָר אַחֵר: עִנְיְנֵי כְּבוֹדוֹ:
+**לַמְרוֹת עֵנֵי כְבוֹדוֹ.** לְהַקְנִיט לִפְנֵי כְּבוֹדוֹ. דָּבָר אַחֵר: עִנְיְנֵי כְּבוֹדוֹ:
 
 
 **to provoke the eyes of His glory** to provoke before His glory. Another explanation is: to provoke the matters of His glory.
@@ -2045,7 +2045,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:19:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:19:3)
 
 
-**וְהָרְעָלוֹת.** צָנִיף שֶׁמַּצְנִיפוֹת כָּל פַּרְצוּפֵיהֶם חוּץ מִגַּלְגַּל הָעַיִן, כְּדֵי שֶׁיִּתְאַוֶּה אָדָם לִזּוֹן בְּמַרְאוֹת הַלְּסָתוֹת. (סא"א) לָשׁוֹן אַחֵר: וְהָרְעָלוֹת – מִינֵי סַרְבָּלִים נָאִים לְהִתְעַטֵּף בָּהֶן, וּבִלְשׁוֹן מִשְׁנָה יֵשׁ ״מָדִיּוֹת רְעוּלוֹת״ בְּמַסֶּכֶת שַׁבָּת (סה א):
+**וְהָרְעָלוֹת.** צָנִיף שֶׁמַּצְנִיפוֹת כָּל פַּרְצוּפֵיהֶם חוּץ מִגַּלְגַּל הָעַיִן, כְּדֵי שֶׁיִּתְאַוֶּה אָדָם לִזּוֹן בְּמַרְאוֹת הַלְּסָתוֹת. (סא״א) לָשׁוֹן אַחֵר: וְהָרְעָלוֹת – מִינֵי סַרְבָּלִים נָאִים לְהִתְעַטֵּף בָּהֶן, וּבִלְשׁוֹן מִשְׁנָה יֵשׁ ״מָדִיּוֹת רְעוּלוֹת״ בְּמַסֶּכֶת שַׁבָּת (סה א):
 
 
 **and the veils** Heb. וְהָרְעָלוֹת. A veil with which they envelop their entire countenance except the eyeball, so that a man will desire to satisfy himself by gazing at the cheeks. Another explanation is that they are types of pretty shawls, with which to enwrap themselves, and in the language of the Mishnah, there is an instance: “Shawled (רְעוּלוֹת) Arabian women,” in Tractate Shabbath (65a).
@@ -2186,7 +2186,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:23:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/3:23:4)
 
 
-**וְהָרְדִידִים.** ״כְּבִינְתָא״ (פרמל״ץ בלע״ז), וְהֵם שֶׁל זָהָב שֶׁמְּכַבְּנִין בָּהּ הַסִּרְבָּל שֶׁהָאִשָּׁה מִתְעַטֶּפֶת בּוֹ:
+**וְהָרְדִידִים.** ״כְּבִינְתָא״ (פרמל״ץ בלע״ז), וְהֵם שֶׁל זָהָב שֶׁמְּכַבְּנִין בָּהּ הַסַרְבָּל שֶׁהָאִשָּׁה מִתְעַטֶּפֶת בּוֹ:
 
 
 **and the clasps** Heb. וְהַרְדִידִים, Fermalc in O.F., and they are of gold with which the shawl is closed when the woman enwraps herself therein.
@@ -2687,7 +2687,7 @@ And they shall take hold of.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/5:2:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/5:2:5)
 
 
-**וְגַם יֶקֶב חָצַב בּוֹ.** הַבּוֹר שֶׁלִּפְנֵי הַגַּת לְקַבֵּל הַיַּיִן, וְכֵן כָּל ״יֶקֶב״ שֶׁבַּמִּקְרָא לְשׁוֹן בּוֹר הוּא, וְכֵן ״עַד יִקְבֵי הַמֶּלֶךְ״ (זכריה יד:י) תַּרְגּוּם יוֹנָתָן ״עַד שִׁיחַיָּא דְמַלְכָּא״, הוּא עֹמֶק אוֹקְיָנוֹס, וְלָכֵן נוֹפֵל בּוֹ כָּאן לְשׁוֹן חֲצִיבָה, כְּמוֹ ״וּבֹרֹת חֲצוּבִים״ (דברים ו:יא):
+**וְגַם יֶקֶב חָצֵב בּוֹ.** הַבּוֹר שֶׁלִּפְנֵי הַגַּת לְקַבֵּל הַיַּיִן, וְכֵן כָּל ״יֶקֶב״ שֶׁבַּמִּקְרָא לְשׁוֹן בּוֹר הוּא, וְכֵן ״עַד יִקְבֵי הַמֶּלֶךְ״ (זכריה יד:י) תַּרְגּוּם יוֹנָתָן ״עַד שִׁיחַיָּא דְמַלְכָּא״, הוּא עֹמֶק אוֹקְיָנוֹס, וְלָכֵן נוֹפֵל בּוֹ כָּאן לְשׁוֹן חֲצִיבָה, כְּמוֹ ״וּבֹרֹת חֲצוּבִים״ (דברים ו:יא):
 
 
 **and also a vat he hewed therein** Heb. יֶקֶב, the pit that is before the press, to receive the wine. Likewise, every יֶקֶב in Scripture is an expression denoting a pit. Likewise (Zechariah 14:4), עַד יִקְבֵי הַמֶלֶךְ, which Jonathan renders, “Until the King’s pits.” This is the depth of the ocean. Therefore, the expression of hewing applies, just like (Deut. 6:11): “and hewn pits.”
@@ -4224,7 +4224,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/6:6:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/6:6:2)
 
 
-**בְּמֶלְקָחַיִם.** בִּצְבָת:
+**בְּמֶלְקַחַיִם.** בִּצְבָת:
 
 
 **with tongs** Heb. (בְּמֶלְקֳחַיִם) with tongs.
@@ -4349,7 +4349,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/6:11:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/6:11:3)
 
 
-**שָׁאוּ... תִּשָּׁאֶה** לְשׁוֹן גַּלְמוּד **מֵאֵין יוֹשֵׁב.**
+**שָׁאוּ… תִּשָּׁאֶה** לְשׁוֹן גַּלְמוּד **מֵאֵין יוֹשֵׁב.**
 
 
 **lies waste and desolate** an expression of solitude, without an inhabitant.
@@ -4571,7 +4571,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:6:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:6:3)
 
 
-**אֶת בֶּן טָבְאַל.** בֶּן הַטּוֹב אֵלֵינוּ, כֵּן תִּרְגֵּם יוֹנָתָן. וְיֵשׁ לְפָרֵשׁ ״טוֹב אֵל״ אֲשֶׁר לֹא טוֹב בְּעֵינֵי הַמָּקוֹם, וּבְגִימַטְרִיָּא שֶׁל אוֹתִיּוֹת אלב״ם: **טָבְאַל** הוּא רַמְלָא, ט״ר ב״ם א״ל, **בֶּן טָבְאַל** בֶּן רַמְלָא:
+**אֵת בֶּן טָבְאַל.** בֶּן הַטּוֹב אֵלֵינוּ, כֵּן תִּרְגֵּם יוֹנָתָן. וְיֵשׁ לְפָרֵשׁ ״טוֹב אֵל״ אֲשֶׁר לֹא טוֹב בְּעֵינֵי הַמָּקוֹם, וּבְגִימַטְרִיָּא שֶׁל אוֹתִיּוֹת אלב״ם: **טָבְאַל** הוּא רַמְלָא, ט״ר ב״ם א״ל, **בֶּן טָבְאַל** בֶּן רַמְלָא:
 
 
 **one who is good for us** Heb. בֶּן טָבְאַל [a combination of the words: טוֹב אֶל,] good for us; so did Jonathan render it. It is also possible to interpret it as: טוֹב אַל, not good in the eyes of the Omnipresent, and according to the calculation of the letters of ‘al-bam,’ Tov’al is Ramla. ‘Teth’ equals ‘resh’; ‘beth’ equals ‘mem’; ‘aleph’ equals ‘lammed.’ Hence, “ben tov’al” equals ‘ben Ramla.’
@@ -4871,7 +4871,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:18:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:18:1)
 
 
-**וְיִשְׁרֹק ה׳.** יִרְמוֹז לָהֶם שֶׁיִּתְקַבְּצוּ:
+**יִשְׁרֹק ה׳.** יִרְמוֹז לָהֶם שֶׁיִּתְקַבְּצוּ:
 
 
 **the Lord shall whistle** Shall signal them that they assemble.
@@ -4940,7 +4940,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:19:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/7:19:3)
 
 
-**וּבְכׇל הַנַּעֲצוּצִים.** מְקוֹם הַסִּירִים (שקורין ברוצ״ש בלע״ז), וְכֵן ״תַּחַת הַנַּעֲצוּץ יַעֲלֶה בְרוֹשׁ״ (ישעיהו נה:יג):
+**וּבְכֹל הַנַּעֲצוּצִים.** מְקוֹם הַסִּירִים (שקורין ברוצ״ש בלע״ז), וְכֵן ״תַּחַת הַנַּעֲצוּץ יַעֲלֶה בְרוֹשׁ״ (ישעיהו נה:יג):
 
 
 **and in the thornbushes** the places of the thorns called broces [briars]. And similarly (infra 55:13): “Instead of the thornbush (הנַּעֲצוּץ) the fir tree shall come up.”
@@ -5572,7 +5572,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/8:14:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/8:14:5)
 
 
-**לִשְׁנֵי בָתֵּי יִשְׂרָאֵל.** שֶׁבָּאוּ לִהְיוֹת **לְפַח וּלְמוֹקֵשׁ לְיוֹשְׁבֵי יְרוּשָׁלִָם,** וּמִי הֵם שְׁנֵי הַבָּתִּים? פֶּקַח בֶּן רְמַלְיָהוּ וְסִיעָתוֹ, וְשֶׁבְנָא וְסִיעָתוֹ:
+**לִשְׁנֵי בָתֵּי יִשְׂרָאֵל.** שֶׁבָּאוּ לִהְיוֹת לְפַח וּלְמוֹקֵשׁ לְיוֹשְׁבֵי יְרוּשָׁלִָם, וּמִי הֵם שְׁנֵי הַבָּתִּים? פֶּקַח בֶּן רְמַלְיָהוּ וְסִיעָתוֹ, וְשֶׁבְנָא וְסִיעָתוֹ:
 
 
 **for the two houses of Israel** who came to be for a snare and a trap for the inhabitants of Jerusalem. Now who are the two houses? Pekah son of Remaliah and his company and Shebna and his company.
@@ -5816,7 +5816,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/8:22:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/8:22:1)
 
 
-**וְאֶל אֶרֶץ יַבִּיט.** אוּלַי יִמְצָא עֵזֶר, ״אֲשֶׁר שָׁלַח מַלְאָכִים״ הוֹשֵׁעַ בֶּן אֵלָה ״אֶל סוּא מֶלֶךְ מִצְרַיִם״ (מלכים ב יז:ד):
+**וְאֶל אֶרֶץ יַבִּיט.** אוּלַי יִמְצָא עֵזֶר, ״אֲשֶׁר שָׁלַח מַלְאָכִים״ הוֹשֵׁעַ בֶּן אֵלָה ״אֶל סוֹא מֶלֶךְ מִצְרַיִם״ (מלכים ב יז:ד):
 
 
 **And he shall look to the land** perhaps he will find aid. [This refers to the incident] that Hoshea son of Elah sent messengers to So the king of Egypt (II Kings 17:4).
@@ -6315,7 +6315,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/9:15:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/9:15:1)
 
 
-**מְאַשְּׁרֵי.** מַדְרִיכֵי, כְּמוֹ ״בַּאֲשֻׁרוֹ אָחֲזָה רַגְלִי״ (איוב כג:יא), וּמְאֻשָּׁרָיו שֶׁלָּמְדוּ דַּרְכֵי מַדְרִיכֵי הַתּוֹעֶה (סא"א):
+**מְאַשְּׁרֵי.** מַדְרִיכֵי, כְּמוֹ ״בַּאֲשֻׁרוֹ אָחֲזָה רַגְלִי״ (איוב כג:יא), וּמְאֻשָּׁרָיו שֶׁלָּמְדוּ דַּרְכֵי מַדְרִיכֵי הַתּוֹעֶה (סא״א):
 
 
 **the leaders** Heb. מְאַשְׁרֵי, leaders. Comp. (Job 23:11) “On His steps (בַּאֲשֻׁרוֹ), my foot has held fast.”
@@ -6390,7 +6390,7 @@ Heb. צחה Aramaic for thirst.
 **וַיִּתְאַבְּכוּ גֵּאוּת עָשָׁן.** יִהְיוּ נְבוּכִים וּמְסֻגָּרִים בְּחֹזֶק עֲשַׁן הַתְּבֵעָרָה. **וַיִּתְאַבְּכוּ** – כָּל לְשׁוֹן ׳נָבַךְ׳ אֵין יְסוֹד תֵּיבָה אֶלָּא ׳בַּךְ׳, כְּמוֹ ״מִבְּכִי נְהָרוֹת״ (איוב כח:יא), ״עֵמֶק הַבָּכָא״ (תהלים פד:ז), וְהַנוּ״ן בָּאָה לוֹ לִפְרָקִים, וְכָאן בָּא בּוֹ אָלֶ״ף בִּמְקוֹם נוּ״ן, כְּמוֹ אָלֶ״ף שֶׁל ״אִבְחַת חֶרֶב״ (יחזקאל כא:כ), וְאָלֶ״ף שֶׁל ״וְאַחֲוָתִי בְאָזְנֵיכֶם״ (איוב יג:יז):
 
 
-**and they have become entangled by the thickening smoke.** They shall become entangled and hemmed in by the strength of the conflagration. Every expression of entanglement has only בך as its radical. Comp. (Job 28:11) “From the recesses (מִבְּכִי) of the rivers”; (Psalms 94:7) “The valley of entanglement (הַבָּכָא).” And the ‘nun’ appears in it sometimes, and here an ‘aleph’ appears in place of the ‘nun,’ like the ‘aleph’ of אִבְחַת, “the howling of the sword” (Ezekiel 21:20), and the ‘aleph’ of וְאַחְוָתִי, “And my speech in your ears” (Job 13:17).
+**and they have become entangled by the thickening smoke.** They shall become entangled and hemmed in by the strength of the conflagration. Every expression of entanglement has only בך as its radical. Comp. (Job 28:11) “From the recesses (מִבְּכִי) of the rivers”; (Psalms 84:7) “The valley of entanglement (הַבָּכָא).” And the ‘nun’ appears in it sometimes, and here an ‘aleph’ appears in place of the ‘nun,’ like the ‘aleph’ of אִבְחַת, “the howling of the sword” (Ezekiel 21:20), and the ‘aleph’ of וְאַחְוָתִי, “And my speech in your ears” (Job 13:17).
 
 
 
@@ -6826,7 +6826,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/10:14:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/10:14:1)
 
 
-**כַּקֵּן.** כְּקִינֵי עוֹפוֹת הֶפְקֵר:
+**כַקֵּן.** כְּקִינֵי עוֹפוֹת הֶפְקֵר:
 
 
 **like a nest** like nests of ownerless birds.
@@ -7494,7 +7494,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:1:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:1:4)
 
 
-**וְנֵצֶר מִשָּׁרָשָׁיו יִפְרֶה.** וּבְכָל הָעִנְיָן, וּבְסוֹפוֹ ״וְהָיָה בַּיּוֹם הַהוּא יוֹסִיף ה׳ שֵׁנִית יָדוֹ״ (ישעיהו יא:יא) – הֲרֵי שֶׁנֶּאֶמְרָה נְבוּאָה זוֹ לְנֶחָמַת הַגּוֹלִים מֵאַשּׁוּר. (אָמַר הַמַּעְתִּיק: בִּימֵי חָרְפִּי הִקְשֵׁיתִי לִשְׁאוֹל לְכַמָּה גְּאוֹנִים עַל מַה שֶׁכָּתַב אֲדוֹנִי מוֹרִי זְקֵנִי הָרַמָּ״א בְּהַגָּהָה בְּהִלְכוֹת רֹאשׁ הַשָּׁנָה שֶׁאֱגוֹז בְּגִימַטְרִיָּא חֵ״ט וַהֲלֹא הוּא גַּם גִּימַטְרִיָּא טוֹ״ב, וְתֵרַצְתִּי עַל פִּי הַזֹּהַר מַה שֶׁהִקְשָׁה רַבִּי אֶלְעָזָר אֶת אָבִיו רַבִּי שִׁמְעוֹן בַּר יוֹחַאי):
+**וְנֵצֶר מִשָּׁרָשָׁיו יִפְרֶה.** וּבְכָל הָעִנְיָן, וּבְסוֹפוֹ ״וְהָיָה בַּיּוֹם הַהוּא יוֹסִיף ה׳ שֵׁנִית יָדוֹ״ (ישעיהו יא:יא) – הֲרֵי שֶׁנֶּאֶמְרָה נְבוּאָה זוֹ לְנֶחָמַת הַגּוֹלִים מֵאַשּׁוּר:
 
 
 **and a twig shall sprout from its roots** and the entire section, and at the end (v. 11), “And it shall come to pass, that on that day, the Lord shall apply His hand again...[from Assyria]...Hence, [it is obvious] that this prophecy was said to console those exiled to Assyria.
@@ -7508,7 +7508,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:3:1)
 
 
-**וַהֲרִיחוֹ בְּיִרְאַת ה׳.** יְמַלֵּא רוּחַ יִרְאַת ה׳, ובלע״ז איראונמירלו״י:
+**וַהֲרִיחוֹ בְּיִרְאַת ה׳.** יִמָּלֵא רוּחַ יִרְאַת ה׳, ובלע״ז איראונמירלו״י:
 
 
 **And he shall be animated by the fear of the Lord** He shall be filled with the fear of the Lord. [ed enos mera il luy in O.F., and He shall be enlivened.]
@@ -7608,7 +7608,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:8:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:8:2)
 
 
-**עַל חוּר פָּתֶן.** עַל חוֹר עָפָר שֶׁהַנָּחָשׁ מְקַנֵּן בְּתוֹכוֹ, קרו״ט בלע״ז. **פֶּתֶן** – נָחָשׁ מִשֶּׁהִזְקִין נַעֲשָׂה חֵרֵשׁ, וְנִקְרָא פֶּתֶן, שׁוּב אֵין לוֹ לַחַשׁ, שֶׁנֶּאֱמַר (תהלים נח:ו) ״אֲשֶׁר לֹא יִשְׁמַע לְקוֹל מְלַחֲשִׁים״:
+**עַל חוּר פָּתֶן.** עַל חוֹר עָפָר שֶׁהַנָּחָשׁ מְקַנֵּן בְּתוֹכוֹ, קרו״ט בלע״ז. **פֶּתֶן** – נָחָשׁ מִשֶּׁהִזְקִין נַעֲשָׂה חֵרֵשׁ, וְנִקְרָא פֶּתֶן, שׁוּב אֵין לוֹ לַחַשׁ, שֶׁנֶּאֱמַר (תהלים נח:ו) ״אֲשֶׁר לֹא יִשְׁמַע לְקוֹל מְלַחֲשִׁים״:
 
 
 **over the hole of an old snake** over a hole in the ground in which the snake makes its nest [krot in O.F.], a cave. an old snake פֶּתֶן. A snake, when it ages, becomes deaf and is called פֶּתֶן. From then on, it cannot be charmed; as it is said (Psalms 58:6): “Who will not hearken to the voice of charmers.”
@@ -7805,7 +7805,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:15:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/11:15:5)
 
 
-**וְהִדְרִיךְ.** בְּתוֹכוֹ אֶת הַגָּלִיּוֹת:
+**וְהִדְרִיךְ.** בְּתוֹכוֹ אֶת הַגָּלֻיּוֹת:
 
 
 **and He shall lead** the exiles within it.
@@ -7858,7 +7858,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/12:1:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/12:1:2)
 
 
-**אוֹדְךָ. כִּי אָנַפְתָּ בִּי** וְהִגְלִיתַנִי, וְכִפֵּר גָּלוּתִי עָלַי; וְעַתָּה נִרְצָה עֲוֹנִי, וְ**יָשֹׁב אַפְּךָ וּתְנַחֲמֵנִי**. וְיוֹנָתָן תִּרְגֵּם: **אוֹדְךָ ה׳ כִּי** חָטָאתִי לָךְ, וְעַל כֵּן **אָנַפְתָּ בִּי,** וְלוּלֵי רַחֲמֶיךָ לֹא הָיִיתִי כְּדַאי לָשׁוּב **אַפְּךָ וּלְנַחֲמֵנִי;** וְהִנֵּה שָׁב אַפְּךָ מִמֶּנִּי:
+**אוֹדְךָ. כִּי אָנַפְתָּ בִּי** וְהִגְלִיתַנִי, וְכִפֵּר גָּלוּתִי עָלַי; וְעַתָּה נִרְצָה עֲוֹנִי, וְ**יָשֹׁב אַפְּךָ וּתְנַחֲמֵנִי.** וְיוֹנָתָן תִּרְגֵּם: **אוֹדְךָ ה׳ כִּי** חָטָאתִי לָךְ, וְעַל כֵּן **אָנַפְתָּ בִּי,** וְלוּלֵי רַחֲמֶיךָ לֹא הָיִיתִי כְּדַאי לָשׁוּב **אַפְּךָ וּלְנַחֲמֵנִי;** וְהִנֵּה שָׁב אַפְּךָ מִמֶּנִּי:
 
 
 **I will thank You, O Lord, for you were wroth with me** and You exiled me, and my exile atoned for me, and now, amends have been made for my iniquity. May Your wrath turn away and may You comfort me. Jonathan renders: I will confess before You, O Lord, that I sinned before You, and, therefore, You were wroth with me, and were it not for Your mercy, I would not be worthy to have Your wrath turn away and comfort me, and behold, Your wrath has turned away from me.
@@ -8122,7 +8122,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/13:8:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/13:8:4)
 
 
-**וּפְנֵי לְהָבִים פְּנֵיהֶם.** אוֹמֵר אֲנִי שֶׁפְּנֵיהֶם צְהוּבִים וּמְאוּיָּמִין מְאֹד, אוֹ יֵשׁ לוֹמַר שֶׁהֵם עַם חוֹשְׁבֵי מַחֲשָׁבוֹת, וְאֶת בְּנֵי בָּבֶל (דִּמָּה לָהֶם עַל שֵׁם הַתִּמָּהוֹן):
+**פְּנֵי לְהָבִים פְּנֵיהֶם.** אוֹמֵר אֲנִי שֶׁפְּנֵיהֶם צְהוּבִים וּמְאוּיָּמִין מְאֹד, אוֹ יֵשׁ לוֹמַר שֶׁהֵם עַם חוֹשְׁבֵי מַחֲשָׁבוֹת, וְאֶת בְּנֵי בָּבֶל (דִּמָּה לָהֶם עַל שֵׁם הַתִּמָּהוֹן):
 
 
 **their faces are faces of flames** A nation whose faces are red and very frightful, [or alternatively, because they are a pensive people, and he compares the Babylonians to them because of the amazement.]
@@ -8472,7 +8472,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/13:22:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/13:22:4)
 
 
-**וְיָמֶיהָ.** יְמֵי טוֹבָתָהּ **לֹא יִמָּשְׁכוּ,** כִּי כְּבָר הֻבְטְחוּ יִשְׂרָאֵל (ירמיה כט:י) ״לְפִי מְלֹאת לְבָבֶל שִׁבְעִים שָׁנָה אֶפְקֹד אֶתְכֶם״, וְאוֹתָהּ פְּקִידָה עַל יְדֵי כּוֹרֶשׁ מֶלֶךְ פָּרַס, שֶׁיִּטּוֹל הַמְּלוּכָה מִבָּבֶל אַחַר דָּרְיָוֶשׁ הַמָּדִי, כִּי שְׁנֵיהֶם, מָדַי וּפָרַס, נִתְחַבְּרוּ עֲלֵיהֶם וְהִתְנוּ בֵּינֵיהֶם: אִי מִינַּן מַלְכֵי מִנַּיְיכוּ אֲפַרְכֵי (מגילה יב א):
+**וְיָמֶיהָ.** יְמֵי טוֹבָתָהּ **לֹא יִמָּשֵׁכוּ,** כִּי כְּבָר הֻבְטְחוּ יִשְׂרָאֵל (ירמיה כט:י) ״לְפִי מְלֹאת לְבָבֶל שִׁבְעִים שָׁנָה אֶפְקֹד אֶתְכֶם״, וְאוֹתָהּ פְּקִידָה עַל יְדֵי כּוֹרֶשׁ מֶלֶךְ פָּרַס, שֶׁיִּטּוֹל הַמְּלוּכָה מִבָּבֶל אַחַר דָּרְיָוֶשׁ הַמָּדִי, כִּי שְׁנֵיהֶם, מָדַי וּפָרַס, נִתְחַבְּרוּ עֲלֵיהֶם וְהִתְנוּ בֵּינֵיהֶם: אִי מִינַּן מַלְכֵי מִנַּיְיכוּ אֲפַרְכֵי (מגילה יב א):
 
 
 **and her days** The days of her flourishing shall not be extended, for Israel was promised (Jer. 29:10): “When seventy years of Babylon are over, I will remember you.” And that remembering will be through Cyrus king of Persia, who will take the kingdom from Babylon after Darius the Mede, for they both, Media and Persia, joined over it, [i.e., over Babylon,] and stipulated between themselves, if the kings are from us, the governors are from you.
@@ -8561,7 +8561,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:3:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:3:2)
 
 
-**מֵעָצְבְּךָ וּמֵרָגְזֶךָ** שֶׁעִצְּבְךָ וְהִרְגִּיזְךָ מֶלֶךְ בָּבֶל, וּבִרְאוֹתְךָ מַפַּלְתּוֹ יָנִיחַ לְךָ, כִּי תֵצֵא חָפְשִׁי:
+**מֵעָצְבְּךָ וּמִרׇגְזֶךָ** שֶׁעִצְּבְךָ וְהִרְגִּיזְךָ מֶלֶךְ בָּבֶל, וּבִרְאוֹתְךָ מַפַּלְתּוֹ יָנִיחַ לְךָ, כִּי תֵצֵא חָפְשִׁי:
 
 
 **from your sorrow and from your shuddering** which the king of Babylon saddened you and caused you to shudder, and when you see his downfall, you will be eased, since you will go out free.
@@ -8589,7 +8589,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:5:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:5:1)
 
 
-**שָׁבַר יְהוָה מַטֵּה רְשָׁעִים.** שֶׁהָיָה מַכֶּה עַמִּים בְּעֶבְרָה:
+**שָׁבַר ה׳ מַטֵּה רְשָׁעִים.** שֶׁהָיָה מַכֶּה עַמִּים בְּעֶבְרָה:
 
 
 **The Lord has broken the staff of the wicked** For he would smite peoples with wrath.
@@ -8603,7 +8603,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:6:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:6:1)
 
 
-**מֻרְדָּף בְּלִי חָשָׂךְ.** מֻרְדָּף כָּל גּוֹי וְגוֹי עַל יָדוֹ **בְּלִי חָשָׁךְ** עַצְמוֹ מֵרְדּוֹף וּמִדְּלוֹק אַחַר כָּל אֻמָּה וְאֻמָּה:
+**מֻרְדָּף בְּלִי חָשָׂךְ.** מֻרְדָּף כָּל גּוֹי וְגוֹי עַל יָדוֹ בְּלִי חָשָׂךְ עַצְמוֹ מֵרְדּוֹף וּמִדְּלוֹק אַחַר כָּל אֻמָּה וְאֻמָּה:
 
 
 **pursued without relenting** Every nation was pursued by him without his relenting from pursuing and chasing each nation.
@@ -9042,7 +9042,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:25:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:25:1)
 
 
-**לִשְׁבֹּר אַשּׁוּר בְּאַרְצִי.** וּבְזֹאת תֵּדַע, כִּי אֶת **אֲשֶׁר יָעַצְתִּי** אֵלֶיךָ גַּם **הִיא תָּקוּם**:
+**לִשְׁבֹּר אַשּׁוּר בְּאַרְצִי.** וּבְזֹאת תֵּדַע, כִּי אֶת אֲשֶׁר יָעַצְתִּי אֵלֶיךָ גַּם הִיא תָּקוּם:
 
 
 **To break Assyria in My land** And with this you shall know that what I planned about you will remain as well.
@@ -9167,7 +9167,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:31:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/14:31:1)
 
 
-**כִּי מִצָּפוֹן עָשָׁן בָּא.** פֻּרְעָנוּת קָשָׁה כְּעָשָׁן תָּבֹא עֲלֵיהֶם **מִצָּפוֹן**. עַזָּה וּגְבוּלֶיהָ, שֶׁהִכָּה חִזְקִיָּה, הָיוּ בִּדְרוֹמָהּ שֶׁל אֶרֶץ יִשְׂרָאֵל בְּמִקְצוֹעַ דְּרוֹמִית מַעֲרָבִית, נִמְצֵאת אֶרֶץ יִשְׂרָאֵל לָהּ מִצָּפוֹן. וְכֵן מָצִינוּ בְּסִפְרֵי בְּהַאֲזִינוּ (ספרי דברים שכב): בִּקְשׁוּ לִבְרוֹחַ כְּלַפֵּי דָּרוֹם, הָיוּ מַסְגִּירִין אוֹתָן, שֶׁנֶּאֱמַר (עמוס א:ו) ״עַל שְׁלֹשָׁה פִּשְׁעֵי עַזָּה״; לָמַדְנוּ שֶׁעַזָּה בַּדָּרוֹם:
+**כִּי מִצָּפוֹן עָשָׁן בָּא.** פֻּרְעָנוּת קָשָׁה כְּעָשָׁן תָּבֹא עֲלֵיהֶם **מִצָּפוֹן.** עַזָּה וּגְבוּלֶיהָ, שֶׁהִכָּה חִזְקִיָּה, הָיוּ בִּדְרוֹמָהּ שֶׁל אֶרֶץ יִשְׂרָאֵל בְּמִקְצוֹעַ דְּרוֹמִית מַעֲרָבִית, נִמְצֵאת אֶרֶץ יִשְׂרָאֵל לָהּ מִצָּפוֹן. וְכֵן מָצִינוּ בְּסִפְרֵי בְּהַאֲזִינוּ (ספרי דברים שכב): בִּקְשׁוּ לִבְרוֹחַ כְּלַפֵּי דָּרוֹם, הָיוּ מַסְגִּירִין אוֹתָן, שֶׁנֶּאֱמַר (עמוס א:ו) ״עַל שְׁלֹשָׁה פִּשְׁעֵי עַזָּה״; לָמַדְנוּ שֶׁעַזָּה בַּדָּרוֹם:
 
 
 **for from the North smoke has come** Retribution harsh as smoke shall come upon them from the north. Gaza and its boundaries, which Hezekiah smote, were in the south of Eretz Israel in the southwestern corner. Eretz Israel is found to be north of it. And so we find in Sifrei in Ha’azinu 322: They attempted to flee through the south, and they turned them over, as it is stated (Amos 1:6): “For three transgressions of Gaza... [because of their exiling a complete exile to deliver to Edom.]” Hence, we learn that Gaza is on the south.
@@ -9231,7 +9231,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/15:1:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/15:1:2)
 
 
-**כִּי בְּלֵיל שֻׁדַּד עָר מוֹאָב נִדְמָה.** נִדְמָה מוֹאָב כְּאִלּוּ יָשֵׁן דּוֹמֶה וְאֵין יָכוֹל לְהִלָּחֵם, וּבְלֵיל אַחֵר אֲשֶׁר שׁוּדַּד בּוֹ **קִיר מוֹאָב נִדְמָה**. תִּרְגֵּם יוֹנָתָן: ״וְאִינּוּן רְדִימִין״. עָר וְקִיר שְׁתֵּי מְדִינוֹת מוֹאָב הֵם:
+**כִּי בְּלֵיל שֻׁדַּד עָר מוֹאָב נִדְמָה.** נִדְמָה מוֹאָב כְּאִלּוּ יָשֵׁן דּוֹמֶה וְאֵין יָכוֹל לְהִלָּחֵם, וּבְלֵיל אַחֵר אֲשֶׁר שׁוּדַּד בּוֹ **קִיר מוֹאָב נִדְמָה.** תִּרְגֵּם יוֹנָתָן: ״וְאִינּוּן רְדִימִין״. עָר וְקִיר שְׁתֵּי מְדִינוֹת מוֹאָב הֵם:
 
 
 **for on the night that Ar of Moab was pillaged, it was as though they were sleeping silently** Moab was silent as though they were sleeping silently and were unable to wage war, and on another night when Kir of Moab was pillaged, it was as though they were sleeping silently. Jonathan renders: And they were sleeping. Ar and Kir were two provinces of Moab.
@@ -9367,7 +9367,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/15:6:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/15:6:3)
 
 
-**כִּי יָבֵשׁ חָצִיר וגו׳.** כְּלוֹמַר, גִּבּוֹרֵיהֶם וּמַלְכֵיהֶם וְשַׁלִּיטֵיהֶם. וּלְפִי שֶׁשִּׁבְחָהּ שֶׁל אֶרֶץ מוֹאָב הוּא מִרְעֶה הַטּוֹב שֶׁבָּהּ, כְּמוֹ שֶׁשָּׁנִינוּ (מנחות פז א): אֵילִים מִמּוֹאָב, לְפִיכָךְ מָשַׁל אֶת פֻּרְעָנוּת בְּחֻרְבַּן מִרְעֶה שֶׁלָּהּ:
+**כִּי יָבֵשׁ חָצִיר וגו׳.** כְּלוֹמַר, גִּבּוֹרֵיהֶם וּמַלְכֵיהֶם וְשַׁלִּיטֵיהֶם. וּלְפִי שֶׁשִּׁבְחָהּ שֶׁל אֶרֶץ מוֹאָב הוּא מִרְעֶה הַטּוֹב שֶׁבָּהּ, כְּמוֹ שֶׁשָּׁנִינוּ (מנחות פז א): אֵילִים מִמּוֹאָב, לְפִיכָךְ מָשַׁל אֶת פֻּרְעָנוּתָה בְּחֻרְבַּן מִרְעֶה שֶׁלָּהּ:
 
 
 **for the grass has dried up** meaning their heroes and their kings and their rulers, and since the land of Moab is noted for its good pastureland, as we learned (Menachoth 87a): “Rams from Moab,” he therefore compared its retribution to the destruction of its pastureland.
@@ -9564,7 +9564,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:3:1)
 
 
-**עֲשִׂי פְלִילָה.** הוּא לְשׁוֹן וִכּוּחַ מִשְׁפָּט, לִבְחוֹר לְךָ אֶת הַטּוֹב, כְּמוֹ (איוב לד:ד) ״מִשְׁפָּט נִבְחֲרָה לָּנוּ״:
+**עֲשׂוּ פְלִילָה.** הוּא לְשׁוֹן וִכּוּחַ מִשְׁפָּט, לִבְחוֹר לְךָ אֶת הַטּוֹב, כְּמוֹ (איוב לד:ד) ״מִשְׁפָּט נִבְחֲרָה לָּנוּ״:
 
 
 **deliberate judgment** This is an expression of a debate of judgment, to choose for yourself what is good. Comp. (Job 34:4) “Let us choose for ourselves what is just.” [derajjsnement in O.F., discernment.]
@@ -9644,7 +9644,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:4:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:4:5)
 
 
-**תָּמּוּ רֹמֵס.** הַבְּהֵמוֹת שֶׁלְּךָ הָרוֹמְסוֹת בָּאָרֶץ:
+**תַּמּוּ רֹמֵס.** הַבְּהֵמוֹת שֶׁלְּךָ הָרוֹמְסוֹת בָּאָרֶץ:
 
 
 **the tramplers have ceased** Your animals that trample [the earth] in your land.
@@ -10037,7 +10037,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:14:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/16:14:2)
 
 
-**בְּשָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר.** בִּשְׁבִיל שָׁלֹשׁ שָׁנִים שֶׁסִּיְּעוּ אֶת סַנְחֵרִיב, כְּשֶׁצָּר עַל שׁוֹמְרוֹן, וַעֲזָרוּהוּ בְּלִי בֶּצַע כְּאִלּוּ הָיוּ לוֹ שְׂכִירִים, לְפִיכָךְ **וְנִקְלָה כְּבוֹד מוֹאָב** בֵּין כָּל שְׁאָר הֲמוֹנוֹ שֶׁל סַנְחֵרִיב שֶׁשִּׁטְּפָם בַּשְּׁבִי מִתּוֹךְ אוֹתוֹ הַחַיִל וַיֵּלֶךְ לוֹ. וְכֵן מְפֹרָשׁ בְּסֵדֶר עוֹלָם (סדר עולם רבה כג): שָׁטַף עַמּוֹנִים וּמוֹאָבִים שֶׁהָיוּ מְסַיְּעִין אוֹתָם כְּשֶׁצָּר עַל שׁוֹמְרוֹן שָׁלֹשׁ שָׁנִים, לְקַיֵּם מַה שֶׁנֶּאֱמַר **שָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר וְגוֹ׳**. וְעוֹד יֵשׁ לְפָרֵשׁ **שָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר**: שָׁלֹשׁ שָׁנִים נִגְזְרוּ עֲלֵיכֶם לְאֹרֶךְ זְמַן, אֲבָל מְצֻמְצָמִין יִהְיוּ וְלֹא תְאַחֵר עוֹד הַפֻּרְעָנוּת, כַּאֲשֶׁר יְדַקְדֵּק הַשָּׂכִיר בִּשְׁנֵי שְׂכִירוּתוֹ לְצַמְצֵם:
+**בְּשָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר.** בִּשְׁבִיל שָׁלֹשׁ שָׁנִים שֶׁסִּיְּעוּ אֶת סַנְחֵרִיב, כְּשֶׁצָּר עַל שׁוֹמְרוֹן, וַעֲזָרוּהוּ בְּלִי בֶּצַע כְּאִלּוּ הָיוּ לוֹ שְׂכִירִים, לְפִיכָךְ **וְנִקְלָה כְּבוֹד מוֹאָב** בֵּין כָּל שְׁאָר הֲמוֹנוֹ שֶׁל סַנְחֵרִיב שֶׁשְּׁטָפָם בַּשְּׁבִי מִתּוֹךְ אוֹתוֹ הַחַיִל וַיֵּלֶךְ לוֹ. וְכֵן מְפֹרָשׁ בְּסֵדֶר עוֹלָם (סדר עולם רבה כג): שָׁטַף עַמּוֹנִים וּמוֹאָבִים שֶׁהָיוּ מְסַיְּעִין אוֹתָם כְּשֶׁצָּר עַל שׁוֹמְרוֹן שָׁלֹשׁ שָׁנִים, לְקַיֵּם מַה שֶׁנֶּאֱמַר **שָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר וְגוֹ׳.** וְעוֹד יֵשׁ לְפָרֵשׁ **שָׁלֹשׁ שָׁנִים כִּשְׁנֵי שָׂכִיר**: שָׁלֹשׁ שָׁנִים נִגְזְרוּ עֲלֵיכֶם לְאֹרֶךְ זְמַן, אֲבָל מְצֻמְצָמִין יִהְיוּ וְלֹא תְאַחֵר עוֹד הַפֻּרְעָנוּת, כַּאֲשֶׁר יְדַקְדֵּק הַשָּׂכִיר בִּשְׁנֵי שְׂכִירוּתוֹ לְצַמְצֵם:
 
 
 **In three years like the years of a hireling** Because of three years that they aided Sennacherib when he besieged Samaria, and they aided him without compensation, as though they were his hirelings, the glory of Moab shall, therefore, be debased among the rest of Sennacherib’s multitudes, for he swept them away into captivity from the midst of that army and went away. And so it is related in Seder Olam (ch. 23): He swept away the Ammonites and the Moabites who aided him when he besieged Samaria three years, to fulfill what is said: “Three years like the years of a hireling, etc.” It can further be explained as follows: “Three years like the years of a hireling.” Three years were decreed upon you as a reprieve, but they will be exact, and the retribution will not be delayed further, as a hireling is exact with the years of his hire, to limit them.
@@ -10131,7 +10131,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:2:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:2:1)
 
 
-**עֲזֻבוֹת עָרֵי עֲרֹעֵר.** יוֹנָתָן תִּרְגֵּם לְשׁוֹן חוּרְבָּן, כְּמוֹ ״עַרְעֵר תִּתְעַרְעַר״ (ירמיהו נא:נח), וּפֵרְשׁוֹ עַל עָרֵי אֲרָם. וּמִדְרַשׁ אַגָּדָה מַתְמִיהַּ: לְפִי שֶׁעֲרוֹעֵר מֵאֶרֶץ יִשְׂרָאֵל הָיְתָה, שֶׁנֶּאֱמַר ״וְאֶת עֲרֹעֵר״ (במדבר לב:לד), עוֹמֵד בְּדַמֶּשֶׂק וּמַכְרִיז בַּעֲרוֹעֵר? אֶלָּא שֶׁהָיוּ בְּדַמֶּשֶׂק שְׁוָקִים כְּמִנְיַן יְמוֹת הַחַמָּה, וְכָל אַחַת יֵשׁ בָּהּ עֲבוֹדָה זָרָה וְעוֹבְדִים לָהּ יוֹם אֶחָד בַּשָּׁנָה, וְיִשְׂרָאֵל עָשׂוּ אֶת כֻּלָּן קִבּוּץ אֶחָד וְהָיוּ עוֹבְדִין אֶת כֻּלָּם בְּכָל יוֹם, לְכָךְ הִזְכִּיר מַפֶּלֶת עֲרוֹעֵר אֵצֶל דַּמֶּשֶׂק. וַאֲנִי מְפָרְשׁוֹ לְפִי פְּשַׁט הַמִּקְרָא: עַל שֶׁנִּתְחַבְּרוּ רְצִין וּפֶקַח בֶּן רְמַלְיָהוּ יַחַד, וְהַנָּבִיא הָיָה מִתְנַבֵּא עַל מַפֶּלֶת דַּמֶּשֶׂק וְאָמַר **הִנֵּה דַמֶּשֶׂק מוּסָר מֵעִיר**, עָרֵי עֲרוֹעֵר שֶׁהָיוּ שֶׁל פֶּקַח כְּבָר הָיוּ עֲזוּבוֹת, שֶׁגָּלוּ הָראוּבֵנִי וְהַגָּדִי כְּבָר, וַהֲרֵי תָּמִיד לְעֶדְרֵי צֹאן הֵם נְתוּנוֹת וְרוֹבְצִים שָׁם צֹאן מוֹאָב **וְאֵין מַחֲרִיד**. עוֹד תְּהִי מַלְכוּת פֶּקַח הוֹלֶכֶת וְכָלָה, וְתִלָּכֵד גַּם שׁוֹמְרוֹן בִּימֵי הוֹשֵׁעַ, וְאָז **וְנִשְׁבַּת מִבְצָר מֵאֶפְרַיִם וּמַמְלָכָה מִדַּמֶּשֶׂק** שֶׁיֵּהָרֵג רְצִין:
+**עֲזֻבוֹת עָרֵי עֲרֹעֵר.** יוֹנָתָן תִּרְגֵּם לְשׁוֹן חוּרְבָּן, כְּמוֹ ״עַרְעֵר תִּתְעַרְעַר״ (ירמיהו נא:נח), וּפֵרְשׁוֹ עַל עָרֵי אֲרָם. וּמִדְרַשׁ אַגָּדָה מַתְמִיהַּ: לְפִי שֶׁעֲרוֹעֵר מֵאֶרֶץ יִשְׂרָאֵל הָיְתָה, שֶׁנֶּאֱמַר ״וְאֶת עֲרֹעֵר״ (במדבר לב:לד), עוֹמֵד בְּדַמֶּשֶׂק וּמַכְרִיז בַּעֲרוֹעֵר? אֶלָּא שֶׁהָיוּ בְּדַמֶּשֶׂק שְׁוָקִים כְּמִנְיַן יְמוֹת הַחַמָּה, וְכָל אַחַת יֵשׁ בָּהּ עֲבוֹדָה זָרָה וְעוֹבְדִים לָהּ יוֹם אֶחָד בַּשָּׁנָה, וְיִשְׂרָאֵל עָשׂוּ אֶת כֻּלָּן קִבּוּץ אֶחָד וְהָיוּ עוֹבְדִין אֶת כֻּלָּם בְּכָל יוֹם, לְכָךְ הִזְכִּיר מַפֶּלֶת עֲרוֹעֵר אֵצֶל דַּמֶּשֶׂק. וַאֲנִי מְפָרְשׁוֹ לְפִי פְּשַׁט הַמִּקְרָא: עַל שֶׁנִּתְחַבְּרוּ רְצִין וּפֶקַח בֶּן רְמַלְיָהוּ יַחַד, וְהַנָּבִיא הָיָה מִתְנַבֵּא עַל מַפֶּלֶת דַּמֶּשֶׂק וְאָמַר **הִנֵּה דַמֶּשֶׂק מוּסָר מֵעִיר**, עָרֵי עֲרוֹעֵר שֶׁהָיוּ שֶׁל פֶּקַח כְּבָר הָיוּ עֲזוּבוֹת, שֶׁגָּלוּ הָראוּבֵנִי וְהַגָּדִי כְּבָר, וַהֲרֵי תָּמִיד לְעֶדְרֵי צֹאן הֵם נְתוּנוֹת וְרוֹבְצִים שָׁם צֹאן מוֹאָב **וְאֵין מַחֲרִיד.** עוֹד תְּהִי מַלְכוּת פֶּקַח הוֹלֶכֶת וְכָלָה, וְתִלָּכֵד גַּם שׁוֹמְרוֹן בִּימֵי הוֹשֵׁעַ, וְאָז **וְנִשְׁבַּת מִבְצָר מֵאֶפְרַיִם וּמַמְלָכָה מִדַּמֶּשֶׂק** שֶׁיֵּהָרֵג רְצִין:
 
 
 **The cities of Aroer are abandoned** Jonathan renders this as an expression of destruction. Comp. (Jer. 51:58) “shall be destroyed (עַרְעֵר תִּתְעַרְעַר), and he explained it in reference to the cities of Aram, i. e., Jonathan renders it: Their cities are abandoned, they are destroyed. The Midrash Aggadah (introduction to Lam. Rabbah 10 [with variations], Yalkut Machin) asks in amazement, since Aroer was [part] of Eretz Israel, as it is said (Num. 32:34): “and Aroer.” He is dealing with Damascus and he announces matters concerning Aroer? But, since in Damascus there were streets as numerous as the days of the solar year, and in each one was a pagan deity, which they would worship one day in the year, and the Israelites made them all into one group and worshipped all of them every day, he, therefore, mentioned the downfall of Aroer juxtaposed to Damascus. I explain it, however, according to the simple meaning of the verse, as follows: Since Rezin and Pekah son of Remaliah joined together, and the prophet prophesying about the downfall of Damascus, and saying, “Behold, Damascus shall be removed from [being] a city,” and the cities of Aroer which belonged to Pekah were already abandoned, for the Reubenites and the Gadites had already been exiled, and they were always given to the flocks of sheep, and the sheep of Moab would lie there undisturbed, he continues to say that the kingdom of Pekah shall continue to be gradually terminated, and that Samaria, too, shall be captured in the days of Hoshea, and then (v. 3) And a fortress shall cease from Ephraim and a kingdom from Damascusfor Rezin shall be killed.
@@ -10173,7 +10173,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:5:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:5:1)
 
 
-**וְהָיָה כֶּאֱסֹף קָצִיר קָמָה.** כְּמוֹ שֶׁבְּעֵת קְצִירַת קָמָה אוֹסֵף הַקּוֹצֵר צְבַת הַקָּמָה בְּיָד אַחַת, וּזְרוֹעוֹ הַשֵּׁנִית שִׁבֳּלִים יִקְצוֹר בְּמַגָּל, כֵּן יַעֲקוֹר סַנְחֵרִיב וְיַגְלֶה הַכֹּל, וְאַף לֶקֶט הַנּוֹשֵׁר בִּשְׁעַת קְצִירָה יְלַקֵּט וְיִשָּׂאֶנּוּ, כְּלוֹמַר: אַף הַבּוֹרְחִים לֹא יִמָּלְטוּ מִיָּדוֹ וִילַקְּטוּם (כְּמוֹ שֶׁמְּלַקֵּט שִׁבֳּלִים סא"א):
+**וְהָיָה כֶּאֱסֹף קָצִיר קָמָה.** כְּמוֹ שֶׁבְּעֵת קְצִירַת קָמָה אוֹסֵף הַקּוֹצֵר צְבַת הַקָּמָה בְּיָד אַחַת, וּזְרוֹעוֹ הַשֵּׁנִית שִׁבֳּלִים יִקְצוֹר בְּמַגָּל, כֵּן יַעֲקוֹר סַנְחֵרִיב וְיַגְלֶה הַכֹּל, וְאַף לֶקֶט הַנּוֹשֵׁר בִּשְׁעַת קְצִירָה יְלַקֵּט וְיִשָּׂאֶנּוּ, כְּלוֹמַר: אַף הַבּוֹרְחִים לֹא יִמָּלְטוּ מִיָּדוֹ וִילַקְּטוּם (כְּמוֹ שֶׁמְּלַקֵּט שִׁבֳּלִים סא״א):
 
 
 **And it shall be like gathering the harvest of the standing grain** Just as at the time of the harvest, the reaper gathers the bundle of the standing grain in his one hand and with his other arm he reaps the ears, so will Sennacherib uproot and exile everyone, and even the gleanings that fall at the time of harvest he will gather and carry it off. That is to say that even those who flee will not escape his hand, and they will gather them [var. and he will gather them] [like one who gathers ears].
@@ -10209,7 +10209,7 @@ Heb. צחה Aramaic for thirst.
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:6:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/17:6:2)
 
 
-**כְּנֹקֶף זַיִת.** קוֹצֵץ זֵיתִים לְלוֹקְטָן מִן הָאִילָן, וְכֵן ״וְנִקַּף בְּסִבְכֵי הַיַּעַר״ (ישעיהו י:לד). וְרַבּוֹתֵינוּ דָּרְשׁוּ: **וְנִשְׁאַר בּוֹ** בַּהֲמוֹן סַנְחֵרִיב אֲנָשִׁים מְעַט **כְּנקֵף זַיִת**, כִּדְאִיתָא בְּאַגָּדַת חֵלֶק (סנהדרין צה ב):
+**כְּנֹקֶף זַיִת.** קוֹצֵץ זֵיתִים לְלוֹקְטָן מִן הָאִילָן, וְכֵן ״וְנִקַּף בְּסִבְכֵי הַיַּעַר״ (ישעיהו י:לד). וְרַבּוֹתֵינוּ דָּרְשׁוּ: **וְנִשְׁאַר בּוֹ** בַּהֲמוֹן סַנְחֵרִיב אֲנָשִׁים מְעַט **כְּנקֵף זַיִת**, כִּדְאִיתָא בְּאַגָּדַת חֵלֶק (סנהדרין צה ב):
 
 
 **like the cutter of an olive tree** Heb. כְּנֹקֶף, like the one who cuts olives to pick them from the tree. Comp. (infra 10:34) “And the thickets of the forest shall be cut off (וְנִקַּף).” Our Rabbis expounded: “And...shall be left in it,” as referring to Sennacherib’s army; i.e., there shall be left in the multitude of Sennacherib a few people like the cutter of an olive tree, as it is stated in the Aggadah of ‘Chelek’ (95b).
@@ -10924,7 +10924,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:6:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:6:2)
 
 
-**דָּלֲלוּ.** בְּמַחְבֶּרֶת ״אִם דַּל הוּא״ (ויקרא יד:כא):
+**דָּלְלוּ.** בְּמַחְבֶּרֶת ״אִם דַּל הוּא״ (ויקרא יד:כא):
 
 
 ###### Rashi on Isaiah 19:6:3
@@ -10968,7 +10968,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:7:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:7:1)
 
 
-**עָרוֹת עַל יְאוֹר עַל פִּי יְאוֹר, וְכָל מִזְרַע יְאוֹר וגו׳. עָרוֹת** – לְשׁוֹן דָּבָר הַמְעוֹרֶה וְנִשְׁרָשׁ יָפֶה יָפֶה, וְדוֹמֶה לוֹ (תהלים לז:לה) ״רָשָׁע עָרִיץ וּמִתְעָרֶה כְּאֶזְרָח רַעֲנָן״, וְכֵן חִבְּרוֹ מְנַחֵם בְּמַחְבַּרְתּוֹ. זְרָעִים הַנִּשְׁרָשִׁים עַל נִילוּס, וַאֲפִלּוּ עַל פִּי שְׂפָתוֹ, וְכָל הַנִּזְרָעִים עָלָיו הַכֹּל **יָבֵשׁ וְנִדָּף**:
+**עָרוֹת עַל יְאוֹר עַל פִּי יְאוֹר, וְכָל מִזְרַע יְאוֹר וגו׳.** עָרוֹת – לְשׁוֹן דָּבָר הַמְעוֹרֶה וְנִשְׁרָשׁ יָפֶה יָפֶה, וְדוֹמֶה לוֹ (תהלים לז:לה) ״רָשָׁע עָרִיץ וּמִתְעָרֶה כְּאֶזְרָח רַעֲנָן״, וְכֵן חִבְּרוֹ מְנַחֵם בְּמַחְבַּרְתּוֹ. זְרָעִים הַנִּשְׁרָשִׁים עַל נִילוּס, וַאֲפִלּוּ עַל פִּי שְׂפָתוֹ, וְכָל הַנִּזְרָעִים עָלָיו הַכֹּל יָבֵשׁ וְנִדָּף:
 
 
 **The well-rooted plants by the stream, by the brink of the stream** Heb. עָרוֹת, an expression denoting something rooted very well. Comp. (Psalms 37:35) “The wicked, terrible in power, striking roots (מִתְעָרֶה) like a green tree in its native soil.” Menachem, too, equated it in this manner in his lexicon. [Menachem, however, explains both terms as an expression of growing and of freshness.] Seeds, well-rooted by the Nile, and even on its brink, and all those planted thereby, everything shall dry up and be driven away.
@@ -11193,7 +11193,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:18:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:18:1)
 
 
-**בַּיּוֹם הַהוּא יִהְיוּ חָמֵשׁ עָרִים וְגוֹ׳.** שָׁנִינוּ בְּסֵדֶר עוֹלָם (סדר עולם רבה כג): אַחַר מַפַּלְתּוֹ שֶׁל סַנְחֵרִיב עָמַד חִזְקִיָּהוּ וּפָטַר אֶת הָאֻכְלוֹסִין שֶׁהֵבִיא עִמּוֹ מִמִּצְרַיִם וּמִכּוּשׁ בְּקוֹלָרִין לִפְנֵי יְרוּשָׁלַיִם, וְקִבְּלוּ עֲלֵיהֶם מַלְכוּת שָׁמַיִם, וְחָזְרוּ לִמְקוֹמָן, שֶׁנֶּאֱמַר: **בַּיּוֹם הַהוּא יִהְיוּ חָמֵשׁ עָרִים וְגוֹ׳**. וְהָלְכוּ וּבָנוּ מִזְבֵּחַ לַה׳ בְּאֶרֶץ מִצְרַיִם, וּמַקְרִיבִין עָלָיו קָרְבָּן לַשָּׁמַיִם, לְקַיֵּם מַה שֶּׁנֶּאֱמַר: **בַּיּוֹם הַהוּא יִהְיֶה מִזְבֵּחַ לַה׳ בְּאֶרֶץ מִצְרָיִם**. וְיֵשׁ מֵרַבּוֹתֵינוּ שֶׁדְּרָשׁוּהוּ בְּמַסֶּכֶת מְנָחוֹת (מנחות קט ב) עַל מִזְבַּח בֵּית חוֹנְיוֹ, בְּנוֹ שֶׁל שִׁמְעוֹן הַצַּדִּיק, שֶׁבָּרַח לוֹ לְמִצְרַיִם וְעָשָׂה שָׁם מִזְבֵּחַ:
+**בַּיּוֹם הַהוּא יִהְיוּ חָמֵשׁ עָרִים וְגוֹ׳.** שָׁנִינוּ בְּסֵדֶר עוֹלָם (סדר עולם רבה כג): אַחַר מַפַּלְתּוֹ שֶׁל סַנְחֵרִיב עָמַד חִזְקִיָּהוּ וּפָטַר אֶת הָאֻכְלוֹסִין שֶׁהֵבִיא עִמּוֹ מִמִּצְרַיִם וּמִכּוּשׁ בְּקוֹלָרִין לִפְנֵי יְרוּשָׁלַיִם, וְקִבְּלוּ עֲלֵיהֶם מַלְכוּת שָׁמַיִם, וְחָזְרוּ לִמְקוֹמָן, שֶׁנֶּאֱמַר: **בַּיּוֹם הַהוּא יִהְיוּ חָמֵשׁ עָרִים וְגוֹ׳.** וְהָלְכוּ וּבָנוּ מִזְבֵּחַ לַה׳ בְּאֶרֶץ מִצְרַיִם, וּמַקְרִיבִין עָלָיו קָרְבָּן לַשָּׁמַיִם, לְקַיֵּם מַה שֶּׁנֶּאֱמַר: **בַּיּוֹם הַהוּא יִהְיֶה מִזְבֵּחַ לַה׳ בְּאֶרֶץ מִצְרָיִם.** וְיֵשׁ מֵרַבּוֹתֵינוּ שֶׁדְּרָשׁוּהוּ בְּמַסֶּכֶת מְנָחוֹת (מנחות קט ב) עַל מִזְבַּח בֵּית חוֹנְיוֹ, בְּנוֹ שֶׁל שִׁמְעוֹן הַצַּדִּיק, שֶׁבָּרַח לוֹ לְמִצְרַיִם וְעָשָׂה שָׁם מִזְבֵּחַ:
 
 
 **On that day there shall be five cities, etc.** We learned in Seder Olam (ch. 23): Following Sennacherib’s defeat, Hezekiah stood up and released the armies he had brought with him from Egypt and from Cush in chains before Jerusalem, and they imposed upon themselves the kingdom of heaven, and returned to their place, and it is said: “On that day there shall be five cities, etc.” They went and built an altar to the Lord in the land of Egypt and they would sacrifice on it to heaven, to fulfill what was said: On that day there shall be an altar to the Lord in the land of Egypt. Some of our Sages expounded it in the tractate Menahoth (109b) as referring to the altar of the temple of Onias the son of Simon the Just, who fled to Egypt and built an altar there.
@@ -11343,7 +11343,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:25:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/19:25:1)
 
 
-**אֲשֶׁר בֵּרֲכוֹ.** לְיִשְׂרָאֵל:
+**אֲשֶׁר בֵּרְכוֹ.** לְיִשְׂרָאֵל:
 
 
 **Which...blessed them** [lit. him,] i.e., Israel.
@@ -12042,7 +12042,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/21:17:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/21:17:2)
 
 
-**קֶשֶׁת גִּבּוֹרֵי בְנֵי קֵדָר.** בַּעֲלֵי רוֹבֵי קֶשֶׁת, שֶׁהֵם כַּאֲבִיהֶם שֶׁנֶּאֱמַר בּוֹ (בראשית כא:כ) ״וַיְהִי רֹבֶה קָשֶׁת״:
+**קֶשֶׁת גִּבּוֹרֵי בְנֵי קֵדָר.** בַּעֲלֵי רוֹבֵי קֶשֶׁת, שֶׁהֵם כַּאֲבִיהֶם שֶׁנֶּאֱמַר בּוֹ (בראשית כא:כ) ״וַיְהִי רֹבֶה קַשָּׁת״:
 
 
 **the bows of the heroes of the children of Kedar** Archers, for they are like their forefather, (Ishmael,) about whom it is stated (Gen. 21:2): “And he was an archer.”
@@ -12547,7 +12547,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/22:18:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/22:18:4)
 
 
-**שָׁמָּה תָמוּת.** וְלֹא תִּקָּבֵר בְּקִבְרֵי בֵּית דָּוִד, וְ**שָׁמָּה** יִהְיוּ **מַרְכְּבוֹת כְּבוֹדֶךָ** נֶהְפָּכִים לְ**קָלוֹן בֵּית אֲדוֹנֶיךָ** שֶׁבִּקַּשְׁתָּ:
+**שָׁמָּה תָמוּת.** וְלֹא תִּקָּבֵר בְּקִבְרֵי בֵּית דָּוִד, **וְשָׁמָּה** יִהְיוּ **מַרְכְּבוֹת כְּבוֹדֶךָ** נֶהְפָּכִים לְ**קְלוֹן בֵּית אֲדוֹנֶיךָ** שֶׁבִּקַּשְׁתָּ:
 
 
 **there you shall die** And you shall not be buried in the sepulchre of the House of David, and there the chariots of your glory shall be converted into the shame of the house of your master which you sought.
@@ -12775,7 +12775,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:3:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:3:3)
 
 
-**שִׁיחוֹר.** הוּא נִילוּס, שֶׁנֶּאֱמַר (יהושע יג:ג): ״מִן הַשִּׁיחוֹר אֲשֶׁר עַל פְּנֵי מִצְרָיִם״, וְהָיוּ מְבִיאִים הַתְּבוּאָה לְצוֹר בָּאֳנִיּוֹת מִצְרָיִם:
+**שִׁחֹר.** הוּא נִילוּס, שֶׁנֶּאֱמַר (יהושע יג:ג): ״מִן הַשִּׁיחוֹר אֲשֶׁר עַל פְּנֵי מִצְרָיִם״, וְהָיוּ מְבִיאִים הַתְּבוּאָה לְצוֹר בָּאֳנִיּוֹת מִצְרָיִם:
 
 
 **Shihor** This is the Nile, as it is said (Jos. 13: 3): “From the Shihor, which is before Egypt.” And they would bring the produce to Tyre in Egyptian ships.
@@ -12822,7 +12822,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:4:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:4:2)
 
 
-**כִּי אָמַר יָם.** כִּי אָמְרָה צוֹר, הַיּוֹשֶׁבֶת בְּמָעוֹז הַיָּם שֶׁהוּא עִקַּר רֹאשׁ הַמַּלְכוּת, הֲרֵינִי כְּמוֹ שֶׁ**לֹּא חַלְתִּי וְלֹא יָלַדְתִּי** בַּחוּרִים, כִּי כֻּלָּם נֶהֶרְגוּ, וַהֲרֵי כְּמוֹ שֶׁלֹּא **רוֹמַמְתִּי בְתוּלוֹת**. וְכֵן תִּרְגֵּם יוֹנָתָן. וְרַבּוֹתֵינוּ אָמְרוּ בָּאַגָּדָה (ספרי במדבר מב): **בּוֹשִׁי צִידוֹן כִּי אָמַר יָם** – מָה אֲנִי שֶׁאֵין לִי בָּנִים וּבָנוֹת לִדְאוֹג עֲלֵיהֶם, שֶׁלֹּא יִתָּפְשׂוּ בַּעֲוֹנִי, אֵינִי מְשַׁנֶּה מִצְווֹת קוֹנִי לַעֲבוֹר גְּבוּל חוֹל אֲשֶׁר שָׂם לִי, עַל אַחַת כַּמָּה וְכַמָּה **בּוֹשִׁי צִידוֹן** שֶׁיֵּשׁ לָךְ לִדְאוֹג בְּכָל אֵלֶּה:
+**כִּי אָמַר יָם.** כִּי אָמְרָה צוֹר, הַיּוֹשֶׁבֶת בְּמָעוֹז הַיָּם שֶׁהוּא עִקַּר רֹאשׁ הַמַּלְכוּת, הֲרֵינִי כְּמוֹ שֶׁ**לֹּא חַלְתִּי וְלֹא יָלַדְתִּי** בַּחוּרִים, כִּי כֻּלָּם נֶהֶרְגוּ, וַהֲרֵי כְּמוֹ שֶׁלֹּא **רוֹמַמְתִּי בְתוּלוֹת.** וְכֵן תִּרְגֵּם יוֹנָתָן. וְרַבּוֹתֵינוּ אָמְרוּ בָּאַגָּדָה (ספרי במדבר מב): **בּוֹשִׁי צִידוֹן כִּי אָמַר יָם** – מָה אֲנִי שֶׁאֵין לִי בָּנִים וּבָנוֹת לִדְאוֹג עֲלֵיהֶם, שֶׁלֹּא יִתָּפְשׂוּ בַּעֲוֹנִי, אֵינִי מְשַׁנֶּה מִצְווֹת קוֹנִי לַעֲבוֹר גְּבוּל חוֹל אֲשֶׁר שָׂם לִי, עַל אַחַת כַּמָּה וְכַמָּה **בּוֹשִׁי צִידוֹן** שֶׁיֵּשׁ לָךְ לִדְאוֹג בְּכָל אֵלֶּה:
 
 
 **for the sea said** For Tyre, that was situated in the stronghold of the sea, who was the main head of the kingdom, said, “I am as though I have not travailed, nor have I borne young men, for they all were slain, and I am as though I have not raised virgins.” And so did Jonathan render it. And our Sages said in the Aggadah: Be ashamed, Zidon, for the sea has spoken, “If I, who have no sons and daughters about whom to worry that they not be seized for my iniquity, do not deviate from the commandment of my Maker, by crossing the boundary of sand which He placed for me, how much more should you be ashamed, Zidon, since you have to worry about all these!”
@@ -13022,7 +13022,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:12:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/23:12:1)
 
 
-**כִּתִּים.** אֶל אֶרֶץ **כִּתִּים קוּמִי עֲבוֹרִי, גַּם שָׁם לֹא יָנוּחַ לָךְ**. לָמָּה אֲנִי אוֹמֵר **קוּמִי עֲבוֹרִי**?
+**כִּתִּים.** אֶל אֶרֶץ **כִּתִּים קוּמִי עֲבוֹרִי, גַּם שָׁם לֹא יָנוּחַ לָךְ.** לָמָּה אֲנִי אוֹמֵר **קוּמִי עֲבוֹרִי**?
 
 
 **to Kittim** to the land of Kittim, arise and cross; even there you shall have no rest. Why do I say, “Arise and cross over?” ([According to our reading, that of the printed editions, we find no answer to this question. According to some manuscripts, however, the reading is as follows:] **to Kittim** to the land of Kittim, arise and cross, even there you shall have no rest. Why? **Behold the land of the Chaldees** They shall exile you from there.
@@ -13266,7 +13266,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:2:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:2:1)
 
 
-**תוספת: וְהָיָה כָעָם כַּכֹּהֵן.** לֹא כִּשְׁאָר הוֹלְכֵי דְרָכִים, שֶׁהָאָדוֹן מוֹלִיכוֹ עַבְדּוֹ וְהַגְּבִירָה מוֹלִיכָה שִׁפְחָתָהּ, הָאָדוֹן נִכְבָּד וְהָעֶבֶד נִקְלֶה, הַגְּבִירָה נִכְבֶּדֶת וְהַשִּׁפְחָה נִקְלֵית, אֲבָל כְּשֶׁהַשַּׁבַּאי מוֹלִיךְ הַשְּׁבוּיִים, הַכֹּל שָׁוִין לְפָנָיו:
+תוספת: **וְהָיָה כָעָם כַּכֹּהֵן.** לֹא כִּשְׁאָר הוֹלְכֵי דְרָכִים, שֶׁהָאָדוֹן מוֹלִיכוֹ עַבְדּוֹ וְהַגְּבִירָה מוֹלִיכָה שִׁפְחָתָהּ, הָאָדוֹן נִכְבָּד וְהָעֶבֶד נִקְלֶה, הַגְּבִירָה נִכְבֶּדֶת וְהַשִּׁפְחָה נִקְלֵית, אֲבָל כְּשֶׁהַשַּׁבַּאי מוֹלִיךְ הַשְּׁבוּיִים, הַכֹּל שָׁוִין לְפָנָיו:
 
 
 **(Addendum) And it shall be, as with the people, so with the priest** Not like other travelers, that the master is led by his slave, and the mistress is led by her maidservant; the master is esteemed and the slave is held in low esteem, the mistress is esteemed and the maidservant is held in low esteem, but when the captor leads the captives, all are equal before him. [Addendum to Rashi]
@@ -13277,7 +13277,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:2:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:2:2)
 
 
-**כַּקּוֹנֶה כַּמּוֹכֵר.** בִּזְמַן שֶׁהָעָם יוֹשֵׁב עַל נַחֲלָתוֹ לָבֶטַח, הַקּוֹנֶה שָׂמֵחַ וְהַמּוֹכֵר עָצֵב שֶׁלֹּא יָשׁוּב מִמְכָּרוֹ, אֲבָל כְּשֶׁהַשַּׁבַּאי מוֹלִיכָם, הַקּוֹנֶה אַל יִשְׂמַח וְהַמּוֹכֵר אַל יִתְאַבֵּל. וְכֵן כַּמַּלְוֶה כַּלֹּוֶה שְׁנֵיהֶם שָׁוִים, שֶׁהַלֹּוֶה אֵין לוֹ לִפְרוֹעַ, וְהַמַּלְוֶה אִם לֹא הִלְוָה לָזֶה הָיָה הַשַּׁבַּאי נוֹטְלוֹ כְּמוֹ כֵן. **כַּנֹּשֶׁה כַּאֲשֶׁר נוֹשֶׁה בּוֹ** – לוֹה נוֹפֵל בְּכֶסֶף, וְנוֹשֶׁה נוֹפֵל בְּכָל שְׁאָר דְּבָרִים, כְּגוֹן: יַיִן וְשֶׁמֶן וּתְבוּאָה וּדְבַשׁ, כְּדִכְתִיב (דברים כד:י): ״כִּי תַשֶּׁה בְרֵעֲךָ מַשַּׁאת מְאוּמָה״. עד כאן:
+**כַּקּוֹנֶה כַּמּוֹכֵר.** בִּזְמַן שֶׁהָעָם יוֹשֵׁב עַל נַחֲלָתוֹ לָבֶטַח, הַקּוֹנֶה שָׂמֵחַ וְהַמּוֹכֵר עָצֵב שֶׁלֹּא יָשׁוּב מִמְכָּרוֹ, אֲבָל כְּשֶׁהַשַּׁבַּאי מוֹלִיכָם, הַקּוֹנֶה אַל יִשְׂמַח וְהַמּוֹכֵר אַל יִתְאַבֵּל. וְכֵן כַּמַּלְוֶה כַּלֹּוֶה שְׁנֵיהֶם שָׁוִים, שֶׁהַלֹּוֶה אֵין לוֹ לִפְרוֹעַ, וְהַמַּלְוֶה אִם לֹא הִלְוָה לָזֶה הָיָה הַשַּׁבַּאי נוֹטְלוֹ כְּמוֹ כֵן. **כַּנֹּשֶׁה כַּאֲשֶׁר נוֹשֶׁה בּוֹ** – לוֶֹה נוֹפֵל בְּכֶסֶף, וְנוֹשֶׁה נוֹפֵל בְּכָל שְׁאָר דְּבָרִים, כְּגוֹן: יַיִן וְשֶׁמֶן וּתְבוּאָה וּדְבַשׁ, כְּדִכְתִיב (דברים כד:י): ״כִּי תַשֶּׁה בְרֵעֲךָ מַשַּׁאת מְאוּמָה״. עד כאן:
 
 
 **as with the buyer, so with the seller** When the people lives in its land securely, the buyer is happy and the seller is unhappy, since he will not return to the land he sold, but when the captor leads them, the buyer will not rejoice and the seller will not mourn, and so, as with the lender, so with the borrower, both are equal, for the borrower has nothing to pay, and the lender, had he not lent to this one, the captor would have taken it. Likewise, as with the creditor, so with the one who owes him. The word לֹֹוֶה applies to money and נֹשֶה applies to other commodities, such as wine, oil, grain, and honey, as it is written (Deut. 24:10): “When you lend your brother anything as a loan.” [Addendum to Rashi]
@@ -13552,7 +13552,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:15:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:15:1)
 
 
-**עַל כֵּן בָּאֻרִים.** תִּרְגֵּם יוֹנָתָן: ״בְּמֵיתֵי נְהוֹרָא לְצַדִּיקַיָּא״, עַל שְׁתֵּי (ספרים אחרים: מְאוֹרוֹת) שֶׁל גָּאוּלַת בָּבֶל וְשֶׁל אֱדוֹם. וּמְנַחֵם אָמַר (מחברת: אר) ׳אוּרִים׳ לְשׁוֹן ׳נְקִיעִים וּסְעִיפִים׳ שֶׁהָיוּ בּוֹרְחִים שָׁם, וְכֵן ״אוּר כַּשְׂדִּים״ (בראשית יא:כח) בִּקְעַת כַּשְׂדִּים, וְכֵן ״מְאוּרַת צִפְעוֹנִי״ (ישעיהו יא:ח) נֶקַע חוֹר מְעוֹנָתוֹ:
+**עַל כֵּן בָּאֻרִים.** תִּרְגֵּם יוֹנָתָן: ״בְּמֵיתֵי נְהוֹרָא לְצַדִּיקַיָּא״, עַל שְׁתֵּי בְּשׂוֹרוֹת (ספרים אחרים: מְאוֹרוֹת) שֶׁל גָּאוּלַת בָּבֶל וְשֶׁל אֱדוֹם. וּמְנַחֵם אָמַר (מחברת: אר) ׳אוּרִים׳ לְשׁוֹן ׳נְקִיעִים וּסְעִיפִים׳ שֶׁהָיוּ בּוֹרְחִים שָׁם, וְכֵן ״אוּר כַּשְׂדִּים״ (בראשית יא:כח) בִּקְעַת כַּשְׂדִּים, וְכֵן ״מְאוּרַת צִפְעוֹנִי״ (ישעיהו יא:ח) נֶקַע חוֹר מְעוֹנָתוֹ:
 
 
 **Therefore, for the lights** (בָּאֻרִים). Jonathan paraphrases: When lights come to the righteous, concerning the two good tidings, both that of the redemption from Babylon and that of Edom. ([Most manuscripts read:] Jonathan paraphrases: When lights come to the righteous, concerning the two lights, etc.) And Menachem stated (Machbereth, p. 32) that אֻרִים is an expression of holes and crevices where they were fleeing, and so (Gen. 11:28): “אוּר, the valley of the Chaldees,” and so (supra 11: 8): “And on the hole (מְאוּרַת) of an adder,” the hole of its dwelling.
@@ -13616,7 +13616,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:18:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/24:18:1)
 
 
-**הַנָּס (מפני) [מִקּוֹל] הַפַּחַד יִפֹּל אֶל הַפַּחַת וְגוֹ׳** – הַנִּמְלָט מֵחֶרֶב מָשִׁיחַ בֶּן יוֹסֵף יִפּוֹל אֶל חֶרֶב מָשִׁיחַ בֶּן דָּוִד, וְהַנִּמְלָט מִשָּׁם **יִלָּכֵד בַּפַּח** בְּמִלְחֶמֶת גּוֹג:
+**הַנָּס (מפני) [מִקּוֹל] הַפַּחַד יִפֹּל אֶל הַפַּחַת וְגוֹ׳** – הַנִּמְלָט מֵחֶרֶב מָשִׁיחַ בֶּן יוֹסֵף יִפּוֹל אֶל חֶרֶב מָשִׁיחַ בֶּן דָּוִד, וְהַנִּמְלָט מִשָּׁם **יִלָּכֵד בַּפָּח** בְּמִלְחֶמֶת גּוֹג:
 
 
 **he who flees from the sound of the fright shall fall into the pit. etc.** Whoever escapes the sword of the Messiah the son of Joseph shall fall into the sword of the Messiah the son of David, and whoever escapes from there shall be snared in the trap of the wars of Gog.
@@ -13786,7 +13786,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/25:4:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/25:4:1)
 
 
-**מַחְסֶה מִזֶּרֶם.** כִּסּוּי אֹהֶל לְהַצִּיל מִזֶּרֶם, וְ**צֵל** לְהָגֵן **מֵחֹרֶב**. וּמַהוּ אוֹתוֹ זֶרֶם? הוּא **רוּחַ עָרִיצִים**, כִּי רוּחָם דִּמָּה לְזֶרֶם הַשּׁוֹטֵף בְּקִיר וּמַפִּילוֹ:
+**מַחְסֶה מִזֶּרֶם.** כִּסּוּי אֹהֶל לְהַצִּיל מִזֶּרֶם, וְ**צֵל** לְהָגֵן **מֵחֹרֶב.** וּמַהוּ אוֹתוֹ זֶרֶם? הוּא **רוּחַ עָרִיצִים**, כִּי רוּחָם דִּמָּה לְזֶרֶם הַשּׁוֹטֵף בְּקִיר וּמַפִּילוֹ:
 
 
 **a shelter from pouring rain** a covering of a tent to save from pouring rain and a shade to protect from heat. Now, what is that pouring rain? A spirit of tyrants, for their spirit is like a stream that floods the wall and causes it to fall.
@@ -13994,7 +13994,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/25:11:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/25:11:1)
 
 
-**וּפֵרַשׂ יָדָיו.** וְשָׁבַר יָדוֹן וּזְרוֹעוֹתָיו בְּסִפּוּק כַּפַּיִם בִּבְכִי:
+**וּפֵרַשׂ יָדָיו.** וְשָׁבַר יָדָיו וּזְרוֹעוֹתָיו בְּסִפּוּק כַּפַּיִם בִּבְכִי:
 
 
 **And he shall spread out his hands** (וּפֵרַשׂ) He shall break his hands and his arms by clapping his hands in weeping.
@@ -14502,7 +14502,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/26:17:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/26:17:1)
 
 
-**כְּמוֹ הָרָה תַּקְרִיב לָלֶדֶת וְגוֹ׳ כֵּן הָיִינוּ מִפָּנֶיךָ**. רוֹאִים אָנוּ צָרוֹת מִתְחַדְּשׁוֹת וּסְבוּרִים אָנוּ שֶׁהֵם מִינֵי סִימָנֵי יְשׁוּעָה וּגְאֻלָּה, לְפִי שֶׁאָנוּ מֻבְטָחִים לִגָּאֵל מִתּוֹךְ צוּקָה וְצָרָה כְּיוֹלֵדָה זוֹ שֶׁהֵם מִינֵי סִימָנֵי יְשׁוּעָה וּגְאֻלָּה:
+**כְּמוֹ הָרָה תַּקְרִיב לָלֶדֶת וְגוֹ׳ כֵּן הָיִינוּ מִפָּנֶיךָ.** רוֹאִים אָנוּ צָרוֹת מִתְחַדְּשׁוֹת וּסְבוּרִים אָנוּ שֶׁהֵם מִינֵי סִימָנֵי יְשׁוּעָה וּגְאֻלָּה, לְפִי שֶׁאָנוּ מֻבְטָחִים לִגָּאֵל מִתּוֹךְ צוּקָה וְצָרָה כְּיוֹלֵדָה זוֹ שֶׁהֵם מִינֵי סִימָנֵי יְשׁוּעָה וּגְאֻלָּה:
 
 
 **As a pregnant woman comes near to give birth, etc.** So were we because of You; we see troubles being renewed, and we think that they are sorts of indications of salvation and redemption, for we are promised to be redeemed out of straits, as a woman giving birth.
@@ -14632,7 +14632,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/26:20:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/26:20:2)
 
 
-**וּסְגֹר דַּלְתָּךְ בַּעֲדֶךָ** תִּרְגֵּם יוֹנָתָן: ״עֲבִיד לָךְ עוֹבְדִין טָבִין דְּיָגִנּוּן עֲלָךְ״, וְרַבִּי תַּנְחוּמָא דָּרַשׁ: סְגוֹר דַּלְתֵי פִּיךָ, שֶׁלֹּא תְהַרְהֵר אַחַר מִדַּת הַדִּין:
+**וּסְגֹר דְּלָתְךָ בַּעֲדֶךָ** תִּרְגֵּם יוֹנָתָן: ״עֲבִיד לָךְ עוֹבְדִין טָבִין דְּיָגִנּוּן עֲלָךְ״, וְרַבִּי תַּנְחוּמָא דָּרַשׁ: סְגוֹר דַּלְתֵי פִּיךָ, שֶׁלֹּא תְהַרְהֵר אַחַר מִדַּת הַדִּין:
 
 
 **close your door about you** Jonathan renders: Do good deeds that will protect you. Rabbi Tanhuma, however, expounded: Close the doors of your mouth so as not to question the divine standard of justice.
@@ -14768,7 +14768,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:3:1)
 
 
-**אֲנִי יְהוָה נֹצְרָהּ.** בְּעֵת הַגָּלוּת:
+**אֲנִי ה׳ נֹצְרָהּ.** בְּעֵת הַגָּלוּת:
 
 
 **I, the Lord, guard it** in the time of exile.
@@ -14804,7 +14804,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:4:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:4:2)
 
 
-**מִי יִתְּנֵנִי שָׁמִיר שַׁיִת בַּמִּלְחָמָה.** בִּבְנֵי מִלְחַמְתִּי וְהוּא יִשְׁמָעֵאל, מִי יִתְּנֵנִי וְאוּכַל לִפְקוֹד עֲלֵיהֶם, וְלֹא תוּכַל מִדַּת הַדִּין לִמְחוֹת שֶׁיָּשׁוּבוּ יִשְׂרָאֵל בִּתְשׁוּבָה, וְהִיא נוֹתֶנֶת אוֹתִי שָׁמִיר וָשַׁיִת בִּבְנֵי מִלְחָמָה. אֶפְסַע פְּסִיעָה עַל מִדַּת הַדִּין וְאֶפְקוֹד עֲלֵיהֶם אַף יִתְרוֹן וְנוֹסָפוֹת עַל עֲוֹנָם, וַאֲצִיתֵם **יָחַד**. כֵּן תִּרְגֵּם יוֹנָתָן עַל הָאֻמּוֹת, וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה פֵּרְשׁוּ (עבודה זרה ד א) עַל יִשְׂרָאֵל, וְהוּא מוּסָב עַל הַכֶּרֶם. **חֵמָה אֵין לִי.** בְּכָל הַכְּעָסִים שֶׁהִכְעִיסָנִי הַכֶּרֶם הַזֹּאת, לֹא אוּכַל לִשְׁפּוֹךְ חֲמָתִי לְבַעֲרָהּ מִפְּנֵי הַשְּׁבוּעָה שֶׁנִּשְׁבַּעְתִּי לַאֲבוֹתֵיהֶם. מִי יִתְּנֵנִי כְּיָמִים שֶׁעָבְרוּ, לוּלֵי הַשְּׁבוּעָה הָיִיתִי שָׁמִיר וָשַׁיִת וּפוֹשֵׁעַ בַּכֶּרֶם וַאֲצִיתֶנָּה יָחַד:
+**מִי יִתְּנֵנִי שָׁמִיר שַׁיִת בַּמִּלְחָמָה.** בִּבְנֵי מִלְחַמְתִּי וְהוּא יִשְׁמָעֵאל, מִי יִתְּנֵנִי וְאוּכַל לִפְקוֹד עֲלֵיהֶם, וְלֹא תוּכַל מִדַּת הַדִּין לִמְחוֹת שֶׁיָּשׁוּבוּ יִשְׂרָאֵל בִּתְשׁוּבָה, וְהִיא נוֹתֶנֶת אוֹתִי שָׁמִיר וָשַׁיִת בִּבְנֵי מִלְחָמָה. אֶפְסַע פְּסִיעָה עַל מִדַּת הַדִּין וְאֶפְקוֹד עֲלֵיהֶם אַף יִתְרוֹן וְנוֹסָפוֹת עַל עֲוֹנָם, וַאֲצִיתֵם **יָחַד.** כֵּן תִּרְגֵּם יוֹנָתָן עַל הָאֻמּוֹת, וְרַבּוֹתֵינוּ זִכְרוֹנָם לִבְרָכָה פֵּרְשׁוּ (עבודה זרה ד א) עַל יִשְׂרָאֵל, וְהוּא מוּסָב עַל הַכֶּרֶם. **חֵמָה אֵין לִי.** בְּכָל הַכְּעָסִים שֶׁהִכְעִיסָנִי הַכֶּרֶם הַזֹּאת, לֹא אוּכַל לִשְׁפּוֹךְ חֲמָתִי לְבַעֲרָהּ מִפְּנֵי הַשְּׁבוּעָה שֶׁנִּשְׁבַּעְתִּי לַאֲבוֹתֵיהֶם. מִי יִתְּנֵנִי כְּיָמִים שֶׁעָבְרוּ, לוּלֵי הַשְּׁבוּעָה הָיִיתִי שָׁמִיר וָשַׁיִת וּפוֹשֵׁעַ בַּכֶּרֶם וַאֲצִיתֶנָּה יָחַד:
 
 
 **would that I were thorns and briers against [the objects of My] war** Against those with whom I wage war, namely Ishmael (ms. Esau). Would that I could visit upon them and the standard of justice would not be able to protest, i.e., that Israel would repent, and that would give Me thorns and briers against the enemies! I would tread upon the standard of justice and I would visit upon them even more and additional punishment over their iniquity, and I would ignite them together. Jonathan rendered it in this manner, as referring to the nations. Our Sages of blessed memory explained it concerning Israel, and it refers back to the vineyard, as follows: **I have no wrath** Despite all the angers with which this vineyard has provoked Me, I cannot pour out My wrath to destroy it because of the oath I swore to their forefathers. If only it were like days long past! Were it not for the oath, I would be thorns and briers and I would tread upon the vineyard, and I would ignite it together.
@@ -14929,7 +14929,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:9:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/27:9:1)
 
 
-**לָכֵן.** גַּם עַתָּה **בְּזֹאת** הָיָה מִתְכַּפֵּר **עֲוֹן יַעֲקֹב** לִזְכּוֹת לְהִגָּאֵל כְּמֵאָז:
+**לָכֵן.** גַּם עַתָּה **בְּזֹאת** הָיָה מִתְכַּפֵּר **עֲוֺן יַעֲקֹב** לִזְכּוֹת לְהִגָּאֵל כְּמֵאָז:
 
 
 **Therefore** Now, too, with this, Jacob’s iniquity would be atoned for, to merit to be redeemed as then.
@@ -15170,7 +15170,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:2:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:2:1)
 
 
-**הִנֵּה** יֵשׁ רוּחַ **חָזָק וְאַמִּץ לַה׳**, שֶׁהוּא **כְּזֶרֶם בָּרָד** וְ**שַׂעַר קֶטֶב** מְרִירִי:
+**הִנֵּה** יֵשׁ רוּחַ **חָזָק וְאַמִּץ לַה׳**, שֶׁהוּא **כְּזֶרֶם בָּרָד** וְ**שַׂעַר קָטֶב** מְרִירִי:
 
 
 **Behold** The Lord has a strong and powerful wind, which is like a downpour of hail and a storm of קֶטֶב מְרִירִי, bitter destruction.
@@ -15514,7 +15514,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:15:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:15:3)
 
 
-**שִׁיט שׁוֹטֵף.** מַכָּה הַמִּתְהַלֶּכֶת בָּאָרֶץ:
+**שׁוֹט שׁוֹטֵף.** מַכָּה הַמִּתְהַלֶּכֶת בָּאָרֶץ:
 
 
 **an overflowing scourge** a scourge that travels throughout the land.
@@ -15572,7 +15572,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:16:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:16:1)
 
 
-**הִנְנִי יִסַּד** לְשׁוֹן עָבָר הוּא, כְּמוֹ (אסתר א:ח) ״יִסַּד הַמֶּלֶךְ״, וְכֵן צָרִיךְ לְפוֹתְרוֹ: הִנְנִי הוּא אֲשֶׁר יִסַּד כְּבָר. (**בְּצִיּוֹן אֶבֶן** כְּבָר) נִגְזְרָה הַגְּזֵרָה לְפָנַי, וְהֶעֱמַדְתִּי מֶלֶךְ מָשִׁיחַ, שֶׁיְּהֵא בְּצִיּוֹן לְ**אֶבֶן בֹּחַן**, לְשׁוֹן מִבְצָר וְחֹזֶק, כְּמוֹ (ישעיהו לב:יד) ״עֹפֶל וָבַחַן״, וּכְמוֹ ״הֵקִימוּ בְחוּנָיו״ (ישעיהו כג:יג):
+**הִנְנִי יִסַּד** לְשׁוֹן עָבָר הוּא, כְּמוֹ (אסתר א:ח) ״יִסַּד הַמֶּלֶךְ״, וְכֵן צָרִיךְ לְפוֹתְרוֹ: הִנְנִי הוּא אֲשֶׁר יִסַּד כְּבָר בְּצִיּוֹן אֶבֶן, כְּבָר נִגְזְרָה הַגְּזֵרָה לְפָנַי, וְהֶעֱמַדְתִּי מֶלֶךְ מָשִׁיחַ, שֶׁיְּהֵא בְּצִיּוֹן לְ**אֶבֶן בֹּחַן**, לְשׁוֹן מִבְצָר וְחֹזֶק, כְּמוֹ (ישעיהו לב:יד) ״עֹפֶל וָבַחַן״, וּכְמוֹ ״הֵקִימוּ בְחוּנָיו״ (ישעיהו כג:יג):
 
 
 **Behold, I have laid a foundation** This is the past tense. Comp. (Esther 1:8) “For so had the king established (יִסַּד).” And so must it be interpreted: Behold, I am He Who has already laid [a stone in Zion. Already] a decree has been decreed before Me, and I have set up the King Messiah, who shall be in Zion as an אֶבֶן בּוֹחֵן, a fortress stone, an expression of a fortress and strength. Comp. (infra 32:14) “A tower and a fortress (וּבֹחֵן).” Comp. also (supra 23:13) “They erected its towers (בַּחוּנָיו).”
@@ -15644,7 +15644,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:18:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:18:1)
 
 
-**וְכֻפַּר בְּרִיתְכֶם אֶת מָוֶת.** וְיִתְבַּטֵּל הַבְּרִית אֲשֶׁר אֲמַרְתֶּם **כָּרַתְנוּ בְרִית אֶת מָוֶת**. כָּל ׳כַּפָּרָה׳ לְשׁוֹן ׳קִנּוּחַ׳ וְ׳סִלּוּק דָּבָר׳, וְכֵן ״אֲכַפְּרָה פָנָיו״ (בראשית לב:כא):
+**וְכֻפַּר בְּרִיתְכֶם אֶת מָוֶת.** וְיִתְבַּטֵּל הַבְּרִית אֲשֶׁר אֲמַרְתֶּם **כָּרַתְנוּ בְרִית אֶת מָוֶת.** כָּל ׳כַּפָּרָה׳ לְשׁוֹן ׳קִנּוּחַ׳ וְ׳סִלּוּק דָּבָר׳, וְכֵן ״אֲכַפְּרָה פָנָיו״ (בראשית לב:כא):
 
 
 **And your treaty with death shall be nullified** The treaty about which you said, “We have made a treaty with death,” shall be nullified. Every expression of כַּפָּרָה, atonement, is really an expression of wiping or removing something. Compare (Gen. 32:21): “I shall appease (אֲכַפְּרָה) his anger,” (lit., I will wipe away his anger.)
@@ -15824,7 +15824,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:24:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/28:24:3)
 
 
-**יִפְתַּח וִישַׂדֵּד אַדְמָתוֹ.** וְכִי לְעוֹלָם לֹא יִזְרַע, אֶלָּא תָּמִיד יִפְתַּח אֶת הָאֲדָמָה בְּאִתִּים וּבִכְלֵי מַחֲרֵשָׁה? **וִישַׂדֵּד** לְשׁוֹן עֲבוֹדַת שָׂדֶה. **יִפְתַּח וִישַׂדֵּד** – בִּתְחִלָּה הוּא עוֹשֶׂה תְּלָמִים רְחָבִים וְסוֹף הוּא עוֹשֶׂה תְּלָמִים קְטַנִּים בְּמִדְרַשׁ רַבִּי תַּנְחוּמָא:
+**יְפַתַּח וִישַׂדֵּד אַדְמָתוֹ.** וְכִי לְעוֹלָם לֹא יִזְרַע, אֶלָּא תָּמִיד יִפְתַּח אֶת הָאֲדָמָה בְּאִתִּים וּבִכְלֵי מַחֲרֵשָׁה? **וִישַׂדֵּד** לְשׁוֹן עֲבוֹדַת שָׂדֶה. **יְפַתַּח וִישַׂדֵּד** – בִּתְחִלָּה הוּא עוֹשֶׂה תְּלָמִים רְחָבִים וְסוֹף הוּא עוֹשֶׂה תְּלָמִים קְטַנִּים בְּמִדְרַשׁ רַבִּי תַּנְחוּמָא:
 
 
 **Shall he open and harrow his soil?** Shall he never sow but always open the soil with plowshares and plowing implements? יְשַׂדֵּד is an expression of work of the field. Shall he open and harrow? First he makes wide furrows and later he makes small furrows. This we learned in the Midrash of Rabbi Tanhuma.
@@ -16260,7 +16260,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:11:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:11:1)
 
 
-**חֲזוּת הַכֹּל.** כָּל מַה שֶׁהֱיִיתֶם חוֹזִים בַּמַּזָּלוֹת, יִהְיֶה מְכֻסֶּה מִכֶּם כְּדִבְרֵי אִגֶּרֶת הַחֲתוּמָה בְּשַׁעֲוָה, אֲשֶׁר יִתְּנוּהָ לִקְרוֹתָהּ לְיוֹדֵעַ לִקְרוֹת אִגֶּרֶת, **וְאָמַר: ״לֹא אוּכַל״**, שֶׁהֲרֵי אֵין אֲנִי רוֹאֶה בְּתוֹכָהּ לְפִי שֶׁהִיא חֲתוּמָה:
+**חָזוּת הַכֹּל.** כָּל מַה שֶׁהֱיִיתֶם חוֹזִים בַּמַּזָּלוֹת, יִהְיֶה מְכֻסֶּה מִכֶּם כְּדִבְרֵי אִגֶּרֶת הַחֲתוּמָה בְּשַׁעֲוָה, אֲשֶׁר יִתְּנוּהָ לִקְרוֹתָהּ לְיוֹדֵעַ לִקְרוֹת אִגֶּרֶת, **וְאָמַר: ״לֹא אוּכַל״**, שֶׁהֲרֵי אֵין אֲנִי רוֹאֶה בְּתוֹכָהּ לְפִי שֶׁהִיא חֲתוּמָה:
 
 
 **the vision of everything** All that you used to see in the constellations shall be concealed from you like the words of a letter sealed with wax, which, if they give to read one able to read a letter, he will say, “I cannot, for I see not what is inside, for it is sealed.”
@@ -16274,7 +16274,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:12:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:12:1)
 
 
-**וְנִתַּן הַסֵּפֶר עַל אֲשֶׁר לֹא יָדַע סֵפֶר.** וּכְשֶׁנּוֹטְלִין מִמֶּנּוּ וּפוֹתְחִין חוֹתָמָהּ וְנוֹתְנִין אוֹתָהּ לְמִי שֶׁאֵינוֹ מַכִּיר לְשׁוֹן אִגֶּרֶת, וְאוֹמְרִין לוֹ **״קְרָא נָא זֶה״, וְאָמַר ״לֹא יָדַעְתִּי סֵפֶר״**. כָּךְ כְּשֶׁתַּשְׁבִּיעַ שַׂר הָאֵשׁ יֹאמַר **״לֹא אוּכַל כִּי חָתוּם** הַדָּבָר מִמֶּנִּי״, וּכְשֶׁתַּשְׁבִּיעַ אֶת חֲבֵירוֹ יֹאמַר ״אֵינִי מַכִּיר אֶת הַשֵּׁם הַזֶּה שֶׁאַתָּה מַשְׁבִּיעֵנִי בּוֹ, שֶׁאֵין זֶה שְׁמִי״. וְזֶהוּ שֶׁאָמַר יִרְמְיָה ״הִנְנִי מֵסֵב אֶת כְּלֵי הַמִּלְחָמָה אֲשֶׁר בְּיֶדְכֶם״ (ירמיהו כא:ד), זֶה הַשֵּׁם הַמְפֹרָשׁ. בְּמִדְרַשׁ תְּהִלִּים (מדרש תהלים לו ה):
+**וְנִתַּן הַסֵּפֶר עַל אֲשֶׁר לֹא יָדַע סֵפֶר.** וּכְשֶׁנּוֹטְלִין מִמֶּנּוּ וּפוֹתְחִין חוֹתָמָהּ וְנוֹתְנִין אוֹתָהּ לְמִי שֶׁאֵינוֹ מַכִּיר לְשׁוֹן אִגֶּרֶת, וְאוֹמְרִין לוֹ **״קְרָא נָא זֶה״, וְאָמַר ״לֹא יָדַעְתִּי סֵפֶר״.** כָּךְ כְּשֶׁתַּשְׁבִּיעַ שַׂר הָאֵשׁ יֹאמַר **״לֹא אוּכַל כִּי חָתוּם** הַדָּבָר מִמֶּנִּי״, וּכְשֶׁתַּשְׁבִּיעַ אֶת חֲבֵירוֹ יֹאמַר ״אֵינִי מַכִּיר אֶת הַשֵּׁם הַזֶּה שֶׁאַתָּה מַשְׁבִּיעֵנִי בּוֹ, שֶׁאֵין זֶה שְׁמִי״. וְזֶהוּ שֶׁאָמַר יִרְמְיָה ״הִנְנִי מֵסֵב אֶת כְּלֵי הַמִּלְחָמָה אֲשֶׁר בְּיֶדְכֶם״ (ירמיהו כא:ד), זֶה הַשֵּׁם הַמְפֹרָשׁ. בְּמִדְרַשׁ תְּהִלִּים (מדרש תהלים לו ה):
 
 
 **And if the book is given** And when they take it from him and open its seal and give it to one who does not understand the language of the letter, and they say to him, “now read this,” he will say, “I cannot read.” Similarly, when you adjure the prince of fire, he will say, “I cannot, for the matter is sealed from me,” and when you adjure his colleague, he will say, “I do not recognize this name, by which you adjure me, for this is not my name.” This is what Jeremiah said (Jer. 21:4): “Behold I will turn around my implements of war that are in your hands.” This refers to the Explicit Name. In Midrash Tehillim (36:5).
@@ -16341,7 +16341,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:16:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/29:16:1)
 
 
-**הַפְכְּכֶם אִם כְּחֹמֶר הַיֹּצֵר יֵחָשֵׁב.** תַּהְפּוּכוֹת שֶׁלָּכֶם, הֲזֹאת אַתֶּם יוֹדְעִים שֶׁהוּא **כְּחֹמֶר הַיֹּצֵר**? שֶׁאֵין הַחֹמֶר יָכוֹל לוֹמַר **לְעֹשֵׂהוּ לֹא עֲשָׂנִי**, כָּךְ אֵינְכֶם יְכוֹלִין לוֹמַר שֶׁאֵינִי מֵבִין מַעֲשֵׂיכֶם:
+**הַפְכְּכֶם אִם כְּחֹמֶר הַיֹּצֵר יֵחָשֵׁב.** תַּהְפּוּכוֹת שֶׁלָּכֶם, הֲזֹאת אַתֶּם יוֹדְעִים שֶׁהוּא **כְּחֹמֶר הַיֹּצֵר**? שֶׁאֵין הַחֹמֶר יָכוֹל לוֹמַר **לְעֹשֵׂהוּ לֹא עָשָׂנִי**, כָּךְ אֵינְכֶם יְכוֹלִין לוֹמַר שֶׁאֵינִי מֵבִין מַעֲשֵׂיכֶם:
 
 
 **Shall your perversion be regarded like the potter’s clay** (Heb. הָפְכְּכֶם) Your perversions. Do you know this, that it is like the potter’s clay? Just as the clay cannot say of its maker, “He did not make me,” so you cannot say that I do not understand your deeds.
@@ -17104,7 +17104,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:19:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:19:1)
 
 
-**כִּי.** עוֹד יָמִים בָּאִים אֲשֶׁר יִשָּׁאֵר לִהְיוֹת יוֹשֵׁב **בְּצִיּוֹן** וּ**בִירוּשָׁלִַם**, צַדִּיק יִהְיֶה:
+**כִּי.** עוֹד יָמִים בָּאִים אֲשֶׁר יִשָּׁאֵר לִהְיוֹת יוֹשֵׁב **בְּצִיּוֹן** וּ**בִירוּשָׁלָ͏ִם**, צַדִּיק יִהְיֶה:
 
 
 **For** days will yet come that he who remains to be dwelling in Zion and in Jerusalem, will be righteous. ([Manuscripts read:] For days will yet come and a righteous nation will dwell in Zion and in Jerusalem.) ([Other manuscripts read:] For the nation that He shall leave to be dwelling in Zion and in Jerusalem, shall be righteous people.)
@@ -17334,7 +17334,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:26:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:26:1)
 
 
-**שִׁבְעָתַיִם כְּאוֹר שִׁבְעַת הַיָּמִים. שִׁבְעָתַיִם** – שֶׁבַע שְׁבִיעִיּוֹת כְּאוֹר שֶׁל שִׁבְעַת הַיָּמִים, הֲרֵי אַרְבָּעִים וְתֵשַׁע שְׁבִיעִיּוֹת, הָעוֹלִים לִשְׁלֹשׁ מֵאוֹת וְאַרְבָּעִים וּשְׁלֹשָׁה (רש"י פסחים סח א):
+**שִׁבְעָתַיִם כְּאוֹר שִׁבְעַת הַיָּמִים. שִׁבְעָתַיִם** – שֶׁבַע שְׁבִיעִיּוֹת כְּאוֹר שֶׁל שִׁבְעַת הַיָּמִים, הֲרֵי אַרְבָּעִים וְתֵשַׁע שְׁבִיעִיּוֹת, הָעוֹלִים לִשְׁלֹשׁ מֵאוֹת וְאַרְבָּעִים וּשְׁלֹשָׁה (רש״י פסחים סח א):
 
 
 **sevenfold** (שִׁבְעָתַיִּם.) This means seven sevens as the light of the seven days, i.e., forty nine sevens, equaling three hundred forty-three.
@@ -17467,7 +17467,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:30:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/30:30:1)
 
 
-**וְנַחַת זְרוֹעוֹ.** אֵין זֶה לְשׁוֹן ׳נוֹחַ׳, אֶלָּא לְשׁוֹן ׳נוֹחַת׳, פושלמנ״ט בלע״ז, כְּמוֹ: ״וַיָּנַח בְּכָל גְּבוּל מִצְרָיִם״ (שמות י:יד). הַנָּחַת גְּבוּרָתוֹ **ירְאֶה** בְּ**לַהַב אֵשׁ**, שֶׁנִּשְׂרְפוּ אֻכְלוּסֵי סַנְחֵרִיב:
+**וְנַחַת זְרוֹעוֹ.** אֵין זֶה לְשׁוֹן ׳נוֹחַ׳, אֶלָּא לְשׁוֹן ׳נוֹחַת׳, פושלמנ״ט בלע״ז, כְּמוֹ: ״וַיָּנַח בְּכָל גְּבוּל מִצְרָיִם״ (שמות י:יד). הַנָּחַת גְּבוּרָתוֹ **יַרְאֶה** בְּ**לַהַב אֵשׁ**, שֶׁנִּשְׂרְפוּ אֻכְלוּסֵי סַנְחֵרִיב:
 
 
 **and the laying down of His arm** This is not an expression of resting but an expression of placing, posement in O.F. Comp. (Exod. 10:14) “And placed it (וַיָּנַח) throughout the entire boundary of Egypt.” The placing of His might He will show in a flame by which the armies of Sennacherib were burnt.
@@ -17633,7 +17633,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/31:1:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/31:1:3)
 
 
-**יִשָּׁעֵנוּ.** (כְּמוֹ **״וְלֹא שָׁעוּ** אֶל **קְדוֹשׁ יִשְׂרָאֵל״**), כְּמוֹ שֶׁעָשָׂה חִזְקִיָּה, שֶׁנֶּאֱמַר (מלכים ב יח:ה-ז): ״בַּה׳ אֱלֹהֵי יִשְׂרָאֵל בָּטָח... וַיִּמְרֹד בְּמֶלֶךְ אַשּׁוּר״:
+**יִשָּׁעֵנוּ.** (כְּמוֹ **״וְלֹא שָׁעוּ** אֶל **קְדוֹשׁ יִשְׂרָאֵל״**), כְּמוֹ שֶׁעָשָׂה חִזְקִיָּה, שֶׁנֶּאֱמַר (מלכים ב יח:ה-ז): ״בַּה׳ אֱלֹהֵי יִשְׂרָאֵל בָּטָח… וַיִּמְרֹד בְּמֶלֶךְ אַשּׁוּר״:
 
 
 **rely** (יִשָּׁעֵנוּ) and they did not rely on the Holy One of Israel as Hezekiah did, concerning whom it is written: (II Kings 18:5,7): “He trusted in the Lord God of Israel...and he rebelled against the king of Assyria.”
@@ -18002,7 +18002,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/32:6:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/32:6:4)
 
 
-**וּמַשְׁקֵה צָמֵא יַחְסִיר.** לְפִי פְּשׁוּטוֹ, שֶׁגּוֹזְלִין הָעֲנִיִּים. וְתַרְגּוּמוֹ: ״פִּתְגָמֵי אוֹרַיְיתָא דְּאִינּוּן כְּמַיָּא לְצָחְיָא מְדַמָּן לְבַטָּלָא״:
+**וּמַשְׁקֶה צָמֵא יַחְסִיר.** לְפִי פְּשׁוּטוֹ, שֶׁגּוֹזְלִין הָעֲנִיִּים. וְתַרְגּוּמוֹ: ״פִּתְגָמֵי אוֹרַיְיתָא דְּאִינּוּן כְּמַיָּא לְצָחְיָא מְדַמָּן לְבַטָּלָא״:
 
 
 **and the drink of the thirsty he causes to fail** According to the simple meaning, they rob the poor. The Targum, (however, paraphrases:) The words of the Torah, which are like water to the thirsty, they plan to nullify.
@@ -18180,7 +18180,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/32:14:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/32:14:1)
 
 
-**כִּי אַרְמוֹן.** הֵיכַל הַמֶּלֶךְ מֶלֶךְ יְהוּדָה **נֻטַּשׁ**:
+**כִּי אַרְמוֹן.** הֵיכַל הַמֶּלֶךְ מֶלֶךְ יְהוּדָה **נֻטָּשׁ**:
 
 
 **For the palace** The king’s palace has been forsaken.
@@ -18385,7 +18385,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:1:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:1:4)
 
 
-**כַּנְּלֹתְךָ.** לְשׁוֹן ׳כַּכְּלוֹתְךָ׳, ״וְלֹא יִטֶּה לָאָרֶץ מִנְּלָם״ (שמואל ב יד:יד) – כִּלָּיוֹן הַנִּגְזָר עֲלֵיהֶם לֹא יִטֶּה לָאָרֶץ לִהְיוֹת בָּטֵל וְהוֹלֵךְ, אֶלָּא הוֹלֵךְ וְחָזָק:
+**כַּנְּלֹתְךָ.** לְשׁוֹן ׳כַּכְּלוֹתְךָ׳, ״וְלֹא יִטֶּה לָאָרֶץ מִנְּלָם״ (איוב טו:כט) – כִּלָּיוֹן הַנִּגְזָר עֲלֵיהֶם לֹא יִטֶּה לָאָרֶץ לִהְיוֹת בָּטֵל וְהוֹלֵךְ, אֶלָּא הוֹלֵךְ וְחָזָק:
 
 
 כַּנְּלֹתְךָ is an expression of ‘when you finish.’ “And מִנְלָם shall not fall to the earth,” the destruction decreed upon them shall not fall to the earth to become progressively void, but will become progressively stronger.
@@ -18488,7 +18488,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:6:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:6:1)
 
 
-**וְהָיָה אֱמוּנַת עִתֶּיךָ וגו׳.** וְהָיָה לְ**חֹסֶן יְשׁוּעוֹת** וּלְחָכְמָה **וָדַעַת** אֶת אֲשֶׁר תַּאֲמִין לְבוֹרְאָךְ עִתִּים שֶׁקָּבַע לָךְ לִתְרוּמוֹת וּלְמַעַשְׂרוֹת בְּעֵת הַפְרָשָׁתָן, לְלֶקֶט שִׁכְחָה וּפֵאָה בְּעִתָּם, לְקַיֵּם שְׁמִטִּין וְיוֹבְלוֹת בְּעִתָּם. דָּבָר אַחֵר **אֱמוּנַת עִתֶּךָ,** אֶת שֶׁהֶאֱמַנְתָּ בְּהַקָּדוֹשׁ בָּרוּךְ הוּא בְּעִתִּים שֶׁעָבְרוּ עָלֶיךָ וְצִפִּיתָ לִישׁוּעָה תִּהְיֶה לְךָ לְ**חֹסֶן**:
+**וְהָיָה אֱמוּנַת עִתֶּיךָ וגו׳.** וְהָיָה לְ**חֹסֶן יְשׁוּעוֹת** וּלְחָכְמָה **וָדָעַת** אֶת אֲשֶׁר תַּאֲמִין לְבוֹרְאָךְ עִתִּים שֶׁקָּבַע לָךְ לִתְרוּמוֹת וּלְמַעַשְׂרוֹת בְּעֵת הַפְרָשָׁתָן, לְלֶקֶט שִׁכְחָה וּפֵאָה בְּעִתָּם, לְקַיֵּם שְׁמִטִּין וְיוֹבְלוֹת בְּעִתָּם. דָּבָר אַחֵר **אֱמוּנַת עִתֶּךָ,** אֶת שֶׁהֶאֱמַנְתָּ בְּהַקָּדוֹשׁ בָּרוּךְ הוּא בְּעִתִּים שֶׁעָבְרוּ עָלֶיךָ וְצִפִּיתָ לִישׁוּעָה תִּהְיֶה לְךָ לְ**חֹסֶן**:
 
 
 **And the faith of your times, etc.** And it shall be for you for strength of salvations and for wisdom and knowledge, that you will be faithful to your Creator concerning the times that He set for you for terumoth and tithes at the time of their separation, for gleanings, forgotten sheaves, and the corner of the field in their time, to leave them over for the poor, to keep release years and jubilee years in their time. Another explanation is: **faith of your times** What you believed in the Holy One, blessed be He, in times that passed over you, and you hoped for salvation, shall become your strength.
@@ -18807,7 +18807,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:17:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:17:1)
 
 
-**מֶלֶךְ בְּיָפְיוֹ תֶּחֱזֶינָה עֵינֶיךָ.** פֵּרוּשׁ: תִּזְכֶּה לִרְאוֹת מֵ**אֶרֶץ מֶרְחַקִּים** מַלְכְּךָ בַּהֲדַר גְּאוֹנוֹ, אוֹ פֵּרוּשׁ: (הַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁהוּא מֶלֶךְ, אוֹתוֹ תֶּחֱזֶה מֵ**אֶרֶץ מֶרְחַקִּים** שֶׁאַתָּה עוֹמֵד, תִּרְאֶה הַנִּסִּים וְהַגְּדֻלָּה שֶׁאֶעֱשֶׂה לְךָ, וְ**עַם נוֹעָז עִמְקֵי שָׂפָה** לֹא יִרְאֶה שְׁכִינַת הַמֶּלֶךְ בְּיָפְיוֹ עד כאן, כל זה בסא"א):
+**מֶלֶךְ בְּיָפְיוֹ תֶּחֱזֶינָה עֵינֶיךָ.** פֵּרוּשׁ: תִּזְכֶּה לִרְאוֹת מֵ**אֶרֶץ מֶרְחַקִּים** מַלְכְּךָ בַּהֲדַר גְּאוֹנוֹ, אוֹ פֵּרוּשׁ: (הַקָּדוֹשׁ בָּרוּךְ הוּא שֶׁהוּא מֶלֶךְ, אוֹתוֹ תֶּחֱזֶה מֵ**אֶרֶץ מֶרְחַקִּים** שֶׁאַתָּה עוֹמֵד, תִּרְאֶה הַנִּסִּים וְהַגְּדֻלָּה שֶׁאֶעֱשֶׂה לְךָ, וְ**עַם נוֹעָז עִמְקֵי שָׂפָה** לֹא יִרְאֶה שְׁכִינַת הַמֶּלֶךְ בְּיָפְיוֹ עד כאן, כל זה בסא״א):
 
 
 **The King in His beauty shall your eyes behold** (The Holy One, blessed be He, Who is a King, Him you shall see from a distant land where you are standing. You shall see the miracles and the greatness that I will perform for you, and a people of a strange tongue, of obscure speech, shall not see the Shechinah of the King in His beauty. [This does not appear in many editions.])
@@ -19092,7 +19092,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:24:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/33:24:2)
 
 
-**חָלִיתִי.** בִּשְׁבִיל הָאֻמָּה הַזֹּאת בָּאַתְנִי הָרָעָה, כִּי **הָעָם.** יִשְׂרָאֵל שֶׁנִּקְרְאוּ עָם, **הַיּוֹשֵׁב** בִּירוּשָׁלַיִם יִהְיֶה סְלוּחַ **עָוֹן**:
+**חָלִיתִי.** בִּשְׁבִיל הָאֻמָּה הַזֹּאת בָּאַתְנִי הָרָעָה, כִּי **הָעָם.** יִשְׂרָאֵל שֶׁנִּקְרְאוּ עָם, **הַיּוֹשֵׁב** בִּירוּשָׁלַיִם יִהְיֶה סְלוּחַ **עָוֺן**:
 
 
 **“I am sick”** Because of this nation, this misfortune has befallen me, for **The people** Israel, who is called a people, that dwells in Jerusalem, shall be forgiven of sin.
@@ -19142,7 +19142,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/34:4:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/34:4:4)
 
 
-**וְכְנֹבֶלֶת מִתְּאֵנָה.** ׳כְּמֵשָׁה׳ בָּאִילָן קְרוּיָה ׳נוֹבֶלֶת׳, וְזֶהוּ שֶׁפֵּרְשׁוּ רַבּוֹתֵינוּ (ברכות מ ב): מַאי נוֹבְלוֹת? בּוֹשְׁלֵי כּוֹמְרָא, שֶׁנִּתְבַּשְּׁלוּ בַּכֹּמֶר; לְאַחַר לְקִיטָתָן צוֹבְרָן, וּמִתְחַמְּמוֹת וּמִתְבַּשְּׁלוֹת:
+**וּכְנֹבֶלֶת מִתְּאֵנָה.** ׳כְּמֵשָׁה׳ בָּאִילָן קְרוּיָה ׳נוֹבֶלֶת׳, וְזֶהוּ שֶׁפֵּרְשׁוּ רַבּוֹתֵינוּ (ברכות מ ב): מַאי נוֹבְלוֹת? בּוֹשְׁלֵי כּוֹמְרָא, שֶׁנִּתְבַּשְּׁלוּ בַּכֹּמֶר; לְאַחַר לְקִיטָתָן צוֹבְרָן, וּמִתְחַמְּמוֹת וּמִתְבַּשְּׁלוֹת:
 
 
 **and as a withered [fig] from a fig tree** The withered fruit of a tree is called נוֹבְלוֹת. This is what our Rabbis (Ber. 40b) explained: What are ‘noveloth’? Fruit ripened in the heater, that become ripe in the heater. After they are picked, he gathers them and they become heated and ripen.
@@ -19622,7 +19622,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:3:1)
 
 
-**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳חַזְּקוּ׳ ׳**אַמְּצוּ**׳. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
+**חַזְּקוּ יָדַיִם רָפוֹת.** כָּל הַנְּבִיאִים, מְבַשְּׂרֵי יְשׁוּעָה, נִחֲמוּ אֶת יִשְׂרָאֵל וְחִזְּקוּ אֶת יְדֵיהֶם הָרָפוֹת. **חַזְּקוּ** לְשׁוֹן מִשְׁקָל כָּבֵד, וּפִתְרוֹנוֹ: חַזְּקוּ אֶת אֲחֵרִים. וְאִם הָיָה בָּא לוֹמַר חִזְקוּ אַתֶּם שֶׁיֶּדְכֶם רָפוֹת, הָיָה לִנָּקֵד ״חִזְקוּ וְאִמְצוּ״ (דברי הימים ב לב:ז). עַכְשָׁיו שֶׁאוֹמֵר לָהֶם לְחַזֵּק וּלְאַמֵּץ אֲחֵרִים, נָקוּד ׳**חַזְּקוּ** **אַמֵּצוּ**. **חִזְקוּ אַל תִּירָאוּ** זֶה נָקוּד ׳חִזְקוּ׳ לְשׁוֹן ׳קַל׳: חִזְקוּ אַתֶּם מֵאֲלֵיכֶם, כְּמוֹ שֶׁיֹּאמַר לְיָחִיד ״חֲזַק וֶאֱמָץ״ (יהושע א:ו), וְלֹא יֹאמַר ׳חַזֵּק׳:
 
 
 **Strengthen weak hands** (חַזְּקוּ) All the prophets who brought tidings of salvation consoled Israel and strengthened their weak hands. (The word) is in the intensive conjugation, and its meaning is (the causative, i.e.,) strengthen others. If he intended to say, “Be strong, you whose hands are weak,” it would be vowelized like (2 Chron. 32:7) “Be strong (חִזְקוּ) and be firm (וְאִמְצוּ).” Now that he says to them to strengthen others and to make others firm, it is vowelized, חַזְּקוּ, אַמְּצוּ. “Be strong (חִזְקוּ), do not fear” is vowelized חִזְקוּ, a form of the ‘kal’ conjugation, meaning ‘you be strong by yourselves,’ as one says to singular (Jos. 1:6), “Be strong and be firm (חֲזַק ֶמָץ),” and he does not say, חַזֵּק.
@@ -19744,7 +19744,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:7:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/35:7:1)
 
 
-**וְהָיָה הַשָּׁרָב.** לָהֶם **לַאֲגַם**. הַתָּאֵב לִתְשׁוּעָה יְהֵא נוֹשַׁע, וְהַנָּבִיא דִּבֵּר בִּלְשׁוֹן מָשָׁל:
+**וְהָיָה הַשָּׁרָב.** לָהֶם **לַאֲגַם.** הַתָּאֵב לִתְשׁוּעָה יְהֵא נוֹשַׁע, וְהַנָּבִיא דִּבֵּר בִּלְשׁוֹן מָשָׁל:
 
 
 **And the dry place shall become a pool** He who longs for salvation shall be saved. The prophet spoke figuratively.
@@ -19941,7 +19941,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:5:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:5:1)
 
 
-**אָמַרְתִּי.** עַד הֵנָּה **אַךְ דִּבְרֵי שְׂפָתַיִם** הוּא בְּפִיו לֵאמֹר: ״לֹא אֶעֱבֹד לְמֶלֶךְ אַשּׁוּר״, וּמִשֶּׁיִּרְאֶה שֶׁאֶעֱלֶה עָלָיו לְצָבָא יַחֲזֹר בּוֹ; עַכְשָׁיו הֲרֵי עָלִיתִי, מֵעַתָּה אוֹ יַעַבְדֵנִי, אוֹ צָרִיךְ הוּא לְבַקֵּשׁ **עֵצָה וּגְבוּרָה לַמִּלְחָמָה**:
+**אָמַרְתִּי.** עַד הֵנָּה אַךְ דִּבְרֵי שְׂפָתַיִם הוּא בְּפִיו לֵאמֹר: ״לֹא אֶעֱבֹד לְמֶלֶךְ אַשּׁוּר״, וּמִשֶּׁיִּרְאֶה שֶׁאֶעֱלֶה עָלָיו לְצָבָא יַחֲזֹר בּוֹ; עַכְשָׁיו הֲרֵי עָלִיתִי, מֵעַתָּה אוֹ יַעַבְדֵנִי, אוֹ צָרִיךְ הוּא לְבַקֵּשׁ **עֵצָה וּגְבוּרָה לַמִּלְחָמָה**:
 
 
 **I said** (until now), “It is but words of the lips, that he speaks (lit., in his mouth), saying, ‘I will not serve the king of Assyria.’ And when he sees that I will march against him with an army, he will recant. Now I have marched. From now on, either he will serve me, or he will need to seek counsel and might for war.”
@@ -19980,7 +19980,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:7:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:7:1)
 
 
-**אֲשֶׁר הֵסִיר חִזְקִיָּה אֶת בָּמֹתָיו.** בִּעֵר אֶת כָּל בָּתֵּי עֲבוֹדָה זָרָה וּמִזְבְּחוֹת וּבָמוֹת, וְהִזְקִיק אֶת כָּל יְהוּדָה לְהִשְׁתַּחֲווֹת לִפְנֵי מִזְבֵּחַ אֶחָד:
+**אֲשֶׁר הֵסִיר חִזְקִיָּהוּ אֶת בָּמֹתָיו.** בִּעֵר אֶת כָּל בָּתֵּי עֲבוֹדָה זָרָה וּמִזְבְּחוֹת וּבָמוֹת, וְהִזְקִיק אֶת כָּל יְהוּדָה לְהִשְׁתַּחֲווֹת לִפְנֵי מִזְבֵּחַ אֶחָד:
 
 
 **Whose high places...has removed** He abolished all the pagan temples and the altars and the high places, and has coerced all Judah to prostrate themselves before one altar.
@@ -20130,7 +20130,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:14:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:14:1)
 
 
-**יַשִּׁיא.** יַתְעֶה:
+**יַשִּׁא.** יַתְעֶה:
 
 
 **deceive** (יַשִּׁיא) mislead.
@@ -20144,7 +20144,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:16:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/36:16:1)
 
 
-**עֲשׂוּ אִתִּי בְרָכָה. צְאוּ אֵלַי** לְשָׁלוֹם וּבָרְכוּנִי, וְהָבִיאוּ אֵלַי תְּשׁוּרַת שָׁלוֹם:
+**עֲשׂוּ אִתִּי בְרָכָה.** צְאוּ אֵלַי לְשָׁלוֹם וּבָרְכוּנִי, וְהָבִיאוּ אֵלַי תְּשׁוּרַת שָׁלוֹם:
 
 
 **Make peace with me** (בְרָכָה, lit., a blessing.) Come out to me for peace and greet me and bring me a gift of peace.
@@ -21533,7 +21533,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:4:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:4:1)
 
 
-**כָּל גֶּיא יִנָּשֵׂא** וְהָ**הָר יִשְׁפָּל**, הֲרֵי דֶּרֶךְ חֲלָקָה וְשָׁוָה וְנוֹחָה:
+**כָּל גֶּיא יִנָּשֵׂא** וְהָהָר יִשְׁפָּל, הֲרֵי דֶּרֶךְ חֲלָקָה וְשָׁוָה וְנוֹחָה:
 
 
 **Every valley shall be raised** and the mountain shall be lowered, thus resulting in a smooth, even, and easily traversed road.
@@ -21785,7 +21785,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:13:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:13:2)
 
 
-**וְאִישׁ עֲצָתוֹ יוֹדִיעֶנּוּ.** רוּחוֹ, כֵּן תִּרְגֵּם יוֹנָתָן. וּלְפִי מַשְׁמָעוֹ: **וְאִישׁ עֲצָתוֹ** מוּסָב לְרֹאשׁ הַמִּקְרָא **מִי תִכֵּן אֶת רוּחוֹ**, וּמִי אִישׁ עֲצָתוֹ אֲשֶׁר יוֹדִיעֶנּוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא עֵצָה?
+**וְאִישׁ עֲצָתוֹ יוֹדִיעֶנּוּ.** רוּחוֹ, כֵּן תִּרְגֵּם יוֹנָתָן. וּלְפִי מַשְׁמָעוֹ: **וְאִישׁ עֲצָתוֹ** מוּסָב לְרֹאשׁ הַמִּקְרָא מִי תִכֵּן אֶת רוּחוֹ, וּמִי אִישׁ עֲצָתוֹ אֲשֶׁר יוֹדִיעֶנּוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא עֵצָה?
 
 
 **and His adviser who informs Him** [and the one with whom He takes counsel He informs] of His spirit. So did Jonathan render it. [Who meted out the spirit? The Lord, and the one with whom He takes counsel He informs him, i.e., the righteous in whom God confides, He informs of His plans for the future.] But, according to its context, וְאִישׁ עֲצָתוֹ refers back to the beginning of the verse. Who meted out His spirit and who is His adviser who informs the Holy One, blessed be He, of counsel?
@@ -21893,7 +21893,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:16:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/40:16:2)
 
 
-**וְחַיָּתוֹ.** שֶׁל לְבָנוֹן, **אֵין דֵּי עוֹלָה**. דָּבָר אַחֵר: **וּלְבָנוֹן אֵין דֵּי בָּעֵר וגו׳.** לְכַפֵּר עַל עֲוֹן הָאֻמּוֹת:
+**וְחַיָּתוֹ.** שֶׁל לְבָנוֹן, **אֵין דֵּי עוֹלָה.** דָּבָר אַחֵר: **וּלְבָנוֹן אֵין דֵּי בָּעֵר וגו׳.** לְכַפֵּר עַל עֲוֹן הָאֻמּוֹת:
 
 
 **and its beasts** (the beasts] of the Lebanonthere is not enough for burnt offerings. Another explanation is: **And the Lebanon etc.** to expiate the iniquity of the heathens.
@@ -22401,7 +22401,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:6:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:6:1)
 
 
-**אִישׁ אֶת רֵעֵהוּ וְגוֹ׳. יֹאמַר חֲזַק** לַמִּלְחָמָה, אוּלַי יַעַמְדוּ לָהֶם אֱלֹהֵיהֶם:
+**אִישׁ אֶת רֵעֵהוּ וְגוֹ׳ יֹאמַר חֲזָק** לַמִּלְחָמָה, אוּלַי יַעַמְדוּ לָהֶם אֱלֹהֵיהֶם:
 
 
 **Each one...his fellow etc.** He shall say, “Strengthen yourself” for war, perhaps their gods will protect them [lit. stand up for them].
@@ -22506,7 +22506,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:8:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:8:1)
 
 
-**וְאַתָּה יִשְׂרָאֵל עַבְדִּי**, וְעָלַי יֵשׁ לַעֲזוֹר לְךָ. סוֹף הַמִּקְרָא **אַל תִּירָא כִּי אִתְּךָ אֲנִי**. כָּךְ נִרְאֶה לִי חִבּוּר הָעִנְיָן לְפִי פְּשׁוּטוֹ. וּמִדְרַשׁ אַגָּדָה בִּבְרֵאשִׁית רַבָּה (בראשית רבה מד ז) דּוֹרֵשׁ כָּל הָעִנְיָן בְּמַלְכִּי צֶדֶק וְאַבְרָהָם:
+**וְאַתָּה יִשְׂרָאֵל עַבְדִּי**, וְעָלַי יֵשׁ לַעֲזוֹר לְךָ. סוֹף הַמִּקְרָא **אַל תִּירָא כִּי אִתְּךָ אֲנִי.** כָּךְ נִרְאֶה לִי חִבּוּר הָעִנְיָן לְפִי פְּשׁוּטוֹ. וּמִדְרַשׁ אַגָּדָה בִּבְרֵאשִׁית רַבָּה (בראשית רבה מד ז) דּוֹרֵשׁ כָּל הָעִנְיָן בְּמַלְכִּי צֶדֶק וְאַבְרָהָם:
 
 
 **But you, Israel My servant** and I am obliged to help you. The end of this sentence is (infra 10): “Do not fear.” This appears to me to be the sequence of the section according to its simple meaning. But the Midrash Aggadah in Gen. Rabbah 44:7 expounds the entire section as alluding to Malchizedek and Abraham.
@@ -22517,7 +22517,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:8:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:8:2)
 
 
-**רָאוּ אִיִּים.** אוֹתָהּ מִלְחָמָה **וְיִירָאוּ**. שֵׁם נִתְיָרֵא מֵאַבְרָהָם, פֶּן יֹאמַר לוֹ: הֶעֱמַדְתָּ רְשָׁעִים אֵלּוּ בָּעוֹלָם, וְאַבְרָהָם נִתְיָרֵא מִשֵּׁם, לְפִי שֶׁהָרַג אֶת בְּנֵי עֵילָם שֶׁהֵם מִשֵּׁם:
+**רָאוּ אִיִּים.** אוֹתָהּ מִלְחָמָה **וְיִירָאוּ.** שֵׁם נִתְיָרֵא מֵאַבְרָהָם, פֶּן יֹאמַר לוֹ: הֶעֱמַדְתָּ רְשָׁעִים אֵלּוּ בָּעוֹלָם, וְאַבְרָהָם נִתְיָרֵא מִשֵּׁם, לְפִי שֶׁהָרַג אֶת בְּנֵי עֵילָם שֶׁהֵם מִשֵּׁם:
 
 
 **[5] Islands saw** the war and feared. Shem [Malchizedek] feared Abraham, lest he say to him, You begot these wicked men in the world. And Abraham feared Shem, since he slew his sons, the people of Elam, who was descended from Shem.
@@ -23018,7 +23018,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:25:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:25:2)
 
 
-**מִמִּזְרַח שֶׁמֶשׁ יִקְרָא בִשְׁמִי:** ״כָּל מַמְלְכוֹת הָאָרֶץ נָתַן לִי ה׳ אֱלֹהֵי הַשָּׁמַיִם״ (עזרא א:ב), וְנִרְאֶה שֶׁאֶרֶץ פָּרַס בְּמִזְרָחִית צְפוֹנִית הִיא לְאֶרֶץ יִשְׂרָאֵל. דָּבָר אַחֵר: **הַעִירוֹתִי מִצָּפוֹן** אֶת נְבוּכַדְנֶצַּר לְהַחֲרִיב אֶת עִירִי **וַיַּאת, וְכוֹרֶשׁ** הַעִירוֹתִי **מִמִּזְרָח** שֶׁ**יִּקְרָא בִשְׁמִי** לִבְנוֹת אֶת עִירִי, שֶׁמַּלְכוּת פָּרַס מִמִּזְרָח אֶרֶץ יִשְׂרָאֵל הִיא, שֶׁנֶּאֱמַר ״רָאִיתִי אֶת הָאַיִל וְגוֹ׳״ (דניאל ח:ד). וְיוֹנָתָן תִּרְגֵּם: ״אַיְיתִיתִי בְּגַלָּאִי מֶלֶךְ דְּתַקִּיף מֵרוּחַ צְפוֹנָא וְיֵיתֵי כְּמֵפַּק שִׁמְשָׁא בִּגְבוּרְתֵּיהּ מִמְּדִינְתָא, אַגְבְּרִינֵיהּ בִּשְׁמִי״:
+**מִמִּזְרַח שֶׁמֶשׁ יִקְרָא בִשְׁמִי:** ״כָּל מַמְלְכוֹת הָאָרֶץ נָתַן לִי ה׳ אֱלֹהֵי הַשָּׁמַיִם״ (עזרא א:ב), וְנִרְאֶה שֶׁאֶרֶץ פָּרַס בְּמִזְרָחִית צְפוֹנִית הִיא לְאֶרֶץ יִשְׂרָאֵל. דָּבָר אַחֵר: **הַעִירוֹתִי מִצָּפוֹן** אֶת נְבוּכַדְנֶצַּר לְהַחֲרִיב אֶת עִירִי **וַיַּאת**, וְכוֹרֶשׁ הַעִירוֹתִי **מִמִּזְרַח** שֶׁ**יִּקְרָא בִשְׁמִי** לִבְנוֹת אֶת עִירִי, שֶׁמַּלְכוּת פָּרַס מִמִּזְרָח אֶרֶץ יִשְׂרָאֵל הִיא, שֶׁנֶּאֱמַר ״רָאִיתִי אֶת הָאַיִל וְגוֹ׳״ (דניאל ח:ד). וְיוֹנָתָן תִּרְגֵּם: ״אַיְיתִיתִי בְּגַלָּאִי מֶלֶךְ דְּתַקִּיף מֵרוּחַ צְפוֹנָא וְיֵיתֵי כְּמֵפַּק שִׁמְשָׁא בִּגְבוּרְתֵּיהּ מִמְּדִינְתָא, אַגְבְּרִינֵיהּ בִּשְׁמִי״:
 
 
 **from the rising of the sun he shall call in My name** (Ezra 1:2) “All the kingdoms of the earth has the Lord God of the heavens given me.” And it appears that Persia is northeast of Eretz Israel. Another explanation is: I aroused Nebuchadnezzar from the north to destroy My city, and he came, and I aroused Cyrus from the east, that he call in My name to build My city, for the kingdom of Persia is east of Eretz Israel, as it is stated (Dan. 8:4): “I saw the ram butting etc.” [This verse in Daniel proves it. “I saw the ram butting to the west and to the north and to the south.” We deduce that he came from the east.] Jonathan paraphrases: I brought speedily a king, strong as the north wind, and he will come as the sun comes out with its might from the east; I will strengthen him with My name.
@@ -23151,7 +23151,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:29:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:29:1)
 
 
-**הֵן כֻּלָּם אָוֶן.** יֵשׁ לָכֶם לָדַעַת שֶׁכָּל נְבִיאֵי מַכְחִישֵׁי תּוֹרָה אָוֶן, וְ**אֶפֶס** כָּל **מַעֲשֵׂיהֶם נִסְכֵּיהֶם**:
+**הֵן כֻּלָּם אָוֶן.** יֵשׁ לָכֶם לָדַעַת שֶׁכָּל נְבִיאֵי מַכְחִישֵׁי תּוֹרָה אָוֶן, וְ**אֶפֶס** כָּל **מַעֲשֵׂיהֶם**:
 
 
 **Behold them all,...naught** You should know that, as for the prophets of those who deny the Torah ([mss.:] pagan prophets;) ([other mss.:] prophets of Baal), all their deeds are naught and of no substance.
@@ -23162,7 +23162,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:29:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/41:29:2)
 
 
-דְּמוּת מַסֵּכוֹתָם, כְּמוֹ ״הַפֶּסֶל נָסַךְ חָרָשׁ״ (ישעיהו מ:יט). וְיוֹנָתָן תִּרְגֵּם בְּעִנְיָן אַחֵר. **רִאשׁוֹן לְצִיּוֹן וְגוֹ׳** – ״פִּתְגָמֵי נֶחָמָתָא דְּאִתְנַבִּיאוּ נְבִיָּיא מִלְּקַדְמִין עַל צִיּוֹן הָא אָתוֹ״. וּלְפִי הַתַּרְגּוּם כָּל הָעִנְיָן מְדַבֵּר מִמֶּלֶךְ הַמָּשִׁיחַ וּבַגְּאֻלָּה אַחֲרוֹנָה, אֲבָל אֲנִי רוֹאֶה נְבוּאָה שֶׁנִּתְנַבֵּא יְשַׁעְיָה עַל כּוֹרֶשׁ, כֻּלָּם בִּלְשׁוֹן הַסִּגְנוֹן שֶׁל פָּרָשָׁה זוֹ: ״אֲנִי ה׳ הֲעִירוֹתִיהוּ בְצֶדֶק״ (ישעיהו מה:יג), ״קוֹרֵא מִמִּזְרָח עַיִט״ (ישעיהו מו:יא), ״הָאוֹתִיּוֹת שְׁאָלוּנִי״ (ישעיהו מה:יא), ״מַגִּיד מֵרֵאשִׁית אַחֲרִית״ (ישעיהו מו:י), כֻּלָּהּ נוֹטָה אַחַר עִנְיַן פָּרָשָׁה זוֹ:
+**נִסְכֵּיהֶם.** דְּמוּת מַסֵּכוֹתָם, כְּמוֹ ״הַפֶּסֶל נָסַךְ חָרָשׁ״ (ישעיהו מ:יט). וְיוֹנָתָן תִּרְגֵּם בְּעִנְיָן אַחֵר. **רִאשׁוֹן לְצִיּוֹן וְגוֹ׳** – ״פִּתְגָמֵי נֶחָמָתָא דְּאִתְנַבִּיאוּ נְבִיָּיא מִלְּקַדְמִין עַל צִיּוֹן הָא אָתוֹ״. וּלְפִי הַתַּרְגּוּם כָּל הָעִנְיָן מְדַבֵּר מִמֶּלֶךְ הַמָּשִׁיחַ וּבַגְּאֻלָּה אַחֲרוֹנָה, אֲבָל אֲנִי רוֹאֶה נְבוּאָה שֶׁנִּתְנַבֵּא יְשַׁעְיָה עַל כּוֹרֶשׁ, כֻּלָּם בִּלְשׁוֹן הַסִּגְנוֹן שֶׁל פָּרָשָׁה זוֹ: ״אֲנִי ה׳ הֲעִירוֹתִיהוּ בְצֶדֶק״ (ישעיהו מה:יג), ״קוֹרֵא מִמִּזְרָח עַיִט״ (ישעיהו מו:יא), ״הָאוֹתִיּוֹת שְׁאָלוּנִי״ (ישעיהו מה:יא), ״מַגִּיד מֵרֵאשִׁית אַחֲרִית״ (ישעיהו מו:י), כֻּלָּהּ נוֹטָה אַחַר עִנְיַן פָּרָשָׁה זוֹ:
 
 
 **their molten images** Heb. נִסְכֵּיהֶם. Comp. (supra 40:19) “The graven image the craftsman melted (נָסַךְ).” Jonathan renders this section differently: [27] **The first one to Zion etc.** The words of consolation that the prophets prophesied concerning Zion, from before, behold they have come. And according to the Targum, the entire section speaks of the King Messiah and of the last redemption, but I see that the prophecy that Isaiah prophesied concerning Cyrus is all in the same language as this section. Comp. (infra 45:13) “I aroused him with righteousness”; (Infra 46:11) “Calling from the east a bird of prey”; (infra 45:11) “The signs ask Me;” (infra 46:10) “Who tells from the beginning the end.” All of this resembles the topic of this section.
@@ -23564,7 +23564,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:14:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:14:4)
 
 
-**וְאֶשְׁאַף.** וְאֶתְאַוֶּה לְהַשְׁמִיד הַכֹּל **יַחַד**, כָּל אוֹיְבַי:
+**וְאֶשְׁאַף.** וְאֶתְאַוֶּה לְהַשְׁמִיד הַכֹּל **יָחַד**, כָּל אוֹיְבַי:
 
 
 **and destroy [them] together** And I will long to destroy everyone together, all My adversaries.
@@ -23689,7 +23689,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:20:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:20:2)
 
 
-**פָּקוֹחַ אָזְנַיִם.** אֲנִי עָסוּק לִפְקוֹחַ אָזְנֵיכֶם עַל יְדֵי נְבִיאַי, **וְלֹא יִשְׁמַע** אִישׁ מִכֶּם אֶת דְּבָרַי, וּלְשׁוֹן הוֹוֶה הוּא:
+**פָּקוֹחַ אָזְנַיִם.** אֲנִי עָסוּק לִפְקוֹחַ אָזְנֵיכֶם עַל יְדֵי נְבִיאַי, **וְלֹא יִשְׁמָע** אִישׁ מִכֶּם אֶת דְּבָרַי, וּלְשׁוֹן הוֹוֶה הוּא:
 
 
 **to open the ears** I am busy opening your ears through My prophets, but none of you listens to My words. This is a present tense.
@@ -23764,7 +23764,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:23:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/42:23:2)
 
 
-**לְאָחוֹר. יַקְשִׁיב וְיִשְׁמַע** דָּבָר שֶׁיַּעֲמוֹד לוֹ בָּאַחֲרוֹנָה, וְכֵן תִּרְגֵּם יוֹנָתָן לְאָחוֹר: ״לְסוֹפָא״, וְכֵן כָּל ׳לְאָחוֹר׳ שֶׁבַּמִּקְרָא: עָתִיד לִהְיוֹת הוּא:
+**לְאָחוֹר. יַקְשִׁב וְיִשְׁמַע** דָּבָר שֶׁיַּעֲמוֹד לוֹ בָּאַחֲרוֹנָה, וְכֵן תִּרְגֵּם יוֹנָתָן לְאָחוֹר: ״לְסוֹפָא״, וְכֵן כָּל ׳לְאָחוֹר׳ שֶׁבַּמִּקְרָא: עָתִיד לִהְיוֹת הוּא:
 
 
 **for the future** Who will hearken and hear something that will stand him in good stead at the end? Jonathan, too, renders: לְסוֹפָא, at the end, and likewise, every לְאָחוֹר in Scripture refers to something that is destined to be.
@@ -23842,7 +23842,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:1:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:1:1)
 
 
-**וְעַתָּה.** אַף כָּל זֹאת **כֹּה אָמַר ה׳... אַל תִּירָא**:
+**וְעַתָּה.** אַף כָּל זֹאת **כֹּה אָמַר ה׳… אַל תִּירָא**:
 
 
 **And now** despite all this, so said the Lord, “...do not fear.”
@@ -23942,7 +23942,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:6:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:6:2)
 
 
-**וְלַתֵּימָן**, שֶׁהִיא רוּחַ חֲזָקָה – **אַל תִּכְלָאִי** מִלְּנַשֵּׁב בְּחָזְקָה לְהָבִיא גָּלֻיּוֹתַי. וְכֵן (שיר השירים ד:טז) ״עוּרִי צָפוֹן וּבֹאִי תֵימָן״, מִתּוֹךְ שֶׁהָרוּחַ צְפוֹנִית חַלָּשָׁה צְרִיכָה חִזּוּק, לְכָךְ כָּתוּב ׳עוּרִי׳, ׳תֵּנִי׳. אֲבָל דְּרוֹמִית שֶׁאֵינָהּ צְרִיכָה חִזּוּק (גיטין לא ב), כָּתוּב ׳בּוֹאִי׳ כְּמוֹת שֶׁהִיא, וְכֵן ׳אַל תִּכְלָאִי׳:
+**וּלְתֵימָן**, שֶׁהִיא רוּחַ חֲזָקָה – **אַל תִּכְלָאִי** מִלְּנַשֵּׁב בְּחָזְקָה לְהָבִיא גָּלֻיּוֹתַי. וְכֵן (שיר השירים ד:טז) ״עוּרִי צָפוֹן וּבֹאִי תֵימָן״, מִתּוֹךְ שֶׁהָרוּחַ צְפוֹנִית חַלָּשָׁה צְרִיכָה חִזּוּק, לְכָךְ כָּתוּב ׳עוּרִי׳, ׳תֵּנִי׳. אֲבָל דְּרוֹמִית שֶׁאֵינָהּ צְרִיכָה חִזּוּק (גיטין לא ב), כָּתוּב ׳בּוֹאִי׳ כְּמוֹת שֶׁהִיא, וְכֵן ׳אַל תִּכְלָאִי׳:
 
 
 **and to the south** which is a strong wind, “Do not refrain from blowing strongly to bring My exiles.” Similarly (Song 4: 16), “Awaken, O north wind, and come, O south wind.” Since the north wind is weak, it needs strengthening. Therefore, it is written, “Awaken,” “Give.” But concerning the south wind which does not need straightening, it is written, “Come,” as it is, and so, “Do not refrain.”
@@ -24056,7 +24056,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:12:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/43:12:2)
 
 
-**וְהוֹשַׁעְתִּי.** לְקַיֵּם דְּבָרִי בְּעֵת רָץ:
+**וְהוֹשַׁעְתִּי.** לְקַיֵּם דְּבָרִי בְּעֵת קֵץ:
 
 
 **and I saved** to fulfill the word at the time [designated for its] end.
@@ -25308,7 +25308,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:11:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:11:1)
 
 
-**הָאֹתִיּוֹת שְׁאָלוּנִי וגו׳.** ה״א נְקוּדָה קָמַץ, לָמַדְתָּ שֶׁאֵינָהּ תְּמִיהָה. וְכֵן פֵּרְשׁוּ: אִם בָּאתֶם לִשְׁאוֹל לִי, אַתֶּם הַנְּבִיאִים, שְׁאָלוּנִי עַל אוֹתוֹת שָׁמַיִם וּמוֹפְתִים אֲשֶׁר אַתֶּם רוֹאִים נוֹלָדִים בָּאָרֶץ, עֲלֵיהֶם הֱיוּ שׁוֹאֲלִים אוֹתִי מַה הֵם, אֲבָל **עַל בָּנַי וְעַל פֹּעַל יָדַי** יְשָׁרִים, שֶׁבִּשְׁבִילָם יָצַרְתִּי אֶת הַכֹּל, אַתֶּם בָּאִים לְצַוּוֹתִי וְלִקְרֹא לְפָנַי תִּגָּר?
+**הָאֹתִיּוֹת שְׁאָלוּנִי וגו׳.** ה״א נְקוּדָה קָמַץ, לָמַדְתָּ שֶׁאֵינָהּ תְּמִיהָה. וְכֵן פֵּירוּשׁוֹ: אִם בָּאתֶם לִשְׁאוֹל לִי, אַתֶּם הַנְּבִיאִים, שְׁאָלוּנִי עַל אוֹתוֹת שָׁמַיִם וּמוֹפְתִים אֲשֶׁר אַתֶּם רוֹאִים נוֹלָדִים בָּאָרֶץ, עֲלֵיהֶם הֱיוּ שׁוֹאֲלִים אוֹתִי מַה הֵם, אֲבָל **עַל בָּנַי וְעַל פֹּעַל יָדַי** יְשָׁרִים, שֶׁבִּשְׁבִילָם יָצַרְתִּי אֶת הַכֹּל, אַתֶּם בָּאִים לְצַוּוֹתִי וְלִקְרֹא לְפָנַי תִּגָּר?
 
 
 **Ask Me about the signs etc.** Heb. הָאוֹתִיוֹת. The ‘heh’ is voweled with a ‘kamatz.’ This indicates that it is not the interrogative, but this is its explanation: If you have come to ask Me, you and the prophets, ask Me about the signs of the heavens and the wonders that you see coming about on the earth; about them you may ask Me, what they are, but about My children and about the work of My hands, Israel, for whose sake I formed everything, shall you come to command Me and to complain before Me?
@@ -25405,7 +25405,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:15:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:15:1)
 
 
-**אָכֵן אַתָּה אֵל מִסְתַּתֵּר** וְכֵן יֹאמְרוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא: אָכֵן הֲבִינוֹתָנוּ, כִּי לִגְבּוֹת חוֹבוֹתֵיהֶן שֶׁל עַמְּךָ אַתָּה מִסְתַּתֵּר מִלְּהַרְאוֹת נִצְחוֹנְךָ, כִּבְיָכוֹל אֵין בְּךָ יְכֹלֶת, וּבְהִתְעוֹרֵר רַחֲמֶיךָ אַתָּה **אֱלֹהֵי יִשְׂרָאֵל מוֹשִׁיעַ**. כָּךְ מְפוֹרָשׁ בַּמְּכִילְתָּא (מכילתא בשלח ויהי א):
+**אָכֵן אַתָּה אֵל מִסְתַּתֵּר** וְכֵן יֹאמְרוּ לְהַקָּדוֹשׁ בָּרוּךְ הוּא: אָכֵן הֲבִינוֹתָנוּ, כִּי לִגְבּוֹת חוֹבוֹתֵיהֶן שֶׁל עַמְּךָ אַתָּה מִסְתַּתֵּר מִלְּהַרְאוֹת נִצְחוֹנְךָ, כִּבְיָכוֹל אֵין בְּךָ יְכֹלֶת, וּבְהִתְעוֹרֵר רַחֲמֶיךָ אַתָּה **אֱלֹהֵי יִשְׂרָאֵל מוֹשִׁיעַ.** כָּךְ מְפוֹרָשׁ בַּמְּכִילְתָּא (מכילתא בשלח ויהי א):
 
 
 **Indeed, You are a God Who conceals Himself** And so they shall say to the Holy One, blessed be He, “Indeed, You have given us to understand (we understand [Mss. and K’li Paz]) that to collect the debts of Your people, You conceal yourself from showing Your victory. So to speak, You have not the ability, and when Your mercy is aroused, You are the God of Israel, the Savior.” So it is explained in Mechilta (Ex. 14:4).
@@ -25561,7 +25561,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:24:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/45:24:1)
 
 
-**אַךְ בַּה׳ לִי אָמַר.** הַמִּקְרָא זֶה מְסֹרָס, וְכֵן פִּתְרוֹנוֹ: **אַךְ לִי בַּה׳ אָמַר צְדָקוֹת וָעֹז**. אַף עַל פִּי שֶׁכָּל הַגּוֹיִם יִשְׁתַּחֲווּ לְפָנָיו, אַךְ לִי לְבַדִּי, כְּנֶסֶת יִשְׂרָאֵל, בַּה׳ הֻבְטַח לִי צְדָקוֹת וָעֹז, וְלֹא יָבוֹאוּ מַכְחִישֵׁי תּוֹרָה לְחַלֵּל כְּבוֹדִי:
+**אַךְ בַּה׳ לִי אָמַר.** הַמִּקְרָא זֶה מְסֹרָס, וְכֵן פִּתְרוֹנוֹ: **אַךְ לִי בַּה׳ אָמַר צְדָקוֹת וָעֹז.** אַף עַל פִּי שֶׁכָּל הַגּוֹיִם יִשְׁתַּחֲווּ לְפָנָיו, אַךְ לִי לְבַדִּי, כְּנֶסֶת יִשְׂרָאֵל, בַּה׳ הֻבְטַח לִי צְדָקוֹת וָעֹז, וְלֹא יָבוֹאוּ מַכְחִישֵׁי תּוֹרָה לְחַלֵּל כְּבוֹדִי:
 
 
 **But to me did He say by the Lord** Heb. אַךְ בַה' לִי אָמַר [lit. but by the Lord to me He said]. This verse is inverted, and thus is its interpretation: But to me did He say by the Lord righteousness and strength. Although all the nations shall prostrate themselves before Him [correct reading according to Warsaw edition, K’li Paz, and mss.], but to me alone, the congregation of Israel, has been promised by the Lord righteousness and strength, and other nations shall not be included in my glory.
@@ -26103,7 +26103,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/47:9:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/47:9:5)
 
 
-**חֲבָרָיִךְ.** לְשׁוֹן כְּשָׁפִים, כְּמוֹ ״וְחֹבֵר חָבֶר״ (דברים יח:יא):
+**חֲבָרַיִךְ.** לְשׁוֹן כְּשָׁפִים, כְּמוֹ ״וְחֹבֵר חָבֶר״ (דברים יח:יא):
 
 
 **your charms** Heb. חֲבָרַיִךְ. An expression of sorcery. Comp. (Deut. 18:11) “And a charmer (וְחֹבֵר חָבֶר).”
@@ -26345,7 +26345,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:4:1)
 
 
-**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳**. **מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
+**מִדַּעְתִּי כִּי קָשֶׁה אָתָּה.** מֵאֲשֶׁר יָדַעְתִּי אוֹתְךָ כִּי קָשֶׁה אַתָּה, וְאִם יָבֹא הַנֵּס וְלֹא הִגַּדְתִּיו תְּחִלָּה, **תֹּאמַר: ״עָצְבִּי** עֲשָׂאָם״, וְלֹא מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא הֵם. לְפִיכָךְ **אַגִּיד לְךָ מֵאָז בְּטֶרֶם תָּבֹא וְגוֹ׳.** **מִדַּעְתִּי** – מֵ״ם זוֹ מְשַׁמֶּשֶׁת נְתִינַת טַעַם, כְּמוֹ ׳לְפִי שֶׁיָּדַעְתִּי׳. וְדֻגְמָתוֹ: ״כִּי מֵאַהֲבַת ה׳ אֶתְכֶם וּמִשָּׁמְרוֹ אֶת הַשְּׁבוּעָה״ (דברים ז:ח):
 
 
 **Because of My knowledge that you are obstinate.** Heb. מִדַּעְתִּי. Because I knew you, that you are obstinate, and if the miracle would come and I had not told of it before, you would say, “My idol performed them, and they were not from the Holy One, blessed be He.” Therefore, I told you from then; when it had not yet come to pass etc. מִדַּעְתִּי [although usually translated ‘from My knowledge,’ in this case,] ; the ‘mem’ denotes the giving of a reason, like ‘Because I knew.’ A similar form [is found in Deut. 7:8:], “For, because of the Lord’s love (מֵאַהֲבַת) for you, and because of His observing (וּמִשָּׁמְרוֹ) the oath.”
@@ -26514,7 +26514,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:10:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:10:2)
 
 
-**בְּחַרְתִּיךָ.** בָּחַרְתִּי לְךָ **כּוּר עֹנִי**, כְּנֶגֶד אוֹר. ׳כּוּר׳ הוּא כְּלִי שֶׁמַּתִּיכִין בּוֹ כֶּסֶף וְזָהָב:
+**בְּחַרְתִּיךָ.** בָּחַרְתִּי לְךָ **כּוּר עֹנִי**, כְּנֶגֶד אוּר. ׳כּוּר׳ הוּא כְּלִי שֶׁמַּתִּיכִין בּוֹ כֶּסֶף וְזָהָב:
 
 
 **I have chosen for you** Heb. בְּחַרְתִּיךָ. I have chosen for you the crucible of poverty as opposed to the crucible of fire. A crucible (כּוּר) is a vessel in which they melt silver and gold.
@@ -26589,7 +26589,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:14:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:14:1)
 
 
-**ה׳ אֲהֵבוֹ.** לָזֶה שֶׁ**יַּעֲשֶׂה חֶפְצוֹ** שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא (.b)בְּבָבֶל</b>:
+**ה׳ אֲהֵבוֹ.** לָזֶה שֶׁ**יַּעֲשֶׂה חֶפְצוֹ** שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא **בְּבָבֶל**:
 
 
 **The Lord loves him** He who will perform the will of the Holy One, blessed be He, upon Babylon.
@@ -26650,7 +26650,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:16:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/48:16:2)
 
 
-**וְעַתָּה ה׳ אֱלֹהִים שְׁלָחַנִי וְרוּחוֹ.** ״אָמַר נָבִיא: וּכְעַן ה׳ אֱלֹהִים שְׁלָחַנִי וּמֵימְרֵיהּ״. עֵרוּבֵי דְבָרִים – מִי שֶׁאָמַר זֶה לֹא אָמַר זֶה. וּמִדְרַשׁ אַגָּדָה רַבִּי תַּנְחוּמָא (תנחומא יתרו כא) פֵּרֵשׁ: **שִׁמְעוּ זֹאת** – תּוֹרַת מֹשֶׁה שֶׁנֶּאֱמַר בָּהּ ״זֹאת הַתּוֹרָה״. **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** – בְּסִינַי, וְהַנָּבִיא אוֹמֵר: **מֵעֵת הֱיוֹתָהּ** לְאוֹתוֹ דָבָר שֶׁהוּא אוֹמֵר **שָׁם אָנִי**. וְלָמַדְנוּ מִכָּאן שֶׁכָּל הַנְּבִיאִים עָמְדוּ בְּסִינַי, וְעַתָּה שְׁלָחַנִי לְהִנָּבֵא אֲלֵיהֶם. וְאַף לָשׁוֹן זֶה יֶשְׁנוֹ עֵרוּבֵי דְבָרִים: **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** אָמְרָה שְׁכִינָה, **מֵעֵת הֱיוֹתָהּ שָׁם אָנִי** אוֹמֵר הַנָּבִיא. וְיֵשׁ לִפְתּוֹר שֶׁלֹּא יְהוּ עֵרוּבֵי דְבָרִים: **קִרְבוּ אֵלַי שִׁמְעוּ זֹאת** שֶׁאֲנִי מִתְנַבֵּא לָכֶם עַל מַפֶּלֶת בָּבֶל וּגְאֻלַּתְכֶם, **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** אוֹתָהּ, **מֵעֵת הֱיוֹתָהּ** שֶׁגָּזַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַהֲבִיאָהּ **שָׁם** הָיִיתִי. לוֹמֵד שֶׁמִּשְּׁעַת הַגְּזֵרָה הַקָּדוֹשׁ בָּרוּךְ הוּא מַעֲמִיד הַנָּבִיא שֶׁעָתִיד לְהִנָּבֵא עַל הַדָּבָר בְּסוֹף פַּמַלְיָא שֶׁל מַעְלָה, וְאַף עַל פִּי שֶׁעֲדַיִן אֵינוֹ נוֹצָר:
+**וְעַתָּה ה׳ אֱלֹהִים שְׁלָחַנִי וְרוּחוֹ.** ״אָמַר נָבִיא: וּכְעַן ה׳ אֱלֹהִים שְׁלָחַנִי וּמֵימְרֵיהּ״. עֵרוּבֵי דְבָרִים – מִי שֶׁאָמַר זֶה לֹא אָמַר זֶה. וּמִדְרַשׁ אַגָּדָה רַבִּי תַּנְחוּמָא (תנחומא יתרו כא) פֵּרֵשׁ: **שִׁמְעוּ זֹאת** – תּוֹרַת מֹשֶׁה שֶׁנֶּאֱמַר בָּהּ ״זֹאת הַתּוֹרָה״. **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** – בְּסִינַי, וְהַנָּבִיא אוֹמֵר: **מֵעֵת הֱיוֹתָהּ** לְאוֹתוֹ דָבָר שֶׁהוּא אוֹמֵר **שָׁם אָנִי.** וְלָמַדְנוּ מִכָּאן שֶׁכָּל הַנְּבִיאִים עָמְדוּ בְּסִינַי, וְעַתָּה שְׁלָחַנִי לְהִנָּבֵא אֲלֵיהֶם. וְאַף לָשׁוֹן זֶה יֶשְׁנוֹ עֵרוּבֵי דְבָרִים: **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** אָמְרָה שְׁכִינָה, **מֵעֵת הֱיוֹתָהּ שָׁם אָנִי** אוֹמֵר הַנָּבִיא. וְיֵשׁ לִפְתּוֹר שֶׁלֹּא יְהוּ עֵרוּבֵי דְבָרִים: **קִרְבוּ אֵלַי שִׁמְעוּ זֹאת** שֶׁאֲנִי מִתְנַבֵּא לָכֶם עַל מַפֶּלֶת בָּבֶל וּגְאֻלַּתְכֶם, **לֹא מֵרֹאשׁ בַּסֵּתֶר דִּבַּרְתִּי** אוֹתָהּ, **מֵעֵת הֱיוֹתָהּ** שֶׁגָּזַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַהֲבִיאָהּ **שָׁם** הָיִיתִי. לוֹמֵד שֶׁמִּשְּׁעַת הַגְּזֵרָה הַקָּדוֹשׁ בָּרוּךְ הוּא מַעֲמִיד הַנָּבִיא שֶׁעָתִיד לְהִנָּבֵא עַל הַדָּבָר בְּסוֹף פַּמַלְיָא שֶׁל מַעְלָה, וְאַף עַל פִּי שֶׁעֲדַיִן אֵינוֹ נוֹצָר:
 
 
 **and now, the Lord God has sent me, and His spirit** [Jonathan paraphrases:] Said the prophet, “And now, the Lord God has sent me, and His word.” This is an intermingling of words. The one who said this did not say that [i.e., the first part of the verse was said by God, and the second part by the prophet]. And the Aggadic Midrash of Rabbi Tanhuma (Yithro 21) explains: Hearken to this—This alludes to Moses’ Torah, referred to as “This is the Torah.” In the beginning, I did not speak in secretat Sinai. And the prophet says, “From the time that thing was that, He says, I was there.” And we learned from here that all the prophets stood at Sinai. And now He sent me to prophesy to them. Even in this version there is an intermingling of words. “In the beginning I did not speak in secret,” was said by the Shechinah. “From the time it was, there was I,” was said by the prophet. It is possible to interpret it so that there should not be intermingling of words [as follows:] Draw near to me, hearken to this what I prophesy to you regarding the downfall of Babylon and your redemption. In the beginning I did not speak that in secret. From the time it was, that the Holy One, blessed be He, decreed to bring it, there I was. This teaches that from the time of the decree, the Holy One, blessed be He, appoints the prophet who is destined to prophesy regarding the matter in the council of the heavenly household, although it has not yet been created.
@@ -27170,7 +27170,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:22:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:22:1)
 
 
-**יָדִי... נִסִּי.** סִימָן לְהָבִיא גָּלִיּוֹת:
+**יָדִי… נִסִּי.** סִימָן לְהָבִיא גָּלִיּוֹת:
 
 
 **My hand...My standard** A signal to bring the exiles.
@@ -27234,7 +27234,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/49:26:1)
 
 
-**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם**. **מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
+**וְהַאֲכַלְתִּי אֶת מוֹנַיִךְ.** הַבַּבְלִיִּים לְחַיַּת הַשָּׂדֶה **אֶת בְּשָׂרָם.** **מוֹנַיִךְ** – לְשׁוֹן ״אַל תּוֹנוּ״ (ויקרא כה:יד), אוֹנָאַת דְּבָרִים, הַמְקַנְתְּרִים אוֹתָךְ בְּגִדּוּפֵיהֶם:
 
 
 **And those who taunt you I will feed** their flesh to the beasts of the field. The word מוֹנַיִךְ is an expression akin to (Lev. 25:14) “You shall not taunt (אַל תּוֹנוּ).” This denotes taunting with words, those who anger you with their revilings.
@@ -27684,7 +27684,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/51:6:5](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/51:6:5)
 
 
-**וִישׁוּעָתִי.** לְעַמִּי לְעוֹלָם תִּהְיֶה. דָּבָר אַחֵר: שָׁמַיִם וָאָרֶץ מַמָּשׁ, וְכֵן פִּתְרוֹנוֹ: **שְׂאוּ עֵינֵיכֶם וְהַבִּיטוּ** אֶל הַשָּׁמַיִם וְאֶל הָאָרֶץ וּרְאוּ כַּמָּה הֵם חֲזָקִים וּבְרִיאִים, וְאַף עַל פִּי כֵן יִבְלוּ, **וְצִדְקָתִי וִישׁוּעָתִי** יִהְיוּ **לְעוֹלָם**. הֲרֵי שֶׁצִּדְקָתִי בְּרִיאָה וַחֲזָקָה יוֹתֵר מֵהֶם:
+**וִישׁוּעָתִי.** לְעַמִּי לְעוֹלָם תִּהְיֶה. דָּבָר אַחֵר: שָׁמַיִם וָאָרֶץ מַמָּשׁ, וְכֵן פִּתְרוֹנוֹ: **שְׂאוּ עֵינֵיכֶם וְהַבִּיטוּ** אֶל הַשָּׁמַיִם וְאֶל הָאָרֶץ וּרְאוּ כַּמָּה הֵם חֲזָקִים וּבְרִיאִים, וְאַף עַל פִּי כֵן יִבְלוּ, **וְצִדְקָתִי וִישׁוּעָתִי** יִהְיוּ **לְעוֹלָם.** הֲרֵי שֶׁצִּדְקָתִי בְּרִיאָה וַחֲזָקָה יוֹתֵר מֵהֶם:
 
 
 **and My salvation** for My people shall be forever. Another explanation is: [It refers] actually [to] the heavens and the earth, and this is its explanation: Raise your eyes and look at the heaven and at the earth, and see how strong and sturdy they are, yet they shall rot away, but My righteousness and My salvation shall be forever. Hence, My righteousness is sturdier and stronger than they.
@@ -28017,7 +28017,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/51:21:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/51:21:1)
 
 
-**וּשְׁכֻרַת וְלֹא מִיָּיִן. שִׁכֻרֶת** מִדָּבָר אַחֵר שֶׁ**לֹּא מִיָּיִן**:
+**וּשְׁכֻרַת וְלֹא מִיָּיִן.** שְׁכֻרַת מִדָּבָר אַחֵר שֶׁ**לֹּא מִיָּיִן**:
 
 
 **and who is drunk but not from wine** Drunk from something else other than wine.
@@ -28270,7 +28270,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/52:11:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/52:11:1)
 
 
-**צְאוּ מִתּוֹכָהּ.** מִתּוֹךְ הַגָּלוּת, כָּל נֶחָמוֹת הָאֵלּוּ הָאַחֲרוֹנוֹת אֵינָן אֶלָּא עַל גָּלוּת הָאַחֲרוֹן:
+**טָמֵא אַל תִּגָּעוּ.** שֶׁקֶץ יִהְיוּ לָכֶם מִלִּגַּע בָּהֶם:
 
 
 **touch no unclean one** They shall be abominable to you to touch them.
@@ -28281,7 +28281,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/52:11:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/52:11:2)
 
 
-**טָמֵא אַל תִּגָּעוּ.** שֶׁקֶץ יִהְיוּ לָכֶם מִלִּגַּע בָּהֶם:
+**צְאוּ מִתּוֹכָהּ.** מִתּוֹךְ הַגָּלוּת, כָּל נֶחָמוֹת הָאֵלּוּ הָאַחֲרוֹנוֹת אֵינָן אֶלָּא עַל גָּלוּת הָאַחֲרוֹן:
 
 
 **get out of its midst** Out of the midst of the exile, for all these last consolations refer only to the last exile.
@@ -28689,7 +28689,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/53:10:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/53:10:1)
 
 
-**וַה' חָפֵץ דַּכְּאוֹ הֶחֱלִי.** הַקָּדוֹשׁ בָּרוּךְ הוּא חָפֵץ לְדַכְּאוֹ וּלְהַחֲזִירוֹ לְמוּטָב, לְפִיכָךְ הֶחֱלִי אוֹתוֹ:
+**וַה׳ חָפֵץ דַּכְּאוֹ הֶחֱלִי.** הַקָּדוֹשׁ בָּרוּךְ הוּא חָפֵץ לְדַכְּאוֹ וּלְהַחֲזִירוֹ לְמוּטָב, לְפִיכָךְ הֶחֱלִי אוֹתוֹ:
 
 
 **And the Lord wished to crush him, He made him ill** The Holy One, blessed be He, wished to crush him and to cause him to repent; therefore, he made him ill.
@@ -28956,7 +28956,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:11:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:11:1)
 
 
-**סֹעֲרָה.** שֶׁלִּבָּהּ סוֹעֵר בְּרוֹבֵי צָרוֹת:
+**סֹעֲרָה.** שֶׁלִּבָּהּ סוֹעֵר בְּרוּבֵּי צָרוֹת:
 
 
 **tempestuous one** whose heart storms with many troubles.
@@ -28992,7 +28992,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:12:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:12:2)
 
 
-**שִׁמְשֹׁתָיִךְ.** יוֹנָתָן תִּרְגֵּם ״אַעָךְ״, וּמְנַחֵם חִבְּרוֹ עִם ״יְשַׁמְּשׁוּנֵהּ״ (דניאל ז:י), וְיֵשׁ פּוֹתְרִין לְשׁוֹן ׳שֶׁמֶשׁ׳ – חַלּוֹנוֹת שֶׁחַמָּה זוֹרַחַת בָּהֶן, וְעוֹשִׂין כְּנֶגְדּוֹ מְחִיצָה בְּמִינֵי זְכוּכִית צְבָעִים לְנוֹי, וּמִדְרַשׁ תְּהִלִּים פּוֹתֵר ״שִׁמְשׁוֹתַיִךְ״ וְ״שֶׁמֶשׁ וּמָגֵן״ (תהלים פד:יב) שִׁנֵּי הַחוֹמָה:
+**שִׁמְשֹׁתַיִךְ.** יוֹנָתָן תִּרְגֵּם ״אַעָךְ״, וּמְנַחֵם חִבְּרוֹ עִם ״יְשַׁמְּשׁוּנֵהּ״ (דניאל ז:י), וְיֵשׁ פּוֹתְרִין לְשׁוֹן ׳שֶׁמֶשׁ׳ – חַלּוֹנוֹת שֶׁחַמָּה זוֹרַחַת בָּהֶן, וְעוֹשִׂין כְּנֶגְדּוֹ מְחִיצָה בְּמִינֵי זְכוּכִית צְבָעִים לְנוֹי, וּמִדְרַשׁ תְּהִלִּים פּוֹתֵר ״שִׁמְשׁוֹתַיִךְ״ וְ״שֶׁמֶשׁ וּמָגֵן״ (תהלים פד:יב) שִׁנֵּי הַחוֹמָה:
 
 
 **your windows** Jonathan renders: your woodwork, and Menahem associated it with (Dan. 7:10): “ministered to Him (יְשַׁמְּשׁוּנֵהּ).” (Menahem, apparently renders: your utensils, i.e., the vessels that serve you.) And some interpret it as an expression of a sun (שֶׁמֶשׁ), windows through which the sun shines, and they make opposite it a barrier of kinds of colored glass for beauty, and Midrash Psalms interprets שִׁמְשׁוֹתַיִךְ as well as שֶׁמֶשׁ וּמָגֵן (Ps. 84:12) as “the pinnacles of the wall.”
@@ -29039,7 +29039,7 @@ Heb. וְנִשְּׁתוּ, an expression like (Lam. 3:47): “The desolation (
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:14:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:14:2)
 
 
-(**רַחֲקִי מֵעֹשֶׁק.** תִּרְחֲקִי מִלַּעֲשׁוֹק בְּנֵי אָדָם כְּדֶרֶךְ שֶׁעוֹשִׂים רְשָׁעִים, שֶׁאוֹסְפִים מָמוֹן מִגָּזֵל, אֲבָל אַתֶּם לֹא תִצְטָרְכוּ לִגְזוֹל, כִּי לֹא תִירְאוּ מִדַּלּוּת וַעֲנִיּוּת, **וּמִמְּחִתָּה כִּי לֹא** תָבֹא וְ**לֹא תִקְרַב אֵלָיִךְ**. אברבנאל.)
+(**רַחֲקִי מֵעֹשֶׁק.** תִּרְחֲקִי מִלַּעֲשׁוֹק בְּנֵי אָדָם כְּדֶרֶךְ שֶׁעוֹשִׂים רְשָׁעִים, שֶׁאוֹסְפִים מָמוֹן מִגָּזֵל, אֲבָל אַתֶּם לֹא תִצְטָרְכוּ לִגְזוֹל, כִּי לֹא תִירְאוּ מִדַּלּוּת וַעֲנִיּוּת, **וּמִמְּחִתָּה כִּי לֹא** תָבֹא וְ**לֹא תִקְרַב אֵלָיִךְ.** אברבנאל.)
 
 
 Printed editions of Rashi contain the following addendum: (**go far away from oppression** You will stay far from oppressing other peoples in the manner the wicked do, that they accumulate money through robbery, but you will not need to rob, for you will not fear poverty or straits, or ruin, for it shall neither come nor shall it approach you. [Abarbanel])
@@ -29050,7 +29050,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:14:3](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/54:14:3)
 
 
-(**בִּצְדָקָה.** שֶׁתַּעֲשֶׂה תִּהְיֶה נְכוֹנָה בִּגְאֻלַּת עוֹלָם, וְתִהְיֶה רְחוֹקָה מֵעֹשֶׁק בְּנֵי אָדָם כִּי לֹא תִירָאִי, אֲפִילּוּ פַּחַד וְיִרְאָה לֹא יִהְיֶה לָךְ מֵהֶם, וְתִהְיֶה רְחוֹקָה מִמְּחִתָּה שֶׁ**לֹּא תִקְרַב אֵלָיִךְ**. איל״ה שלוח״ה.)
+(**בִּצְדָקָה.** שֶׁתַּעֲשֶׂה תִּהְיֶה נְכוֹנָה בִּגְאֻלַּת עוֹלָם, וְתִהְיֶה רְחוֹקָה מֵעֹשֶׁק בְּנֵי אָדָם כִּי לֹא תִירָאִי, אֲפִילּוּ פַּחַד וְיִרְאָה לֹא יִהְיֶה לָךְ מֵהֶם, וְתִהְיֶה רְחוֹקָה מִמְּחִתָּה שֶׁ**לֹּא תִקְרַב אֵלָיִךְ.** איל״ה שלוח״ה.)
 
 
 (**With righteousness** that you will perform, you will be established with an everlasting redemption, and you will be far from people’s oppression for you will not fear; you will not even have terror or fear of them, and you will be far from ruin, for it will not come near you. [Ayalah Sheluchah])
@@ -29471,7 +29471,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/56:9:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/56:9:1)
 
 
-**כֹּל חַיְתוֹ שָׂדָי.** כָּל גֵּרֵי הָאֻמּוֹת, **אֵתָיוּ** וְהִתְקָרְבוּ אֵלַי, וְתֹאכְלוּ אֶת **כָּל חַיְתוֹ בַּיַּעַר**, אֶת גִּבּוֹרֵי הָאֻמּוֹת שֶׁאִמְּצוּ אֶת לִבָּם מִלְּהִתְגַּיֵּר:
+**כֹּל חַיְתוֹ שָׂדָי.** כָּל גֵּרֵי הָאֻמּוֹת, **אֵתָיוּ** וְהִתְקָרְבוּ אֵלַי, וְתֹאכְלוּ אֶת **כָּל חַיְתוֹ בַּיָּעַר**, אֶת גִּבּוֹרֵי הָאֻמּוֹת שֶׁאִמְּצוּ אֶת לִבָּם מִלְּהִתְגַּיֵּר:
 
 
 **All the beasts of the field** All the proselytes of the heathens ([Mss. and K’li Paz:] All the nations) come and draw near to Me, and you shall devour all the beasts in the forest, the mighty of the heathens ([Mss. and K’li Paz:] the mighty of the nations) who hardened their heart and refrained from converting.
@@ -29917,7 +29917,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/57:9:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/57:9:2)
 
 
-**וַתְּשַׁלְּחִי צִירָיִךְ.** שְׁלוּחַיִךְ לְ**מֵרָחוֹק**, לִגְבּוֹת מַס מִמַּלְכֵי הָאֻמּוֹת:
+**וַתְּשַׁלְּחִי צִרַיִךְ.** שְׁלוּחַיִךְ לְ**מֵרָחוֹק**, לִגְבּוֹת מַס מִמַּלְכֵי הָאֻמּוֹת:
 
 
 **and you sent your ambassadors** Your messenger afar to collect tribute from the heathen kings. ([Manuscripts and K’li Paz read:] the kings of the nations.)
@@ -30161,7 +30161,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/57:17:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/57:17:2)
 
 
-**קָצַפְתִּי.** תְּחִלָּה **וְאַכֵּהוּ, הַסְתֵּר** פָּנַי תָּמִיד מִצָּרָתוֹ, **וְאֶקְצֹף**, וְעַל כִּי הוֹלֵךְ **שׁוֹבָב בְּדֶרֶךְ לִבּוֹ**. וְסָרֵס אֶת הַמִּקְרָא וְכֵן פֵּרוּשׁוֹ: **בַּעֲוֺן בִּצְעוֹ וַיֵּלֶךְ שׁוֹבָב בְּדַרְכֵי לִבּוֹ קָצַפְתִּי וְאַכֵּהוּ**:
+**קָצַפְתִּי.** תְּחִלָּה **וְאַכֵּהוּ, הַסְתֵּר** פָּנַי תָּמִיד מִצָּרָתוֹ, **וְאֶקְצֹף**, וְעַל כִּי הוֹלֵךְ **שׁוֹבָב בְּדֶרֶךְ לִבּוֹ.** וְסָרֵס אֶת הַמִּקְרָא וְכֵן פֵּרוּשׁוֹ: **בַּעֲוֺן בִּצְעוֹ וַיֵּלֶךְ שׁוֹבָב בְּדַרְכֵי לִבּוֹ קָצַפְתִּי וְאַכֵּהוּ**:
 
 
 **I became wroth** at the beginning and I smote him, always hiding My face from his distress and I was wroth for he went rebelliously in the way of his heart. Transpose the verse and explain it thus: For the iniquity of his thievery and the fact that he went rebelliously in the way of his heart, I became wroth and smote him.
@@ -30742,7 +30742,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:10:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:10:1)
 
 
-**בָּאַשְׁמַנִּים.** מְנַחֵם פָּתַר לְשׁוֹן ׳מַחֲשַׁכִּים׳, וְרֹב הַפּוֹתְרִים מוֹדִים לוֹ. אֲבָל דּוּנַשׁ פָּתַר בּוֹ לְשׁוֹן ׳שׁוּמָן׳, וְהָאָלֶ״ף נוֹסָף בּוֹ, כְּמוֹ אָלֶ״ף שֶׁבְּ״אַחֲוָתִי״ (איוב יג:יז), וְשֶׁבְּ״אַכְזָב״ (ירמיה טו:יח), וְ״דֶרֶךְ הָאֲתָרִים״ (במדבר כא:א). אַף כָּאן בֵּין הָאַשְׁמַנִּים בֵּין הַחַיִּים הַשְּׁמֵנִים אֲנַחְנוּ **כַּמֵּתִים**. וְיוֹנָתָן תִּרְגֵּם לְשׁוֹן ׳מַסְגֵּר׳: ״אִיתַאֲחַד בְּאַפְנָא כְּמָה דַאֲחִידִין קִבְרַיָּא בְּאַפֵּי מֵיתַיָּא״:
+**בָּאַשְׁמַנִּים.** מְנַחֵם פָּתַר לְשׁוֹן ׳מַחֲשַׁכִּים׳, וְרֹב הַפּוֹתְרִים מוֹדִים לוֹ. אֲבָל דּוּנַשׁ פָּתַר בּוֹ לְשׁוֹן ׳שׁוּמָן׳, וְהָאָלֶ״ף נוֹסָף בּוֹ, כְּמוֹ אָלֶ״ף שֶׁבְּ״אַחֲוָתִי״ (איוב יג:יז), וְשֶׁבְּ״אַכְזָב״ (ירמיה טו:יח), וְ״דֶרֶךְ הָאֲתָרִים״ (במדבר כא:א). אַף כָּאן בֵּין הָאַשְׁמַנִּים בֵּין הַחַיִּים הַשְּׁמֵנִים אֲנַחְנוּ **כַּמֵּתִים.** וְיוֹנָתָן תִּרְגֵּם לְשׁוֹן ׳מַסְגֵּר׳: ״אִיתַאֲחַד בְּאַפְנָא כְּמָה דַאֲחִידִין קִבְרַיָּא בְּאַפֵּי מֵיתַיָּא״:
 
 
 **in dark places** Heb. בָּאַשְׁמַנִּים. Menahem (Machbereth, p. 35) interpreted it as an expression of dark places, and most exegetes concur with him. Dunash, however, (Tesuhvoth Dunash, p. 93) interprets it as an expression of fat (שׁוּמָן), with the ‘alef’ prefixed to it like the ‘alef’ that is in (Job 13:17) אַחְוָתִי, “my narrative,” [derived from חוה]; and that is in (Jer. 15:18) אַכְזָב, “a failure,” (derived from כזב ; and (Num. 21:1) “the way of the spies (הָאֲתָרִים),” [derived from תור]. Here, too, among the שְׁמֵנִים, among the lusty living, we are like dead. And Jonathan rendered it as an expression of locking: It is locked before us as the graves are locked before the dead.
@@ -30781,7 +30781,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:13:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:13:2)
 
 
-**הֹרוֹ וְהֹגוֹ.** לִירוֹת וּלְהוֹצִיא. **הֹרוֹ** לְשׁוֹן ״יָרָה בַיָּם״ (שמות טו:ד). דָּבָר אַחֵר: **הֹרוֹ וְהֹגוֹ** – הָרַב וְהַתַּלְמִיד שֵׁם הַמָּקוֹר (סא"א), **וְהֹגוֹ** כְּמוֹ ״כַּאֲשֶׁר הֹגָה מִן הַמְּסִלָּה״ (שמואל ב כ:יג), ״הָגוֹ סִיגִים מִכָּסֶף״ (משלי כה:ד):
+**הֹרוֹ וְהֹגוֹ.** לִירוֹת וּלְהוֹצִיא. **הֹרוֹ** לְשׁוֹן ״יָרָה בַיָּם״ (שמות טו:ד). דָּבָר אַחֵר: **הֹרוֹ וְהֹגוֹ** – הָרַב וְהַתַּלְמִיד שֵׁם הַמָּקוֹר (סא״א), **וְהֹגוֹ** כְּמוֹ ״כַּאֲשֶׁר הֹגָה מִן הַמְּסִלָּה״ (שמואל ב כ:יג), ״הָגוֹ סִיגִים מִכָּסֶף״ (משלי כה:ד):
 
 
 **sprouting and giving forth** Heb. הֹרוֹ וְהֹגוֹ to shoot and to give forth. הֹרוֹ is an expression of (Ex. 15:4) “He shot (יָרָה) into the sea.” (Another explanation: הֹרוֹ means: the teacher and the disciple, a gerund.) הֹגוֹ is an expression of (II Sam. 20:13) “When he was removed (הֹגָה) from the highway”; (Prov. 25:4) “Take away (הָגוֹ) the dross from the silver.”
@@ -30795,7 +30795,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:14:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:14:1)
 
 
-**וְהֻסַּג אָחוֹר מִשְׁפָּט.** נִקְמָתֵנוּ מֵאוֹיְבֵינוּ, שֶׁהִיא תְּלוּיָה בְּהַקָּדוֹשׁ בָּרוּךְ הוּא, וְצִדְקָתוֹ עוֹמֶדֶת **מֵרָחוֹק**. לָמָּה? **כִּי כָשְׁלָה אֱמֶת** בִּרְחוֹבוֹתֵינוּ, וְכֵיוָן שֶׁהָ**אֱמֶת כָּשְׁלָה** מֵאֶרֶץ, אַף מִשָּׁמַיִם אֵין הַצֶּדֶק וְהַמִּשְׁפָּט בָּאִין:
+**וְהֻסַּג אָחוֹר מִשְׁפָּט.** נִקְמָתֵנוּ מֵאוֹיְבֵינוּ, שֶׁהִיא תְּלוּיָה בְּהַקָּדוֹשׁ בָּרוּךְ הוּא, וְצִדְקָתוֹ עוֹמֶדֶת **מֵרָחוֹק.** לָמָּה? **כִּי כָשְׁלָה אֱמֶת** בִּרְחוֹבוֹתֵינוּ, וְכֵיוָן שֶׁהָ**אֱמֶת כָּשְׁלָה** מֵאֶרֶץ, אַף מִשָּׁמַיִם אֵין הַצֶּדֶק וְהַמִּשְׁפָּט בָּאִין:
 
 
 **And justice has turned away backwards** Our revenge from our enemies, which depends upon the Holy One, blessed be He, and His righteousness stands from afar. Why? For truth has stumbled in our streets, [and since truth has stumbled from the earth, even from heaven righteousness and justice do not come.]
@@ -30867,7 +30867,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:16:4](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/59:16:4)
 
 
-**וְצִדְקָתוֹ... סְמָכָתְהוּ.** הִיא לְהַשִּׂיאוֹ וּלְאַמֵּץ יָדָיו בְּנִקְמָתוֹ, וְאַף עַל פִּי שֶׁאֵין אֲנַחְנוּ הֲגוּנִים לְהוֹשִׁיעַ:
+**וְצִדְקָתוֹ… סְמָכָתְהוּ.** הִיא לְהַשִּׂיאוֹ וּלְאַמֵּץ יָדָיו בְּנִקְמָתוֹ, וְאַף עַל פִּי שֶׁאֵין אֲנַחְנוּ הֲגוּנִים לְהוֹשִׁיעַ:
 
 
 **and His righteousness, that supported Him** to entice Him and to strengthen His hands in His revenge, although we are not worthy of being saved.
@@ -31402,7 +31402,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/61:7:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/61:7:1)
 
 
-**תַּחַת בָּשְׁתְּכֶם.** שֶׁהָיָה **מִשְׁנֶה**, אַף הֵם **כְלִמָּה יָרֹנּוּ** תָּמִיד **חֶלְקָם**. כְּלוֹמַר: **תַּחַת** אֲשֶׁר עַד הֵנָּה תָּמִיד עַמִּי הָיוּ רוֹנְנִים **כְלִמָּה חֶלְקָם**. יֵשׁ רִנָּה שֶׁהוּא אֵבֶל, כְּמוֹ (איכה ב:יט) ״קוּמִי רֹנִּי בַלַּיְלָה״, וּכְמוֹ (מלכים א כב:לו) ״וַתַּעֲבֹר הָרִנָּה״ דְּאַחְאָב:
+**תַּחַת בָּשְׁתְּכֶם.** שֶׁהָיָה **מִשְׁנֶה**, אַף הֵם **כְלִמָּה יָרֹנּוּ** תָּמִיד **חֶלְקָם.** כְּלוֹמַר: **תַּחַת** אֲשֶׁר עַד הֵנָּה תָּמִיד עַמִּי הָיוּ רוֹנְנִים **כְלִמָּה חֶלְקָם.** יֵשׁ רִנָּה שֶׁהוּא אֵבֶל, כְּמוֹ (איכה ב:יט) ״קוּמִי רֹנִּי בַלַּיְלָה״, וּכְמוֹ (מלכים א כב:לו) ״וַתַּעֲבֹר הָרִנָּה״ דְּאַחְאָב:
 
 
 **Instead of your shame** which was twofold, even they would constantly bemoan their disgrace as their lot. That is to say that instead of until now My people were constantly bemoaning disgrace, their lot... There are instances of רִנָּה that is an expression of mourning. Comp. (Lam. 2:19) “Rise, cry (רֹנִּי) at night,” and comp. (I Kings 22:36) “A cry (הָרִנָּה) passed through the camp,” concerning Ahab’s death.
@@ -31427,7 +31427,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/61:8:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/61:8:2)
 
 
-**וְנָתַתִּי פְעֻלָּתָם.** שֶׁל יִשְׂרָאֵל שֶׁתְּהֵא **בֶּאֱמֶת**. אוֹ **וְנָתַתִּי פְעֻלָּתָם** שֶׁפָּעֲלוּ, שָׂכָר שֶׁסָּבְלוּ גִּדּוּפֵי הָעוֹבְדֵי כּוֹכָבִים וּמָזָלוֹת, הַשָּׂרִים וְהַשָּׂרוֹת עַל כְּבוֹדִי **בֶּאֱמֶת**:
+**וְנָתַתִּי פְעֻלָּתָם.** שֶׁל יִשְׂרָאֵל שֶׁתְּהֵא **בֶּאֱמֶת.** אוֹ **וְנָתַתִּי פְעֻלָּתָם** שֶׁפָּעֲלוּ, שָׂכָר שֶׁסָּבְלוּ גִּדּוּפֵי הָעוֹבְדֵי כּוֹכָבִים וּמָזָלוֹת, הַשָּׂרִים וְהַשָּׂרוֹת עַל כְּבוֹדִי **בֶּאֱמֶת**:
 
 
 **and I will give their wage** The wage of Israel, which shall be in truth. Alternatively, I will give the reward for the deeds they performed, for they suffered the derisions of the heathens (the nations [Mss. and K’li Paz]) for My honor in truth.
@@ -32224,7 +32224,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/64:2:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/64:2:2)
 
 
-**יָרַדְתָּ.** לְהַר סִינַי, אָז **מִפָּנֶיךָ הָרִים נָזֹלּוּ**. כָּךְ פֵּרֵשׁ דּוֹנַשׁ בֶּן לַבְרַט:
+**יָרַדְתָּ.** לְהַר סִינַי, אָז **מִפָּנֶיךָ הָרִים נָזֹלּוּ.** כָּךְ פֵּרֵשׁ דּוֹנַשׁ בֶּן לַבְרַט:
 
 
 **You descended** to Mount Sinai, then mountains dripped from before You. In this manner, Dunash son of Labrat explained it.
@@ -32241,7 +32241,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 **וּמֵעוֹלָם לֹא שָׁמְעוּ.** כְּאוֹתָן נוֹרָאוֹת שֶׁנַּעֲשׂוֹת לְאַחַת מִכָּל הָעוֹבְדֵי כּוֹכָבִים וּמַזָּלוֹת לְפָנֵי כֵּן, וְגַם **עַיִן לֹא רָאָתָה אֱלֹהִים** אַחֵר **זוּלָתְךָ** אֲשֶׁר **יַעֲשֶׂה** הָאֱלֹהִים **לִמְחַכֵּה לוֹ.** מַה שֶּׁעָשִׂיתָ אַתָּה לִמְחַכֵּה לְךָ. כָּךְ שָׁמַעְתִּי מֵרַבִּי יוֹסֵי וְהַנָּאַנִי. אֲבָל רַבּוֹתֵינוּ שֶׁאָמְרוּ (ברכות לד א): ״כָּל הַנְּבִיאִים כֻּלָּם לֹא נִתְנַבְּאוּ אֶלָּא לִימוֹת הַמָּשִׁיחַ, אֲבָל לָעוֹלָם הַבָּא עַיִן לֹא רָאָתָה וְגוֹ׳״ – מַשְׁמָעוֹ: **עַיִן** שׁוּם נָבִיא **לֹא רָאָתָה** אֶת אֲשֶׁר יַעֲשֶׂה הַקָּדוֹשׁ בָּרוּךְ הוּא לִמְחַכֵּה לוֹ זוּלָתִי עֵינֶיךָ, אַתָּה אֱלֹהִים:
 
 
-**And whereof no one had ever heard** like those awesome deeds performed for one of all the nations before that, and no eye had ever seen another god besides You, that the god would do for him who hoped for him what You did for him who hoped for You. I heard this from Rabbi Jose, and it pleased me. ([Manuscripts yield:] **And whereof no one had ever heard** like those awesome deeds performed for one of all the nations before that, neither had an eye seen God, besides your eyes, what He would do for one who hoped for Him. Another explanation is: **No eye had seen** that a god besides You should perform miracles for him who hoped for him, as You do for those who hope for You. From Rabbi Joseph I heard this. Our Rabbis, however, who stated (Ber. 34a): “None of the prophets prophesied except regarding the Messianic era, but the World to Come, ‘no eye saw etc.,’” expounded its meaning in the following manner: No prophet’s eye saw what the Holy One, blessed be He, will do for him who hopes for Him except Your eyes, You, O God.
+**And whereof no one had ever heard** like those awesome deeds performed for one of all the nations before that, and no eye had ever seen another god besides You, that the god would do for him who hoped for him what You did for him who hoped for You. I heard this from Rabbi Jose, and it pleased me. ([Manuscripts yield:] **And whereof no one had ever heard** like those awesome deeds performed for one of all the nations before that, neither had an eye seen God, besides your eyes, what He would do for one who hoped for Him. Another explanation is: **No eye had seen** that a god besides You should perform miracles for him who hoped for him, as You do for those who hope for You. From Rabbi Joseph I heard this. Our Rabbis, however, who stated (Ber. 34b): “None of the prophets prophesied except regarding the Messianic era, but the World to Come, ‘no eye saw etc.,’” expounded its meaning in the following manner: No prophet’s eye saw what the Holy One, blessed be He, will do for him who hopes for Him except Your eyes, You, O God.
 
 
 
@@ -32874,7 +32874,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:2:1](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:2:1)
 
 
-**וְאֶת כָּל אֵלֶּה.** הַשָּׁמַיִם וְהָאָרֶץ **יָדִי עָשָׂתָה**, זֹאת אֲשֶׁר צִמְצַמְתִּי שְׁכִינָתִי בְּתוֹכְכֶם בִּהְיוֹתְכֶם נִשְׁמָעִים לִי, לְפִי שֶׁכֵּן דַּרְכִּי לְהַבִּיט **אֶל עָנִי וּנְכֵה רוּחַ וְחָרֵד עַל דְּבָרִי**. אֲבָל עַתָּה אֵין לִי חֵפֶץ בָּכֶם, שֶׁהֲרֵי **שׁוֹחֵט הַשּׁוֹר** הִכָּה אֶת בְּעָלָיו וּגְזָלוֹ מִמֶּנּוּ, לְפִיכָךְ **זוֹבֵחַ הַשֶּׂה** דּוֹמֶה לְפָנַי כְּ**עוֹרֵף** אֶת הַ**כֶּלֶב**, וְהַ**מַּעֲלֶה** אֶת הַ**מִּנְחָה** הֲרֵי הוּא לְפָנַי כְּ**דַם חֲזִיר**, וְהַ**מַּזְכִּיר לְבוֹנָה** מַקְטִיר לְבוֹנָה, כְּמוֹ ״אַזְכָּרָתָהּ״ (ויקרא ה:יב), ״וְהָיְתָה לַלֶּחֶם לְאַזְכָּרָה״ (ויקרא כד:ז):
+**וְאֶת כָּל אֵלֶּה.** הַשָּׁמַיִם וְהָאָרֶץ **יָדִי עָשָׂתָה**, זֹאת אֲשֶׁר צִמְצַמְתִּי שְׁכִינָתִי בְּתוֹכְכֶם בִּהְיוֹתְכֶם נִשְׁמָעִים לִי, לְפִי שֶׁכֵּן דַּרְכִּי לְהַבִּיט **אֶל עָנִי וּנְכֵה רוּחַ וְחָרֵד עַל דְּבָרִי.** אֲבָל עַתָּה אֵין לִי חֵפֶץ בָּכֶם, שֶׁהֲרֵי **שׁוֹחֵט הַשּׁוֹר** הִכָּה אֶת בְּעָלָיו וּגְזָלוֹ מִמֶּנּוּ, לְפִיכָךְ **זוֹבֵחַ הַשֶּׂה** דּוֹמֶה לְפָנַי כְּ**עוֹרֵף** אֶת הַ**כֶּלֶב**, וְהַ**מַּעֲלֶה** אֶת הַ**מִּנְחָה** הֲרֵי הוּא לְפָנַי כְּ**דַם חֲזִיר**, וְהַ**מַּזְכִּיר לְבוֹנָה** מַקְטִיר לְבוֹנָה, כְּמוֹ ״אַזְכָּרָתָהּ״ (ויקרא ה:יב), ״וְהָיְתָה לַלֶּחֶם לְאַזְכָּרָה״ (ויקרא כד:ז):
 
 
 **And all these** The heavens and the earth, and for this reason I confined My Shechinah among you when you obeyed Me, for so is My wont, to look at one poor and of crushed spirit, who hastens to do My bidding. But now, I have no desire for you, for whoever slaughters an ox, has smitten its owner and robbed him of it. Therefore, whoever slaughters a lamb seems to Me as one who beheads a dog, and whoever offers up a meal offering is before Me like swine blood, and מַזְכִּיר, he who burns incense. Comp. (Lev. 5:12) “its memorial part (אַזְכָּרָתָהּ).” Also (ibid. 24:7), “and it shall be for the bread as a memorial (לְאַזְכָּרָה).”
@@ -32899,7 +32899,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:3:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:3:2)
 
 
-**גַּם הֵמָּה בָּחֲרוּ בְדַרְכֵיהֶם.** הֵם חֲפֵצִים בַּדְּרָכִים הַלָּלוּ הָרָעִים, וְ**גַם אֲנִי אֶבְחַר** וְאֶחְפּוֹץ **בְּתַעֲלֻלֵיהֶם**. וְאִם תֹּאמַר מַהוּ **גַּם**? כֵּן דֶּרֶךְ לְשׁוֹן עִבְרִי לוֹמַר שְׁנֵי גַמִּין זֶה אֵצֶל זֶה, כְּמוֹ ״גַּם בָּחוּר גַּם בְּתוּלָה״ (דברים לב:כה), ״גַּם לִי גַּם לָךְ״ (מלכים א ג:כו), ״גַּם אַהֲבָה גַּם שִׂנְאָה״ (קהלת ט:א), ״וְלֹא יָמוּתוּ גַּם הֵם גַּם אַתֶּם״ (במדבר יח:ג). אַף כָּאן – גַּם הֵם בָּחֲרוּ וְ**גַם אֲנִי אֶבְחַר**:
+**גַּם הֵמָּה בָּחֲרוּ בְדַרְכֵיהֶם.** הֵם חֲפֵצִים בַּדְּרָכִים הַלָּלוּ הָרָעִים, וְ**גַם אֲנִי אֶבְחַר** וְאֶחְפּוֹץ **בְּתַעֲלֻלֵיהֶם.** וְאִם תֹּאמַר מַהוּ **גַּם**? כֵּן דֶּרֶךְ לְשׁוֹן עִבְרִי לוֹמַר שְׁנֵי גַמִּין זֶה אֵצֶל זֶה, כְּמוֹ ״גַּם בָּחוּר גַּם בְּתוּלָה״ (דברים לב:כה), ״גַּם לִי גַּם לָךְ״ (מלכים א ג:כו), ״גַּם אַהֲבָה גַּם שִׂנְאָה״ (קהלת ט:א), ״וְלֹא יָמוּתוּ גַּם הֵם גַּם אַתֶּם״ (במדבר יח:ג). אַף כָּאן – גַּם הֵם בָּחֲרוּ וְ**גַם אֲנִי אֶבְחַר**:
 
 
 **they, too, chose their ways** They desire these evil ways, and I, too, will choose and desire their mockeries. Now if you ask the meaning of גַּם, too, so is the style of the Hebrew language to say twice גַּם one next to the other. Comp. (Deut. 32:25) “Both a young man and a virgin (גַּם בָּחוּר גַּם בְּתוּלָה)”; (I Kings 3:26) “neither mine nor yours (גַּם לִי גַּם לָךְ)”; (Ecc. 9:1) “neither love nor hate (גַּם אַהֲבָה גַּם שִׂנְאָה)”; (Num. 18:3) “and neither they nor you shall die (גַּם הֵם גַּם אַתֶּם).” Here, too, both they chose and I will choose.
@@ -33018,7 +33018,7 @@ Printed editions of Rashi contain the following addendum: (**go far away from op
 [https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:7:2](https://torahapp.org/share/book/Rashi%20on%20Isaiah/r/66:7:2)
 
 
-**וְהִמְלִיטָה זָכָר.** כָּל יְצִיאַת דָּבָר בָּלוּעַ קָרוּי דהַמְלָטָהד, **וְהִמְלִיטָה** אישקמוציי״ר בלע״ז:
+**וְהִמְלִיטָה זָכָר.** כָּל יְצִיאַת דָּבָר בָּלוּעַ קָרוּי הַמְלָטָה, **וְהִמְלִיטָה** אישקמוציי״ר בלע״ז:
 
 
 **she has been delivered of a male child** Heb. וְהִמְלִיטָה. Any emerging of an embedded thing is called הַמְלָטָה. And הַמְלָטָה is esmoucer, or eschamocier in O.F., to allow to escape.
@@ -33405,7 +33405,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:1:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:1:1)
 
 
-**וַיְהִי בִּשְׁלֹשִׁים שָׁנָה.** סָתַם הַנָּבִיא דְּבָרָיו, וְלֹא פֵּרֵשׁ שְׁמוֹ מִי הוּא, וְלֹא פֵּרֵשׁ לְמִנְיַן מָה מָנָה. לְפִיכָךְ הִפְסִיקָה רוּחַ הַקֹּדֶשׁ אֶת דְּבָרָיו בִּשְׁנֵי מִקְרָאוֹת הַסְּמוּכִין לָזֶה, לְלַמֵּד מִי הוּא הַנָּבִיא וּלְלַמֵּד לְמִנְיַן מָה מָנָה, שֶׁנֶּאֱמַר **בַּחֲמִשָּׁה לַחֹדֶשׁ הִיא הַשָּׁנָה הַחֲמִישִׁית וְגוֹ׳**. אֵין אֵלֶּה דִּבְרֵי הַנָּבִיא, שֶׁהֲרֵי כְּבָר אָמַר שֶׁ**בַּחֲמִשָּׁה לַחֹדֶשׁ** הָיָה עוֹמֵד. וְעוֹד, שֶׁמִּתְּחִלָּה אָמַר נְבוּאָתוֹ בִּלְשׁוֹן עַצְמוֹ: **וַאֲנִי בְתוֹךְ הַגּוֹלָה וָאֶרְאֶה מַרְאוֹת אֱלֹהִים**, וְכֵן בַּסּוֹף: **וָאֵרֶא וְהִנֵּה רוּחַ סְעָרָה וְגוֹ׳**. וְאֵלּוּ שְׁנֵי מִקְרָאוֹת מַפְסִיקִין דְּבָרָיו, כְּאִלּוּ אַחֵר מְדַבֵּר עָלָיו: **הָיֹה הָיָה דְבַר ה׳ אֶל יְחֶזְקֵאל... וַתְּהִי עָלָיו שָׁם יַד ה׳**:
+**וַיְהִי בִּשְׁלֹשִׁים שָׁנָה.** סָתַם הַנָּבִיא דְּבָרָיו, וְלֹא פֵּרֵשׁ שְׁמוֹ מִי הוּא, וְלֹא פֵּרֵשׁ לְמִנְיַן מָה מָנָה. לְפִיכָךְ הִפְסִיקָה רוּחַ הַקֹּדֶשׁ אֶת דְּבָרָיו בִּשְׁנֵי מִקְרָאוֹת הַסְּמוּכִין לָזֶה, לְלַמֵּד מִי הוּא הַנָּבִיא וּלְלַמֵּד לְמִנְיַן מָה מָנָה, שֶׁנֶּאֱמַר **בַּחֲמִשָּׁה לַחֹדֶשׁ הִיא הַשָּׁנָה הַחֲמִישִׁית וְגוֹ׳.** אֵין אֵלֶּה דִּבְרֵי הַנָּבִיא, שֶׁהֲרֵי כְּבָר אָמַר שֶׁ**בַּחֲמִשָּׁה לַחֹדֶשׁ** הָיָה עוֹמֵד. וְעוֹד, שֶׁמִּתְּחִלָּה אָמַר נְבוּאָתוֹ בִּלְשׁוֹן עַצְמוֹ: **וַאֲנִי בְתוֹךְ הַגּוֹלָה וָאֶרְאֶה מַרְאוֹת אֱלֹהִים**, וְכֵן בַּסּוֹף: **וָאֵרֶא וְהִנֵּה רוּחַ סְעָרָה וְגוֹ׳.** וְאֵלּוּ שְׁנֵי מִקְרָאוֹת מַפְסִיקִין דְּבָרָיו, כְּאִלּוּ אַחֵר מְדַבֵּר עָלָיו: **הָיֹה הָיָה דְבַר ה׳ אֶל יְחֶזְקֵאל… וַתְּהִי עָלָיו שָׁם יַד ה׳**:
 
 
 **Now it came to pass in the thirtieth year** The prophet presented his words obscurely and did not tell his name, who he was; nor did he explain from what date he was counting. Therefore, the holy spirit interrupted his words in the following two verses to teach [us] who the prophet was and to teach [us] from what date he was counting. As it is said: “On the fifth day of the month that is the fifth year, etc.” These are not the words of the prophet, for he already stated that he was standing on the fifth of the month, and furthermore, from the beginning he had stated his prophecy in the first person: “and I was in the midst of the exile”; “and I saw visions of God.” And so at the end: “And I saw, and behold, a storm wind, etc.” Now these [next] two verses interrupted his words, as though someone else was speaking about him: “The word of the Lord was [revealed] to Ezekiel...and the hand of the Lord came upon him there.”
@@ -33635,7 +33635,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:8:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:8:1)
 
 
-**וְיָדִי אָדָם מִתַּחַת כְּנָפֶיהָ׳.** כְּתַרְגּוּמוֹ ״לְמִחְתֵי בְּהוֹן גּוּמְרִין דְּאִישָׁא וְגוֹ׳״ וְכֵן אָנוּ מוֹצְאִים בְּסֵפֶר זֶה ״וַיִּשְׁלַח הַכְּרוּב אֶת יָדוֹ אֶל הָאֵשׁ אֲשֶׁר בֵּינוֹת הַכְּרוּבִים וַיִּשָּׂא וְיִתֵּן אֶל חָפְנֵי לְבֻשׁ הַבַּדִּים״ (יחזקאל י:ז) וְכֵן אַחֲרָיו ״וְיִרְאוּ לַכְּרֻבִים תַּבְנִית יַד אָדָם וְגֵו׳״ (יחזקאל י:ח) יְדֵי אָדָם חוֹתוֹת אֶת הָאֵשׁ וְנוֹתְנוֹת לַכְּרוּב וְהַכְּרוּב לַשָּׁלִיחַ כְּדֵי שֶׁיִּצְטַנְּנוּ הַגֶּחָלִים מִיָּד אֶל יָד לְהָקֵל הַפֻּרְעָנִיּוֹת מֵעַל יִשְׂרָאֵל:
+**וִידֵי אָדָם מִתַּחַת כַּנְפֵיהֶם.** כְּתַרְגּוּמוֹ ״לְמִחְתֵי בְּהוֹן גּוּמְרִין דְּאִישָׁא וְגוֹ׳״ וְכֵן אָנוּ מוֹצְאִים בְּסֵפֶר זֶה ״וַיִּשְׁלַח הַכְּרוּב אֶת יָדוֹ אֶל הָאֵשׁ אֲשֶׁר בֵּינוֹת הַכְּרוּבִים וַיִּשָּׂא וְיִתֵּן אֶל חָפְנֵי לְבֻשׁ הַבַּדִּים״ (יחזקאל י:ז) וְכֵן אַחֲרָיו ״וְיִרְאוּ לַכְּרֻבִים תַּבְנִית יַד אָדָם וְגֵו׳״ (יחזקאל י:ח) יְדֵי אָדָם חוֹתוֹת אֶת הָאֵשׁ וְנוֹתְנוֹת לַכְּרוּב וְהַכְּרוּב לַשָּׁלִיחַ כְּדֵי שֶׁיִּצְטַנְּנוּ הַגֶּחָלִים מִיָּד אֶל יָד לְהָקֵל הַפֻּרְעָנִיּוֹת מֵעַל יִשְׂרָאֵל:
 
 
 **And human hands were beneath their wings** As the Targum paraphrases: to pick up coals of fire with them, etc. Likewise, we find in this Book (10:7): “And the cherub stretched forth his hand, etc. to the fire that was between the cherubim, and he picked it up and gave it to the hands of the one dressed in linen.” And so, [in the verse] after it, “And there appeared to the cherubim the form of a human hand, etc.” The human hands pick up the fire and give it to the cherub, and the cherub [gives it] to the messenger, in order [to allow] the coals to cool off [as they pass] from hand to hand, to mitigate Israel’s punishment.
@@ -33707,7 +33707,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:11:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:11:2)
 
 
-**וּשְׁתַּיִם מְכַסּוֹת.** וּשְׁתֵּי כְנָפַיִם הַנּוֹתָרוֹת מְכַסּוֹת **אֶת גְּוִיּוֹתֵיהֶנָה**:
+**וּשְׁתַּיִם מְכַסּוֹת.** וּשְׁתֵּי כְנָפַיִם הַנּוֹתָרוֹת מְכַסּוֹת **אֵת גְּוִיּוֹתֵיהֶנָה**:
 
 
 **and two covering their bodies** And the two remaining wings would cover their bodies.
@@ -33782,7 +33782,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:14:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:14:2)
 
 
-**כְּמַרְאֵה הַבָּזָק.** דְלָאטַנְצִי״לָא בְּלַעַ״ז וְגוֹוֶן אֵשׁ לָהֶם כְּגוֹוֶן אֵשׁ הַיּוֹצֵא מִבֵּין הַחֲרָסִין (חגיגה יג:) שֶׁמְּזַקְּקִין זָהָב בְּכוּר בְּתוֹכָן, וְהָאֵשׁ שֶׁיּוֹצְאָה מִשָּׁם צְבוּעָה בִּגְוָנִים. (תוספות וְיֵשׁ מְפָרְשִׁים הֶבְזֵק לְשׁוֹן פָּזוּר, כְּפִי שֶׁפֵּרְשׁוּהוּ רַבּוֹתֵינוּ (בראשית רבה נ:א): **כְּמַרְאֵה הַבָּזָק** רַבִּי יְהוּדָה אוֹמֵר בְּשֵׁם רַבִּי סִימוֹן בְּשֵׁם רַבִּי לֵוִי בֶּן פַּרְטָא כָּזֶה שֶׁבּוֹזֵק גֶּפֶת בְּכִירָה, כְּלוֹמַר שֶׁמְּפַזֵּר גֶּפֶת שֶׁהוּא פְּסֹלֶת הַזֵּתִים בְּכִירָה, שֶׁהוּא מִתְלַהֵט בִּמְהֵרָה וּמַעֲלֶה לַהַב וְהַלַּהַב עוֹלֶה וְיוֹרֵד, וְזֶהוּ פֵּרוּשׁ **רָצוֹא וָשׁוֹב**. וְעוֹד יֵשׁ בְּדִבְרֵיהֶם בָּזָק לְשׁוֹן פִּזּוּר (סנהדרין קח:): בָּזַק בְּהוּ עַפְרָא וְהָווּ חַרְבֵּי, כְּלוֹמַר פִּזֵּר; וְכֵן בַּמִּשְׁנָה (ערובין י:יד): בּוֹזְקִין מֶלַח עַל גַּב הַכֶּבֶשׁ בִּשְׁבִיל שֶׁלֹּא יַחְלִיקוּ; וְיֵשׁ מַשְׁמַע בָּזָק כְּמוֹ בָּרָק, וְהוּא לְשׁוֹן חִפּוּשׁ עד כאן תוספות, סא״א):
+**כְּמַרְאֵה הַבָּזָק.** דְלָאטַנְצִי״לָא בְּלַעַ״ז וְגוֹוֶן אֵשׁ לָהֶם כְּגוֹוֶן אֵשׁ הַיּוֹצֵא מִבֵּין הַחֲרָסִין (חגיגה יג:) שֶׁמְּזַקְּקִין זָהָב בְּכוּר בְּתוֹכָן, וְהָאֵשׁ שֶׁיּוֹצְאָה מִשָּׁם צְבוּעָה בִּגְוָנִים. (תוספות וְיֵשׁ מְפָרְשִׁים הֶבְזֵק לְשׁוֹן פָּזוּר, כְּפִי שֶׁפֵּרְשׁוּהוּ רַבּוֹתֵינוּ (בראשית רבה נ:א): **כְּמַרְאֵה הַבָּזָק** רַבִּי יְהוּדָה אוֹמֵר בְּשֵׁם רַבִּי סִימוֹן בְּשֵׁם רַבִּי לֵוִי בֶּן פַּרְטָא כָּזֶה שֶׁבּוֹזֵק גֶּפֶת בְּכִירָה, כְּלוֹמַר שֶׁמְּפַזֵּר גֶּפֶת שֶׁהוּא פְּסֹלֶת הַזֵּתִים בְּכִירָה, שֶׁהוּא מִתְלַהֵט בִּמְהֵרָה וּמַעֲלֶה לַהַב וְהַלַּהַב עוֹלֶה וְיוֹרֵד, וְזֶהוּ פֵּרוּשׁ **רָצוֹא וָשׁוֹב.** וְעוֹד יֵשׁ בְּדִבְרֵיהֶם בָּזָק לְשׁוֹן פִּזּוּר (סנהדרין קח:): בָּזַק בְּהוּ עַפְרָא וְהָווּ חַרְבֵּי, כְּלוֹמַר פִּזֵּר; וְכֵן בַּמִּשְׁנָה (ערובין י:יד): בּוֹזְקִין מֶלַח עַל גַּב הַכֶּבֶשׁ בִּשְׁבִיל שֶׁלֹּא יַחְלִיקוּ; וְיֵשׁ מַשְׁמַע בָּזָק כְּמוֹ בָּרָק, וְהוּא לְשׁוֹן חִפּוּשׁ עד כאן תוספות, סא״א):
 
 
 **like the appearance of the sparks** Heb. הֲבָּזָק, de l’etincelle in French, and the color of their fire is like the color of the fire that emanates from between the shards within which gold is refined in a furnace. The fire that emanates from there is colored with these colors (ibid.). [Addendum—Others explain הַבָּזָק as an expression of scattering, as our Sages explained it (Gen. Rabbah 50:1): “like the appearance of the bazak” R. Judah in the name of R. Simon in the name of R. Levi the son of Perata: Like one who scatters (הַבּוֹזֵק) ‘gefeth’ in a stove, i.e., he scatters ‘gefeth’ the residue of olives in a stove: it ignites quickly and raises a flame, and the flame ascends and descends, and this is the meaning of “would run and return.” Furthermore we find in their words (Sanh. 108b, according to Aruch) בזק used as an expression of scattering: “He scattered (בָּזַק) dust on them and it turned into swords,” meaning he scattered, and so in the Mishnah (Eruvin 10:14): “We may scatter (בּוֹזְקִין) salt on the ramp so that they should not slip.” בזק may also be defined as ברק (lightning), which is an expression of searching. End of addendum, not found in (sic) all editions.]
@@ -33957,7 +33957,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:21:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/1:21:2)
 
 
-**יֵלְכוּ.** הָאוֹפַנִּים:
+**יֵלֵכוּ.** הָאוֹפַנִּים:
 
 
 **they would go** Heb. יֵלְכוּ [i.e.,] the wheels.
@@ -34113,7 +34113,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:1:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:1:1)
 
 
-**וַיֹּאמֶר אֵלַי בֶּן אָדָם וְגוֹ׳.** בֶּן אָדָם קוֹרֵא לִיחֶזְקֵאל, מִתּוֹךְ שֶׁרָאָה הַמֶּרְכָּבָה הוֹלֵךְ בֵּין עֲלִיָּה וּמִשְׁתַּמֵּשׁ בָּהּ כְּמַלְאָכִים, לוֹמַר: אֵין כָּאן יְלוּד אִשָּׁה אֶלָּא זֶה (וכל זה אי״ש אח״ד הטעים כן לרבינו והנאהו). וְלִי נִרְאֶה, שֶׁלֹּא קְרָאוֹ בֶּן אָדָם אֶלָּא בִּשְׁבִיל שֶׁלֹּא תְּהֵא דַעְתּוֹ רְחָבָה עָלָיו, מִתּוֹךְ שֶׁהָיָה גַּס לִבּוֹ בְּמַרְאֵה הַמֶּרְכָּבָה וּבְמַלְאֲכוֹת עֶלְיוֹנִים סא״א
+**וַיֹּאמֶר אֵלָי בֶּן אָדָם וְגוֹ׳.** בֶּן אָדָם קוֹרֵא לִיחֶזְקֵאל, מִתּוֹךְ שֶׁרָאָה הַמֶּרְכָּבָה הוֹלֵךְ בֵּין עֲלִיָּה וּמִשְׁתַּמֵּשׁ בָּהּ כְּמַלְאָכִים, לוֹמַר: אֵין כָּאן יְלוּד אִשָּׁה אֶלָּא זֶה (וכל זה אי״ש אח״ד הטעים כן לרבינו והנאהו). וְלִי נִרְאֶה, שֶׁלֹּא קְרָאוֹ בֶּן אָדָם אֶלָּא בִּשְׁבִיל שֶׁלֹּא תְּהֵא דַעְתּוֹ רְחָבָה עָלָיו, מִתּוֹךְ שֶׁהָיָה גַּס לִבּוֹ בְּמַרְאֵה הַמֶּרְכָּבָה וּבְמַלְאֲכוֹת עֶלְיוֹנִים סא״א
 
 
 **And He said to me: “Son of man, etc.”** He calls Ezekiel “son of man” because he saw the Celestial Chariot while walking among [the denizens of—Malbim ed.] the heavenly heights and involving himself with it like the angels, as if to say “There is no one here of woman born but this one.” (So did a man explain this to my rabbi, and he [thus] pleased him. I hold, however, that He called him “son of man” only so that he should not become haughty from having become familiar with the Celestial Chariot and with workings of the heavenly beings.This [latter remark] does not appear in other editions.
@@ -34169,7 +34169,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:5:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:5:1)
 
 
-**וְהֵמָּה.** שֶׁמָּא **יִשְׁמְעוּ**, שֶׁמָּא **יֶחְדְּלוּ** מִלִּשְׁמֹעַ:
+**וְהֵמָּה.** שֶׁמָּא **יִשְׁמְעוּ**, שֶׁמָּא **יֶחְדָּלוּ** מִלִּשְׁמֹעַ:
 
 
 **And they whether they listen or whether they forbear** from listening.
@@ -34180,7 +34180,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:5:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:5:2)
 
 
-**כִּי יָדַעְתִּי כִּי בֵית מְרִי.** הֵם אַנְשֵׁי קִנְתּוּרִין, אֶלָּא שֶׁאֲנִי חָפֵץ שֶׁיֵּדְעוּ לְעֵת פֻּרְעָנוּתָם **כִּי נָבִיא הָיָה בְתוֹכָם** שֶׁהוֹכִיחָם, וְלֹא שָׁמְעוּ:
+כִּי יָדַעְתִּי **כִּי בֵית מְרִי.** הֵם אַנְשֵׁי קִנְתּוּרִין, אֶלָּא שֶׁאֲנִי חָפֵץ שֶׁיֵּדְעוּ לְעֵת פֻּרְעָנוּתָם **כִּי נָבִיא הָיָה בְתוֹכָם** שֶׁהוֹכִיחָם, וְלֹא שָׁמְעוּ:
 
 
 **for they are a rebellious house** They are remonstrative people, but I want them to know at the time of their retribution that a prophet had been in their midst who reproved them, and they did not heed.
@@ -34274,7 +34274,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:8:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/2:8:4)
 
 
-**אֶת אֲשֶׁר אֲנִי נוֹתֵן אֵלֶיךָ.** מַה הִיא הַנְּתִינָה? הִיא ״מְגִלַּת הַסֵּפֶר״ (יחזקאל ב:ט):
+**אֵת אֲשֶׁר אֲנִי נוֹתֵן אֵלֶיךָ.** מַה הִיא הַנְּתִינָה? הִיא ״מְגִלַּת הַסֵּפֶר״ (יחזקאל ב:ט):
 
 
 **what I give you** What is the giving? It is the scroll of the book.
@@ -34483,7 +34483,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/3:14:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/3:14:2)
 
 
-**וְיַד ה׳ עָלַי חֲזָקָה.** אָכְפּוֹ וְכֹחוֹ, לְהוֹלִיכֵנִי עַל כָּרְחִי:
+**וְיַד ה׳ עָלַי חָזָקָה.** אָכְפּוֹ וְכֹחוֹ, לְהוֹלִיכֵנִי עַל כָּרְחִי:
 
 
 **and the hand of the Lord became strong upon me** His coercion and His strength to lead me against my will.
@@ -34728,7 +34728,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:4:1)
 
 
-**עַל צִדְּךָ הַשְּׂמָאלִי.** לִסְבּוֹל צַעַר וְיִסּוּרִין, מִנְיַן יָמִים כְּמִנְיַן שָׁנִים אֲשֶׁר הֱצִיקַתְנִי רוּחִי כִּבְיָכוֹל עַל שֶׁהִכְעִיסוּ לְפָנַי, וּתְכַפֵּר עַל **עֲוֹנָם**, אַחֲרֵי אֲשֶׁר קָשֶׁה בְּעֵינֶיךָ הַפֻּרְעָנוּת שֶׁאֲנִי אוֹמֵר לְהָבִיא עֲלֵיהֶם:
+**עַל צִדְּךָ הַשְּׂמָאלִי.** לִסְבּוֹל צַעַר וְיִסּוּרִין, מִנְיַן יָמִים כְּמִנְיַן שָׁנִים אֲשֶׁר הֱצִיקַתְנִי רוּחִי כִּבְיָכוֹל עַל שֶׁהִכְעִיסוּ לְפָנַי, וּתְכַפֵּר עַל **עֲוֺנָם**, אַחֲרֵי אֲשֶׁר קָשֶׁה בְּעֵינֶיךָ הַפֻּרְעָנוּת שֶׁאֲנִי אוֹמֵר לְהָבִיא עֲלֵיהֶם:
 
 
 **on your left side** to bear the pain and torture [over] the number of days corresponding to the number of years that My spirit oppressed Me, so to speak, because they provoked Me, and you will atone for their iniquity since the retribution that I say I will bring upon them is painful to you.
@@ -34742,7 +34742,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:5:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:5:1)
 
 
-**נָתַתִּי לְךָ אֶת שְׁנֵי עֲוֹנָם וגו׳.** הֲקִלּוֹתִי עָלֶיךָ לְקַבֵּל אֶת צַעַר שֶׁסָּבַלְתִּי אֲנִי לְמִנְיַן שָׁנִים שֶׁחָטְאוּ לְפָנַי, הֲפַכְתִּים לְךָ לְמִנְיַן יָמִים. (לישנא אחרינא: **שְׁנֵי** כְּמוֹ שְׁנַיִם, וְכֵן תִּרְגֵּם יוֹנָתָן: ״וַאֲנָא יְהָבִית לָךְ עַל חַד תְּרֵין בְּחוֹבֵיהוֹן״ סא״א):
+**נָתַתִּי לְךָ אֶת שְׁנֵי עֲוֺנָם וגו׳.** הֲקִלּוֹתִי עָלֶיךָ לְקַבֵּל אֶת צַעַר שֶׁסָּבַלְתִּי אֲנִי לְמִנְיַן שָׁנִים שֶׁחָטְאוּ לְפָנַי, הֲפַכְתִּים לְךָ לְמִנְיַן יָמִים. (לישנא אחרינא: **שְׁנֵי** כְּמוֹ שְׁנַיִם, וְכֵן תִּרְגֵּם יוֹנָתָן: ״וַאֲנָא יְהָבִית לָךְ עַל חַד תְּרֵין בְּחוֹבֵיהוֹן״ סא״א):
 
 
 **I have given you the years of their iniquity, etc.** I have made it easier for you to tolerate the pain that I Myself suffered for the number of the years that they sinned before Me: for you I converted it to that number in days. [Another explanation: שְּׁנֵי is like שְׁנַיִם, two, and so did Jonathan render: Now I have given you twice as much as their iniquity. This does not appear in other editions].
@@ -34767,7 +34767,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:6:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:6:1)
 
 
-**עֲוֹן בֵּית יְהוּדָה אַרְבָּעִים יוֹם.** מְלַמֵּד שֶׁחָטְאוּ בֵּית יְהוּדָה מִשֶּׁגָּלוּ עֲשֶׂרֶת הַשְּׁבָטִים עַד שֶׁחָרְבָה יְרוּשָׁלַיִם אַרְבָּעִים שָׁנָה: עֶשְׂרִים וּשׁתַּיִם שֶׁל מְנַשֶּׁה, שֶׁכָּתוּב בּוֹ ״כְּכֹל אֲשֶׁר עָשָׂה אַחְאָב״ (מלכים ב כא:ג), וְאַחְאָב מָלַךְ עֶשְׂרִים וּשְׁתַּיִם, וּשְׁתַּיִם דְּאָמוֹן, וְאַחַת עֶשְׂרֵה דִּיהוֹיָקִים, וּנְבוּאָה זוֹ נֶאֶמְרָה לִיחֶזְקֵאל בַּשָּׁנָה הַחֲמִישִׁית לְצִדְקִיָּהוּ הֲרֵי אַרְבָּעִים; סַךְ כֻּלָּם אַרְבַּע מֵאוֹת וּשְׁלֹשִׁים, וְאַחַר הַנְּבוּאָה הַזֹּאת שָׁהוּ שֵׁשׁ שָׁנִים, הֲרֵי שְׁמוֹנָה יוֹבְלוֹת וּשְׁלֹשִׁים וְשֵׁשׁ שָׁנָה; בִּשְׁמוֹנָה יוֹבְלוֹת שְׁמוֹנָה שְׁבוּעֵי שְׁמִטּוֹת, הֲרֵי חֲמִשִּׁים וְשֵׁשׁ שְׁנוֹת שְׁמִטָּה, וּשְׁמוֹנָה שְׁנוֹת יוֹבֵל, הֲרֵי שִׁשִּׁים וְאַרְבַּע; וּבִשְׁלֹשִׁים וְשֵׁשׁ שָׁנָה יֵשׁ חָמֵשׁ שְׁנוֹת שְׁמִטָּה, הֲרֵי שִׁשִּׁים וָתֵשַׁע שְׁמִטּוֹת; וּשְׁנַת הַיּוֹבֵל הָאַחֲרוֹן נֶחְשְׁבָה לָהֶם לְעָוֹן, שֶׁהֲרֵי בַּעֲוֹנָם גָּלוּ מִמֶּנָּה; הֲרֵי שִׁבְעִים שָׁנָה מְקֻדָּשִׁים שֶׁל שְׁמִטָּה שֶׁלֹּא שִׁמְּטוּם יִשְׂרָאֵל, לְפִיכָךְ גָּלוּ שִׁבְעִים שָׁנָה, לְקַיֵּם ״אָז תִּרְצֶה אֶת שַׁבְּתוֹתֶיהָ״ (ויקרא כו:לד), וְהוּא שֶׁכָּתוּב בְּסוֹף דִּבְרֵי הַיָּמִים ״לְמַלֹּאות דְּבַר ה׳ בְּפִי יִרְמְיָהוּ עַד רָצְתָה הָאָרֶץ אֶת שַׁבְּתוֹתֶיהָ כָּל יְמֵי הָשַּׁמָּה שָׁבָתָה לְמַלֹּאות שִׁבְעִים שָׁנָה״ (דברי הימים ב לו:כא):
+**עֲוֺן בֵּית יְהוּדָה אַרְבָּעִים יוֹם.** מְלַמֵּד שֶׁחָטְאוּ בֵּית יְהוּדָה מִשֶּׁגָּלוּ עֲשֶׂרֶת הַשְּׁבָטִים עַד שֶׁחָרְבָה יְרוּשָׁלַיִם אַרְבָּעִים שָׁנָה: עֶשְׂרִים וּשׁתַּיִם שֶׁל מְנַשֶּׁה, שֶׁכָּתוּב בּוֹ ״כְּכֹל אֲשֶׁר עָשָׂה אַחְאָב״ (מלכים ב כא:ג), וְאַחְאָב מָלַךְ עֶשְׂרִים וּשְׁתַּיִם, וּשְׁתַּיִם דְּאָמוֹן, וְאַחַת עֶשְׂרֵה דִּיהוֹיָקִים, וּנְבוּאָה זוֹ נֶאֶמְרָה לִיחֶזְקֵאל בַּשָּׁנָה הַחֲמִישִׁית לְצִדְקִיָּהוּ הֲרֵי אַרְבָּעִים; סַךְ כֻּלָּם אַרְבַּע מֵאוֹת וּשְׁלֹשִׁים, וְאַחַר הַנְּבוּאָה הַזֹּאת שָׁהוּ שֵׁשׁ שָׁנִים, הֲרֵי שְׁמוֹנָה יוֹבְלוֹת וּשְׁלֹשִׁים וְשֵׁשׁ שָׁנָה; בִּשְׁמוֹנָה יוֹבְלוֹת שְׁמוֹנָה שְׁבוּעֵי שְׁמִטּוֹת, הֲרֵי חֲמִשִּׁים וְשֵׁשׁ שְׁנוֹת שְׁמִטָּה, וּשְׁמוֹנָה שְׁנוֹת יוֹבֵל, הֲרֵי שִׁשִּׁים וְאַרְבַּע; וּבִשְׁלֹשִׁים וְשֵׁשׁ שָׁנָה יֵשׁ חָמֵשׁ שְׁנוֹת שְׁמִטָּה, הֲרֵי שִׁשִּׁים וָתֵשַׁע שְׁמִטּוֹת; וּשְׁנַת הַיּוֹבֵל הָאַחֲרוֹן נֶחְשְׁבָה לָהֶם לְעָוֹן, שֶׁהֲרֵי בַּעֲוֹנָם גָּלוּ מִמֶּנָּה; הֲרֵי שִׁבְעִים שָׁנָה מְקֻדָּשִׁים שֶׁל שְׁמִטָּה שֶׁלֹּא שִׁמְּטוּם יִשְׂרָאֵל, לְפִיכָךְ גָּלוּ שִׁבְעִים שָׁנָה, לְקַיֵּם ״אָז תִּרְצֶה אֶת שַׁבְּתוֹתֶיהָ״ (ויקרא כו:לד), וְהוּא שֶׁכָּתוּב בְּסוֹף דִּבְרֵי הַיָּמִים ״לְמַלֹּאות דְּבַר ה׳ בְּפִי יִרְמְיָהוּ עַד רָצְתָה הָאָרֶץ אֶת שַׁבְּתוֹתֶיהָ כָּל יְמֵי הָשַּׁמָּה שָׁבָתָה לְמַלֹּאות שִׁבְעִים שָׁנָה״ (דברי הימים ב לו:כא):
 
 
 **the iniquity of the house of Judah forty days** This teaches us that the house of Judah sinned, from the time that the ten tribes were exiled until Jerusalem was destroyed, forty years: 22 of Manasseh, about whom it is written (II Kings 21:3): “as Ahab...had made,” and Ahab had reigned 22 years; two of Ammon and 11 of Jehoiakim, and this prophecy was transmitted to Ezekiel in the fifth year of Zedekiah. This totals 40 years. The grand total is four hundred and thirty [years]. After this prophecy, they remained yet six years, equaling 8 jubilees and 36 years. In 8 jubilees [there] are 8 cycles of Sabbatical years, equaling 56 Sabbatical years, totaling 64 [hallowed years]. In 36 years, there are 5 Sabbatical years, totaling 69 land-release years, and the final jubilee year is accounted to them as an iniquity because they were exiled from it [the land] because of their iniquity, totaling 70 hallowed years of land release, which Israel did not observe. Therefore, they were exiled 70 years to fulfill (Lev. 26:34): “Then the land will appease its Sabbaths.” That is what is written at the end of Chronicles (II 36:21): “To fulfill the word of the Lord [that was] in the mouth of Jeremiah, until the land has appeased its Sabbaths, for as long as it lay desolate, it rested, to complete seventy years.”
@@ -34895,7 +34895,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:12:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/4:12:1)
 
 
-**וְעֻגַּת שְׂעוֹרִים תֹּאכֲלֶנָּה.** עֲרִיבָתָהּ מְנֻוֶּלֶת כַּעֲרִיבַת שְׂעוֹרִים, וְלֹא נָאָה כַּעֲרִיבַת עֻגַּת חִטִּים:
+**וְעֻגַּת שְׂעוֹרִים תֹּאכְלֶנָּה.** עֲרִיבָתָהּ מְנֻוֶּלֶת כַּעֲרִיבַת שְׂעוֹרִים, וְלֹא נָאָה כַּעֲרִיבַת עֻגַּת חִטִּים:
 
 
 **And as barley cakes you shall eat it** Rolled out in a repulsive manner like the rolling of barley, not nicely like the rolling out of a wheat cake.
@@ -35134,7 +35134,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:4:1)
 
 
-**וּמֵהֶם עוֹד תִּקַּח.** מֵאוֹתָם מְתֵי **מְעָט**:
+**וּמֵהֶם עוֹד תִּקָּח.** מֵאוֹתָם מְתֵי מְעָט:
 
 
 **And you shall take more of them** From those few people.
@@ -35245,7 +35245,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:8:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:8:1)
 
 
-**גַּם אֲנִי.** אַתְּ בָּגַדְתְּ עָלַי, וְ**גַם אֲנִי הִנְנִי עָלַיִךְ**:
+**גַּם אָנִי.** אַתְּ בָּגַדְתְּ עָלַי, וְגַם אֲנִי הִנְנִי עָלַיִךְ:
 
 
 **I too** You betrayed Me, and I too, behold I am upon you.
@@ -35284,7 +35284,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:14:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:14:1)
 
 
-**וְלְחֶרְפָּה.** דִישְׁטְרוֹיְ״ר בְּלַעַ״ז:
+**וּלְחֶרְפָּה.** דִישְׁטְרוֹיְ״ר בְּלַעַ״ז:
 
 
 **a ruin** Heb. לְחָרְבָּה, destroyer in Old French, to make desolate, destroy.
@@ -35298,7 +35298,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:15:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:15:1)
 
 
-**וְגִדּוּפָה.** בִּזָּיוֹן:
+**וּגְדוּפָה.** בִּזָּיוֹן:
 
 
 **and a taunt** A disgrace.
@@ -35334,7 +35334,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/5:16:1)
 
 
-**וְרָעָב אוֹסִיף עֲלֵיכֶם.** הוּא רָעָב הַפְּרוּטָה הַכָּלָה מִן הַכִּיס; כָּךְ שָׁמַעְתִּי:
+**וְרָעָב אֹסֵף עֲלֵיכֶם.** הוּא רָעָב הַפְּרוּטָה הַכָּלָה מִן הַכִּיס; כָּךְ שָׁמַעְתִּי:
 
 
 **and I shall add a famine upon you** This is the famine of the penny depleted from the pocket. So I heard.
@@ -35451,7 +35451,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/6:11:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/6:11:1)
 
 
-**וְרָקַע.** עִנְיָנוֹ יוֹרֶה עָלָיו: מַכֶּה רַגְלוֹ עַל הָאָרֶץ וּמְרַדֵּד אֶת הַטִּיט, וְהוּא דֶּרֶךְ אָבֵל:
+**וּרְקַע.** עִנְיָנוֹ יוֹרֶה עָלָיו: מַכֶּה רַגְלוֹ עַל הָאָרֶץ וּמְרַדֵּד אֶת הַטִּיט, וְהוּא דֶּרֶךְ אָבֵל:
 
 
 **and stamp** Its context implies that it means to stamp one’s foot on the ground to flatten out the mud, and this is a custom of a mourner.
@@ -35701,7 +35701,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:11:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:11:2)
 
 
-**לֹא מֵהֶם.** כָּךְ אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַמַּשְׁחִית: אֵינְךָ זָקוּק לְהַשְׁאִיר נֶפֶשׁ מֵרִשְׁעֵי יִשְׂרָאֵל, כִּי אֵין טוֹבָה יוֹצֵאת **לֹא מֵהֶם<b> וְלֹא מִבְּנֵיהֶם <b>וְלֹא מֵהֲמוֹנָם**:
+**לֹא מֵהֶם.** כָּךְ אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַמַּשְׁחִית: אֵינְךָ זָקוּק לְהַשְׁאִיר נֶפֶשׁ מֵרִשְׁעֵי יִשְׂרָאֵל, כִּי אֵין טוֹבָה יוֹצֵאת **לֹא מֵהֶם** וְלֹא מִבְּנֵיהֶם **וְלֹא מֵהֲמוֹנָם**:
 
 
 **neither from them** So said the Holy One, blessed be He, to the Destroyer: You are not required to spare a soul [from the wicked of Israel], for no good will come from them or from their children or from their multitude.
@@ -35773,7 +35773,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:13:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:13:4)
 
 
-**וְאִישׁ בַּעֲוֹנוֹ חַיָּתוֹ.** כָּל אֶחָד מֵהֶם חַיָּתוֹ וְנַפְשׁוֹ דְּבוּקָה בַּעֲוֹנוֹ:
+**וְאִישׁ בַּעֲוֺנוֹ חַיָּתוֹ.** כָּל אֶחָד מֵהֶם חַיָּתוֹ וְנַפְשׁוֹ דְּבוּקָה בַּעֲוֹנוֹ:
 
 
 **and each man’s soul is in his iniquity** The life and soul of every one of them is attached to his iniquity.
@@ -35798,7 +35798,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:14:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:14:1)
 
 
-**תָּקְעוּ בַתָּקוֹעַ.** כְּשֶׁיָּבֹא עֲלֵיהֶם הַצַּר הֵכִינוּ עַצְמָם לַמִּלְחָמָה, וְאֵין יוֹצֵא **לְהִלָּחֵם**:
+**תָּקְעוּ בַתָּקוֹעַ.** כְּשֶׁיָּבֹא עֲלֵיהֶם הַצַּר הֵכִינוּ עַצְמָם לַמִּלְחָמָה, וְאֵין יוֹצֵא לְהִלָּחֵם:
 
 
 **They sound the shofar** When the enemy comes upon them, they prepare themselves for war, but no one will go out to fight.
@@ -35812,7 +35812,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:16:1)
 
 
-**כְּיוֹנֵי הַגֵּאָיוֹת.** דֶּרֶךְ הַיּוֹנִים לְהִקָּבֵץ בַּגֵּאָיוֹת וְהוֹמוֹת שָׁם; וְהָיוּ הוֹמִים אֶל הֶהָרִים אֲשֶׁר יָנוּסוּ שָׁם **אִישׁ בַּעֲוֹנוֹ**, **כְּיוֹנֵי הַגֵּאָיוֹת** אֲשֶׁר **כֻּלָּם הֹמוֹת**:
+**כְּיוֹנֵי הַגֵּאָיוֹת.** דֶּרֶךְ הַיּוֹנִים לְהִקָּבֵץ בַּגֵּאָיוֹת וְהוֹמוֹת שָׁם; וְהָיוּ הוֹמִים אֶל הֶהָרִים אֲשֶׁר יָנוּסוּ שָׁם **אִישׁ בַּעֲוֺנוֹ**, **כְּיוֹנֵי הַגֵּאָיוֹת** אֲשֶׁר **כֻּלָּם הֹמוֹת**:
 
 
 **like the doves of the valleys** It is customary for doves to congregate in the valleys and moan there. They [the survivors] will moan on the mountains, where they will flee, each one for his iniquity, like the doves of the valleys, which all moan.
@@ -35854,7 +35854,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:20:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/7:20:1)
 
 
-**וְצְבִי עֶדְיוֹ.** שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא אֲשֶׁר **לְגָאוֹן שָׂמָהוּ** לָהֶם, הוּא בֵּית הַמִּקְדָּשׁ שֶׁנִּקְרָא גְּאוֹן עֻזָּם, כְּמָה שֶׁנֶּאֱמַר ״הִנְנִי מְחַלֵּל אֶת מִקְדָּשִׁי גְּאוֹן עֻזְּכֶם״ (יחזקאל כד:כא), הֵם **גִּלּוּלֵי תוֹעֲבוֹת עָשׂוּ בוֹ עַל כֵּן וְגוֹ׳**:
+**וּצְבִי עֶדְיוֹ.** שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא אֲשֶׁר **לְגָאוֹן שָׂמָהוּ** לָהֶם, הוּא בֵּית הַמִּקְדָּשׁ שֶׁנִּקְרָא גְּאוֹן עֻזָּם, כְּמָה שֶׁנֶּאֱמַר ״הִנְנִי מְחַלֵּל אֶת מִקְדָּשִׁי גְּאוֹן עֻזְּכֶם״ (יחזקאל כד:כא), הֵם גִּלּוּלֵי תוֹעֲבוֹת עָשׂוּ בוֹ עַל כֵּן וְגוֹ׳:
 
 
 **And the beauty of His adornment** of the Holy One, blessed be He, that He made for their pride. This is the Temple, called the pride of their might, as it is said (24:21): “Behold I profane My sanctuary, the pride of Your might.” They made in it the images of their abominations, therefore, etc.
@@ -36457,7 +36457,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/9:5:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/9:5:1)
 
 
-**וְלָאֵלֶּה אָמַר בְּאָזְנַי.** לְשֵׁשֶׁת הַמְּחַבְּלִים:
+**וּלְאֵלֶּה אָמַר בְּאָזְנַי.** לְשֵׁשֶׁת הַמְּחַבְּלִים:
 
 
 **And to these, He said in my ears** To these six destroyers.
@@ -36485,7 +36485,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/9:8:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/9:8:1)
 
 
-**וְנֵאשֲׁאַר אֲנִי.** וְנִשְׁאַרְתִּי אֲנִי:
+**וְנֵאשְׁאַר אֲנִי.** וְנִשְׁאַרְתִּי אֲנִי:
 
 
 **that I remained** Heb. וְנֵאשֲּׁאַר, and I remained.
@@ -36530,7 +36530,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/10:2:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/10:2:1)
 
 
-**בֵּינוֹת לַגַּלְגַּל.** בֵּין הָאוֹפַנִּים. כָּל מָקוֹם שֶׁנֶּאֱמַר וַיֹּאמֶר... וַיֹּאמֶר אֵינוֹ אֶלָּא לִדְרֹשׁ: הַקָּדוֹשׁ בָּרוּךְ הוּא אָמַר לְגַבְרִיאֵל, וְהוּא בִּקֵּשׁ מִן הַכְּרוּב לְתִתָּם לוֹ, כְּדֵי שֶׁיִּצְטַנְּנוּ הַגֶּחָלִים וְתֵקַל הַגְּזֵרָה (איכה רבה א:מא); וְכֵן הוּא מְפֹרָשׁ בָּעִנְיָן **וַיִּשָּׂא וַיִּתֵּן אֶל חָפְנֵי לְבֻשׁ הַבַּדִּים**
+**בֵּינוֹת לַגַּלְגַּל.** בֵּין הָאוֹפַנִּים. כָּל מָקוֹם שֶׁנֶּאֱמַר וַיֹּאמֶר… וַיֹּאמֶר אֵינוֹ אֶלָּא לִדְרֹשׁ: הַקָּדוֹשׁ בָּרוּךְ הוּא אָמַר לְגַבְרִיאֵל, וְהוּא בִּקֵּשׁ מִן הַכְּרוּב לְתִתָּם לוֹ, כְּדֵי שֶׁיִּצְטַנְּנוּ הַגֶּחָלִים וְתֵקַל הַגְּזֵרָה (איכה רבה א:מא); וְכֵן הוּא מְפֹרָשׁ בָּעִנְיָן **וַיִּשָּׂא וַיִּתֵּן אֶל חָפְנֵי לְבֻשׁ הַבַּדִּים**:
 
 
 **between the wheels** Heb. (בֵּינוֹת לַגַלְגַל) [lit. between the wheel.] Wherever it says, “And he said...and he said,” it is meant only to be expounded upon. The Holy One, blessed be He, told Gabriel [to take the coals], but he [Gabriel] asked the cherub to [take them first and then] give them to him so that the coals would cool and the decree would be mitigated. And this is clearly stated in the chapter (verse 7): “and he picked up [the fire] and gave [it] into the hands of the one clothed in linen.”
@@ -36658,7 +36658,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/10:13:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/10:13:2)
 
 
-**קוֹרֵא הַגַּלְגַּל.** לָהֶם נִקְרָא שֵׁם גַּלְגַּל:
+**קוֹרָא הַגַּלְגַּל.** לָהֶם נִקְרָא שֵׁם גַּלְגַּל:
 
 
 **was called hagalgal** to them was called the name “galgal.”
@@ -37037,7 +37037,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/12:3:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/12:3:2)
 
 
-**וְגָלֵה יוֹמָם.** מִיּוֹם אֶל יוֹם, שְׁנַיִם שְׁלֹשָׁה יָמִים, נְהוֹג בְּעַצְמְךָ כְּאָדָם הַמֵּכִין צְעָדָיו לְגָלוּת, שֶׁיִּרְאוּ בְּנֵי הַגּוֹלָה וְיִשְׁאֲלוּ: מַה מַּעֲשֶׂיךָ? וְאַתָּה תַּגִּיד לָהֶם: שֶׁסִּימָן הוּא לְצִדְקִיָּהוּ וְעַמּוֹ; וְיִשְׁלְחוּ אֵלֵיהֶם אֵלּוּ אֶת שְׁלוּחֵיהֶם, וְיוֹדִיעוּ לַאֲחֵיהֶם וּקְרוֹבֵיהֶם אֲשֶׁר שָׁם כְּכָל אֲשֶׁר יִשְׁמְעוּ מִפִּיךָ. וְכֵן כָּל ׳יוֹמָם׳ שֶׁבַּמִּקְרָא לְשׁוֹן ׳יוֹם יוֹם׳ הוּא, דָּבָר הַנּוֹהֵג יָמִים רַבִּים, כָּךְ שָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם, וֶאֱמֶת דְּבָרָיו:
+**וּגְלֵה יוֹמָם.** מִיּוֹם אֶל יוֹם, שְׁנַיִם שְׁלֹשָׁה יָמִים, נְהוֹג בְּעַצְמְךָ כְּאָדָם הַמֵּכִין צְעָדָיו לְגָלוּת, שֶׁיִּרְאוּ בְּנֵי הַגּוֹלָה וְיִשְׁאֲלוּ: מַה מַּעֲשֶׂיךָ? וְאַתָּה תַּגִּיד לָהֶם: שֶׁסִּימָן הוּא לְצִדְקִיָּהוּ וְעַמּוֹ; וְיִשְׁלְחוּ אֵלֵיהֶם אֵלּוּ אֶת שְׁלוּחֵיהֶם, וְיוֹדִיעוּ לַאֲחֵיהֶם וּקְרוֹבֵיהֶם אֲשֶׁר שָׁם כְּכָל אֲשֶׁר יִשְׁמְעוּ מִפִּיךָ. וְכֵן כָּל ׳יוֹמָם׳ שֶׁבַּמִּקְרָא לְשׁוֹן ׳יוֹם יוֹם׳ הוּא, דָּבָר הַנּוֹהֵג יָמִים רַבִּים, כָּךְ שָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם, וֶאֱמֶת דְּבָרָיו:
 
 
 **and go into exile day by day** Heb. יוֹמָם, from day to day, two or three days, behave like a man preparing his steps for exile, so that the people of the exile will see and ask what you are doing, and you shall tell them that it symbolizes Zedekiah and his people [in Jerusalem], and these people will send their messengers and inform their brothers and relatives who are there, according to everything they hear from your mouth. Likewise, every [occurrence of] יוֹמָם in Scripture is an expression denoting “day by day,” something that goes on [continually] for many days. This I heard in the name of Rabbi Menachem, and his words are true.
@@ -37469,7 +37469,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:11:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:11:2)
 
 
-**אַבְנֵי אֶלְגָּבִישׁ.** אַבְנֵי בָּרָד גְּדוֹלוֹת, וְאוֹמֵר אֲנִי, לְפִי שֶׁהֵם מַזְהִירוֹת כְּכָל אַבְנֵי גָבִישׁ (ברד) הוּא מְדַמֶּה אוֹתָם אֶל גָּבִישׁ, שֶׁהִיא אֶבֶן טוֹבָה, כְּעִנְיָן שֶׁנֶּאֱמַר ״רָאמוֹת וְגָבִישׁ״ (איוב כח:יח). וְרַבּוֹתֵינוּ אָמְרוּ (ברכות נד:): **אֶל גָּבִישׁ** – שֶׁעָמְדוּ בָאֲוִיר עַל גַּב אִישׁ, וְזֶהוּ מֹשֶׁה רַבֵּינוּ (במדבר יב:ג), שֶׁנֶּאֱמַר ״וּמָטָר לֹא נִתַּךְ אָרְצָה״ (שמות ט:לג) – אוֹתָם שֶׁהִתְחִילוּ לִירֵד לֹא הִגִּיעוּ לָאָרֶץ:
+**אַבְנֵי אֶלְגָּבִישׁ.** אַבְנֵי בָּרָד גְּדוֹלוֹת, וְאוֹמֵר אֲנִי, לְפִי שֶׁהֵם מַזְהִירוֹת כְּכָל אַבְנֵי גָבִישׁ (ברד) הוּא מְדַמֶּה אוֹתָם אֶל גָּבִישׁ, שֶׁהִיא אֶבֶן טוֹבָה, כְּעִנְיָן שֶׁנֶּאֱמַר ״רָאמוֹת וְגָבִישׁ״ (איוב כח:יח). וְרַבּוֹתֵינוּ אָמְרוּ (ברכות נד:): **אֶלְגָּבִישׁ** – שֶׁעָמְדוּ בָאֲוִיר עַל גַּב אִישׁ, וְזֶהוּ מֹשֶׁה רַבֵּינוּ (במדבר יב:ג), שֶׁנֶּאֱמַר ״וּמָטָר לֹא נִתַּךְ אָרְצָה״ (שמות ט:לג) – אוֹתָם שֶׁהִתְחִילוּ לִירֵד לֹא הִגִּיעוּ לָאָרֶץ:
 
 
 **gigantic hailstones** Heb. אַבְנֵי אֶלְגָּבִישּׁ, huge hailstones, and I say that because they shine as do all [crystal] hailstones, he likens them to crystal (גָבִישּׁ), which is a precious stone, as in the way that it is stated (Job 28:18): “Coral and crystal (וְגָבִישּׁ).” Our Sages (Ber. 54b) said: [They are called] אֶלְגָבִישּׁ because they [once] stood in the air over a man עַל גַב אִישּׁ, and this is Moses, our teacher, as it is said (Exod. 9: 33): “and rain did not reach the earth” those that started to fall did not reach the earth.
@@ -37522,7 +37522,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:1)
 
 
-**הוֹי לִמְתַפְּרוֹת כְּסָתוֹת.** קוֹטְרָ״שׁ בְּלַעַ״ז. כְּמִין כְּסָתוֹת קְטַנּוֹת הָיוּ תּוֹפְרוֹת וְתוֹלוֹת לַנִּשְׁאָלִים אֲלֵיהֶם עַל **אֲצִילֵי יְדֵיהֶם**, וְקוֹסְמוֹת לָהֶם בְּאוֹתָן כְּסָתוֹת קֶסֶם שְׁקָרִים, וּלְמִי שֶׁהֵם חֲפֵצוֹת אוֹמְרוֹת קֶסֶם טוֹב, וּלְמִי שֶׁרוֹצוֹת אוֹמְרוֹת קֶסֶם רָע:
+**הוֹי לִמְתַפְּרוֹת כְּסָתוֹת.** קוֹטְרָ״שׁ בְּלַעַ״ז. כְּמִין כְּסָתוֹת קְטַנּוֹת הָיוּ תּוֹפְרוֹת וְתוֹלוֹת לַנִּשְׁאָלִים אֲלֵיהֶם עַל **אַצִּילֵי יְדֵיהֶם**, וְקוֹסְמוֹת לָהֶם בְּאוֹתָן כְּסָתוֹת קֶסֶם שְׁקָרִים, וּלְמִי שֶׁהֵם חֲפֵצוֹת אוֹמְרוֹת קֶסֶם טוֹב, וּלְמִי שֶׁרוֹצוֹת אוֹמְרוֹת קֶסֶם רָע:
 
 
 **Woe to those who sew cushions** Heb. לִמְתַפְּרוֹת, coseres(es) in Old French, needle-women; coudre, to sew. They would sew something like small cushions and hang them on the armpits of those consulting them, and they would divine with those cushions with a false divination; and to those whom they wished, they would tell a favorable divination, and to whom they wished, they would tell an unfavorable divination.
@@ -37533,7 +37533,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:2)
 
 
-**אֲצִילֵי.** אֵיישִׁיל״שׁ בְּלַעַ״ז:
+**אַצִּילֵי.** אֵיישִׁיל״שׁ בְּלַעַ״ז:
 
 
 **armpits** Heb. אַצִילֵי, aisselles in French.
@@ -37555,7 +37555,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/13:18:4)
 
 
-**וְעוֹשׂוֹת הַמִּסְפָּחוֹת.** עַל רָאשֵׁי הָאֲנָשִׁים, אַף הֵם לִקְסֹם בָּהֶם; וְלֹא יָדַעְתִּי מַה הֵם, וּמִתּוֹךְ שֶׁנֶּאֱמַר **וְקָרַעְתִּי אֹתָם** אוֹמֵר אֲנִי שֶׁהֵן שֶׁל בֶּגֶד; וְיוֹנָתָן תִּרְגְּמוֹ: ״פַּת כּוּמְרִים״, וְכֵן תִּרְגֵּם ״בָּמוֹת טְלֻאוֹת״ (יחזקאל טז:טז): ״מְחַפְיָין פַּת כּוּמְרִים״:
+**וְעוֹשׂוֹת הַמִּסְפָּחוֹת.** עַל רָאשֵׁי הָאֲנָשִׁים, אַף הֵם לִקְסֹם בָּהֶם; וְלֹא יָדַעְתִּי מַה הֵם, וּמִתּוֹךְ שֶׁנֶּאֱמַר ״וְקָרַעְתִּי אֹתָם״ אוֹמֵר אֲנִי שֶׁהֵן שֶׁל בֶּגֶד; וְיוֹנָתָן תִּרְגְּמוֹ: ״פַּת כּוּמְרִים״, וְכֵן תִּרְגֵּם ״בָּמוֹת טְלֻאוֹת״ (יחזקאל טז:טז): ״מְחַפְיָין פַּת כּוּמְרִים״:
 
 
 **and who make the veils** on the heads of people. They, too, are made to divine with, but I do not know what they are. Since it says (verse 21), “And I shall tear them,” I say that they are of cloth, and Jonathan renders: פַּת כּוּמָרִין, embroidered cloths over the heads of idolatrous statues, and so he renders (16:16): “mounds of striped clothing” בָּמוֹת טְלֻאוֹת covered with פַּת כּוּמָרִין “cloths of idolatrous statues.”
@@ -37752,7 +37752,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:4:1)
 
 
-**נַעֲנֵיתִי לוֹ.** שויי״ש רפונדו״ץ בְּלַעַ״ז. אַף עַל פִּי שֶׁהוּא בָּא לְפָנַי **בְּרֹב גִּלּוּלָיו**. כֵּן תִּרְגֵּם יוֹנָתָן:
+**נַעֲנֵיתִי לוֹ.** שויי״ש רפונדו״ץ בְּלַעַ״ז. אַף עַל פִּי שֶׁהוּא בָּא לְפָנַי **בְּרֹב גִּלּוּלָיו.** כֵּן תִּרְגֵּם יוֹנָתָן:
 
 
 **shall respond to him** Heb. נַעֲנֵיתִי, suys reponduz in Old French, I was answered, although he comes before me with his many idols. So did Jonathan render it.
@@ -37874,7 +37874,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:8:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:8:3)
 
 
-**וְהַשִׁמּוֹתִיהוּ.** תַּרְגּוּם יוֹנָתָן ״וַאֲשַׁצְיִנֵיהּ״:
+**וַהֲשִׂמֹתִיהוּ.** תַּרְגּוּם יוֹנָתָן ״וַאֲשַׁצְיִנֵיהּ״:
 
 
 **and I shall make him desolate** Jonathan rendered: and I shall make him [a sign].
@@ -37913,7 +37913,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:10:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/14:10:1)
 
 
-**כַּעֲוֹן הַדֹּרֵשׁ כַּעֲוֹן הַנָּבִיא.** ״כְּחוֹב דְּאָתֵי לְמֵילַף וְלָא אֲלִיף כְּחוֹב נְבִיֵּי שִׁקְרָא יְהִי״ (תרגום יונתן):
+**כַּעֲוֺן הַדֹּרֵשׁ כַּעֲוֺן הַנָּבִיא.** ״כְּחוֹב דְּאָתֵי לְמֵילַף וְלָא אֲלִיף כְּחוֹב נְבִיֵּי שִׁקְרָא יְהִי״ (תרגום יונתן):
 
 
 **Like the iniquity of the inquirer, so will be the iniquity of the prophet** Like the iniquity of the one who comes to learn and does not learn, so will be the iniquity of the false prophets.
@@ -38108,7 +38108,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:4:1)
 
 
-**הִנֵּה לָאֵשׁ נִתַּן לְאָכְלָה.** אַרְבוֹרִי״ר בְּלַעַ״ז. הִנֵּה שְׁאַלְתִּיךָ עַל הַתָּמִים, וְאֵינוֹ רָאוּי לִכְלוּם, עַתָּה עוֹד אֲנִי מוֹסִיף עַל הַשְּׁאֵלָה: הִנֵּה אִם נִתְּנוּ זְמוֹרָה מִמֶּנּוּ בָּאֵשׁ וְאָכְלָה הָאֵשׁ בִּשְׁנֵי קְצוֹת הֵיקִיפָה עַד כִּי **נָחַר תּוֹכוֹ**:
+**הִנֵּה לָאֵשׁ נִתַּן לְאָכְלָה.** אַרְבוֹרִי״ר בְּלַעַ״ז. הִנֵּה שְׁאַלְתִּיךָ עַל הַתָּמִים, וְאֵינוֹ רָאוּי לִכְלוּם, עַתָּה עוֹד אֲנִי מוֹסִיף עַל הַשְּׁאֵלָה: הִנֵּה אִם נִתְּנוּ זְמוֹרָה מִמֶּנּוּ בָּאֵשׁ וְאָכְלָה הָאֵשׁ בִּשְׁנֵי קְצוֹת הֵיקִיפָה עַד כִּי **נָחָר תּוֹכוֹ**:
 
 
 **Behold, [if] it were given to the fire to be consumed** Adevorer in Old French, to be devoured, consumed. Behold I asked you about a whole one, which is not fit for anything. Now I shall add more to the question: Behold if they put a branch of it into the fire, and the fire consumed it at its two ends of its outer surface until its inside became charred...
@@ -38119,7 +38119,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:4:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:4:2)
 
 
-**נָחַר.** נִשְׁאַר מִן הָאֵשׁ, בְּרוּאִיר בְּלַעַ״ז; **נָחַר** לְשׁוֹן ״וְעַצְמִי חָרָה מִנִּי חֹרֶב״ (איוב ל:ל). וְיֵשׁ לוֹעֲזִין אֶשָׁארְט בְּלַעַ״ז; וְכֵן ״וַיִּחַר עָלַי אַפּוֹ״ (איוב יט:יא) חִבְּרוֹ מְנַחֵם עִם ״עַצְמִי חָרָה״, **הֲיִצְלַח** עוֹד לִמְלָאכָה?
+**נָחָר.** נִשְׁאַר מִן הָאֵשׁ, בְּרוּאִיר בְּלַעַ״ז; **נָחַר** לְשׁוֹן ״וְעַצְמִי חָרָה מִנִּי חֹרֶב״ (איוב ל:ל). וְיֵשׁ לוֹעֲזִין אֶשָׁארְט בְּלַעַ״ז; וְכֵן ״וַיִּחַר עָלַי אַפּוֹ״ (איוב יט:יא) חִבְּרוֹ מְנַחֵם עִם ״עַצְמִי חָרָה״, **הֲיִצְלַח** עוֹד לִמְלָאכָה?
 
 
 **were charred** Heb. נָחָר, blackened from the fire, brouir in French, to blacken, to scorch. נָחָר derives from the same form found in (Job 30:30): “and my bones dried out (חָרָה) from the heat.” Some translate this as e(s)sart in Old French, calcined, burnt to ashes, as [its sense] in Hosea (8:5) and also in (Job 19:11): “He has kindled (וַיַחַר) His wrath against me.” Menachem (p. 93) [however] related it to “my bones dried out.” **is it fit** [Is it] still fit for work?
@@ -38144,7 +38144,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:6:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/15:6:1)
 
 
-**כֵּן נָתַתִּי.** אֶת **יְרוּשָׁלִַם** שְׁתֵּי קְצוֹתֶיהָ אָכְלָה הָאֵשׁ, שְׁתֵּי גָלִיּוֹת: כְּשֶׁגָּלָה יְהוֹיָקִים גָּלוּ עִמּוֹ מִזֶּרַע הַמְּלוּכָה וּמִן הַפַּרְתְּמִים, כְּמוֹ שֶׁנֶּאֱמַר בְּדָנִיֵּאל (דניאל א:ג). אַחֲרָיו גָּלָה יְכָנְיָה בְּנוֹ וְהֶחָרָשׁ וְהַמַּסְגֵּר (מלכים ב כד:יד-טו). **וְתוֹכוֹ נָחָר**: צִדְקִיָּהוּ הַנּוֹתָר בָּהּ, כְּבָר גְּזַרְתִּי עָלָיו ״מְלֹא חָפְנֶיךָ גַּחֲלֵי אֵשׁ וּזְרֹק עַל הָעִיר״ (לעיל י:ב):
+**כֵּן נָתַתִּי.** אֶת **יְרוּשָׁלָ͏ִם** שְׁתֵּי קְצוֹתֶיהָ אָכְלָה הָאֵשׁ, שְׁתֵּי גָלִיּוֹת: כְּשֶׁגָּלָה יְהוֹיָקִים גָּלוּ עִמּוֹ מִזֶּרַע הַמְּלוּכָה וּמִן הַפַּרְתְּמִים, כְּמוֹ שֶׁנֶּאֱמַר בְּדָנִיֵּאל (דניאל א:ג). אַחֲרָיו גָּלָה יְכָנְיָה בְּנוֹ וְהֶחָרָשׁ וְהַמַּסְגֵּר (מלכים ב כד:יד-טו). **וְתוֹכוֹ נָחָר**: צִדְקִיָּהוּ הַנּוֹתָר בָּהּ, כְּבָר גְּזַרְתִּי עָלָיו ״מְלֹא חָפְנֶיךָ גַּחֲלֵי אֵשׁ וּזְרֹק עַל הָעִיר״ (לעיל י:ב):
 
 
 **have I placed** Jerusalem. Its two ends were consumed by the fire, [i.e.,] the two exiles: When Jehoiakim was exiled, some of the royal seed and of the nobles were exile with him, as it is said in Daniel (1:3). After him were exiled his son Jeconiah and the craftsmen and the gate sentries. “And its inside was charred” [based on above, verse 4] Concerning Zedekiah, the one who remained therein, I have already decreed (10:2): “and fill your hands with fiery coals...and cast [them] onto the city.”
@@ -38537,7 +38537,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:10:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:10:2)
 
 
-**וָאַנְעֲלֵךְ תָּחַשׁ.** אִיקַאלְצֵייטוֹיִ״י טִיישׁוֹ״ן בְּלַעַ״ז, ״וִיהִיבִית מְסָן דִּיקָר בְּרַגְלִיכוֹן״ (תרגום יונתן):
+**וָאֶנְעֲלֵךְ תָּחַשׁ.** אִיקַאלְצֵייטוֹיִ״י טִיישׁוֹ״ן בְּלַעַ״ז, ״וִיהִיבִית מְסָן דִּיקָר בְּרַגְלִיכוֹן״ (תרגום יונתן):
 
 
 **and I shod you with badger** [Jonathan renders:] And I put shoes of glory on your feet.
@@ -38656,7 +38656,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:13:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:13:2)
 
 
-**סֹלֶת וּדְבַשׁ וָשֶׁמֶן אָכַלְתְּ.** הַמָּן שֶׁהָיָה מִשְׁתַּנֶּה לְכָל הַטְּעָמִים לְסֹלֶת וּדְבַשׁ וָשֶׁמֶן אָכַלְתְּ (השוה תנחומא שמות כה). וּמִדְרָשׁ אַגָּדָה (תנחומא, תרומה ה): שְׁלוֹשָׁה עָשָׂר דְּבָרִים יֵשׁ כָּאן, וּכְנֶגְדָּן אָמַר לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא לְהָבִיא שְׁלוֹשָׁה עָשָׂר דְּבָרִים הַמְּנוּיִין בִּתְרוּמַת הַמִּשְׁכָּן, וְאַף עַל פִּי כֵן הוּא פּוֹרֵעַ לָהֶם כְּנֶגְדָּם לֶעָתִיד לָבֹא שְׁלוֹשָׁה עָשָׂר דְּבָרִים: ״וּבָרָא ה׳ עַל מְכוֹן הַר צִיּוֹן וְגוֹ׳ וְסֻכָּה תִּהְיֶה לְצֵל יוֹמָם מֵחֹרֶב מִזֶּרֶם וּמִמָּטָר וְגוֹ׳״ (ישעיה ד:ה-ו):
+**סֹלֶת וּדְבַשׁ וָשֶׁמֶן אָכָלְתְּ.** הַמָּן שֶׁהָיָה מִשְׁתַּנֶּה לְכָל הַטְּעָמִים לְסֹלֶת וּדְבַשׁ וָשֶׁמֶן אָכַלְתְּ (השוה תנחומא שמות כה). וּמִדְרָשׁ אַגָּדָה (תנחומא, תרומה ה): שְׁלוֹשָׁה עָשָׂר דְּבָרִים יֵשׁ כָּאן, וּכְנֶגְדָּן אָמַר לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא לְהָבִיא שְׁלוֹשָׁה עָשָׂר דְּבָרִים הַמְּנוּיִין בִּתְרוּמַת הַמִּשְׁכָּן, וְאַף עַל פִּי כֵן הוּא פּוֹרֵעַ לָהֶם כְּנֶגְדָּם לֶעָתִיד לָבֹא שְׁלוֹשָׁה עָשָׂר דְּבָרִים: ״וּבָרָא ה׳ עַל מְכוֹן הַר צִיּוֹן וְגוֹ׳ וְסֻכָּה תִּהְיֶה לְצֵל יוֹמָם מֵחֹרֶב מִזֶּרֶם וּמִמָּטָר וְגוֹ׳״ (ישעיה ד:ה-ו):
 
 
 **fine flour, honey, and oil you ate** The manna, which would change to any flavorto fine flour, honey, and oilyou ate. The Midrash Aggadah (Mid. Song 4:2) [points out that] thirteen items are enumerated here, and corresponding to them, the Holy One, blessed be He, ordered them to bring the thirteen items enumerated in the donation for the Tabernacle (Exod. 25:1-7). Nevertheless, He is destined to repay them in the future with thirteen items (Isa. 4:5f.): “And the Lord shall create over every dwelling of Mount Zion, etc. And a tabernacle shall be for shade by day from the heat, etc., from stream and from rain, etc.”
@@ -38717,7 +38717,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:15:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:15:3)
 
 
-**לוֹ יְהִי.** וּמִשֶּׁנִּתְאַוּוּ לְךָ אַתָּה הִפְקַרְתָּ לָהֶם עַצְמְךָ וּלְכָל אֲשֶׁר שָׁאַל זְנוּתֵךְ לוֹ הָיָה, וְיוֹנָתָן תִּרְגֵּם ״וְלָא כָּשֵׁר לִיךְ לְמֶעְבַּד כֵּן״, כְּאִלּוּ הָיָה כְּתִיב לֹא יְהִי, וְכָל מָשָׁל הַזֶּה עַל עֵגֶל הַמִּדְבָּר וְעַל שְׁאָר עֲבוֹדַת כּוֹכָבִים וּמַזָּלוֹת שֶׁעָבְדוּ שִׁבְטוֹ שֶׁל דָּן בַּמִּדְבָּר, כְּמוֹ שֶׁכָּתוּב ״כָּל הַנֶּחֱשָׁלִים אַחֲרֶיךָ״ (דברים כה:יח), וּמָצִינוּ בַּפְּסִיקְתָּא זֶה שִׁבְטוֹ שֶׁל דָּן שֶׁהֶעָנָן פּוֹלְטוֹ, שֶׁהָיוּ כֻּלָּם עוֹבְדֵי עֲבוֹדַת כּוֹכָבִים וּמַזָּלוֹת:
+**לוֹ יֶהִי.** וּמִשֶּׁנִּתְאַוּוּ לְךָ אַתָּה הִפְקַרְתָּ לָהֶם עַצְמְךָ וּלְכָל אֲשֶׁר שָׁאַל זְנוּתֵךְ לוֹ הָיָה, וְיוֹנָתָן תִּרְגֵּם ״וְלָא כָּשֵׁר לִיךְ לְמֶעְבַּד כֵּן״, כְּאִלּוּ הָיָה כְּתִיב לֹא יְהִי, וְכָל מָשָׁל הַזֶּה עַל עֵגֶל הַמִּדְבָּר וְעַל שְׁאָר עֲבוֹדַת כּוֹכָבִים וּמַזָּלוֹת שֶׁעָבְדוּ שִׁבְטוֹ שֶׁל דָּן בַּמִּדְבָּר, כְּמוֹ שֶׁכָּתוּב ״כָּל הַנֶּחֱשָׁלִים אַחֲרֶיךָ״ (דברים כה:יח), וּמָצִינוּ בַּפְּסִיקְתָּא זֶה שִׁבְטוֹ שֶׁל דָּן שֶׁהֶעָנָן פּוֹלְטוֹ, שֶׁהָיוּ כֻּלָּם עוֹבְדֵי עֲבוֹדַת כּוֹכָבִים וּמַזָּלוֹת:
 
 
 **to him it would be** And once they desired you, you surrendered yourself to them; and to anyone who requested your harlotry, it would be his. Jonathan renders: and it was not fitting for you to do so, as though it were written לֹא יְהִי. This entire allegory represents the Calf of the desert and the other idolatry that the tribe of Dan worshipped in the desert, as it is written (Deut. 25:18): “all those who trailed after you,” and we find in the Pesikta (d’Rav Kahana p. 27b): This is the tribe of Dan, for the cloud would reject them, because the were all idolators.
@@ -38770,7 +38770,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:19:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:19:1)
 
 
-**וְלַחְמִי אֲשֶׁר נָתַתִּי לָךְ וְגוֹ׳.** יוֹם שֶׁעָשׂוּ אֶת הָעֵגֶל, יָרַד לָהֶם הַמָּן, וְנָתְנוּ מִמֶּנּוּ לִפְנֵי הָעֵגֶל, וְאַף עַל פִּי כֵן **וַיֶּהִי** – בְּיוֹם מָחָר, וְלֹא פָּסַק; וְאַף כֵּן מְפֹרָשׁ בְּסֵפֶר עֶזְרָא (נחמיה ט:יח-כ): ״אַף כִּי עָשׂוּ לָהֶם עֵגֶל מַסֵּכָה וְגוֹ׳ וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים לֹא עֲזַבְתָּם וְגוֹ׳ וּמָנְךָ לֹא מָנַעְתָּ מִפִּיהֶם״ – כְּדַאי הוּא לִמְנוֹעַ מֵהֶם וְלֹא מָנַעְתָּ; אַף כָּאן **וַיֶּהִי נְאֻם אֲדֹנָי יְהוִה** – הָיָה הַלֶּחֶם, וְלֹא פָּסַק מִלֵּירֵד לְיוֹם מָחָר; כָּךְ דָּרַשׁ רַבִּי תַּנְחוּמָא (תנחומא, כי תשא יד):
+**וְלַחְמִי אֲשֶׁר נָתַתִּי לָךְ וְגוֹ׳.** יוֹם שֶׁעָשׂוּ אֶת הָעֵגֶל, יָרַד לָהֶם הַמָּן, וְנָתְנוּ מִמֶּנּוּ לִפְנֵי הָעֵגֶל, וְאַף עַל פִּי כֵן **וַיֶּהִי** – בְּיוֹם מָחָר, וְלֹא פָּסַק; וְאַף כֵּן מְפֹרָשׁ בְּסֵפֶר עֶזְרָא (נחמיה ט:יח-כ): ״אַף כִּי עָשׂוּ לָהֶם עֵגֶל מַסֵּכָה וְגוֹ׳ וְאַתָּה בְּרַחֲמֶיךָ הָרַבִּים לֹא עֲזַבְתָּם וְגוֹ׳ וּמָנְךָ לֹא מָנַעְתָּ מִפִּיהֶם״ – כְּדַאי הוּא לִמְנוֹעַ מֵהֶם וְלֹא מָנַעְתָּ; אַף כָּאן **וַיֶּהִי נְאֻם ה׳ אֱלֹהִים** – הָיָה הַלֶּחֶם, וְלֹא פָּסַק מִלֵּירֵד לְיוֹם מָחָר; כָּךְ דָּרַשׁ רַבִּי תַּנְחוּמָא (תנחומא, כי תשא יד):
 
 
 **And My bread that I gave you** The day they made the Calf, the manna descended for them and they placed some of it before the Calf. Nonetheless, ‘so it was’ on the morrow, and it did not cease. Even this is delineated in the Book of Ezra (Neh. 9:18ff.): “Even when they made for themselves a molten calf, etc. And You, with Your manifold mercies, did not forsake them, etc., and You did not withhold Your manna from their mouth.” It was fitting to withhold it from them, yet You did not withhold it. [Scripture writes] here, too, “so it was, says the Lord God” the bread was, and it did not stop falling on the next day. So did Rabbi Tanchuma expound on it (Buber, Re’eh 13a).
@@ -38826,7 +38826,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:24:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:24:1)
 
 
-**וַתִּבְנִי לָךְ גֶּב.** גּוֹבַהּ; כְּעֵין בִּימוֹס וּמִזְבֵּחַ. **וַתִּבְנִי** – לְשׁוֹן בִּנְיָן:
+**וַתִּבְנִי לָךְ גָּב.** גּוֹבַהּ; כְּעֵין בִּימוֹס וּמִזְבֵּחַ. **וַתִּבְנִי** – לְשׁוֹן בִּנְיָן:
 
 
 **You built yourself an eminent place** Heb. גָב, a height such as pedestal or an altar. **You built** Heb. וַתִּבְנִי, an expression for building.
@@ -39090,7 +39090,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:36:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:36:2)
 
 
-**וְעַל כָּל גִּלּוּלֵי תוֹעֲבוֹתָיִךְ.** וְיַעַן כָּל גִּלּוּלֵי תוֹעֲבוֹתָיִךְ:
+**וְעַל כָּל גִּלּוּלֵי תוֹעֲבוֹתַיִךְ.** וְיַעַן כָּל גִּלּוּלֵי תוֹעֲבוֹתָיִךְ:
 
 
 **and because of all your abominable idols** Heb. וְעַל.
@@ -39101,7 +39101,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:36:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:36:3)
 
 
-**וְכִדְמֵי בָנָיִךְ.** וּבַעֲוֹן דְּמֵי בָנַיִךְ אֶעֱשֶׂה לְךָ הָרָעָה הַזֹּאת הַמְפֹרֶשֶׁת בָּעִנְיָן: **הִנְנִי מְקַבֵּץ וְגוֹ׳**:
+**וְכִדְמֵי בָנַיִךְ.** וּבַעֲוֹן דְּמֵי בָנַיִךְ אֶעֱשֶׂה לְךָ הָרָעָה הַזֹּאת הַמְפֹרֶשֶׁת בָּעִנְיָן: **הִנְנִי מְקַבֵּץ וְגוֹ׳**:
 
 
 **and according to the blood of your sons** And for the iniquity of the blood of your sons I will do to you this evil delineated in the chapter: “Behold I gather etc.”
@@ -39196,7 +39196,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:43:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:43:1)
 
 
-**הֵא.** כְּמוֹ **הִנֵּה**:
+**הֵא.** כְּמוֹ הִנֵּה:
 
 
 **behold** Heb. הֵא, like הִנֵה.
@@ -39207,7 +39207,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:43:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:43:2)
 
 
-**וְלֹא עָשִׂית אֶת הַזִּמָּה.** אַף עַל פִּי שֶׁאֲנִי נָתַתִּי דַּרְכֵּךְ בְּרֹאשֵׁךְ **לֹא עָשִׂית** עֵצָה לָתֵת לֵב **עַל תּוֹעֲבוֹתַיִךְ** לָשׁוּב מֵהֶם, כָּל זִמָּה שֶׁבַּמִּקְרָא לְשׁוֹן עֵצָה הוּא, יֵשׁ לְטוֹבָה וְיֵשׁ לְרָעָה:
+**וְלֹא עָשִׂית אֶת הַזִּמָּה.** אַף עַל פִּי שֶׁאֲנִי נָתַתִּי דַּרְכֵּךְ בְּרֹאשֵׁךְ **לֹא עָשִׂית** עֵצָה לָתֵת לֵב **עַל תּוֹעֲבֹתָיִךְ** לָשׁוּב מֵהֶם, כָּל זִמָּה שֶׁבַּמִּקְרָא לְשׁוֹן עֵצָה הוּא, יֵשׁ לְטוֹבָה וְיֵשׁ לְרָעָה:
 
 
 **yet you did not make a plan** Although I have given your way on your head, you have not made a plan to ponder your abominations, to repent of them. Every זִמָה in Scripture is an expression of counsel, sometimes for good and sometimes for bad.
@@ -39357,7 +39357,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:51:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:51:1)
 
 
-**וַתְּצַדְּקִי אֶת אֲחוֹתֵךְ.** קוֹדֶם שֶׁהִתְעַבְתְּ יוֹתֵר מֵהֶן, הָיוּ נִדּוֹנִים לְחוֹבָה; וְכֵיוָן שֶׁהִרְשַׁעְתְּ יוֹתֵר מֵהֶן, עָשִׂית אוֹתָן כְּצַדְקָנִיּוֹת, וְנָתַתְּ לָהֶן פִּתְחוֹן פֶּה לוֹמַר: יֵשׁ שֶׁהִכְעִיסוּךְ יוֹתֵר מִמֶּנִּי:
+**וַתְּצַדְּקִי אֶת אֲחוֹתַיִךְ.** קוֹדֶם שֶׁהִתְעַבְתְּ יוֹתֵר מֵהֶן, הָיוּ נִדּוֹנִים לְחוֹבָה; וְכֵיוָן שֶׁהִרְשַׁעְתְּ יוֹתֵר מֵהֶן, עָשִׂית אוֹתָן כְּצַדְקָנִיּוֹת, וְנָתַתְּ לָהֶן פִּתְחוֹן פֶּה לוֹמַר: יֵשׁ שֶׁהִכְעִיסוּךְ יוֹתֵר מִמֶּנִּי:
 
 
 **and you vindicated your sisters** Before you had committed abominations more than they, they would have been a judged guilty, but since you became more wicked than they, you made them [appear] as righteous women, and you gave them an excuse to say, “There are some who have provoked you more than I.”
@@ -39396,7 +39396,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:53:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:53:2)
 
 
-**בְּתוֹכָהְנָה.** כְּמוֹ **בְּתוֹכָן**:
+**בְּתוֹכָהְנָה.** כְּמוֹ בְּתוֹכָן:
 
 
 **in their midst** Heb. בְּתוֹכָהְנָה, like בְּתוֹכָן.
@@ -39460,7 +39460,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:57:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:57:1)
 
 
-**כְּמוֹ עֵת חֶרְפַּת בְּנוֹת אֲרָם.** כְּמוֹ שֶׁנִּגְלֵית בְּעֵת מָסַרְתִּי אֶתְכֶם בְּיַד מַלְכֵי אֲרָם, שֶׁבָּאוּ עַל אָחָז: ״בָּעֵת הַהִיא הֵחֵל ה׳ לְהַשְׁלִיחַ בִּיהוּדָה אֶת גְּדוּדֵי אֲרָם וְגוֹ׳״ (מלכים ב טו:לז), וּבְדִבְרֵי הַיָּמִים: ״וַיִּתְּנֵהוּ ה׳... בְּיַד מַלְכֵי אֲרָם וְגוֹ׳״ (דברי הימים ב כח:ה), ״וּפְלִשְׁתִּים פָּשְׁטוּ בְּעָרֵי הַנֶּגֶב וְהַשְּׁפֵלָה וְגוֹ׳״ (דברי הימים ב כח:יח):
+**כְּמוֹ עֵת חֶרְפַּת בְּנוֹת אֲרָם.** כְּמוֹ שֶׁנִּגְלֵית בְּעֵת מָסַרְתִּי אֶתְכֶם בְּיַד מַלְכֵי אֲרָם, שֶׁבָּאוּ עַל אָחָז: ״בָּעֵת הַהִיא הֵחֵל ה׳ לְהַשְׁלִיחַ בִּיהוּדָה אֶת גְּדוּדֵי אֲרָם וְגוֹ׳״ (מלכים ב טו:לז), וּבְדִבְרֵי הַיָּמִים: ״וַיִּתְּנֵהוּ ה׳… בְּיַד מַלְכֵי אֲרָם וְגוֹ׳״ (דברי הימים ב כח:ה), ״וּפְלִשְׁתִּים פָּשְׁטוּ בְּעָרֵי הַנֶּגֶב וְהַשְּׁפֵלָה וְגוֹ׳״ (דברי הימים ב כח:יח):
 
 
 **like [at] the time of the taunt by the daughters of Aram** As it was revealed when I delivered you into the hands of the kings of Aram, who attacked Ahaz (II Kings 15:36); “In those days, the Lord began to incite Rezin the king of Aram. etc.”; (II Chron. 28:5), “And the Lord his God delivered him into the hands of the king of Aram, etc.”; (ibid. verse 18), “And the Philistines invaded the cities of the plain and the south, etc.
@@ -39499,7 +39499,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:59:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:59:1)
 
 
-**וְעָשִׂיתִי אוֹתָךְ וְגוֹ׳.** עָשִׂיתִי לְךָ רָעָה כִּגְמוּלְךָ **אֲשֶׁר עָשִׂיתָ**:
+**וְעָשִׂיתִי אוֹתָךְ וְגוֹ׳.** עָשִׂיתִי לְךָ רָעָה כִּגְמוּלְךָ אֲשֶׁר עָשִׂיתָ:
 
 
 **I have done with you, etc.** I have done evil to you commensurate to your [ungrateful] repayment [to Me] which you made.
@@ -39560,7 +39560,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:61:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/16:61:3)
 
 
-**לְבָנוֹת.** לִפְרְוָרִים לְךָ מְשֻׁעְבָּדִים לְךָ, כְּמוֹ **סְדוֹם וּבְנוֹתֶיהָ** ״וְכַפְרָנָהָא״:
+**לְבָנוֹת.** לִפְרְוָרִים לְךָ מְשֻׁעְבָּדִים לְךָ, כְּמוֹ סְדוֹם וּבְנוֹתֶיהָ ״וְכַפְרָנָהָא״:
 
 
 **for daughters** For your suburbs, subordinate to you, like (verse 55): “Sodom and her daughters,” [translated by Jonathan as] וְכָפְרָנָהָא, its suburbs.
@@ -39674,7 +39674,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:4:1)
 
 
-**אֶת רֹאשׁ יְנִיקוֹתָיו קָטָף.** גְּדֻלָּתוֹ וּמַלְכוּתוֹ הִשְׁפִּיל. **יְנִיקוֹתָיו** כְּמוֹ עֲנָפָיו:
+**אֵת רֹאשׁ יְנִיקוֹתָיו קָטָף.** גְּדֻלָּתוֹ וּמַלְכוּתוֹ הִשְׁפִּיל. **יְנִיקוֹתָיו** כְּמוֹ עֲנָפָיו:
 
 
 **He plucked the top of its branches** Heb. יְנִיקוֹתָיו. He humbled his [Jehoiakim’s] greatness and his monarchy. יְנִיקוֹתָיו is like עַנָפָיו, its branches.
@@ -39721,7 +39721,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:5:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:5:3)
 
 
-**קַח עַל מַיִם רַבִּים.** נִשְׁרַשׁ עַל מַיִם רַבִּים, כְּלוֹמַר: נָתַן לוֹ גְּדֻלָּה וּמֶמְשָׁלָה עַל סְבִיבָיו:
+**קָח עַל מַיִם רַבִּים.** נִשְׁרַשׁ עַל מַיִם רַבִּים, כְּלוֹמַר: נָתַן לוֹ גְּדֻלָּה וּמֶמְשָׁלָה עַל סְבִיבָיו:
 
 
 **it took [root] beside abundant waters** Heb. קַח, it took. It became rooted beside abundant waters, i.e., he gave him greatness and dominion over his surroundings.
@@ -39823,7 +39823,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:6:8](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:6:8)
 
 
-**פֹּארוֹת.** עֲנָפִים רַבִּים:
+**פֹּרֹאות.** עֲנָפִים רַבִּים:
 
 
 **boughs** many leaves.
@@ -39848,7 +39848,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:7:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:7:2)
 
 
-**כָּפְנָה שָׁרֳשֶׁיהָ.** לְשׁוֹן רְעָבוֹן, כְּמוֹ ״לְשֹׁד וּלְכָפָן״ (איוב ה:כב); רָעֲבוּ וְנִתְאַוּוּ שָׁרְשֵׁי הַגֶּפֶן הַזֹּאת לְאוֹתוֹ הַנֶּשֶׁר. וְיֵשׁ מַשְׁמָע **כָּפְנָה** כְּמוֹ ׳אָסְפָה׳, וְהוּא הָפוּךְ; וּבְדִבְרֵי רַבּוֹתֵינוּ יֵשׁ מִן הַדּוֹמֶה לוֹ, שֶׁקּוֹרִין לַאֲסִיפַת הָעָם ״כְּנוּפְיָא״ (שבת ס:); וְכָפְנָה הוּא כְּמוֹ כָּנְפָה; אמאש״א בְּלַעַ״ז:
+**כָּפְנָה שׇׁרָשֶׁיהָ.** לְשׁוֹן רְעָבוֹן, כְּמוֹ ״לְשֹׁד וּלְכָפָן״ (איוב ה:כב); רָעֲבוּ וְנִתְאַוּוּ שָׁרְשֵׁי הַגֶּפֶן הַזֹּאת לְאוֹתוֹ הַנֶּשֶׁר. וְיֵשׁ מַשְׁמָע **כָּפְנָה** כְּמוֹ ׳אָסְפָה׳, וְהוּא הָפוּךְ; וּבְדִבְרֵי רַבּוֹתֵינוּ יֵשׁ מִן הַדּוֹמֶה לוֹ, שֶׁקּוֹרִין לַאֲסִיפַת הָעָם ״כְּנוּפְיָא״ (שבת ס:); וְכָפְנָה הוּא כְּמוֹ כָּנְפָה; אמאש״א בְּלַעַ״ז:
 
 
 **gathered its roots** Heb. כָּפְנָה, an expression of hunger, like (Job 5:22): “plunder and famine (וּלְכָפָן).” The roots of this vine hungered and longed for that eagle. (Addendum:) Some explain כָּפְנָה like אָסְפָה, gathered, the letters [of כָּפְנָה] being transposed. In the words of our Sages there is something similar to it, for they call a public gathering כְּנוּפְיָא. כָּפְנָה is like כָּנְפָה, amassa in French, brought in, gathered.
@@ -39884,7 +39884,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:8:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:8:1)
 
 
-**אֶל שָׂדֶה טוֹב וְגוֹ׳.** כְּלוֹמַר: וְעַל חִנָּם עָשְׂתָה זֹאת, כִּי **אֶל שָׂדֶה טוֹב הָיְתָה שְׁתוּלָה**:
+**אֶל שָׂדֶה טוֹב וְגוֹ׳.** כְּלוֹמַר: וְעַל חִנָּם עָשְׂתָה זֹאת, כִּי אֶל שָׂדֶה טוֹב הָיְתָה שְׁתוּלָה:
 
 
 **In a good field, etc.** i.e., she did this for no purpose, because she had been planted in a good field.
@@ -40014,7 +40014,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:12:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:12:2)
 
 
-**וַיִּקַּח אֶת מַלְכָּהּ וְאֶת שָׂרֶיהָ.** הֵם **צַמֶּרֶת הָאֶרֶז**, יְהוֹיָקִים וְשָׂרָיו:
+**וַיִּקַּח אֶת מַלְכָּהּ וְאֶת שָׂרֶיהָ.** הֵם צַמֶּרֶת הָאֶרֶז, יְהוֹיָקִים וְשָׂרָיו:
 
 
 **took away its king and its princes** They are the “lofty top of the cedar,” Jehoiakim and his princes.
@@ -40025,7 +40025,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:12:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:12:3)
 
 
-**בָּבֶלָה.** הִיא **עִיר הָרוֹכְלִים**:
+**בָּבֶלָה.** הִיא עִיר הָרוֹכְלִים:
 
 
 **to Babylon** That is the “city of traffickers.”
@@ -40192,7 +40192,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:22:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/17:22:1)
 
 
-**וְנָתַתִּי.** כְּתַרְגּוּמוֹ ״וַאֲקַיְּמִינֵיהּ״. **וְלָקַחְתִּי אֲנִי** אֶת מֶלֶךְ הַמָּשִׁיחַ:
+**וְנָתָתִּי.** כְּתַרְגּוּמוֹ ״וַאֲקַיְּמִינֵיהּ״. **וְלָקַחְתִּי אָנִי** אֶת מֶלֶךְ הַמָּשִׁיחַ:
 
 
 **and I will place [it]** As the Targum renders: and I will establish him. **And I Myself will take** And I will take the King Messiah.
@@ -40345,7 +40345,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/18:6:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/18:6:1)
 
 
-**אֶל הֶהָרִים לֹא אָכַל.** ״בְּטוּרַיָּא לֹא פְּלַח לְטָעֲוָותָא״ (תרגום יונתן), לֶאֱכוֹל זִבְחֵי מֵתִים:
+**אֶל הֶהָרִים לֹא אָכָל.** ״בְּטוּרַיָּא לֹא פְּלַח לְטָעֲוָותָא״ (תרגום יונתן), לֶאֱכוֹל זִבְחֵי מֵתִים:
 
 
 **And does not eat on the mountains** “On the mountains, he did not worship pagan deities” [Targum Jonathan] by eating “sacrifices of the dead.”
@@ -41946,7 +41946,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:28:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:28:2)
 
 
-**כִּקְסַם שָׁוְא.** וְלֹא יַאֲמִינוּ שֶׁיַּצְלִיחַ; אַךְ בֶּאֱמֶת **שְׁבֻעֵי שְׁבֻעוֹת לָהֶם** – אַרְבָּעִים וְתִשְׁעָה פְּעָמִים קָסַם לָהֶם נְבוּכַדְנֶצַּר (איכה רבה פתיחתא כג), וְכָל הַקְּסָמִים כִּוְּנוּ זֶה כָּזֶה:
+**כִּקְסׇם שָׁוְא.** וְלֹא יַאֲמִינוּ שֶׁיַּצְלִיחַ; אַךְ בֶּאֱמֶת **שְׁבֻעֵי שְׁבֻעוֹת לָהֶם** – אַרְבָּעִים וְתִשְׁעָה פְּעָמִים קָסַם לָהֶם נְבוּכַדְנֶצַּר (איכה רבה פתיחתא כג), וְכָל הַקְּסָמִים כִּוְּנוּ זֶה כָּזֶה:
 
 
 **like a false divination** and they will not believe that he would succeed, but indeed, they had seven sevens. Nebuchadnezzar divined forty-nine times, and all the divinations coincided exactly.
@@ -41957,7 +41957,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:28:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:28:3)
 
 
-**וְהוּא מַזְכִּיר עָוֹן לְהִתָּפֵשׂ.** נְבוּכַדְנֶצַּר בְּקָסְמוֹ אֶת קְסָמָיו הָיָה מַזְכִּיר עֲוֹנוֹת שֶׁבְּיַד יִשְׂרָאֵל, שֶׁהָיוּ מוֹדִיעִים לוֹ עַמּוֹן וּמוֹאָב שְׁכֵנֵיהֶם, שֶׁהָיוּ שׁוֹמְעִין אֶת תּוֹכְחוֹת הַנְּבִיאִים:
+**וְהוּא מַזְכִּיר עָוֺן לְהִתָּפֵשׂ.** נְבוּכַדְנֶצַּר בְּקָסְמוֹ אֶת קְסָמָיו הָיָה מַזְכִּיר עֲוֹנוֹת שֶׁבְּיַד יִשְׂרָאֵל, שֶׁהָיוּ מוֹדִיעִים לוֹ עַמּוֹן וּמוֹאָב שְׁכֵנֵיהֶם, שֶׁהָיוּ שׁוֹמְעִין אֶת תּוֹכְחוֹת הַנְּבִיאִים:
 
 
 **and he brings iniquity to be remembered in order that they be seized** And Nebuchadnezzar, in his divinations, would cause the iniquities that Israel committed to be remembered, for Ammon and Moab, their neighbors, would make them known to him because they would hear the reproofs of the prophets.
@@ -41982,7 +41982,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:29:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:29:1)
 
 
-**יַעַן הַזְכַּרְכֶם עֲוֹנְכֶם.** שֶׁאַתֶּם מְחַדְּשִׁין עֲבֵירוֹת מִיּוֹם אֶל יוֹם, וַעֲוֹנוֹתֵיכֶם הָרִאשׁוֹנִים נִזְכָּרִים עַל יְדֵיהֶם:
+**יַעַן הַזְכַּרְכֶם עֲוֺנְכֶם.** שֶׁאַתֶּם מְחַדְּשִׁין עֲבֵירוֹת מִיּוֹם אֶל יוֹם, וַעֲוֹנוֹתֵיכֶם הָרִאשׁוֹנִים נִזְכָּרִים עַל יְדֵיהֶם:
 
 
 **Because you have made your iniquity to be remembered** For you commit new transgressions daily, and your earlier iniquities are remembered through them.
@@ -42062,7 +42062,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:30:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:30:3)
 
 
-**בְּעֵת עֲוֹן קֵץ.** בְּעֵת נִתְמַלֵּאת הַסְּאָה, וְהִגִּיעַ הָעָוֹן הָאַחֲרוֹן הַמְמַלֵּא אֶת הַסְּאָה:
+**בְּעֵת עֲוֺן קֵץ.** בְּעֵת נִתְמַלֵּאת הַסְּאָה, וְהִגִּיעַ הָעָוֹן הָאַחֲרוֹן הַמְמַלֵּא אֶת הַסְּאָה:
 
 
 **at the time of the final iniquity** At the time the measure has become filled and the final iniquity, which fills the measure, has arrived.
@@ -42184,7 +42184,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:34:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:34:2)
 
 
-**לָתֵת אוֹתְךָ אֶל צַוְּארֵי חַלְלֵי רְשָׁעִים.** לְהַטְעוֹתְךָ וְלָתֵת אֶת צַוָּארְךָ כְּצַוְּארֵי חַלְלֵי רְשָׁעִים שֶׁל יִשְׂרָאֵל:
+**לָתֵת אוֹתָךְ אֶל צַוְּארֵי חַלְלֵי רְשָׁעִים.** לְהַטְעוֹתְךָ וְלָתֵת אֶת צַוָּארְךָ כְּצַוְּארֵי חַלְלֵי רְשָׁעִים שֶׁל יִשְׂרָאֵל:
 
 
 **to place you with the necks of the slain of the wicked** To mislead you and to place your neck like the necks of the slain of the wicked of Israel.
@@ -42245,7 +42245,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:3)
 
 
-**חָרָשֵׁי מַשְׁחִית.** ״אוּמָנִין לְקַטְלָא״ (זֶה יָמִים רַבִּים שֶׁפֵּרַשְׁתִּי פָּרָשָׁה זוֹ כַּאֲשֶׁר כָּתוּב לְמַעְלָה עַכְשָׁו אֲנִי רוֹאֶה בְּשִׁנּוּי לְשׁוֹנוֹת שֶׁבָּהּ שֶׁאֵין הַנָּבִיא מְדַבֵּר אֶלָּא עַל הַחֶרֶב), **לָתֵת אוֹתְךָ אֶל צַוְּארֵי חַלְלֵי רְשָׁעִים וְגוֹ׳, הָשֵׁב אֶל תַּעְרָהּ וְגוֹ׳, אָפִיחַ עָלֶיךָ וְגוֹ׳** אֵינוֹ נוֹפֵל לָשׁוֹן זֶה אֶלָּא עַל מַתֶּכֶת, וְכֵן **חָרָשֵׁי מַשְׁחִית**. וְנִרְאֶה בְּעֵינַי שֶׁעַל נְבוּכַדְנֶאצַּר נֶאֶמְרָה נְבוּאָה זוֹ, וְכֵן מַשְׁמַע (לג) **הִנָּבֵא וְאָמַרְתָּ כֹּה אָמַר ה׳ אֱלֹהִים עַל בְּנֵי עַמּוֹן וְעַל חֶרְפָּתָם**, כְּלוֹמַר (שֶׁחֶרְפָּתִי, שֶׁמְּחָרְפִים הָיוּ) עַל נְבוּכַדְנְצַר (בִּשְׁבִיל נְבוּכַדְנֶצַּר) שֶׁבְּנֵי עַמּוֹן מְחָרְפִים אֶת יִשְׂרָאֵל עַל שֶׁהֶחֱרִיבָם נְבוּכַדְנֶצַּר:
+**חָרָשֵׁי מַשְׁחִית.** ״אוּמָנִין לְקַטְלָא״ (זֶה יָמִים רַבִּים שֶׁפֵּרַשְׁתִּי פָּרָשָׁה זוֹ כַּאֲשֶׁר כָּתוּב לְמַעְלָה עַכְשָׁו אֲנִי רוֹאֶה בְּשִׁנּוּי לְשׁוֹנוֹת שֶׁבָּהּ שֶׁאֵין הַנָּבִיא מְדַבֵּר אֶלָּא עַל הַחֶרֶב), **לָתֵת אוֹתָךְ אֶל צַוְּארֵי חַלְלֵי רְשָׁעִים וְגוֹ׳, הָשֵׁב אֶל תַּעְרָהּ וְגוֹ׳, אָפִיחַ עָלַיִךְ וְגוֹ׳** אֵינוֹ נוֹפֵל לָשׁוֹן זֶה אֶלָּא עַל מַתֶּכֶת, וְכֵן **חָרָשֵׁי מַשְׁחִית.** וְנִרְאֶה בְּעֵינַי שֶׁעַל נְבוּכַדְנֶאצַּר נֶאֶמְרָה נְבוּאָה זוֹ, וְכֵן מַשְׁמַע (לג) **הִנָּבֵא וְאָמַרְתָּ כֹּה אָמַר ה׳ אֱלֹהִים עַל בְּנֵי עַמּוֹן וְעַל חֶרְפָּתָם**, כְּלוֹמַר (שֶׁחֶרְפָּתִי, שֶׁמְּחָרְפִים הָיוּ) עַל נְבוּכַדְנְצַר (בִּשְׁבִיל נְבוּכַדְנֶצַּר) שֶׁבְּנֵי עַמּוֹן מְחָרְפִים אֶת יִשְׂרָאֵל עַל שֶׁהֶחֱרִיבָם נְבוּכַדְנֶצַּר:
 
 
 **craftsmen of destruction** Artisans of murder. (Already many days [have passed] since I explained this chapter as it is written above. Now I see from the peculiarities of its wording that the prophet is talking only about the sword.) “To place you upon the necks of the slain of the wicked,” “It has been returned to its sheath, etc.” “I shall blow upon you.” This wording is appropriate only for metal, and so “craftsmen of destruction.” It seems to me that this prophecy was stated about Nebuchadnezzar, and so it appears [from]: “prophesy and say: So said the Lord God concerning the children of Ammon and concerning their taunts.” That is to say, [their taunts] over Nebuchadnezzar [because of Nebuchadnezzar], for the children of Ammon were taunting Israel because Nebuchadnezzar destroyed them.
@@ -42256,7 +42256,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:4)
 
 
-״**חֶרֶב חֶרֶב פְּתוּחָה.** חֶרֶב נְבוּכַדְנֶצַּר הַכְּפוּלָה לָצֵאת בִּשְׁנֵי הַדְּרָכִים, עַל יְרוּשָׁלַיִם וְעַל בְּנֵי עַמּוֹן, כְּמוֹ בַּפָּרָשָׁה הָעֶלְיוֹנָה (לעיל כג). הֲרֵי פֻּרְעָנוּת לִבְנֵי עַמּוֹן:
+**חֶרֶב חֶרֶב פְּתוּחָה.** חֶרֶב נְבוּכַדְנֶצַּר הַכְּפוּלָה לָצֵאת בִּשְׁנֵי הַדְּרָכִים, עַל יְרוּשָׁלַיִם וְעַל בְּנֵי עַמּוֹן, כְּמוֹ בַּפָּרָשָׁה הָעֶלְיוֹנָה (לעיל כג). הֲרֵי פֻּרְעָנוּת לִבְנֵי עַמּוֹן:
 
 
 **Sword, drawn sword** The sword of Nebuchadnezzar, which is double, to go out on the two waysagainst Jerusalem and against the children of Ammon, as is delineated in the above chapterthus the retribution on the children of Ammon. [34]
@@ -42278,7 +42278,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:6](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/21:36:6)
 
 
-(לה) **הָשֵׁב אֶל תַּעְרָהּ.** כְּלוֹמַר, הָעֵת יָבֹא שֶׁתָּשׁוּב אֶל תַּעְרָהּ וְתְקַבֵּל הַחֶרֶב פּוּרְעָנוּתָהּ מִיַּד מַלְכֵי מָדַי, וְאָז **אָפִיחַ עָלֶיךָ בְּאֵשׁ עֶבְרָתִי וְתִהְיֶה נְתוּנָה בְּיַד** נַפָּחִים שׁוֹטִים שֶׁהֵם **חָרָשֵׁי מַשְׁחִית** שֶׁיָּבוֹאוּ לְחַדֶּדְךָ וּלְמוֹרְטֶךָ כַּאֲשֶׁר מֵאָז וְיַשְׁחִיתוּךָ:
+(לה) **הָשֵׁב אֶל תַּעְרָהּ.** כְּלוֹמַר, הָעֵת יָבֹא שֶׁתָּשׁוּב אֶל תַּעְרָהּ וְתְקַבֵּל הַחֶרֶב פּוּרְעָנוּתָהּ מִיַּד מַלְכֵי מָדַי, וְאָז **אָפִיחַ עָלַיִךְ בְּאֵשׁ עֶבְרָתִי וְתִהְיֶה נְתוּנָה בְּיַד** נַפָּחִים שׁוֹטִים שֶׁהֵם **חָרָשֵׁי מַשְׁחִית** שֶׁיָּבוֹאוּ לְחַדֶּדְךָ וּלְמוֹרְטֶךָ כַּאֲשֶׁר מֵאָז וְיַשְׁחִיתוּךָ:
 
 
 **It has been returned to its sheath** That is to say, the time will come that the sword will return to its sheath, and the sword will receive its own retribution, at the hands of the kings of Media, and then I shall blow upon you with the fire of My wrath, and you shall be delivered into the hands of mad blacksmiths, who are craftsmen of destruction, who will come to sharpen and to furbish it as of yore, and they will destroy you.
@@ -42370,7 +42370,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/22:5:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/22:5:1)
 
 
-**יִתְקַלְּסוּ בָךְ.** וּמָה הִיא הַקַּלָּסוּת? **טְמֵאַת הַשֵּׁם**. זוֹ הִיא שֶׁטִּמֵּאת אֶת שְׁמָהּ; שֶׁהָיוּ נִקְרָאִים ״עַם קָדוֹשׁ״, ״בָּנִים״ לְיוֹצְרָם (דברים יד:א-ב), וְגָרְמוּ עַצְמָם לְהִקָּרְאוֹת ״עַם טְמֵא שְׂפָתַיִם״ (ישעיהו ו:ה):
+**יִתְקַלְּסוּ בָךְ.** וּמָה הִיא הַקַּלָּסוּת? **טְמֵאַת הַשֵּׁם.** זוֹ הִיא שֶׁטִּמֵּאת אֶת שְׁמָהּ; שֶׁהָיוּ נִקְרָאִים ״עַם קָדוֹשׁ״, ״בָּנִים״ לְיוֹצְרָם (דברים יד:א-ב), וְגָרְמוּ עַצְמָם לְהִקָּרְאוֹת ״עַם טְמֵא שְׂפָתַיִם״ (ישעיהו ו:ה):
 
 
 **will gossip about you** And what is the gossip?...**whose name is so befouled** This is she who befouled her name, for they were called a holy people, sons of their Creator, and they caused themselves to be called (Isa. 6:5) “a people of unclean lips.”
@@ -42710,7 +42710,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:2:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:2:2)
 
 
-**בְּנוֹת אֵם אֶחָת.** שְׁתֵּיהֶן מִכְּנֶסִיָּה אַחַת, נֶחְלְקוּ לִשְׁתַּיִם בִּימֵי רְחַבְעָם (מלכים א יב:א-יט):
+**בְּנוֹת אֵם אַחַת.** שְׁתֵּיהֶן מִכְּנֶסִיָּה אַחַת, נֶחְלְקוּ לִשְׁתַּיִם בִּימֵי רְחַבְעָם (מלכים א יב:א-יט):
 
 
 **the daughters of one mother** The two of them were from one nation, separated into two in the days of Rehoboam.
@@ -42735,7 +42735,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:3:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:3:2)
 
 
-**וְשָׁם עָשׂוּ.** הַמִּצְרִיִּים אֶת **דַּדֵּי בְּתוּלֵיהֶן**; כְּלוֹמַר: לִמְּדוּם אֶת דַּרְכֵי תּוֹעֲבוֹתָם. **עָשׂוּ** – אִיטִיינִירִי״שׁ בְּלַעַ״ז:
+**וְשָׁם עִשּׂוּ.** הַמִּצְרִיִּים אֶת **דַּדֵּי בְּתוּלֵיהֶן**; כְּלוֹמַר: לִמְּדוּם אֶת דַּרְכֵי תּוֹעֲבוֹתָם. **עִשּׂוּ** – אִיטִיינִירִי״שׁ בְּלַעַ״ז:
 
 
 **and there they squeezed** The Egyptians [squeezed] their virgin breasts; i.e., they taught them the ways of their abominations. [Heb. עִשׂוּ,] eteyn[d]irent in Old French, they squeezed
@@ -42785,7 +42785,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:5:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:5:1)
 
 
-**וַתַּעְגַּב.** וַתִּתְאַוֶּה; אִישְׁוִויי״ר בְּלַעַ״ז; לָשׁוֹן אַחֵר: דִּישְׁשִׁירִי״ר:
+**וַתֶּעְגַּב.** וַתִּתְאַוֶּה; אִישְׁוִויי״ר בְּלַעַ״ז; לָשׁוֹן אַחֵר: דִּישְׁשִׁירִי״ר:
 
 
 **and she lusted** [Heb. וַתַּעְגַּב,] and she lusted, esvayer or eswaier in Old French, to covet, to lust after. Some editions read: desirer, to desire.
@@ -42949,7 +42949,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:14:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:14:2)
 
 
-**מְחֻקָּה עַל הַקִּיר וְגוֹ׳ בַּשָּׁשַׁר.** כָּזֹאת לֹא עָשְׂתָה אֲחוֹתָהּ:
+**מְחֻקֶּה עַל הַקִּיר וְגוֹ׳ בַּשָּׁשַׁר.** כָּזֹאת לֹא עָשְׂתָה אֲחוֹתָהּ:
 
 
 **engraved on the wall with types of drawings**, whereas her sister did not do anything like this.
@@ -43132,7 +43132,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:21:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:21:2)
 
 
-**בַּעֲשׂוֹת.** לְשׁוֹן כְּבִישָׁה:
+**בַּעְשׂוֹת.** לְשׁוֹן כְּבִישָׁה:
 
 
 **were squeezed** [Heb. בַּעֲשׂוֹת,] an expression of pressing.
@@ -43268,7 +43268,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:26:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/23:26:1)
 
 
-**אֶת בְּגָדַיִךְ.** בִּגְדֵי כְהֻנָּה:
+**אֶת בְּגָדָיִךְ.** בִּגְדֵי כְהֻנָּה:
 
 
 **of your garments** The priestly raiment.
@@ -44693,7 +44693,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/26:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/26:18:1)
 
 
-**הָאִין.** כְּמוֹ הָאִיִּים:
+**הָאִיִּן.** כְּמוֹ הָאִיִּים:
 
 
 **the isles** [Heb. הָאִיִן,] like הָאִייִם.
@@ -44876,7 +44876,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:5:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:5:3)
 
 
-**אֶת כָּל לֻחֹתָיִם.** הַלְּוָחִים שֶׁנַּעֲשֵׂית הָאֳנִיָּה מֵהֶם:
+**אֵת כָּל לֻחֹתָיִם.** הַלְּוָחִים שֶׁנַּעֲשֵׂית הָאֳנִיָּה מֵהֶם:
 
 
 **all the planks** the planks from which the ship was made.
@@ -45277,7 +45277,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:17:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:17:2)
 
 
-**וּפַנַּג.** רָאִיתִי בְּסֵפֶר יוֹסֵף הַכֹּהֵן (ראה יוסיפון עמוד 155 – 156): עֵץ אֲפַרְסְמוֹן הוּא **פַנַּג**, וְהָיוּ מְצוּיִין בִּירִיחוֹ; וְעַל שֵׁם רֵיחוֹ הַטּוֹב נִקְרֵאת ׳יְרִיחוֹ׳; ׳בַּאלְצְמָא׳ בְּלַעַ״ז:
+**וּפַנַּג.** רָאִיתִי בְּסֵפֶר יוֹסֵף הַכֹּהֵן (ראה יוסיפון עמוד 155 – 156): עֵץ אֲפַרְסְמוֹן הוּא **פַנַּג**, וְהָיוּ מְצוּיִין בִּירִיחוֹ; וְעַל שֵׁם רֵיחוֹ הַטּוֹב נִקְרֵאת ׳יְרִיחוֹ׳; ׳בַּאלְצְמָא׳ בְּלַעַ״ז:
 
 
 **balsam trees** [Heb. פַנַג.] I saw in the book of Joseph the priest (Josiphon vol. 1 p.155 ch. 36 Flusser): The balsam tree is “pannag,” and they were found in Jericho, and because of the fragrant scent, it [the city] is called Jericho [יְרִיחוֹ from רֵיחַ, scent], balsme in Old French.
@@ -45477,7 +45477,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:26:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:26:1)
 
 
-**בְּמַיִם רַבִּים הֱבִיאוּךְ הַשָּׁטִים אוֹתָךְ.** כְּדֶרֶךְ הָאֳנִיּוֹת הַגְּדוֹלוֹת, שֶׁמַּפְלִיגִין אוֹתָן לְתוֹךְ פִּלְגֵי הַיָּם; וּמִתּוֹךְ שֶׁנִּתְמַלֵּאת וְכָבַדְתְּ, בָּא **רוּחַ הַקָּדִים וּשְׁבָרֵךְ בְּלֵב יַמִּים**. וּלְעִנְיַן דּוּגְמַת הָעִיר: מִתּוֹךְ שֶׁנִּתְמַלֵּאת עֹשֶׁר – גָּבַהּ לִבֵּךְ, וּבָא עָלֶיךָ פֻּרְעָנוּת:
+**בְּמַיִם רַבִּים הֱבִיאוּךְ הַשָּׁטִים אוֹתָךְ.** כְּדֶרֶךְ הָאֳנִיּוֹת הַגְּדוֹלוֹת, שֶׁמַּפְלִיגִין אוֹתָן לְתוֹךְ פִּלְגֵי הַיָּם; וּמִתּוֹךְ שֶׁנִּתְמַלֵּאת וְכָבַדְתְּ, בָּא **רוּחַ הַקָּדִים וּשְׁבָרֵךְ בְּלֵב יַמִּים.** וּלְעִנְיַן דּוּגְמַת הָעִיר: מִתּוֹךְ שֶׁנִּתְמַלֵּאת עֹשֶׁר – גָּבַהּ לִבֵּךְ, וּבָא עָלֶיךָ פֻּרְעָנוּת:
 
 
 **In the abundant waters, your oarsmen brought you** After the manner of the large ships, which they send into the midst of the sea. And since you are filled and are too heavy, the east wind will come and shatter you in the heart of the seas. As regards the comparison of the city: since you were filled with wealth, your heart became haughty, and retribution will befall you.
@@ -45491,7 +45491,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:28:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/27:28:1)
 
 
-**מִגְרָשׁוֹת.** כְּמוֹ ״מִגְרְשֵׁי הֶעָרִים״ (במדבר לה:ב):
+**מִגְרֹשׁוֹת.** כְּמוֹ ״מִגְרְשֵׁי הֶעָרִים״ (במדבר לה:ב):
 
 
 **the neighboring districts** [Heb. מִגְרשּׁוֹת,] like (Num. 35:2): “and open land (וּמִגְרָשּׁ) for the cities.”
@@ -45872,7 +45872,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/28:17:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/28:17:1)
 
 
-**שִׁחַת חָכְמָתְךָ עַל יִפְעָתֶךָ.** שֶׁנִּתְגָּאֵיתָ בְּיִפְעָתֶךָ:
+**שִׁחַתָּ חָכְמָתְךָ עַל יִפְעָתֶךָ.** שֶׁנִּתְגָּאֵיתָ בְּיִפְעָתֶךָ:
 
 
 **you destroyed your wisdom with your brightness** for you were proud of your brightness.
@@ -46125,7 +46125,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/29:7:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/29:7:2)
 
 
-**תָּרוֹץ.** תִּרְצֵץ:
+**תֵּרוֹץ.** תִּרְצֵץ:
 
 
 **you splintered** [Heb. תֵּרוֹף] [like] תֵּרָצֵף.
@@ -46214,7 +46214,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/29:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/29:16:1)
 
 
-**וְלֹא יִהְיֶה.** מִצְרַיִם **לְבֵית יִשְׂרָאֵל עוֹד לְמִבְטָח הַמַּזְכִּיר** לָהֶם **עָוֹן**, שֶׁאָמַר לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא: ״לֹא תֹסִיפוּ לִרְאוֹתָם עוֹד״ (שמות יד:יג):
+**וְלֹא יִהְיֶה.** מִצְרַיִם **לְבֵית יִשְׂרָאֵל עוֹד לְמִבְטָח הַמַּזְכִּיר** לָהֶם **עָוֺן**, שֶׁאָמַר לָהֶם הַקָּדוֹשׁ בָּרוּךְ הוּא: ״לֹא תֹסִיפוּ לִרְאוֹתָם עוֹד״ (שמות יד:יג):
 
 
 **And it will no longer be** [i.e.,] Egypt [will no longer be] a source of confidence for the House of Israel, bringing iniquity into remembrance for them, since the Holy One, blessed be he, said to them (Exod. 14:13): “You shall no longer continue to see them.”
@@ -46537,7 +46537,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/30:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/30:18:1)
 
 
-**חָשַׁךְ הַיּוֹם.** יִמָּנַע הָאוֹר:
+**חָשַׂךְ הַיּוֹם.** יִמָּנַע הָאוֹר:
 
 
 **the day will withdraw itself** [Heb. חָשָּׁך הַיוֹם,] the light will be withheld
@@ -46792,7 +46792,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:5:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:5:2)
 
 
-**פֹארֹתָיו.** זְמוֹרוֹתָיו:
+**פֹארֹתָו.** זְמוֹרוֹתָיו:
 
 
 **its branches** [Heb. פֹארֹתָיו.]
@@ -46803,7 +46803,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:5:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:5:3)
 
 
-**מִמַּיִם רַבִּים בְּשַׁלְּחוֹ פֹּארוֹתָיו.** עַל יְדֵי מַיִם רַבִּים. **בְּשַׁלְּחוֹ פֹּארוֹתָיו.** כְּלוֹמַר: בְּגַדְּלוֹ פֹּארוֹתָיו. וְלָשׁוֹן שִׁלּוּחַ נוֹפֵל בָּהֶן, כְּמוֹ ״וַתְּשַׁלַּח פֹּארוֹת״ (יחזקאל יז:ו):
+**מִמַּיִם רַבִּים בְּשַׁלְּחוֹ פֹארֹתָו.** עַל יְדֵי מַיִם רַבִּים. **בְּשַׁלְּחוֹ פֹארֹתָו.** כְּלוֹמַר: בְּגַדְּלוֹ פֹּארוֹתָיו. וְלָשׁוֹן שִׁלּוּחַ נוֹפֵל בָּהֶן, כְּמוֹ ״וַתְּשַׁלַּח פֹּארוֹת״ (יחזקאל יז:ו):
 
 
 **because of abundant waters when it sent forth** its branches through the abundant waters. When it sent forth its branches, i.e., when it grew its branches, and the expression “sending” applies to them, as “and sent forth branches.”
@@ -46842,7 +46842,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:7:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/31:7:1)
 
 
-**וַיִּיף.** לְשׁוֹן יֹפִי:
+**וַיְּיִף.** לְשׁוֹן יֹפִי:
 
 
 **And it became beautiful** [Heb. וַיִיף,] an expression of beauty (יֹפִי).
@@ -47484,7 +47484,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/32:21:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/32:21:2)
 
 
-**אֵילֵי גִבּוֹרִים מִתּוֹךְ שְׁאוֹל.** סָרֵס הַמִּקְרָא וְדָרְשֵׁהוּ **יְדַבְּרוּ לוֹ אֶת עֹזְרָיו**, עִם עוֹזְרָיו, כְּלוֹמַר: גַּם עַל עוֹזְרָיו אִתּוֹ יְדַבְּרוּ אֵילֵי גִבּוֹרִים שֶׁבִּשְׁאוֹל, וְכָכָה יֹאמְרוּ עֲלֵיהֶם: **יָרְדוּ שָׁכְבוּ הָעֲרֵלִים וְגוֹ׳**. כָּל לוֹ וְלִי וְלָהֶם וְלְךָ הַסְּמוּכִין לְדִבּוּר, אֵינָם אֶלָּא לְשׁוֹן עַל:
+**אֵילֵי גִבּוֹרִים מִתּוֹךְ שְׁאוֹל.** סָרֵס הַמִּקְרָא וְדָרְשֵׁהוּ **יְדַבְּרוּ לוֹ אֶת עֹזְרָיו**, עִם עוֹזְרָיו, כְּלוֹמַר: גַּם עַל עוֹזְרָיו אִתּוֹ יְדַבְּרוּ אֵילֵי גִבּוֹרִים שֶׁבִּשְׁאוֹל, וְכָכָה יֹאמְרוּ עֲלֵיהֶם: **יָרְדוּ שָׁכְבוּ הָעֲרֵלִים וְגוֹ׳.** כָּל לוֹ וְלִי וְלָהֶם וְלְךָ הַסְּמוּכִין לְדִבּוּר, אֵינָם אֶלָּא לְשׁוֹן עַל:
 
 
 **the strongest of the mighty men...from the midst of the Grave** Transpose the verse and interpret it: They shall speak of him אֶתעֹזרָיו, with his helpers; i.e., concerning all his helpers with him, too, shall the strongest of the mighty men, who are in the Grave, speak, and they will say about them thus: **the uncircumcised... descended, etc.** Every לָהֶם, לִי, לוֹ, and לְךָ written next to דִבּוּר, speech, means nothing but “about.”
@@ -47587,7 +47587,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/32:27:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/32:27:1)
 
 
-**וְלֹא יִשְׁכְּבוּ.** אֵלֶּה הַנִּזְכָּרִים, עִם **גִּבּוֹרִים** שֶׁמֵּתוּ מִיתַת עַצְמָם, כִּי **נוֹפְלִין/b> וּגְרוּעִים יִהְיוּ <b>מֵעֲרֵלִים אֲשֶׁר** מֵתוּ מִיתַת עַצְמָם וְ**יָרְדוּ בִּכְלֵי מִלְחַמְתָּם שְׁאוֹל**:
+**וְלֹא יִשְׁכְּבוּ.** אֵלֶּה הַנִּזְכָּרִים, עִם **גִּבּוֹרִים** שֶׁמֵּתוּ מִיתַת עַצְמָם, כִּי **נוֹפְלִין** וּגְרוּעִים יִהְיוּ **מֵעֲרֵלִים אֲשֶׁר** מֵתוּ מִיתַת עַצְמָם וְ**יָרְדוּ בִּכְלֵי מִלְחַמְתָּם שְׁאוֹל**:
 
 
 **But they will not lie** These who were mentioned [will not lie] with the mighty who died a natural death, for they will be inferior to and worse than the uncircumcised who died a natural death and descended with their weapons into the Grave.
@@ -47735,7 +47735,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:7:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:7:1)
 
 
-**צוֹפֶה נְתַתִּיךָ.** כְּאוֹתוֹ הַצּוֹפֶה הַנִּיתָּן לְהַזְהִיר שֶׁלֹּא תֹּאבַד נֶפֶשׁ, כֵּן נְתַתִּיךָ **לְהַזְהִיר** אֶת יִשְׂרָאֵל:
+**צוֹפֶה נְתַתִּיךָ.** כְּאוֹתוֹ הַצּוֹפֶה הַנִּיתָּן לְהַזְהִיר שֶׁלֹּא תֹּאבַד נֶפֶשׁ, כֵּן נְתַתִּיךָ לְהַזְהִיר אֶת יִשְׂרָאֵל:
 
 
 **I have made you a lookout** Like that lookout, who is appointed to give warning so that no soul be lost, so have I appointed you to warn Israel.
@@ -47819,7 +47819,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:22:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:22:1)
 
 
-**וַיִּפְתַּח אֶת פִּי.** כְּמוֹ שֶׁאָמַר בְּרֹאשׁ הַסֵּפֶר: ״וְנֶאֱלַמְתָּ וְלֹא תִהְיֶה לָהֶם לְאִישׁ מוֹכִיחַ״ (יחזקאל ג:כו), וְאַחַר כָּךְ אָמַר לוֹ: ״בְּיוֹם קַחְתִּי מֵהֶם אֶת מְעוּזָם״, ״יָבוֹא הַפָּלִיט אֵלֶיךָ״, ״בַּיּוֹם הַהוּא יִפָּתַח פִּיךָ אֶת הַפָּלִיט... וְלֹא תֵאָלֵם עוֹד״ (יחזקאל כד:כה-כז):
+**וַיִּפְתַּח אֶת פִּי.** כְּמוֹ שֶׁאָמַר בְּרֹאשׁ הַסֵּפֶר: ״וְנֶאֱלַמְתָּ וְלֹא תִהְיֶה לָהֶם לְאִישׁ מוֹכִיחַ״ (יחזקאל ג:כו), וְאַחַר כָּךְ אָמַר לוֹ: ״בְּיוֹם קַחְתִּי מֵהֶם אֶת מְעוּזָם״, ״יָבוֹא הַפָּלִיט אֵלֶיךָ״, ״בַּיּוֹם הַהוּא יִפָּתַח פִּיךָ אֶת הַפָּלִיט… וְלֹא תֵאָלֵם עוֹד״ (יחזקאל כד:כה-כז):
 
 
 **and He opened my mouth** as He says in the beginning of the Book (3:26): “and you shall become mute, and you shall not be a reprover to them.” Afterward, He said to him (24:25ff.): “on the day I take from them their strength, etc., the fugitive will come to you, etc., on that day, your mouth will be opened with the fugitive, and you will speak and no longer be mute.”
@@ -47858,7 +47858,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:25:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/33:25:1)
 
 
-**עַל הַדָּם תֹּאכֵלוּ וְגוֹ׳ וְהָאָרֶץ תִּירָשׁוּ.** בִּתְמִיהָּ? אִם נִצְטַוִּיתֶם, אֵין אַתֶּם שׁוֹמְרִים! **עַל הַדָּם תֹּאכֵלוּ**. אֶת מַאֲכָלֵי תַּפְנוּקִים אַתֶּם אוֹכְלִים עַל יְדֵי רְצִיחָה, שֶׁהוֹרְגִין אֶת בַּעֲלֵי מָמוֹן וְנוֹטְלִין אֶת מָמוֹנָם:
+**עַל הַדָּם תֹּאכֵלוּ וְגוֹ׳ וְהָאָרֶץ תִּירָשׁוּ.** בִּתְמִיהָּ? אִם נִצְטַוִּיתֶם, אֵין אַתֶּם שׁוֹמְרִים! **עַל הַדָּם תֹּאכֵלוּ.** אֶת מַאֲכָלֵי תַּפְנוּקִים אַתֶּם אוֹכְלִים עַל יְדֵי רְצִיחָה, שֶׁהוֹרְגִין אֶת בַּעֲלֵי מָמוֹן וְנוֹטְלִין אֶת מָמוֹנָם:
 
 
 **You eat on the blood, etc., and you should inherit the land** This is a rhetorical question. If you were commanded [many commandments], you do not keep [them]. You eat on the blood: you eat delicacies through murder, for you slay those who have money and take away their money.
@@ -48206,7 +48206,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:18:1)
 
 
-**הַמְעַט מִכֶּם.** אֶת אֲשֶׁר הַחֲזָקוֹת שֶׁבָּכֶם רוֹעוֹת **הַמִּרְעֶה הַטּוֹב**? וְהַלְוַאי לֹא **תִּרְמְסוּ** הַמּוֹתָר **בְּרַגְלֵיכֶם**, וְתֹאכַלְנָה אוֹתוֹ שְׁאָר צֹאנִי; אֶלָּא שֶׁאַף מוֹתַר **מִרְעֵיכֶם תִּרְמְסוּ בְּרַגְלֵיכֶם**. וְלֹא דַּי לָכֶם אֲשֶׁר מַשְׁקֵה **מַיִם תִּשְׁתּוּ**, אֶלָּא שֶׁ**הַנּוֹתָרִים בְּרַגְלֵיכֶם תִּרְפֹּשׂוּן**:
+**הַמְעַט מִכֶּם.** אֶת אֲשֶׁר הַחֲזָקוֹת שֶׁבָּכֶם רוֹעוֹת **הַמִּרְעֶה הַטּוֹב**? וְהַלְוַאי לֹא **תִּרְמְסוּ** הַמּוֹתָר **בְּרַגְלֵיכֶם**, וְתֹאכַלְנָה אוֹתוֹ שְׁאָר צֹאנִי; אֶלָּא שֶׁאַף מוֹתַר **מִרְעֵיכֶם תִּרְמְסוּ בְּרַגְלֵיכֶם.** וְלֹא דַּי לָכֶם אֲשֶׁר מַשְׁקֵה **מַיִם תִּשְׁתּוּ**, אֶלָּא שֶׁ**הַנּוֹתָרִים בְּרַגְלֵיכֶם תִּרְפֹּשׂוּן**:
 
 
 **Is it little for you** that the strongest among you graze on the good pasture? If only you would not [also] tread the residues with your feet, and would let the rest of My flock eat them! But even the residue of your pasture you tread with your feet! And is it not enough for you that you drink the clear water, that you must tread the remainder with your feet?
@@ -48245,7 +48245,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:20:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:20:1)
 
 
-**שֶׂה בְרִיָה.** חֲזָקָה:
+**שֶׂה בִרְיָה.** חֲזָקָה:
 
 
 **a strong lamb** [Heb. בְרִיָה,] strong.
@@ -48284,7 +48284,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:25:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/34:25:1)
 
 
-**וַיִּשְׁנוּ בַּיְּעָרִים.** תִּרְגֵּם יוֹנָתָן: ״וְיִתְעַתְּקוּן בְּחוּרְשָׁא״, וְיֵשׁ לְפוֹתְרוֹ בִּלְשׁוֹן שִׁינָה:
+**וְיָשְׁנוּ בַּיְּעָרִים.** תִּרְגֵּם יוֹנָתָן: ״וְיִתְעַתְּקוּן בְּחוּרְשָׁא״, וְיֵשׁ לְפוֹתְרוֹ בִּלְשׁוֹן שִׁינָה:
 
 
 **and grow old in the forests** [Heb. וְיָשְּׁנוּ.] Jonathan renders: and they will age [from יָשָׁן] in the forest. It may also be interpreted as an expression of sleep (שִּׁינָה).
@@ -48376,7 +48376,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/35:5:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/35:5:3)
 
 
-**בְּעֵת עֲוֹן קֵץ.** כְּשֶׁנִּגְמַר קֵץ עֲוֹנָם וְנִתְמַלְּאָה סְאָתָם (על פי שוחר טוב י):
+**בְּעֵת עֲוֺן קֵץ.** כְּשֶׁנִּגְמַר קֵץ עֲוֹנָם וְנִתְמַלְּאָה סְאָתָם (על פי שוחר טוב י):
 
 
 **at the time of the end of their iniquity** when the end of their iniquity culminated, and their measure was full.
@@ -48390,7 +48390,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/35:6:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/35:6:1)
 
 
-**לְדָם אֶעֱשְׂךָ.** נוֹפֵל בַּחֶרֶב (שמואל ב ג:כט):
+**לְדָם אֶעֶשְׂךָ.** נוֹפֵל בַּחֶרֶב (שמואל ב ג:כט):
 
 
 **I shall make you into blood** falling by the sword.
@@ -48546,7 +48546,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/36:3:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/36:3:2)
 
 
-**וַתֵּעֲלוּ עַל שְׂפַת לָשׁוֹן.** וְעַכְשָׁיו בְּחוּרְבַּנְכֶם הַכֹּל מְדַבְּרִים וּמְדוּבְּבִים בָּכֶם, לֵאמֹר: **הֶאָח**, הֲרֵי שָׁמֵמוּ:
+**וַתֵּעֲלוּ עַל שְׂפַת לָשׁוֹן.** וְעַכְשָׁיו בְּחוּרְבַּנְכֶם הַכֹּל מְדַבְּרִים וּמְדוּבְּבִים בָּכֶם, לֵאמֹר: הֶאָח, הֲרֵי שָׁמֵמוּ:
 
 
 **and you were brought up on the lips of every language** And now in your destruction, all talk and gossip (other editions: and hawk) about you, saying, “Aha! they have become desolate.”
@@ -48747,7 +48747,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/36:35:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/36:35:2)
 
 
-**וְהֶעָרִים הַחֲרֵבוֹת.** זֶה יָמִים רַבִּים, עַכְשָׁיו **בְּצוּרוֹת יָשָׁבוּ**:
+**וְהֶעָרִים הֶחֳרֵבוֹת.** זֶה יָמִים רַבִּים, עַכְשָׁיו **בְּצוּרוֹת יָשָׁבוּ**:
 
 
 **and the cities that were destroyed** these many days, have now become settled as fortified cities.
@@ -48959,7 +48959,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/37:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/37:16:1)
 
 
-**וְאַתָּה בֶן אָדָם קַח לְךָ עֵץ אֶחָד וגו׳. וּכְתוֹב עָלָיו לִיהוּדָה וְלִבְנֵי יִשְׂרָאֵל חֲבֵרָיו.** אַרְבַּע תֵּיבוֹת הַלָּלוּ כְּתוֹב עָלָיו, לֵאמֹר: עֵץ זֶה לִיהוּדָה וְלִשֵׁבֶט בִּנְיָמִין שֶׁנִּלְוָה עָלָיו:
+**וְאַתָּה בֶן אָדָם קַח לְךָ עֵץ אֶחָד וגו׳. וּכְתוֹב עָלָיו לִיהוּדָה וְלִבְנֵי יִשְׂרָאֵל חֲבֵרָו.** אַרְבַּע תֵּיבוֹת הַלָּלוּ כְּתוֹב עָלָיו, לֵאמֹר: עֵץ זֶה לִיהוּדָה וְלִשֵׁבֶט בִּנְיָמִין שֶׁנִּלְוָה עָלָיו:
 
 
 **And you, son of man, take for yourself one stick and write upon it, ‘For Judah and for the children of Israel his companions’** These four words write upon it, to say that this stick is Judah’s and the tribe of Benjamin’s, who joined him.
@@ -49571,7 +49571,7 @@ Heb. חִתִּיתָם, lur defre[n]emant in Old French, their terror.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/39:15:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/39:15:2)
 
 
-**וּבָנָה אֶצְלוֹ צִיּוּן.** סִימָן שֶׁיֵּשׁ כָּאן עֶצֶם שֶׁל מֵת, כְּדֵי שֶׁיִּפְרְשׁוּ מִמֶּנּוּ הוֹלְכֵי דְרָכִים וְעוֹשֵׂי טָהֳרוֹת, **עַד** בֹּא אַנְשֵׁי הַתָּמִיד הַמֻּבְדָּלִים לַחְקֹר **וְקָבְרוּ אוֹתָן**:
+**וּבָנָה אֶצְלוֹ צִיּוּן.** סִימָן שֶׁיֵּשׁ כָּאן עֶצֶם שֶׁל מֵת, כְּדֵי שֶׁיִּפְרְשׁוּ מִמֶּנּוּ הוֹלְכֵי דְרָכִים וְעוֹשֵׂי טָהֳרוֹת, עַד בֹּא אַנְשֵׁי הַתָּמִיד הַמֻּבְדָּלִים לַחְקֹר וְקָבְרוּ אוֹתָן:
 
 
 will construct a marker next to it as a sign that there is a bone of a dead body there, in order that wayfarers and those who prepare ritually pure food should stay away from it. **until** the men of continuous employment, designated to search, will come and bury it.
@@ -49849,7 +49849,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:4:1)
 
 
-**לְכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתְךָ.** עִנְיַן הַבִּנְיָן:
+**לְכֹל אֲשֶׁר אֲנִי מַרְאֶה אוֹתָךְ.** עִנְיַן הַבִּנְיָן:
 
 
 **to all that I am showing you** the matter of the building.
@@ -50084,7 +50084,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:9:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:9:2)
 
 
-**וְאֵילָיו.** אֲשִׁישְׁלַטִינְ״ץ (בְּלַעַ״ז); כָּל אֵילִים הָאֲמוּרִים בָּעִנְיָן הֵם כְּמִין אִילָנוֹת עֲגוּלִין עֲשׂוּיִין מֵאַבְנֵי גָזִית, וְעוֹמְדִין בַּפֶּתַח, אֶחָד מִיָּמִין וְאֶחָד מִשְּׂמֹאל, בִּמְקוֹם סִפִּים בִּמְקוֹם מְזוּזוֹת; וְכֵן תִּרְגֵּם יוֹנָתָן (ישעיהו ו:ד) ״וַיָּנֻעוּ אַמּוֹת הַסִּפִּים״ ״אֵילָנוֹת סְפִיָּא״; וּקְרוּיִין אֵילִים עַל שֵׁם עֲגוּלִין כָּאֵלָה וְכָאַלּוֹן:
+**וְאֵילָו.** אֲשִׁישְׁלַטִינְ״ץ (בְּלַעַ״ז); כָּל אֵילִים הָאֲמוּרִים בָּעִנְיָן הֵם כְּמִין אִילָנוֹת עֲגוּלִין עֲשׂוּיִין מֵאַבְנֵי גָזִית, וְעוֹמְדִין בַּפֶּתַח, אֶחָד מִיָּמִין וְאֶחָד מִשְּׂמֹאל, בִּמְקוֹם סִפִּים בִּמְקוֹם מְזוּזוֹת; וְכֵן תִּרְגֵּם יוֹנָתָן (ישעיהו ו:ד) ״וַיָּנֻעוּ אַמּוֹת הַסִּפִּים״ ״אֵילָנוֹת סְפִיָּא״; וּקְרוּיִין אֵילִים עַל שֵׁם עֲגוּלִין כָּאֵלָה וְכָאַלּוֹן:
 
 
 **and its pillars** Meselins in Old French, posts, pillars. All the pillars mentioned in this account were sort of round trees made of hewn stone, standing in the entrance, one to the right and one to the left, in place of posts, in place of doorposts, and so did Jonathan render (Isa. 1:4): “And the doorposts (אַמוֹת הַסִפִּים) quaked”: אֵילְמַת סִפּיָא. And they are called אֵילִים because they were round like the terebinth and like the oak (וְכָאַלוֹן כָאֵלָה).
@@ -50095,7 +50095,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:9:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:9:3)
 
 
-**וְאֵילָיו שְׁתַּיִם אַמּוֹת.** עֹבִי עִגּוּלָן; וְעוֹמְדִין בְּסוֹף חֲלַל הָאוּלָם דְּבוּקִים, זֶה לְכוֹתֶל יָמִין וְזֶה לְכוֹתֶל שְׂמֹאל; נִמְצָא בְּלִיטַת הָאוּלָם וְאֵילִים שֶׁלּוֹ עֶשֶׂר אַמּוֹת לְתוֹךְ הָעֲזָרָה לִפְנִים מִן הַשַּׁעַר:
+**וְאֵילָו שְׁתַּיִם אַמּוֹת.** עֹבִי עִגּוּלָן; וְעוֹמְדִין בְּסוֹף חֲלַל הָאוּלָם דְּבוּקִים, זֶה לְכוֹתֶל יָמִין וְזֶה לְכוֹתֶל שְׂמֹאל; נִמְצָא בְּלִיטַת הָאוּלָם וְאֵילִים שֶׁלּוֹ עֶשֶׂר אַמּוֹת לְתוֹךְ הָעֲזָרָה לִפְנִים מִן הַשַּׁעַר:
 
 
 **and its pillars two cubits** in diameter. They were standing at the end of the hall space, this one attached to the right wall and this one to the left wall. The result is that the [total] protrusion of the hall and its pillars was ten cubits beyond the gate, into the Court interior.
@@ -50192,7 +50192,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:12:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:12:1)
 
 
-**וּגְבוּל לִפְנֵי הַתָּאוֹת אַמָּה אֶחַת וְגוֹ׳. הַתָּאוֹת**, שֶׁמִּכָּאן וּמִכָּאן לַשַּׁעַר הָיוּ מְשׁוּכִין מִן כְּנֶגֶד חֲלַל הָאוּלָם שֶׁלִּפְנִים אַמָּה לַצָּפוֹן וְאַמָּה לַדָּרוֹם, שֶׁכְּבָר פֵּרֵשׁ שֶׁהוּא מִבַּיִת מָשׁוּךְ מִכְּנֶגֶד חֲלַל הַשַּׁעַר אַמָּה וּמֶחֱצָה לַצָּפוֹן וְכֵן לַדָּרוֹם. וְעַכְשָׁיו מְפָרֵשׁ שֶׁהַתָּאִים שֶׁבַּחוּץ מְשׁוּכִים לַצָּפוֹן אַמָּה אַחַת יוֹתֵר מִן הָאוּלָם, וְכֵן לַדָּרוֹם אַמָּה אַחַת. נִמְצְאוּ מְשׁוּכִין מֵחֲלַל רֹחַב הַפֶּתַח שְׁתֵּי אַמּוֹת וּמֶחֱצָה לְכָאן וּשְׁתֵּי אַמּוֹת וּמֶחֱצָה לְכָאן. וְזֶהוּ לְשׁוֹן **וּגְבוּל**, אשומיי״ל בְּלַעַ״ז, מָקוֹם פָּנוּי. וְכוֹתֶל הַתָּא עוֹבִי חָמֵשׁ, נִמְצָא עוֹבִי כּוֹתֶל הַצְּפוֹנִי (צ״ל הדרומי צ״ה) שֶׁל הַתָּא הַצְּפוֹנִי וְעוֹבִי כּוֹתֶל הַצְּפוֹנִי שֶׁל אוּלָם כָּלִים זֶה כְּנֶגֶד זֶה, שֶׁכּוֹתֶל אוּלָם עוֹבְיוֹ שֵׁשׁ וְכוֹתֶל הַתָּא חָמֵשׁ, וְהוּא נִמְשָׁךְ אַמָּה אַחַת לְתוֹךְ כְּנֶגֶד עוֹבִי כּוֹתֶל הָאוּלָם, וְכֵן לַדָּרוֹם:
+**וּגְבוּל לִפְנֵי הַתָּאוֹת אַמָּה אֶחָת וְגוֹ׳. הַתָּאוֹת**, שֶׁמִּכָּאן וּמִכָּאן לַשַּׁעַר הָיוּ מְשׁוּכִין מִן כְּנֶגֶד חֲלַל הָאוּלָם שֶׁלִּפְנִים אַמָּה לַצָּפוֹן וְאַמָּה לַדָּרוֹם, שֶׁכְּבָר פֵּרֵשׁ שֶׁהוּא מִבַּיִת מָשׁוּךְ מִכְּנֶגֶד חֲלַל הַשַּׁעַר אַמָּה וּמֶחֱצָה לַצָּפוֹן וְכֵן לַדָּרוֹם. וְעַכְשָׁיו מְפָרֵשׁ שֶׁהַתָּאִים שֶׁבַּחוּץ מְשׁוּכִים לַצָּפוֹן אַמָּה אַחַת יוֹתֵר מִן הָאוּלָם, וְכֵן לַדָּרוֹם אַמָּה אַחַת. נִמְצְאוּ מְשׁוּכִין מֵחֲלַל רֹחַב הַפֶּתַח שְׁתֵּי אַמּוֹת וּמֶחֱצָה לְכָאן וּשְׁתֵּי אַמּוֹת וּמֶחֱצָה לְכָאן. וְזֶהוּ לְשׁוֹן **וּגְבוּל**, אשומיי״ל בְּלַעַ״ז, מָקוֹם פָּנוּי. וְכוֹתֶל הַתָּא עוֹבִי חָמֵשׁ, נִמְצָא עוֹבִי כּוֹתֶל הַצְּפוֹנִי (צ״ל הדרומי צ״ה) שֶׁל הַתָּא הַצְּפוֹנִי וְעוֹבִי כּוֹתֶל הַצְּפוֹנִי שֶׁל אוּלָם כָּלִים זֶה כְּנֶגֶד זֶה, שֶׁכּוֹתֶל אוּלָם עוֹבְיוֹ שֵׁשׁ וְכוֹתֶל הַתָּא חָמֵשׁ, וְהוּא נִמְשָׁךְ אַמָּה אַחַת לְתוֹךְ כְּנֶגֶד עוֹבִי כּוֹתֶל הָאוּלָם, וְכֵן לַדָּרוֹם:
 
 
 **And a border [area] was before the cells of one cubit, etc.** The cells on either side of the gate were inset [away] from being in line with the area of the inward-going hall, a cubit to the north and a cubit to the south. For he already made it clear that on the inside, it [the space] was extended beyond from the [the area] facing the space of the gate, a cubit and a half to the north and likewise to the south. Now he explains that the cells which were on the outside were recessed to the north, one cubit more than the hall, and likewise one cubit to the south. As a result, they were recessed from the area of the [gate’s] entrance’s width, two and a half cubits to this side and two and a half cubits to this side. This is [the meaning of] the word וּגְבוּל, somayl in Old French, border, limit, an empty place. The wall of the cell was five cubits thick, resulting in the thickness of the northern wall of the northern cell, and the thickness of the northern wall of the hall, ending opposite each other. For the wall of the hall was six cubits thick and the wall of the cell was five, and it was extended one cubit inward opposite the thickness of the wall of the hall, and likewise, to the south.
@@ -50228,7 +50228,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:13:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:13:3)
 
 
-**פֶּתַח נֶגֶד פֶּתַח.** פֶּתַח הַתָּא שֶׁאֵצֶל הַשַּׁעַר בַּדָּרוֹם מְכֻוָּן כְּנֶגֶד פֶּתַח הַתָּא שֶׁאֵצֶל הַשַּׁעַר בַּצָּפוֹן, שֶׁלֹּא הָיָה לְכָל שֵׁשֶׁת הַתָּאִים הָאֵלֶּה פֶּתַח בַּכּוֹתֶל שֶׁבְּצַד הַחוּץ, אֶלָּא שֶׁלִּשְׁנֵי הַתָּאִים הַסְּמוּכִין לַשַּׁעַר הָיוּ לָהֶם פְּתָחִים פּוֹנִים אֶל שַׁעַר אֲוִיר שֶׁבֵּין שְׁנֵיהֶם, וְכֵן הוּא אוֹמֵר לְמַטָּה <b>וְאֶל אֵלִיהֶמָה לִפְנִימָה לַשַּׁעַר<b> – לָמַדְנוּ שֶׁפִּתְחֵיהֶם פּוֹנִים לַשַּׁעַר:
+**פֶּתַח נֶגֶד פֶּתַח.** פֶּתַח הַתָּא שֶׁאֵצֶל הַשַּׁעַר בַּדָּרוֹם מְכֻוָּן כְּנֶגֶד פֶּתַח הַתָּא שֶׁאֵצֶל הַשַּׁעַר בַּצָּפוֹן, שֶׁלֹּא הָיָה לְכָל שֵׁשֶׁת הַתָּאִים הָאֵלֶּה פֶּתַח בַּכּוֹתֶל שֶׁבְּצַד הַחוּץ, אֶלָּא שֶׁלִּשְׁנֵי הַתָּאִים הַסְּמוּכִין לַשַּׁעַר הָיוּ לָהֶם פְּתָחִים פּוֹנִים אֶל שַׁעַר אֲוִיר שֶׁבֵּין שְׁנֵיהֶם, וְכֵן הוּא אוֹמֵר לְמַטָּה **וְאֶל אֵלִיהֶמָה לִפְנִימָה לַשַּׁעַר** – לָמַדְנוּ שֶׁפִּתְחֵיהֶם פּוֹנִים לַשַּׁעַר:
 
 
 **an entrance opposite an entrance** The entrance of the cell that was next to the gate in the south was directed exactly opposite the entrance of the cell that was next to the gate in the north, for the six cells did not have an entrance in the outside wall, but the two cells nearest the gate had entrances facing the space between the two of them, and so he says below (verse 16): “and for their doorposts [facing] toward the ‘inward of the gate.’” This teaches us that their entrances faced the gate.
@@ -50303,7 +50303,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:16:1)
 
 
-**וְחַלּוֹנוֹת אֲטֻמוֹת אֶל הַתָּאִים.** הַתָּאִים הָאֵלֶּה לֹא הָיוּ לָהֶם פְּתָחִים אֶל הַחוּץ, אֶלָּא זֶה פָּתוּחַ לָזֶה; וְכֵן מָצִינוּ בְּמַסֶּכֶת מִדּוֹת (מדות ד,ג) בַּתָּאִים שֶׁסְּבִיבוֹת הַהֵיכָל: שְׁלוֹשָׁה פְּתָחִים לְכָל אֶחָד וְאֶחָד, אֶחָד לַתָּא מִן הַיָּמִין, וְאֶחָד לַתָּא מִן הַשְּׂמֹאל, וְאֶחָד לַתָּא שֶׁעַל גַּבָּיו. וְלַתָּאִים שֶׁבֶּחָצֵר, שֶׁלֹּא הָיוּ אֶלָּא שְׁלוֹשָׁה תָּאִים זֶה אֵצֶל זֶה, וְלֹא הָיוּ לָהֶם תָּאִים עַל גַּבֵּיהֶם, הָיוּ לָאֶמְצָעִי שְׁנֵי פְּתָחִים, אֶחָד לַתָּא מִן הַיָּמִין וְאֶחָד לַתָּא מִן הַשְּׂמֹאל; וְלַחִיצוֹן שֶׁל צַד הַשַּׁעַר הָיוּ שְׁנֵי פְּתָחִים, אֶחָד פָּתוּחַ לָאֶמְצָעִי וְאֶחָד לְצַד הַשַּׁעַר; וְכֵן לַתָּא הַחִיצוֹן שֶׁל כָּתֵף הַשֵּׁנִי מִזֶּה וּמִזֶּה לַשַּׁעַר כְּמוֹ שֶׁכָּתוּב לְמַעְלָה **פֶּתַח נֶגֶד פֶּתַח**. וְהָיוּ לָהֶם חַלּוֹנוֹת שְׁקוּפִים אֲטוּמִים (מלכים א ו:ד): פְּתוּחִים לְצַד הַחִיצוֹן, וּסְתוּמִים לְצַד פְּנִים; כְּלוֹמַר: קְצָרִים לְצַד פְּנִים וּרְחָבִים לְצַד הַחוּץ אֶל הַמִּזְרָח. וּמְנַחֵם פֵּתֵר שְׁקוּפִים – לְשׁוֹן הַשְׁקָפָה, כְּמוֹ ״מִי זֹאת הַנִּשְׁקָפָה״ (שיר השירים ו:י); ״כִּי הִשְׁקִיף מִמְּרוֹם קָדְשׁוֹ״ (תהלים קב:כ); וְכֵן ״אֶל הַמַּשְׁקוֹף״ (שמות יב:כב) גַּם כֵּן פֵּתֵר לְשׁוֹן שְׁקָפָה:
+**וְחַלּוֹנוֹת אֲטֻמוֹת אֶל הַתָּאִים.** הַתָּאִים הָאֵלֶּה לֹא הָיוּ לָהֶם פְּתָחִים אֶל הַחוּץ, אֶלָּא זֶה פָּתוּחַ לָזֶה; וְכֵן מָצִינוּ בְּמַסֶּכֶת מִדּוֹת (מדות ד,ג) בַּתָּאִים שֶׁסְּבִיבוֹת הַהֵיכָל: שְׁלוֹשָׁה פְּתָחִים לְכָל אֶחָד וְאֶחָד, אֶחָד לַתָּא מִן הַיָּמִין, וְאֶחָד לַתָּא מִן הַשְּׂמֹאל, וְאֶחָד לַתָּא שֶׁעַל גַּבָּיו. וְלַתָּאִים שֶׁבֶּחָצֵר, שֶׁלֹּא הָיוּ אֶלָּא שְׁלוֹשָׁה תָּאִים זֶה אֵצֶל זֶה, וְלֹא הָיוּ לָהֶם תָּאִים עַל גַּבֵּיהֶם, הָיוּ לָאֶמְצָעִי שְׁנֵי פְּתָחִים, אֶחָד לַתָּא מִן הַיָּמִין וְאֶחָד לַתָּא מִן הַשְּׂמֹאל; וְלַחִיצוֹן שֶׁל צַד הַשַּׁעַר הָיוּ שְׁנֵי פְּתָחִים, אֶחָד פָּתוּחַ לָאֶמְצָעִי וְאֶחָד לְצַד הַשַּׁעַר; וְכֵן לַתָּא הַחִיצוֹן שֶׁל כָּתֵף הַשֵּׁנִי מִזֶּה וּמִזֶּה לַשַּׁעַר כְּמוֹ שֶׁכָּתוּב לְמַעְלָה **פֶּתַח נֶגֶד פֶּתַח.** וְהָיוּ לָהֶם חַלּוֹנוֹת שְׁקוּפִים אֲטוּמִים (מלכים א ו:ד): פְּתוּחִים לְצַד הַחִיצוֹן, וּסְתוּמִים לְצַד פְּנִים; כְּלוֹמַר: קְצָרִים לְצַד פְּנִים וּרְחָבִים לְצַד הַחוּץ אֶל הַמִּזְרָח. וּמְנַחֵם פֵּתֵר שְׁקוּפִים – לְשׁוֹן הַשְׁקָפָה, כְּמוֹ ״מִי זֹאת הַנִּשְׁקָפָה״ (שיר השירים ו:י); ״כִּי הִשְׁקִיף מִמְּרוֹם קָדְשׁוֹ״ (תהלים קב:כ); וְכֵן ״אֶל הַמַּשְׁקוֹף״ (שמות יב:כב) גַּם כֵּן פֵּתֵר לְשׁוֹן שְׁקָפָה:
 
 
 **And narrowing windows [were made] for the cells** These cells did not have doors facing the outside, but one open to the other; and so we find in Tractate Middoth (4:3) regarding the cells around the Temple: “Each one had three entrances, one to the cell on the right, one to the cell on the left, and one to the cell above.” But as for the cells in the Court which were only three cells, one beside the other, having no cells above them the middle ones had two entrances: one to the cell on the right and one to the cell on the left; and the outer one, [standing] at the side of the gate, had two entrances: one open to the middle one and one to the side of the gate, and it was likewise with the outer cell of the other second side, on both sides of the gate, as is written above (verse 13): “an entrance opposite an entrance.” Now these [cells] had windows “שְּׁקֻפִים אֲטֻמִים both open and shut” - [I Kings 6:4] - open to the outside and “shut” to the inside, meaning narrow on the inside and wide on the outside to the east. Menahem (p. 180) interpreted שְּׁקֻפִים as being related to the word for looking (הַשְּׁקָפָה), as in (Song 6: 10) “Who is this who looks forth (הַנִשְּׁקָפָה)”; (Ps. 102:20) “For He has looked down (הִשְּׁקִיף) from His holy height.” He interprets [the word “lintel” in] (Exod. 12:22) “to the lintel (אֶל הַמַשְּׁקוֹף)” also, as being related to the word for [over]looking.
@@ -50314,7 +50314,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:16:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:16:2)
 
 
-**וְאֶל אֵילֵיהֶמָה לִפְנִימָה לַשַּׁעַר.** וְאֶל כִּתְפוֹת פִּתְחֵיהֶם שֶׁל שְׁנֵי תָאִים הַסְּמוּכִים לַשַּׁעַר מִזֶּה וּמִזֶּה, שֶׁהָיָה פִּתְחָן אֶל תּוֹךְ אֲוִיר הַשַּׁעַר, פֶּתַח הַתָּא הַצְּפוֹנִי מִצָּפוֹן לַשַּׁעַר וּפֶתַח הַתָּא הַדְּרוֹמִי מִדָּרוֹם לַשַּׁעַר. וְכִתְפוֹת הַפְּתָחִים שֶׁמִּזֶּה וּמִזֶּה לְפֶתַח הַתָּא הֵם הָאֵילִים, וְהָיוּ בָהֶם חַלּוֹנוֹת פְּתוּחִים לַאֲוִיר הֶפְסֵק רֹחַב הַשַּׁעַר, שֶׁהָיָה מַפְסִיק בֵּין הַתָּאִים. וְאוֹתוֹ אֲוִיר קוֹרֵא **לִפְנִימָה לַשַּׁעַר**, שֶׁמִּי שֶׁנִּכְנָס לְבֵין אֲוִיר בְּלִיטַת הַתָּאִים שֶׁמִּכָּאן וּמִכָּאן נִרְאֶה שֶׁהוּא נִכְנָס לַשַּׁעַר:
+**וְאֶל אֵלֵיהֵמָה לִפְנִימָה לַשַּׁעַר.** וְאֶל כִּתְפוֹת פִּתְחֵיהֶם שֶׁל שְׁנֵי תָאִים הַסְּמוּכִים לַשַּׁעַר מִזֶּה וּמִזֶּה, שֶׁהָיָה פִּתְחָן אֶל תּוֹךְ אֲוִיר הַשַּׁעַר, פֶּתַח הַתָּא הַצְּפוֹנִי מִצָּפוֹן לַשַּׁעַר וּפֶתַח הַתָּא הַדְּרוֹמִי מִדָּרוֹם לַשַּׁעַר. וְכִתְפוֹת הַפְּתָחִים שֶׁמִּזֶּה וּמִזֶּה לְפֶתַח הַתָּא הֵם הָאֵילִים, וְהָיוּ בָהֶם חַלּוֹנוֹת פְּתוּחִים לַאֲוִיר הֶפְסֵק רֹחַב הַשַּׁעַר, שֶׁהָיָה מַפְסִיק בֵּין הַתָּאִים. וְאוֹתוֹ אֲוִיר קוֹרֵא **לִפְנִימָה לַשַּׁעַר**, שֶׁמִּי שֶׁנִּכְנָס לְבֵין אֲוִיר בְּלִיטַת הַתָּאִים שֶׁמִּכָּאן וּמִכָּאן נִרְאֶה שֶׁהוּא נִכְנָס לַשַּׁעַר:
 
 
 **and for their doorposts [facing] toward the “inward of the gate”** [i.e.], and to the edges of the entrances of the two cells nearest the gate on this side and that side. For their entrances were [facing] towards the inner area of the gate: the entrance of the northern cell on the north of the gate, and the entrance of the southern cell on the south of the gate. The edges of the entrances on each side of the entrance of the cell are the “posts.” And they had windows open to the intervening space - having the width of the gate - which intervened between the cells. Now, he calls that space “inward of the gate,” for when someone enters the area between the protrusions of the cells of here and there, it appears as though he has entered the gate.
@@ -50361,7 +50361,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:17:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:17:1)
 
 
-**וְרִצְפָה.** פְּלַנְקִי״ץ בְּלַעַ״ז. **רִצְפָּה** אוֹמֵר אֲנִי שֶׁהוּא עֲלִיָּה סָבִיב, כְּאוֹתָהּ שֶׁשָּׁנִינוּ חֲלָקָה הָיְתָה בָרִאשׁוֹנָה וְהִקִּיפוּהָ גְּזוּזְטְרָא (סוכה נא:), וְעַל אוֹתָהּ הָעֲלִיָּה הָיוּ הַלְּשָׁכוֹת, קַנְבְּרָא״שׁ בְּלַעַ״ז. וּמִמַּה שֶׁאָמוּר בָּעִנְיָן **וְהָרִצְפָה אֶל כְּתֵף הַשְּׁעָרִים** וְתַחְתֵּיהֶם כְּנֶגֶד גּוֹבַהּ הַשְּׁעָרִים, אָנוּ לְמֵדִין שֶׁהָרִצְפָּה הַזֹּאת עֲלִיָּה הִיא:
+**וְרִצְפָה.** פְּלַנְקִי״ץ בְּלַעַ״ז. **רִצְפָּה** אוֹמֵר אֲנִי שֶׁהוּא עֲלִיָּה סָבִיב, כְּאוֹתָהּ שֶׁשָּׁנִינוּ חֲלָקָה הָיְתָה בָרִאשׁוֹנָה וְהִקִּיפוּהָ גְּזוּזְטְרָא (סוכה נא:), וְעַל אוֹתָהּ הָעֲלִיָּה הָיוּ הַלְּשָׁכוֹת, קַנְבְּרָא״שׁ בְּלַעַ״ז. וּמִמַּה שֶׁאָמוּר בָּעִנְיָן **וְהָרִצְפָה אֶל כֶּתֶף הַשְּׁעָרִים** וְתַחְתֵּיהֶם כְּנֶגֶד גּוֹבַהּ הַשְּׁעָרִים, אָנוּ לְמֵדִין שֶׁהָרִצְפָּה הַזֹּאת עֲלִיָּה הִיא:
 
 
 **and a balcony** [Heb. וְרִצְפָּה,] planchez in Old French, flooring, paving: and I say that it was a surrounding balcony, like the one of which we learned (Middoth 2:5): “Originally it had been quite bare, but they surrounded it with a balcony” and on that balcony were the chambers, chanbres in Old French. And from that which is stated in this account “And the balcony was to the side of the gates,” and its base was on line with the height of the gates - we learn that this flooring was a balcony.
@@ -50486,7 +50486,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:22:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:22:1)
 
 
-**וְאֵילַמָּיו לִפְנֵיהֶם.** וְאוּלָם הַשַּׁעַר לִפְנֵי הַמַּעֲלוֹת; קֹדֶם שֶׁיִּכָּנֵס לָאוּלָם הָיָה עוֹלֶה בַּמַּעֲלוֹת:
+**וְאֵילַמָּו לִפְנֵיהֶם.** וְאוּלָם הַשַּׁעַר לִפְנֵי הַמַּעֲלוֹת; קֹדֶם שֶׁיִּכָּנֵס לָאוּלָם הָיָה עוֹלֶה בַּמַּעֲלוֹת:
 
 
 **and its hall was beyond them** The hall of the gate was beyond the steps; before he would enter the hall, he would ascend the steps.
@@ -50550,7 +50550,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:25:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:25:1)
 
 
-**כְּהַחֲלּוֹנוֹת הָאֵלֶּה.** דָּרַשׁ רַבִּי תַּנְחוּמָא (תנחומא, בהעלותך ה): ה״א זוֹ יְתֵרָה לְשׁוֹן כֵּהָה חַלּוֹנוֹת, כֵּהוֹת – רְחָבוֹת מִבַּחוּץ וּקְצָרוֹת מִבִּפְנִים; לוֹמַר: לֹא לְאוֹרָה אֲנִי צָרִיךְ; שֶׁכָּל חַלּוֹנוֹת הָעֲשׂוּיוֹת לְהַכְנִיס אוֹרָה, קְצָרוֹת מִבַּחוּץ וּמַרְחִיבוֹת מִבִּפְנִים:
+**כְּהַחַלֹּנוֹת הָאֵלֶּה.** דָּרַשׁ רַבִּי תַּנְחוּמָא (תנחומא, בהעלותך ה): ה״א זוֹ יְתֵרָה לְשׁוֹן כֵּהָה חַלּוֹנוֹת, כֵּהוֹת – רְחָבוֹת מִבַּחוּץ וּקְצָרוֹת מִבִּפְנִים; לוֹמַר: לֹא לְאוֹרָה אֲנִי צָרִיךְ; שֶׁכָּל חַלּוֹנוֹת הָעֲשׂוּיוֹת לְהַכְנִיס אוֹרָה, קְצָרוֹת מִבַּחוּץ וּמַרְחִיבוֹת מִבִּפְנִים:
 
 
 **were like these windows** [Heb. כְּהַחַלנוֹת.] Rabbi Tanhuma expounded (Buber, Behaalothecha p. 48): This “hey” is superfluous, to indicate the term כֵּהָה, dark. Dark windows, wide on the outside and narrow on the inside, as if to say, “I do not need the light,” for all windows made to bring in light are narrow on the outside and wide on the inside.
@@ -50575,7 +50575,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:26:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:26:2)
 
 
-**אֶל אֵילָיו.** עַל רֹאשׁ הָאַיִל הָיָה דֶּקֶל מְצֻיָּר:
+**אֶל אֵילָו.** עַל רֹאשׁ הָאַיִל הָיָה דֶּקֶל מְצֻיָּר:
 
 
 **on its posts** Atop the post was pictured a palm tree.
@@ -50628,7 +50628,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:31:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:31:1)
 
 
-**וְאֵילַמָּיו אֶל חָצֵר הַחִיצוֹנָה.** אוּלַמּוֹ שֶׁל שַׁעַר הַפְּנִימִי לֹא הָיָה לְצַד פְּנִים, כְּמוֹ שֶׁהָיוּ אוּלַמּוֹת שֶׁל שַׁעַר הַחִיצוֹנָה, אֶלָּא מִבַּחוּץ הָיָה בּוֹלֵט:
+**וְאֵלַמָּו אֶל חָצֵר הַחִיצוֹנָה.** אוּלַמּוֹ שֶׁל שַׁעַר הַפְּנִימִי לֹא הָיָה לְצַד פְּנִים, כְּמוֹ שֶׁהָיוּ אוּלַמּוֹת שֶׁל שַׁעַר הַחִיצוֹנָה, אֶלָּא מִבַּחוּץ הָיָה בּוֹלֵט:
 
 
 **And its halls to the Outer Court** The halls of the Inner Gate were not toward the inner side as were the halls of the Outer Gate, but were protruding outward.
@@ -50656,7 +50656,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:37:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/40:37:1)
 
 
-**וְאֵילָיו לֶחָצֵר הַחִיצוֹנָה.** אֶשִׁישְׁפְּיַאַרְ״קָאשׁ בְּלַעַ״ז, וְאוּלָם הַשַּׁעַר קָרוּי אֵילִים כָּאן:
+**וְאֵילָו לֶחָצֵר הַחִיצוֹנָה.** אֶשִׁישְׁפְּיַאַרְ״קָאשׁ בְּלַעַ״ז, וְאוּלָם הַשַּׁעַר קָרוּי אֵילִים כָּאן:
 
 
 **And its pillars were toward the Outer Court** Et ses portiques in French, and its porticoes, and the hall of the gate is called אֵילִים here.
@@ -51047,7 +51047,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:2:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:2:1)
 
 
-**וְכִתְפוֹת הַפֶּתַח חָמֵשׁ אַמּוֹת.** שֶׁהַהֵיכָל רָחְבּוֹ עֶשְׂרִים אַמָּה וְרֹחַב הַפֶּתַח עֶשֶׂר, נִמְצָא כִּתְפוֹתָיו **מִפֹּה וּמִפֹּה** שֶׁל חָמֵשׁ חָמֵשׁ:
+**וְכִתְפוֹת הַפֶּתַח חָמֵשׁ אַמּוֹת.** שֶׁהַהֵיכָל רָחְבּוֹ עֶשְׂרִים אַמָּה וְרֹחַב הַפֶּתַח עֶשֶׂר, נִמְצָא כִּתְפוֹתָיו מִפֹּה וּמִפֹּה שֶׁל חָמֵשׁ חָמֵשׁ:
 
 
 **and the sides of the entrance were five cubits** for the Heichal was twenty cubits wide and the width of the entrance was ten. Its sides from here and there are found to be five cubits each.
@@ -51191,7 +51191,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:7:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:7:2)
 
 
-**וְנָסְבָה לְמַעְלָה לְמַעְלָה.** וּמוּסַבָּה מְסִיבָּה, שֶׁקּוֹרִין וִי״ץ בְּלַעַ״ז, שֶׁל בִּנְיַן אֲבָנִים הוּא כְּמִין עַמּוּד וּמַעֲלוֹת עוֹלוֹת בּוֹ, וְהָעוֹלֶה בָּהֶם דּוֹמֶה לוֹ כְּהוֹלֵךְ וּמַקִּיף סְבִיבוֹת עַמּוּד אֲבָנִים; וּבִלְשׁוֹן אַשְׁכְּנַז קָרוּי שְׁוִוינְדְ״ל שְׁטִיי״ן. הוּא שֶׁאָמוּר בְּבִנְיַן שְׁלֹמֹה ״וּבְלוּלִּים יַעֲלוּ אֶל הַתִּיכֹנָה״ (מלכים א ו:ח), אַף הוּא מְתֻרְגָּם ״וּבִמְסִיבָתָא״, כְּמוֹ **וְנָסְבָה לְמַעְלָה לְמַעְלָה**. וְכֵן מְסִיבָּה עוֹלָה לְמַעְלָה עַד גַּג הַתָּא הָעֶלְיוֹן, כְּמוֹ שֶׁהוּא מְפָרֵשׁ וְהוֹלֵךְ, שֶׁהַמְּסִיבָּה עוֹלָה מִן הַתַּחְתּוֹן לָאֶמְצָעִי וּמִן הָאֶמְצָעִי לָעֶלְיוֹן:
+**וְנָסְבָה לְמַעְלָה לְמַעְלָה.** וּמוּסַבָּה מְסִיבָּה, שֶׁקּוֹרִין וִי״ץ בְּלַעַ״ז, שֶׁל בִּנְיַן אֲבָנִים הוּא כְּמִין עַמּוּד וּמַעֲלוֹת עוֹלוֹת בּוֹ, וְהָעוֹלֶה בָּהֶם דּוֹמֶה לוֹ כְּהוֹלֵךְ וּמַקִּיף סְבִיבוֹת עַמּוּד אֲבָנִים; וּבִלְשׁוֹן אַשְׁכְּנַז קָרוּי שְׁוִוינְדְ״ל שְׁטִיי״ן. הוּא שֶׁאָמוּר בְּבִנְיַן שְׁלֹמֹה ״וּבְלוּלִּים יַעֲלוּ אֶל הַתִּיכֹנָה״ (מלכים א ו:ח), אַף הוּא מְתֻרְגָּם ״וּבִמְסִיבָתָא״, כְּמוֹ **וְנָסְבָה לְמַעְלָה לְמַעְלָה.** וְכֵן מְסִיבָּה עוֹלָה לְמַעְלָה עַד גַּג הַתָּא הָעֶלְיוֹן, כְּמוֹ שֶׁהוּא מְפָרֵשׁ וְהוֹלֵךְ, שֶׁהַמְּסִיבָּה עוֹלָה מִן הַתַּחְתּוֹן לָאֶמְצָעִי וּמִן הָאֶמְצָעִי לָעֶלְיוֹן:
 
 
 **and it wound higher and higher** [Heb. וְנָסְבָה,] and it was surrounded by a spiral staircase, fiz in Old French. This is a stone structure similar to a pillar, with steps winding around it. It seems to the person who is ascending upon it that he is encircling a stone pillar. In German it is called a wendelstein. This is what is [meant when it is] stated regarding Solomon’s Temple (I Kings 6:8): “and upon winding stairs (לוּלִים) they went up into the middle [chamber].” That too is translated [into Aramaic] as וּבִמְסִיבָתָא, like וְנָסְבָה לְמַעְלָה לְמַעְלָה and it wound higher and higher. The spiral staircase continued to wind higher and higher up to the roof of the uppermost cell, as he proceeds to explain, [so] that the spiral staircase ascended from the nethermost cell to the middle one and from the middle one to the uppermost one.
@@ -51360,7 +51360,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:12:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:12:2)
 
 
-**הַגִּזְרָה.** תִּרְגֵּם יוֹנָתָן ״בִּצוּרְתָא״, וְאוֹמֵר אֲנִי שֶׁהַבַּיִת הַגָּבוֹהַּ קָרוּי כֵּן, וְהַתָּאִים הַנְּמוּכִין אֲשֶׁר סָבִיב – אוֹתָם הוּא קוֹרֵא **בִּנְיָן**. וּמְנַחֵם פָּתַר (מחברת ׳גזר׳) **גִּזְרָה** – לְשׁוֹן ״לִשְׁכָּה״ (נחמיה יג:ה):
+**הַגִּזְרָה.** תִּרְגֵּם יוֹנָתָן ״בִּצוּרְתָא״, וְאוֹמֵר אֲנִי שֶׁהַבַּיִת הַגָּבוֹהַּ קָרוּי כֵּן, וְהַתָּאִים הַנְּמוּכִין אֲשֶׁר סָבִיב – אוֹתָם הוּא קוֹרֵא **בִּנְיָן.** וּמְנַחֵם פָּתַר (מחברת ׳גזר׳) **גִּזְרָה** – לְשׁוֹן ״לִשְׁכָּה״ (נחמיה יג:ה):
 
 
 **the fortress** [Heb. הַגִּזְרָה.] Jonathan renders: the fortress. And I say that the tall House was called [the fortress] and that the low cells that were around it were called “the structure.” Menahem, however, (page. 54) interpreted גִּזְרָה as a chamber.
@@ -51429,7 +51429,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:13:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:13:2)
 
 
-**וְהַגִּזְרָה וְהַבְּנִיָּה וְקִירוֹתֶיהָ.** סוֹף הַמִּקְרָא מְפָרֵשׁ אֶת רֹאשׁוֹ, לוֹמַר: סַךְ הַכֹּל **מֵאָה אַמָּה**:
+**וְהַגִּזְרָה וְהַבִּנְיָה וְקִירוֹתֶיהָ.** סוֹף הַמִּקְרָא מְפָרֵשׁ אֶת רֹאשׁוֹ, לוֹמַר: סַךְ הַכֹּל **מֵאָה אַמָּה**:
 
 
 **and the fortress and the structure and its walls** The end of the verse explains its beginning, saying that [it is] the sum total [that] was one hundred cubits.
@@ -51698,7 +51698,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:22:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/41:22:2)
 
 
-**וּמִקְצְעוֹתָיו.** (רַגְלָיו, גַּגּוֹ וְאָרְכּוֹ כָּתוּב בַּמִּקְרָא גַּגּוֹ וְהוּא וְרַגְלָיו, וְאָרְכּוֹ הַכָּתוּב בַּמִּקְרָא הוּא גַּגּוֹ כך צ״ל צו״ה), גּוּף הַשֻּׁלְחָן:
+**וּמִקְצֹעוֹתָיו.** (רַגְלָיו, גַּגּוֹ וְאָרְכּוֹ כָּתוּב בַּמִּקְרָא גַּגּוֹ וְהוּא וְרַגְלָיו, וְאָרְכּוֹ הַכָּתוּב בַּמִּקְרָא הוּא גַּגּוֹ כך צ״ל צו״ה), גּוּף הַשֻּׁלְחָן:
 
 
 **and its corners** its legs; and the words “its length,” mentioned in the verse refer to its roof, the main part of the Table.
@@ -51931,7 +51931,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/42:3:8](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/42:3:8)
 
 
-**בִּשְׁלִישִׁים.** תִּרְגֵּם יוֹנָתָן: ״מִתְלָתִין״, מַשְׁמַע שֶׁהָיוּ אוֹתָן לְשָׁכוֹת מְשֻׁלָּשׁוֹת שָׁלֹשׁ זוֹ לְמַעְלָה מִזּוֹ, וְגַם הַמִּקְרָאוֹת מוֹכִיחִין כֵּן, שֶׁהוּא אוֹמֵר: **וְהַלְּשָׁכוֹת הָעֶלְיוֹנוֹת קְצָרוֹת מֵהַתַּחְתּוֹנוֹת וּמֵהַתִּיכוֹנוֹת**. וַאֲנִי לֹא יָכֹלְתִּי לְהָבִין בִּשְׁלֹשֶׁת הַמִּקְרָאוֹת הַלָּלוּ כְּלָל מַהוּ <b>כִּי יוֹכְלוּ אֲתִיקִים<b>, מַה הֵם אוֹתָם אֲתִיקִים, וְהֵיאַךְ אוֹכְלוֹת מִן הָעֶלְיוֹנוֹת וְאֵינָם אוֹכְלוֹת מִן הַתַּחְתּוֹנוֹת וּמִן הַתִּיכוֹנוֹת, וְטַעַם שֶׁהוּא נוֹתֵן לַדָּבָר כִּי מְשֻׁלָּשׁוֹת הֵנָּה וְאֵין לָהֶם עַמּוּדִים לֹא יָדַעְתִּי לְהָבִין בּוֹ (וַאֲנִ״י לֹ״א הָיָה לִ״י לֹ״א רַ״ב וְלֹ״א עוֹזֵ״ר בְּכָ״ל הַבִּנְיָ״ן הַזֶּ״ה אֶלָּ״א כְּמ״וֹ שֶׁהֶרְאוּנִי מִ״ן הַשָּׁמַיִ״ם):
+**בִּשְׁלִישִׁים.** תִּרְגֵּם יוֹנָתָן: ״מִתְלָתִין״, מַשְׁמַע שֶׁהָיוּ אוֹתָן לְשָׁכוֹת מְשֻׁלָּשׁוֹת שָׁלֹשׁ זוֹ לְמַעְלָה מִזּוֹ, וְגַם הַמִּקְרָאוֹת מוֹכִיחִין כֵּן, שֶׁהוּא אוֹמֵר: **וְהַלְּשָׁכוֹת הָעֶלְיוֹנוֹת קְצָרוֹת מֵהַתַּחְתּוֹנוֹת וּמֵהַתִּיכוֹנוֹת.** וַאֲנִי לֹא יָכֹלְתִּי לְהָבִין בִּשְׁלֹשֶׁת הַמִּקְרָאוֹת הַלָּלוּ כְּלָל מַהוּ **כִּי יוֹכְלוּ אֲתִיקִים**, מַה הֵם אוֹתָם אֲתִיקִים, וְהֵיאַךְ אוֹכְלוֹת מִן הָעֶלְיוֹנוֹת וְאֵינָם אוֹכְלוֹת מִן הַתַּחְתּוֹנוֹת וּמִן הַתִּיכוֹנוֹת, וְטַעַם שֶׁהוּא נוֹתֵן לַדָּבָר כִּי מְשֻׁלָּשׁוֹת הֵנָּה וְאֵין לָהֶם עַמּוּדִים לֹא יָדַעְתִּי לְהָבִין בּוֹ (וַאֲנִ״י לֹ״א הָיָה לִ״י לֹ״א רַ״ב וְלֹ״א עוֹזֵ״ר בְּכָ״ל הַבִּנְיָ״ן הַזֶּ״ה אֶלָּ״א כְּמ״וֹ שֶׁהֶרְאוּנִי מִ״ן הַשָּׁמַיִ״ם):
 
 
 **three-storied** [Heb. בַּשְּׁלִשִּׁים,] threefold, implying that those chambers were threefold - three, one over another; and the verses indicate this too, for [Scripture] states (verse 5): “And the uppermost chambers were narrow... more than the lowest stories and the middle stories.” But I could not understand, regarding these three verses, what the meaning of “for the ‘attikim’ consumed” is. What were those “attikim” and how did they consume parts of the upper stories and not any of the lowest and middle stories? And the explanation he gives for the matter, viz. that “they had no pillars” - I do not know how to understand it. (And I had no teacher or aid concerning this entire edifice; only as they showed me from heaven.)
@@ -52217,7 +52217,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/42:20:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/42:20:1)
 
 
-**לְאַרְבַּע רוּחוֹת מָדְדוּ.** שְׁלֹשֶׁת אֲלָפִים עַל שְׁלֹשֶׁת אֲלָפִים אַמָּה, שֶׁהַקָּנֶה שֵׁשׁ אַמּוֹת (יחזקאל מ:ה); וְזֶהוּ שֶׁיִּסֵּד הַקְּלִירִי (בקדשתא דיום שני של סכות): ״דָּוִד יִנְטֶה קַו שְׁלֹשֶׁת אַלְפֵי אַמּוֹת קְצוּבָה עַל שְׁלֹשֶׁת אַלְפֵי אַמּוֹת״, וְהִיא שְׁלֹשִׁים וְשִׁשָּׁה כַּמִּדָּה הָרִאשׁוֹנָה – שֶׁהָיָה הַר הַבַּיִת חֲמֵשׁ מֵאוֹת אַמָּה עַל חֲמֵשׁ מֵאוֹת אַמָּה (מידות ב:א) – חֲלוֹק שְׁלֹשֶׁת אֲלָפִים עַל שְׁלֹשֶׁת אֲלָפִים לִרְצוּעוֹת שֶׁל חֲמֵשׁ מֵאוֹת אַמּוֹת שְׁתִי וָעֵרֶב, וְתִמְצָא שָׁם שְׁלֹשִׁים וְשִׁשָּׁה רְבָעִים שֶׁל חֲמֵשׁ מֵאוֹת עַל חֲמֵשׁ מֵאוֹת; וְעַל כֵּן אָמַר הַפַּיְּטָן (שם בקדשתא): ״שְׁלֹשִׁים וְשִׁשָּׁה כְּמוֹ שֶׁהָיְתָה מִתְכַּפֶּלֶת״, מָצָאתִי:
+**לְאַרְבַּע רוּחוֹת מְדָדוֹ.** שְׁלֹשֶׁת אֲלָפִים עַל שְׁלֹשֶׁת אֲלָפִים אַמָּה, שֶׁהַקָּנֶה שֵׁשׁ אַמּוֹת (יחזקאל מ:ה); וְזֶהוּ שֶׁיִּסֵּד הַקְּלִירִי (בקדשתא דיום שני של סכות): ״דָּוִד יִנְטֶה קַו שְׁלֹשֶׁת אַלְפֵי אַמּוֹת קְצוּבָה עַל שְׁלֹשֶׁת אַלְפֵי אַמּוֹת״, וְהִיא שְׁלֹשִׁים וְשִׁשָּׁה כַּמִּדָּה הָרִאשׁוֹנָה – שֶׁהָיָה הַר הַבַּיִת חֲמֵשׁ מֵאוֹת אַמָּה עַל חֲמֵשׁ מֵאוֹת אַמָּה (מידות ב:א) – חֲלוֹק שְׁלֹשֶׁת אֲלָפִים עַל שְׁלֹשֶׁת אֲלָפִים לִרְצוּעוֹת שֶׁל חֲמֵשׁ מֵאוֹת אַמּוֹת שְׁתִי וָעֵרֶב, וְתִמְצָא שָׁם שְׁלֹשִׁים וְשִׁשָּׁה רְבָעִים שֶׁל חֲמֵשׁ מֵאוֹת עַל חֲמֵשׁ מֵאוֹת; וְעַל כֵּן אָמַר הַפַּיְּטָן (שם בקדשתא): ״שְׁלֹשִׁים וְשִׁשָּׁה כְּמוֹ שֶׁהָיְתָה מִתְכַּפֶּלֶת״, מָצָאתִי:
 
 
 **On four sides he measured it** Three thousand cubits by three thousand [cubits], for the rod was six cubits long. This is what the Kalir asserted, “The Beloved will stretch out a line of three thousand cubits limited by three thousand cubits.” This is thirty-six times the original dimensions - for the Temple Mount was [originally] five hundred cubits by five hundred cubits; arrange 3,000 times 3,000 as strips of 500 cubits laid vertically and horizontally [forming a solid square], and you will have thirty-six squares of 500 cubits by 500 cubits. [3,000 x 3,000 = 9,000,000. 500 x 500 = 250,000. 9, 000,000 divided by 250,000 = 36.] Therefore, the poet states: “And thirty-six as it was multiplied.”
@@ -52320,7 +52320,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:7:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:7:1)
 
 
-**וּבְפִגְרֵי מַלְכֵיהֶם.** שֶׁהָיוּ בָתֵּיהֶם סְמוּכִין (לְבֵית הַקְּבָרוֹת), כְּמוֹ שֶׁמָּצִינוּ בַּמְּלָכִים בִּשְׁלֹמֹה (מלכים א י:ה) וּבַעֲתַלְיָהוּ (מלכים ב יא:טו-טז), וּפְעָמִים שֶׁהָיוּ קוֹבְרִין אוֹתָם בְּגַן בֵּיתָם, כְּמוֹ שֶׁהוּא מְפָרֵשׁ וְאָמַר **בְּתִתָּם סִפָּם אֶת סִפִּי**. מָצָאתִי:
+**וּבְפִגְרֵי מַלְכֵיהֶם.** שֶׁהָיוּ בָתֵּיהֶם סְמוּכִין (לְבֵית הַקְּבָרוֹת), כְּמוֹ שֶׁמָּצִינוּ בַּמְּלָכִים בִּשְׁלֹמֹה (מלכים א י:ה) וּבַעֲתַלְיָהוּ (מלכים ב יא:טו-טז), וּפְעָמִים שֶׁהָיוּ קוֹבְרִין אוֹתָם בְּגַן בֵּיתָם, כְּמוֹ שֶׁהוּא מְפָרֵשׁ וְאָמַר **בְּתִתָּם סִפָּם אֶת סִפִּי.** מָצָאתִי:
 
 
 **and with the corpses of their kings** whose houses were near the Temple, as we find with Solomon and with Athaliah. Sometimes they would bury them in the gardens of their houses, as He explains and says, “... by placing their threshold with My threshold.”
@@ -52409,7 +52409,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:3)
 
 
-**וְתְכוּנָתוֹ.** חֶשְׁבּוֹן תָּאָיו וְלִשְׁכּוֹתָיו:
+**וּתְכוּנָתוֹ.** חֶשְׁבּוֹן תָּאָיו וְלִשְׁכּוֹתָיו:
 
 
 **and its scheme** the number of its cells and its chambers.
@@ -52420,7 +52420,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:4)
 
 
-**וְכָל צוּרוֹתָיו.** כְּרוּבִים וְתִימוֹרִים וְאֵילִים וְאֵילַמִּים, מָצָאתִי:
+**וְכׇל צוּרֹתָו.** כְּרוּבִים וְתִימוֹרִים וְאֵילִים וְאֵילַמִּים, מָצָאתִי:
 
 
 **and all its forms** the cherubim, palm trees, posts, and halls.
@@ -52431,7 +52431,7 @@ will construct a marker next to it as a sign that there is a bone of a dead body
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:5](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/43:11:5)
 
 
-**וְכָל צוּרוֹתָיו.** בַּתְרָא. לֹא פֹּרַשׁ:
+**כׇּל צוּרָתוֹ.** בַּתְרָא. לֹא פֹּרַשׁ:
 
 
 I found: “and all its forms” is unclear.
@@ -52883,7 +52883,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:2)
 
 
-**הוּא יֵשֶׁב בּוֹ לֶאֱכֹל לֶחֶם.** בְּתוֹךְ חֲלָלוֹ:
+**הוּא יֵשֶׁב בּוֹ לֶאֱכׇל לֶחֶם.** בְּתוֹךְ חֲלָלוֹ:
 
 
 **he shall sit therein** in its space.
@@ -52905,7 +52905,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:4)
 
 
-מָצָאתִי. **אֶת הַנָּשִׂיא.** כֹּהֵן גָּדוֹל **נָשִׂיא הוּא**, וּמֵחֲשִׁיבוּתוֹ יְהֵא רַשַּׁאי **לֶאֱכוֹל** בָּשָׂר וְ**לֶחֶם** קָדָשִׁים **בּוֹ** אוֹתוֹ שַׁעַר שֶׁפּוֹתְחִין לוֹ בִּשְׁעַת אֲכִילָתוֹ:
+מָצָאתִי. **אֶת הַנָּשִׂיא.** כֹּהֵן גָּדוֹל **נָשִׂיא הוּא**, וּמֵחֲשִׁיבוּתוֹ יְהֵא רַשַּׁאי **לֶאֱכׇל** בָּשָׂר וְ**לֶחֶם** קָדָשִׁים **בּוֹ** אוֹתוֹ שַׁעַר שֶׁפּוֹתְחִין לוֹ בִּשְׁעַת אֲכִילָתוֹ:
 
 
 **The prince** The High Priest is a prince, and because of his importance he will be permitted to eat the meat and bread of hallowed status in that gate, which is opened for him at the time of his eating.
@@ -52916,7 +52916,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:5](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:3:5)
 
 
-**מִדֶּרֶךְ אוּלָם הַשַּׁעַר יָבוֹא.** דֶּרֶךְ אוּלָם שַׁעַר מִזְרָחִי יִכָּנֵס לָעֲזָרָה, וְיָבוֹא עַד אוֹתוֹ פִּשְׁפָּשׁ **לֶאֱכוֹל** בּוֹ לַחְמוֹ:
+**מִדֶּרֶךְ אוּלָם הַשַּׁעַר יָבוֹא.** דֶּרֶךְ אוּלָם שַׁעַר מִזְרָחִי יִכָּנֵס לָעֲזָרָה, וְיָבוֹא עַד אוֹתוֹ פִּשְׁפָּשׁ **לֶאֱכׇל** בּוֹ לַחְמוֹ:
 
 
 **by way of the hall of the gate he shall come** By way of the hall of the Eastern Gate he shall enter the Court and come up to that wicket to eat his bread therein.
@@ -52991,7 +52991,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:10:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:10:2)
 
 
-**וְנָשְׂאוּ עֲוֹנָם.** מִגֶּשֶׁת עוֹד אֶל מִזְבְּחִי, אֶל פְּקֻדּוֹת שֶׁל שַׁעֲרֵי הַבַּיִת, פְּקֻדּוֹת קוֹמַנְדִישָׁ״שׁ בְּלַעַ״ז, שׁוֹמְרִים וְשׁוֹטְרִים יִהְיוּ:
+**וְנָשְׂאוּ עֲוֺנָם.** מִגֶּשֶׁת עוֹד אֶל מִזְבְּחִי, אֶל פְּקֻדּוֹת שֶׁל שַׁעֲרֵי הַבַּיִת, פְּקֻדּוֹת קוֹמַנְדִישָׁ״שׁ בְּלַעַ״ז, שׁוֹמְרִים וְשׁוֹטְרִים יִהְיוּ:
 
 
 **and they shall bear their iniquity** from ever approaching My altar again, but they may be appointed to the gates of the House (comandises in Old French, orders). They shall be watchmen and gatekeepers.
@@ -53019,7 +53019,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:12:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/44:12:1)
 
 
-**לְמִכְשׁוֹל עָוֹן.** כּוֹמְרִים לַעֲבוֹדָה זָרָה, לְהַמְשִׁיכָם לְכָךְ:
+**לְמִכְשׁוֹל עָוֺן.** כּוֹמְרִים לַעֲבוֹדָה זָרָה, לְהַמְשִׁיכָם לְכָךְ:
 
 
 **as a stumbling block of iniquity** priests of idolatry, attracting them to it.
@@ -53530,7 +53530,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:7:4](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:7:4)
 
 
-**וּמִפְּאַת קֵדְמָה קָדִימָה.** וּמִמִּזְרָח הַתְּרוּמָה לְמֶצֶר מִמִּזְרָח, **לְעֻמַּת אַחַד הַחֲלָקִים** שֶׁל שְׁבָטִים הַמְפֹרָשִׁין בְּסוֹף הַסֵּפֶר (יחזקאל מח:כא), שֶׁהֵם **מִגְּבוּל יָם** שֶׁל אֶרֶץ יִשְׂרָאֵל, עַד **גְּבוּל** קָדִים:
+**וּמִפְּאַת קֵדְמָה קָדִימָה.** וּמִמִּזְרָח הַתְּרוּמָה לְמֶצֶר מִמִּזְרָח, **לְעֻמּוֹת אַחַד הַחֲלָקִים** שֶׁל שְׁבָטִים הַמְפֹרָשִׁין בְּסוֹף הַסֵּפֶר (יחזקאל מח:כא), שֶׁהֵם **מִגְּבוּל יָם** שֶׁל אֶרֶץ יִשְׂרָאֵל, עַד **גְּבוּל** קָדִים:
 
 
 **and from the eastern side, east ward** And from the east of the offering to the eastern boundary, opposite one of the portions of the tribes delineated at the end of the Book, which are from the western boundary of the land of Israel, until the eastern boundary.
@@ -53727,7 +53727,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:14:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:14:2)
 
 
-**הַבַּת הַשֶּׁמֶן וְגוֹ׳.** הַבַּת שֶׁהִיא מִדַּת הַשֶּׁמֶן, זוֹ הִיא **מַעְשַׂר הַבַּת** יְהִי **מִן הַכֹּר**. מָצָאתִי הָעִשּׂוּר שֶׁהַבַּת מֵעֲשֶׂרֶת מִן הַכּוּר יִהְיֶה. כֵּיצַד (**מַעְשַׂר הַבַּת מִן הַכֹּר** עֲשִׂירִית שֶׁל בַּת עַל הַכּוּר הוּא, די״ץ מזור״ש בְּלַעַ״ז; תֵּבָה זוֹ מְשַׁמֶּשֶׁת עַל עַצְמָהּ וְעַל אֲחֵרִים, כְּמוֹ ״עֲבוֹדַת הַקֹּדֶשׁ״ (במדבר ז:ט) וַ״עֲבוֹדַת בְּנֵי מְרָרִי״ (במדבר ד:לג) סא״א):
+**הַבַּת הַשֶּׁמֶן וְגוֹ׳.** הַבַּת שֶׁהִיא מִדַּת הַשֶּׁמֶן, זוֹ הִיא **מַעְשַׂר הַבַּת** יְהִי **מִן הַכֹּר.** מָצָאתִי הָעִשּׂוּר שֶׁהַבַּת מֵעֲשֶׂרֶת מִן הַכּוּר יִהְיֶה. כֵּיצַד (**מַעְשַׂר הַבַּת מִן הַכֹּר** עֲשִׂירִית שֶׁל בַּת עַל הַכּוּר הוּא, די״ץ מזור״ש בְּלַעַ״ז; תֵּבָה זוֹ מְשַׁמֶּשֶׁת עַל עַצְמָהּ וְעַל אֲחֵרִים, כְּמוֹ ״עֲבוֹדַת הַקֹּדֶשׁ״ (במדבר ז:ט) וַ״עֲבוֹדַת בְּנֵי מְרָרִי״ (במדבר ד:לג) סא״א):
 
 
 **the bath, [which is a measure of] oil, etc.** The “bath,” which is a measure of oil this is its tithe: the “bath” will be from a “kor.” I found [the following]: The tenth that the “bath” represents as a tithe shall be from a “kor.” How so? The tithe of a “bath” is from a “kor.” Dix measures in French, ten measures. This word is used for itself and for others, like (Num. 7:9): “the service of the Sanctuary,” (ibid. 4:33): “the service of [the families of] the sons of Merari.”
@@ -53863,7 +53863,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:20:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:20:2)
 
 
-**מֵאִישׁ שׁוֹגֶה וּמִפֶּתִי וגו׳.** הֲרֵי זֶה מִקְרָא מְסֹרָס: **וְכִפַּרְתֶּם אֶת הַבַּיִת מֵאִישׁ שׁוֹגֶה וּמִפֶּתִי**. אַחַר שִׁבְעַת יְמֵי הַמִּלּוּאִים, שֶׁיְּהֵא הַמִּזְבֵּחַ מְחֻנָּךְ, יָבִיאוּ חַטָּאוֹתָם וַאֲשָׁמוֹתָם וְיִתְכַּפְּרוּ; שֶׁבִּזְמַן שֶׁיִּשְׂרָאֵל מְכֻפָּרִים, הַבַּיִת מְכֻפָּר:
+**מֵאִישׁ שׁוֹגֶה וּמִפֶּתִי וגו׳.** הֲרֵי זֶה מִקְרָא מְסֹרָס: **וְכִפַּרְתֶּם אֶת הַבַּיִת מֵאִישׁ שׁוֹגֶה וּמִפֶּתִי.** אַחַר שִׁבְעַת יְמֵי הַמִּלּוּאִים, שֶׁיְּהֵא הַמִּזְבֵּחַ מְחֻנָּךְ, יָבִיאוּ חַטָּאוֹתָם וַאֲשָׁמוֹתָם וְיִתְכַּפְּרוּ; שֶׁבִּזְמַן שֶׁיִּשְׂרָאֵל מְכֻפָּרִים, הַבַּיִת מְכֻפָּר:
 
 
 **because of mistaken and simple-minded men** This is a transposed verse: And you shall expiate the House from mistaken and simple-minded men. After the seven days of investiture, whenceforth the altar will be dedicated, they shall bring their sin-offerings and their guilt-offerings, and they will attain atonement, for at the time that Israel attains atonement, the House attains atonement.
@@ -53916,7 +53916,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:23:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/45:23:1)
 
 
-**שִׁבְעַת פָּרִים וְשִׁבְעַת אֵילִים תְּמִימִים לַיּוֹם.** וְהַתּוֹרָה אָמְרָה ״פָּרִים בְּנֵי בָקָר שְׁנַיִם וְאַיִל אֶחָד״ (במדבר כח:יא)! אֵין לִי לְהַעֲמִיד מִקְרָא זֶה אֶלָּא שִׁבְעָה פָּרִים וְשִׁבְעָה אֵילִים לְשִׁבְעַת הַיָּמִים, פַּר לַיּוֹם וְאַיִל לַיּוֹם, וּבָא לְלַמֵּד שֶׁאֵין הַפָּרִים מְעַכְּבִין זֶה אֶת זֶה, וְלֹא הָאֵילִים מְעַכְּבִין זֶה אֶת זֶה. וְכֵן שָׁנִינוּ בִּמְנָחוֹת (מה.), אַךְ לֹא הֵבִיאוּ מִן הַמִּקְרָא הַזֶּה רְאָיָה, אֶלָּא מִמִּקְרָא שֶׁנֶּאֱמַר לְמַטָּה ״וּבְיוֹם הַחֹדֶשׁ פַּר בֶּן בָּקָר תְּמִימִים וְשֵׁשֶׁת כְּבָשִׂים וְאַיִל״ (יחזקאל מו:ו); וְשֶׁמָּא אַף זֶה בָּא לְלַמֵּד כֵּן; וְכֵן פֵּרוּשׁוֹ: **שִׁבְעָה פָּרִים וְשִׁבְעָה אֵילִים לַיּוֹם**. צֵרוּף דְּבַר יוֹם בְּיוֹמוֹ עוֹלִים שִׁבְעָה פָּרִים לְשִׁבְעַת הַיָּמִים:
+**שִׁבְעַת פָּרִים וְשִׁבְעַת אֵילִים תְּמִימִים לַיּוֹם.** וְהַתּוֹרָה אָמְרָה ״פָּרִים בְּנֵי בָקָר שְׁנַיִם וְאַיִל אֶחָד״ (במדבר כח:יא)! אֵין לִי לְהַעֲמִיד מִקְרָא זֶה אֶלָּא שִׁבְעָה פָּרִים וְשִׁבְעָה אֵילִים לְשִׁבְעַת הַיָּמִים, פַּר לַיּוֹם וְאַיִל לַיּוֹם, וּבָא לְלַמֵּד שֶׁאֵין הַפָּרִים מְעַכְּבִין זֶה אֶת זֶה, וְלֹא הָאֵילִים מְעַכְּבִין זֶה אֶת זֶה. וְכֵן שָׁנִינוּ בִּמְנָחוֹת (מה.), אַךְ לֹא הֵבִיאוּ מִן הַמִּקְרָא הַזֶּה רְאָיָה, אֶלָּא מִמִּקְרָא שֶׁנֶּאֱמַר לְמַטָּה ״וּבְיוֹם הַחֹדֶשׁ פַּר בֶּן בָּקָר תְּמִימִים וְשֵׁשֶׁת כְּבָשִׂים וְאַיִל״ (יחזקאל מו:ו); וְשֶׁמָּא אַף זֶה בָּא לְלַמֵּד כֵּן; וְכֵן פֵּרוּשׁוֹ: **שִׁבְעָה פָּרִים וְשִׁבְעָה אֵילִים לַיּוֹם.** צֵרוּף דְּבַר יוֹם בְּיוֹמוֹ עוֹלִים שִׁבְעָה פָּרִים לְשִׁבְעַת הַיָּמִים:
 
 
 **seven bulls and seven rams without blemish daily** But the Torah states (Num. 28:19): “two young bulls, one ram.” We can explain this verse only as meaning seven bulls and seven rams for the seven days, a bull daily and a ram daily, and it comes to teach us that the bulls do not render each other invalid and the rams do not render each other invalid. [I.e., if one bull is missing, the other one may be brought.] So we learned in Menahoth (45a); however, they did not bring proof from this verse but from the verse below (46:6): “But on the New Moon: a young bull from those without blemish, and six lambs and a ram.” But perhaps this too comes to teach the same thing, and this is its meaning: seven bulls and seven rams daily. By adding the sacrifices of each day on its day, they add up to seven bulls for the seven days.
@@ -54094,7 +54094,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:6:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:6:1)
 
 
-**וּבְיוֹם הַחֹדֶשׁ פַּר בֶּן בָּקָר תְּמִימִים.** מִקְרָא זֶה דָּרְשׁוּ רַבּוֹתֵינוּ בִּמְנָחוֹת (מה.): **פַּר** מַה לָמַדְנוּ? לְפִי שֶׁנֶּאֱמַר בַּתּוֹרָה ״וּבְרָאשֵׁי חָדְשֵׁיכֶם... פָּרִים בְּנֵי בָקָר שְׁנַיִם״ (במדבר כח:יא), מִנַּיִן שֶׁאִם לֹא מָצָא שְׁנַיִם יָבִיא אֶחָד? לְכָךְ נֶאֱמַר: **פַּר**;
+**וּבְיוֹם הַחֹדֶשׁ פַּר בֶּן בָּקָר תְּמִימִים.** מִקְרָא זֶה דָּרְשׁוּ רַבּוֹתֵינוּ בִּמְנָחוֹת (מה.): **פַּר** מַה לָמַדְנוּ? לְפִי שֶׁנֶּאֱמַר בַּתּוֹרָה ״וּבְרָאשֵׁי חָדְשֵׁיכֶם… פָּרִים בְּנֵי בָקָר שְׁנַיִם״ (במדבר כח:יא), מִנַּיִן שֶׁאִם לֹא מָצָא שְׁנַיִם יָבִיא אֶחָד? לְכָךְ נֶאֱמַר: **פַּר**;
 
 
 **But on the New Moon: a young bull without blemish** Our Rabbis expounded upon this verse in Menahoth (45a): Why does it say, “a young bull”? Since it is stated in the Torah (Num. 28:11): “And at the beginnings of your months, etc., two young bulls,” how do you know that if he did not find two, he should bring one? Because it is stated: “a bull.”
@@ -54105,7 +54105,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:6:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:6:2)
 
 
-**וְשֵׁשֶׁת כְּבָשִׂים.** מַה לָּמַדְנוּ? לְפִי שֶׁנֶּאֱמַר בַּתּוֹרָה ״שִׁבְעָה״ (במדבר כח:יא), מִנַּיִן שֶׁאִם לֹא מָצָא שִׁבְעָה יָבִיא שִׁשָּׁה? לְכָךְ נֶאֱמַר: **וְשֵׁשֶׁת כְּבָשִׂים**. וּמִנַּיִן אֲפִילוּ אֶחָד? תַּלְמוּד לוֹמַר **וְלַכְּבָשִׂים כַּאֲשֶׁר תַּשִּׂיג יָדוֹ**. מָצָאתִי:
+**וְשֵׁשֶׁת כְּבָשִׂים.** מַה לָּמַדְנוּ? לְפִי שֶׁנֶּאֱמַר בַּתּוֹרָה ״שִׁבְעָה״ (במדבר כח:יא), מִנַּיִן שֶׁאִם לֹא מָצָא שִׁבְעָה יָבִיא שִׁשָּׁה? לְכָךְ נֶאֱמַר: **וְשֵׁשֶׁת כְּבָשִׂים.** וּמִנַּיִן אֲפִילוּ אֶחָד? תַּלְמוּד לוֹמַר **וְלַכְּבָשִׂים כַּאֲשֶׁר תַּשִּׂיג יָדוֹ.** מָצָאתִי:
 
 
 **and six lambs** Why is it necessary to state this? Since it is said in the Torah, “seven,” how do you know that if he did not find seven, he should bring six? Because it is stated: “and six lambs.” And how do you know [that he should bring] even one? Because the Torah says, “but for the lambs as much as he can afford.”
@@ -54183,7 +54183,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:12:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/46:12:2)
 
 
-**וּפָתַח לוֹ אֶת הַשַּׁעַר וְגוֹ׳.** לֹא נכְנַס בּוֹ לַהֵיכָל, אֶלָּא עוֹמֵד שָׁם וְהַכֹּהֲנִים יַעֲשׂוּ אֶת עוֹלָתוֹ וְאֶת שְׁלָמָיו, וְהִשְׁתַּחֲוָה וְיָצָא, שֶׁנֶּאֱמַר: **כַּאֲשֶׁר יַעֲשֶׂה בְּיוֹם הַשַּׁבָּת**. וּמַה אוֹמֵר בְּיוֹם הַשַּׁבָּת? **וְעָמַד עַל מְזוּזַת הַשַּׁעַר וְעָשׂוּ הַכֹּהֲנִים אֶת עוֹלָתוֹ וְגוֹ׳**:
+**וּפָתַח לוֹ אֶת הַשַּׁעַר וְגוֹ׳.** לֹא נכְנַס בּוֹ לַהֵיכָל, אֶלָּא עוֹמֵד שָׁם וְהַכֹּהֲנִים יַעֲשׂוּ אֶת עוֹלָתוֹ וְאֶת שְׁלָמָיו, וְהִשְׁתַּחֲוָה וְיָצָא, שֶׁנֶּאֱמַר: **כַּאֲשֶׁר יַעֲשֶׂה בְּיוֹם הַשַּׁבָּת.** וּמַה אוֹמֵר בְּיוֹם הַשַּׁבָּת? **וְעָמַד עַל מְזוּזַת הַשַּׁעַר וְעָשׂוּ הַכֹּהֲנִים אֶת עוֹלָתוֹ וְגוֹ׳**:
 
 
 **one shall then open for him the gate, etc.** Not to enter the Heichal through it, but he shall stand there, and the priests shall make his burnt offering and his peace-offering, and he shall prostrate himself and leave, as it is said: “as he would do on the Sabbath day.” Now what is stated regarding the Sabbath day (here)? (Verse 2) “And he shall stand at the doorpost of the gate, and the priests shall offer his burnt offering, etc.”
@@ -54436,7 +54436,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:1:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:1:1)
 
 
-**וַיְשִׁיבֵנִי.** לְתוֹךְ הֶחָצֵר הַפְּנִימִית:
+**וַיְשִׁבֵנִי.** לְתוֹךְ הֶחָצֵר הַפְּנִימִית:
 
 
 **Then he brought me back** into the Inner Court.
@@ -54522,7 +54522,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:4:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:4:1)
 
 
-**וַיָּמָד אֶלֶף.** אֲחֵרוֹת, וְהֶעֱמִיקוּ עַד בִּרְכַּיִם, וְעוֹד אֶלֶף – וְהֶעֱמִיקוּ עַד **מָתְנַיִם**, מִכָּאן וָאֵילָךְ: **נַחַל אֲשֶׁר לֹא אוּכַל לַעֲבֹר**; מִכָּאן שֶׁאָסוּר לִיכָּנֵס בַּמַּיִם מִן הַמָּתְנַיִם וּלְמַעְלָה, שֶׁלֹּא יִשְׁטְפוּהוּ הַמַּיִם (יומא עז:). מִשֶּׁבָּא לְ**מֵי מָתְנָיִם** יָצָא עַל שְׂפַת הַנָּהָר וּמָדַד עוֹד אֶלֶף לְפָנָיו, **נַחַל אֲשֶׁר לֹא** יַעֲבֹר, וְרַגְלָיו בַּיַּבָּשָׁה עוֹמְדִין; הַיְינוּ דִּכְתִיב **וַיְשִׁיבֵנִי עַל שְׂפַת הַנָּחַל** – כְּלוֹמַר: אֵצֶל שְׂפַת הַנַּחַל שֶׁשָּׁם הָיָה עוֹמֵד:
+**וַיָּמָד אֶלֶף.** אֲחֵרוֹת, וְהֶעֱמִיקוּ עַד בִּרְכַּיִם, וְעוֹד אֶלֶף – וְהֶעֱמִיקוּ עַד **מׇתְנָיִם**, מִכָּאן וָאֵילָךְ: **נַחַל אֲשֶׁר לֹא אוּכַל לַעֲבֹר**; מִכָּאן שֶׁאָסוּר לִיכָּנֵס בַּמַּיִם מִן הַמָּתְנַיִם וּלְמַעְלָה, שֶׁלֹּא יִשְׁטְפוּהוּ הַמַּיִם (יומא עז:). מִשֶּׁבָּא לְ**מֵי מָתְנָיִם** יָצָא עַל שְׂפַת הַנָּהָר וּמָדַד עוֹד אֶלֶף לְפָנָיו, **נַחַל אֲשֶׁר לֹא** יַעֲבֹר, וְרַגְלָיו בַּיַּבָּשָׁה עוֹמְדִין; הַיְינוּ דִּכְתִיב **וַיְשִׁיבֵנִי עַל שְׂפַת הַנָּחַל** – כְּלוֹמַר: אֵצֶל שְׂפַת הַנַּחַל שֶׁשָּׁם הָיָה עוֹמֵד:
 
 
 **And he measured one thousand** another [one thousand cubits], and they deepened up to the knees, and another thousand, and they deepened up to the loins. From here on, it was a stream that I could not cross. From here we learn that one should not enter water from the loins and higher, lest the water over power him. As soon as he came to the water reaching the loins, he went out upon the bank of the river and measured another thousand before him, a stream that cannot be crossed, and his feet were standing on dry land. This is what is written (v. 6): “and he brought me back [upon] the bank of the stream,” i.e., near the bank of the stream that is where he had been standing.
@@ -54575,7 +54575,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:7:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:7:1)
 
 
-**בְּשׁוּבֵנִי וְהִנֵּה אֶל שְׂפַת הַנַּחַל וגו׳.** בְּתוֹךְ שֶׁהוֹלִיכֵנִי וְהֵשִׁיבַנִי, צָמְחוּ עַל שְׂפַת הַנַּחַל **עֵץ רַב מְאֹד מִזֶּה וּמִזֶּה** .**עֵץ** אאביר״ץ בְּלַעַ״ז:
+**בְּשׁוּבֵנִי וְהִנֵּה אֶל שְׂפַת הַנַּחַל וגו׳.** בְּתוֹךְ שֶׁהוֹלִיכֵנִי וְהֵשִׁיבַנִי, צָמְחוּ עַל שְׂפַת הַנַּחַל **עֵץ רַב מְאֹד מִזֶּה וּמִזֶּה**. **עֵץ** אאביר״ץ בְּלַעַ״ז:
 
 
 **and behold, upon the bank of the stream, etc.** While he led me and brought me back, a very great profusion of trees had grown on the banks of the stream on each side. **profusion of trees** [Heb. עֵץ,] abres; erbeiz in Old French, trees, vegetation.
@@ -54644,7 +54644,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:8:6](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:8:6)
 
 
-**וְנִרְפְּאוּ.** הַמַּיִם מִמְּלִיחָתָן. וּמִדְרַשׁ אַגָּדָה (ירושלמי שקלים ו, ב): לָמָּה קוֹרֵא אוֹתָם מוּצָאִים? עַל שֵׁם שְׁנֵי פְּעָמִים שֶׁיָּצְאוּ:
+**וְנִרְפּאוּ.** הַמַּיִם מִמְּלִיחָתָן. וּמִדְרַשׁ אַגָּדָה (ירושלמי שקלים ו, ב): לָמָּה קוֹרֵא אוֹתָם מוּצָאִים? עַל שֵׁם שְׁנֵי פְּעָמִים שֶׁיָּצְאוּ:
 
 
 **And [it will come] to heal** the waters of their saltiness. The Midrash Aggadah [says] Yerushalmi Shekalim (6:2): Why does he call them הַמוּצָאִים (in the plural)? Because of the two times that they went out.
@@ -54708,7 +54708,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:11:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:11:1)
 
 
-**בִּצֹּאתָיו.** שֶׁל יָם, כְּמוֹ ״הֲיִגְאֶה גֹמֶא בְּלֹא בִצָּה וְגוֹ׳״ (איוב ח:יא); מָרֵישְׁ״ק בְּלַעַ״ז:
+**בִּצֹּאתָו.** שֶׁל יָם, כְּמוֹ ״הֲיִגְאֶה גֹמֶא בְּלֹא בִצָּה וְגוֹ׳״ (איוב ח:יא); מָרֵישְׁ״ק בְּלַעַ״ז:
 
 
 **Its marshes** [The marshes] of the sea, as in (Job 8:11): “Can papyrus shoot up without a marsh (בִצָה)?” This is maresc in Old French, a marsh.
@@ -54866,7 +54866,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:16:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:16:1)
 
 
-**חֲצַר הַתִּיכוֹן.** תִּרְגֵּם יוֹנָתָן: ״בְּרִיכַת עַגְבָאֵי״:
+**חָצֵר הַתִּיכוֹן.** תִּרְגֵּם יוֹנָתָן: ״בְּרִיכַת עַגְבָאֵי״:
 
 
 **Hazer-hatticon** Jonathan renders: the pond of the Agebeans.
@@ -54877,7 +54877,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:16:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:16:2)
 
 
-**אֲשֶׁר אֶל גְּבוּל חוֹרָן. גְּבוּל דַּמֶּשֶׂק** בַּמִּזְרָח סָמוּךְ לַמִּקְצוֹעַ:
+**אֲשֶׁר אֶל גְּבוּל חַוְרָן.** גְּבוּל דַּמֶּשֶׂק בַּמִּזְרָח סָמוּךְ לַמִּקְצוֹעַ:
 
 
 **which is by the border of Hauran** The border of Damascus is in the east, near the corner.
@@ -54938,7 +54938,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:18:1)
 
 
-**וּמִבֵּין הַגִּלְעָד וּמִבֵּין אֶרֶץ יִשְׂראֵל.** מְצַר מִזְרָחִי שֶׁל אֶרֶץ כְּנַעַן, וְאֵין עֵבֶר הַיַּרְדֵּן בְּתוֹךְ מְצָרִים הַלָּלוּ, כִּי אִם אֶרֶץ כְּנַעַן לְבַדָּהּ. וְכֵן בַּגְּבוּלִין הַמְמוּצָרִים בַּתּוֹרָה (במדבר לד) אֵין עֵבֶר הַיַּרְדֵּן בְּתוֹכָם. וְכֵן פֵּרוּשׁ הַמִּקְרָא הַזֶּה: וּמְצַר מִזְרָחִי לְאֶרֶץ כְּנַעַן אֲשֶׁר בֵּין חַוְרָן וְדַמֶּשֶׂק, הָעוֹמְדִין לָהּ בְּמִקְצוֹעַ צְפוֹנִית מִזְרָחִית, כְּמוֹ שֶׁאָמוּר לְמַעְלָה בָּעִנְיָן, וּבֵין הַגִּלְעָד וְאֶרֶץ יִשְׂרָאֵל אֲשֶׁר בְּעֵבֶר הַיַּרְדֵּן מִזְרָחָה:
+**וּמִבֵּין הַגִּלְעָד וּמִבֵּין אֶרֶץ יִשְׂרָאֵל.** מְצַר מִזְרָחִי שֶׁל אֶרֶץ כְּנַעַן, וְאֵין עֵבֶר הַיַּרְדֵּן בְּתוֹךְ מְצָרִים הַלָּלוּ, כִּי אִם אֶרֶץ כְּנַעַן לְבַדָּהּ. וְכֵן בַּגְּבוּלִין הַמְמוּצָרִים בַּתּוֹרָה (במדבר לד) אֵין עֵבֶר הַיַּרְדֵּן בְּתוֹכָם. וְכֵן פֵּרוּשׁ הַמִּקְרָא הַזֶּה: וּמְצַר מִזְרָחִי לְאֶרֶץ כְּנַעַן אֲשֶׁר בֵּין חַוְרָן וְדַמֶּשֶׂק, הָעוֹמְדִין לָהּ בְּמִקְצוֹעַ צְפוֹנִית מִזְרָחִית, כְּמוֹ שֶׁאָמוּר לְמַעְלָה בָּעִנְיָן, וּבֵין הַגִּלְעָד וְאֶרֶץ יִשְׂרָאֵל אֲשֶׁר בְּעֵבֶר הַיַּרְדֵּן מִזְרָחָה:
 
 
 **between Gilead and the land of Israel** The eastern border of the land of Canaan. Trans-Jordan is not included within these borders; only the land of Canaan. Similarly, the borders demarcated in the Torah do not include Trans Jordan. And this is the meaning of this verse: And from the eastern border of the land of Canaan, which is between Hauran and Damascus which are situated on its northeastern corner, as is stated above in this section, and between Gilead and the land of Israel that is on the eastern side of the Jordan.
@@ -54985,7 +54985,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:19:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:19:2)
 
 
-**עַד מֵי מְרִיבַת קָדֵשׁ.** הוּא מִדְבַּר צִין (במדבר כז:יד):
+**עַד מֵי מְרִיבוֹת קָדֵשׁ.** הוּא מִדְבַּר צִין (במדבר כז:יד):
 
 
 **until the water of Meriboth Kadesh** that is the desert of Zin. (Num 27:14)
@@ -54996,7 +54996,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:19:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/47:19:3)
 
 
-**נַחְלָה אֶל הַיָּם הַגָּדוֹל.** וּמִשָּׁם הוֹלֵךְ הַגְּבוּל עַד נַחַל מִצְרַיִם הַנּוֹפֵל בַּיָּם הַגָּדוֹל בְּמִקְצוֹעַ דְּרוֹמִית מַעֲרָבִית, וְאַף מֹשֶׁה כָּךְ נָתַן גְּבוּל נֶגֶב: ״מִמִּדְבַּר צִין עַל יְדֵי אֱדוֹם״ (במדבר לד:ג), וּמוֹנֶה וְהוֹלֵךְ עַד ״מֵעַצְמוֹן נַחְלָה מִצְרַיִם וְהָיוּ תוֹצְאוֹתָיו הַיָּמָּה״ (במדבבר לד:ה). וְ**נַחְלָה** הָאָמוּר כָּאן כְּמוֹ לְנַחְלָה, וּמָצָאתִי מְתֻרְגָּם ״אַחְסָנָא״, וְאִם לֹא שֶׁהַטַּעַם לְמַטָּה וְרָאִיתִי ״נַחְלָה מִצְרַיִם״ (במדבר לד:) שֶׁהַטַּעַם לְמַעְלָה, וּמָסֹרֶת עָלָיו לֵית בְּטַעְמָא, הָיִיתִי אוֹמֵר שִׁבּוּשׁ הוּא וְלֹא תִּרְגֵּם יוֹנָתָן כֵּן, כִּי אִם קוֹרְאִים טוֹעִים:
+**נַחֲלָה אֶל הַיָּם הַגָּדוֹל.** וּמִשָּׁם הוֹלֵךְ הַגְּבוּל עַד נַחַל מִצְרַיִם הַנּוֹפֵל בַּיָּם הַגָּדוֹל בְּמִקְצוֹעַ דְּרוֹמִית מַעֲרָבִית, וְאַף מֹשֶׁה כָּךְ נָתַן גְּבוּל נֶגֶב: ״מִמִּדְבַּר צִין עַל יְדֵי אֱדוֹם״ (במדבר לד:ג), וּמוֹנֶה וְהוֹלֵךְ עַד ״מֵעַצְמוֹן נַחְלָה מִצְרַיִם וְהָיוּ תוֹצְאוֹתָיו הַיָּמָּה״ (במדבבר לד:ה). וְ**נַחֲלָה** הָאָמוּר כָּאן כְּמוֹ לְנַחְלָה, וּמָצָאתִי מְתֻרְגָּם ״אַחְסָנָא״, וְאִם לֹא שֶׁהַטַּעַם לְמַטָּה וְרָאִיתִי ״נַחְלָה מִצְרַיִם״ (במדבר לד:) שֶׁהַטַּעַם לְמַעְלָה, וּמָסֹרֶת עָלָיו לֵית בְּטַעְמָא, הָיִיתִי אוֹמֵר שִׁבּוּשׁ הוּא וְלֹא תִּרְגֵּם יוֹנָתָן כֵּן, כִּי אִם קוֹרְאִים טוֹעִים:
 
 
 **to the stream [that falls] into the Great Sea** And from there the border proceeds until the stream of Egypt, which falls into the Great Sea in the southwestern corner. Moses, too, delineated the southern boundary in this way, from the desert of Zin alongside Edom, and he proceeds and counts until (ibid. 34:5): “from Atzmon to the stream of Egypt, and its ends shall be at the sea.” [Accordingly,] נַחֲלָה stated here is like לַנַחַל, to the stream. I found it, however, translated [by Jonathan] as אַחֲסָנָא, an inheritance, and were it not for the fact that the accent is on the last syllable, and [that] the Masorah states that there is no other instance in which the accent is on the first syllable, I would have said that it is an error, and that Jonathan did not translate it that way, only erring readers.
@@ -55152,7 +55152,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:10:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:10:1)
 
 
-**וְלְאֵלֶּה תִּהְיֶה תְרוּמַת הַקֹּדֶשׁ לַכֹּהֲנִים.** וְאֵלֶּה הָעֲשֶׂרֶת אֲלָפִים רֹחַב וְעֶשְׂרִים וַחֲמִשָּׁה אֶלֶף אֹרֶךְ יִהְיֶה לַכֹּהֲנִים בַּצָּפוֹן בְּתוֹךְ רְצוּעוֹת הַתְּרוּמָה הַגְּדוֹלָה אֵצֶל דְּרוֹמוֹ שֶׁל יְהוּדָה:
+**וּלְאֵלֶּה תִּהְיֶה תְרוּמַת הַקֹּדֶשׁ לַכֹּהֲנִים.** וְאֵלֶּה הָעֲשֶׂרֶת אֲלָפִים רֹחַב וְעֶשְׂרִים וַחֲמִשָּׁה אֶלֶף אֹרֶךְ יִהְיֶה לַכֹּהֲנִים בַּצָּפוֹן בְּתוֹךְ רְצוּעוֹת הַתְּרוּמָה הַגְּדוֹלָה אֵצֶל דְּרוֹמוֹ שֶׁל יְהוּדָה:
 
 
 **And these shall be the offering of the Sanctuary for the priests** [Heb. וּלְאַלָה.] And these 10,000 in width and 25,000 in length shall be for the priests in the north in the midst of the strips of the great offering alongside the south of Judah.
@@ -55332,7 +55332,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:15:3](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:15:3)
 
 
-**בְּתוֹכָהּ.** בְּאֶמְצַע אוֹתָהּ רְצוּעָה:
+**בְּתוֹכֹה.** בְּאֶמְצַע אוֹתָהּ רְצוּעָה:
 
 
 **it its midst** in the middle of that strip.
@@ -55385,7 +55385,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:18:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:18:1)
 
 
-**וְהָיְתָה תְבוּאָתָהּ לְלֶחֶם לְעוֹבְדֵי הָעִיר.** הֵם הַגִּבְעוֹנִים הַנְּתוּנִים ״חוֹטְבֵי עֵצִים וְשׁוֹאֲבֵי מַיִם״ (יהושע ט:כז). כֵּן שָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם זַצַ״ל:
+**וְהָיְתָה תְבוּאָתֹה לְלֶחֶם לְעוֹבְדֵי הָעִיר.** הֵם הַגִּבְעוֹנִים הַנְּתוּנִים ״חוֹטְבֵי עֵצִים וְשׁוֹאֲבֵי מַיִם״ (יהושע ט:כז). כֵּן שָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם זַצַ״ל:
 
 
 **and its grain shall be for food for those who serve the city** These are the Gibeonites, who were made wood-cutters and water-drawers (Josh. 9:27). So I heard in the name of Rabbi Menahem of blessed memory.
@@ -55548,7 +55548,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:21:9](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:21:9)
 
 
-**וּמִקְדַּשׁ הַבַּיִת בְּתוֹכָהּ.** הַכֹּל בְּאֶמְצַע נַחֲלַת הַנָּשִׂיא:
+**וּמִקְדַּשׁ הַבַּיִת בְּתוֹכֹה.** הַכֹּל בְּאֶמְצַע נַחֲלַת הַנָּשִׂיא:
 
 
 **and the Sanctuary of the House shall be in its midst** Everything is in the middle of the inheritance of the prince.
@@ -55573,7 +55573,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:22:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:22:2)
 
 
-**בֵּין גְּבוּל יְהוּדָה וּבֵין גְּבוּל בִּנְיָמִין.** כָּל רֹחַב הָרְצוּעָה אֲשֶׁר בֵּין שְׁנֵי הַשְּׁבָטִים הָאֵלֶּה, יְהוּדָה מִצָּפוֹן וּבִנְיָמִין מִן הַדָּרוֹם, **יִהְיֶה לַנָּשִׂיא**. וְהִיא הָרְצוּעָה שֶׁהוּתְרְמָה רִאשׁוֹן, רֹחַב עֶשְׂרִים וַחֲמִשָּׁה אֲלָפִים בְּאֹרֶךְ אַחַר חֶלְקֵי הַשְּׁבָטִים (יחזקאל מה:א-ח):
+**בֵּין גְּבוּל יְהוּדָה וּבֵין גְּבוּל בִּנְיָמִין.** כָּל רֹחַב הָרְצוּעָה אֲשֶׁר בֵּין שְׁנֵי הַשְּׁבָטִים הָאֵלֶּה, יְהוּדָה מִצָּפוֹן וּבִנְיָמִין מִן הַדָּרוֹם, **יִהְיֶה לַנָּשִׂיא.** וְהִיא הָרְצוּעָה שֶׁהוּתְרְמָה רִאשׁוֹן, רֹחַב עֶשְׂרִים וַחֲמִשָּׁה אֲלָפִים בְּאֹרֶךְ אַחַר חֶלְקֵי הַשְּׁבָטִים (יחזקאל מה:א-ח):
 
 
 **between the border of Judah and the border of Benjamin** The entire width of the strip that is between these two tribes, Judah on the north and Benjamin on the south, shall belong to the prince, and that is the strip that was separated first, a width of 25,000, with a length [that follows] the portions of the tribes.
@@ -55587,7 +55587,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:23:1](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:23:1)
 
 
-**וְיֶתֶר הַשְּׁבָטִים.** יִטְּלוּ בִּדְרוֹמָהּ שֶׁל אוֹתָהּ רְצוּעָה, **בִּנְיָמִין** אֶצְלָהּ, וְאֶצְלוֹ **שִׁמְעוֹן**, וְאֶצְלוֹ **יִשָּׂשכָר**, וְאֶצְלוֹ **זְבוּלֻן**, וְאֶצְלוֹ **גָּד**. נִמְצָא גָּד בַּמֵּצַר דְּרוֹמִי שֶׁל אֶרֶץ יִשְׂרָאֵל:
+**וְיֶתֶר הַשְּׁבָטִים.** יִטְּלוּ בִּדְרוֹמָהּ שֶׁל אוֹתָהּ רְצוּעָה, **בִּנְיָמִין** אֶצְלָהּ, וְאֶצְלוֹ **שִׁמְעוֹן**, וְאֶצְלוֹ **יִשָּׂשכָר**, וְאֶצְלוֹ **זְבוּלֻן**, וְאֶצְלוֹ **גָּד.** נִמְצָא גָּד בַּמֵּצַר דְּרוֹמִי שֶׁל אֶרֶץ יִשְׂרָאֵל:
 
 
 **And the rest of the tribes** shall receive [portions] south of that strip, Benjamin alongside it, and beside him Simeon, beside him Issachar, beside him Zebulun, and beside him Gad. Gad is therefore at the southern boundary of the land of Israel.
@@ -55662,7 +55662,7 @@ I found: “and all its forms” is unclear.
 [https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:35:2](https://torahapp.org/share/book/Rashi%20on%20Ezekiel/r/48:35:2)
 
 
-**וְשֵׁם הָעִיר מִיּוֹם ה׳ שָׁמָּה.** תִּרְגֵּם יוֹנָתָן: ״וְשְׁמָא דְקַרְתָּא דְמִתְפָּרַשׁ מִיּוֹמָא דִּי יַשְׁרֵי ה׳ שְׁכִינְתֵּיהּ תַּמָּן״, כְּלוֹמַר: לֹא יִקָּרֵא לָהּ שֵׁם אַחֵר, אֶלָּא שֵׁם הָרִאשׁוֹן שֶׁהָיָה לָהּ מִיּוֹם שֶׁעָקַד אַבְרָהָם אֶת יִצְחָק בְּנוֹ שָׁם (בראשית כב:ב), שֶׁקָּרָא לוֹ ״יִרְאֶה״ (בראשית כב:יד), וְהִיא הָיָה שְׁמָהּ שָׁלֵם (בראשית יד:יח) – הֲרֵי יְרוּשָׁלַיִם (בראשית רבה נו:טז). וְיֵשׁ עוֹד לִפְתֹּר: **וְשֵׁם הָעִיר** יִהְיֶה לֶעָתִיד; **מִיּוֹם** בִּנְיָנָהּ וּלְהַלָּן יִקְרְאוּ לָהּ **ה׳ שָׁמָּה**. סְלִיק סֵפֶר יְחֶזְקֵאל:
+**וְשֵׁם הָעִיר מִיּוֹם ה׳ שָׁמָּה.** תִּרְגֵּם יוֹנָתָן: ״וְשְׁמָא דְקַרְתָּא דְמִתְפָּרַשׁ מִיּוֹמָא דִּי יַשְׁרֵי ה׳ שְׁכִינְתֵּיהּ תַּמָּן״, כְּלוֹמַר: לֹא יִקָּרֵא לָהּ שֵׁם אַחֵר, אֶלָּא שֵׁם הָרִאשׁוֹן שֶׁהָיָה לָהּ מִיּוֹם שֶׁעָקַד אַבְרָהָם אֶת יִצְחָק בְּנוֹ שָׁם (בראשית כב:ב), שֶׁקָּרָא לוֹ ״יִרְאֶה״ (בראשית כב:יד), וְהִיא הָיָה שְׁמָהּ שָׁלֵם (בראשית יד:יח) – הֲרֵי יְרוּשָׁלַיִם (בראשית רבה נו:טז). וְיֵשׁ עוֹד לִפְתֹּר: **וְשֵׁם הָעִיר** יִהְיֶה לֶעָתִיד; **מִיּוֹם** בִּנְיָנָהּ וּלְהַלָּן יִקְרְאוּ לָהּ **ה׳ שָׁמָּה.** סְלִיק סֵפֶר יְחֶזְקֵאל:
 
 
 **and the name of the city from that day will be “The Lord is There.”** Jonathan renders: “And the name of the city had been declared as of that day that the Lord caused His Shechinah to rest there.” It shall not be called by a name other than the original name that it had since the day that Abraham bound Isaac his son there, for he called it Yireh, and its name had been Shalem, thus forming “Jerusalem” (Gen. Rabbah 56:16). It may also be interpreted: and the name of the city in the future, from when it is built and thenceforth, shall be “The Lord is There.”
@@ -55687,9 +55687,9 @@ Location: Tanakh/Rishonim on Tanakh/Rashi/Prophets
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): Sefaria vocalized edition (Segments: 246, License: unknown)
+Version (He): Sefaria vocalized edition (Segments: 245, License: unknown)
 
-Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg (Segments: 246)
+Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. Rosenberg (Segments: 245)
 
 
 ## Chapter 1
@@ -55702,7 +55702,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:1:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:1:1)
 
 
-**אֲשֶׁר הָיָה בַנּוֹקְדִים.** תַּרְגּוּם יוֹנָתָן: דַּהֲוָה מָרֵי גִיתִין, כְּמוֹ "וּמֵישַׁע מֶלֶךְ מוֹאָב הָיָה נֹקֵד" (מלכים ב ג:ד):
+**אֲשֶׁר הָיָה בַנּוֹקְדִים.** תַּרְגּוּם יוֹנָתָן: דַּהֲוָה מָרֵי גִיתִין, כְּמוֹ ״וּמֵישַׁע מֶלֶךְ מוֹאָב הָיָה נֹקֵד״ (מלכים ב ג:ד):
 
 
 **who was among the herdsmen** Heb. בַנֹּקְדִים. *Jonathan* renders: who was an owner of livestock. Cf. (II Kings 3:4) “Now Mesha the king of Moab was an owner of livestock (נֹקֵד).”
@@ -55713,7 +55713,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:1:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:1:2)
 
 
-**שְׁנָתַיִם לִפְנֵי הָרַעַשׁ.** שְׁנָתַיִם קוֹדֶם שֶׁנִּתְנַגַּע עֻזִּיָּה יוֹם שֶׁנִּתְנַבֵּא יְשַׁעְיָה, שֶׁנֶּאֱמַר "וַיָּנֻעוּ אַמּוֹת הַסִּפִּים" (ישעיהו ו:ד), וְאוֹמֵר "כַּאֲשֶׁר נַסְתֶּם מִפְּנֵי הָרַעַשׁ וְגוֹ'" (זכריה יד:ה):
+**שְׁנָתַיִם לִפְנֵי הָרָעַשׁ.** שְׁנָתַיִם קוֹדֶם שֶׁנִּתְנַגַּע עֻזִּיָּה יוֹם שֶׁנִּתְנַבֵּא יְשַׁעְיָה, שֶׁנֶּאֱמַר ״וַיָּנֻעוּ אַמּוֹת הַסִּפִּים״ (ישעיהו ו:ד), וְאוֹמֵר ״כַּאֲשֶׁר נַסְתֶּם מִפְּנֵי הָרַעַשׁ וְגוֹ׳״ (זכריה יד:ה):
 
 
 **two years before the earthquake**—Two years before Uzziah was plagued, the day Isaiah prophesied, as it is stated: (Isaiah 6: 4) “And the doorposts quaked,” and it is stated: (Zechariah 14:5) “As you fled before the earthquake.”
@@ -55752,7 +55752,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:3:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:3:1)
 
 
-**עַל שְׁלֹשָׁה פִשְׁעֵי וְגוֹ'.** דִּכְתִיב "הֶן כָּל אֵלֶּה יִפְעַל אֵל פַּעֲמַיִם שָׁלֹשׁ עִם גָּבֶר" (איוב לג:כט), וְאִם יוֹתֵר יוֹתֵר, וְכָאן כָּךְ הוּא: כְּבָר נָהַגְתִּי עִמָּהֶם כְּמִדּוֹתַי לְוַתֵּר לָהֶם עַל ג' פְּעָמִים, וְאִם יֵשׁ יוֹתֵר כָּל שֶׁכֵּן שֶׁיֵּשׁ בִּכְלַל הַמְרֻבֶּה הַמּוּעָט:
+**עַל שְׁלֹשָׁה פִשְׁעֵי וְגוֹ׳.** דִּכְתִיב ״הֶן כָּל אֵלֶּה יִפְעַל אֵל פַּעֲמַיִם שָׁלֹשׁ עִם גָּבֶר״ (איוב לג:כט), וְאִם יוֹתֵר יוֹתֵר, וְכָאן כָּךְ הוּא: כְּבָר נָהַגְתִּי עִמָּהֶם כְּמִדּוֹתַי לְוַתֵּר לָהֶם עַל ג׳ פְּעָמִים, וְאִם יֵשׁ יוֹתֵר כָּל שֶׁכֵּן שֶׁיֵּשׁ בִּכְלַל הַמְרֻבֶּה הַמּוּעָט:
 
 
 **For three transgressions of etc.**—As it is stated (Job 33:29) “Lo, all these things does God work, twice, yea, thrice, with a man.” But He does not forgive more (according to Shem Ephraim). And here, it is as follows: I have already behaved toward them according to My standard, to forgive them for three transgressions, and if there are more, surely the smaller number is included in the larger amount.
@@ -55774,7 +55774,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:3:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:3:3)
 
 
-**בַּחֲרֻצוֹת הַבַּרְזֶל.** תַּרְגּוּם יוֹנָתָן: בְּמוֹרִיגָא דְפַרְזְלָא, וְהוּא כְּעֵין שׁוֹפִינָ"א שֶׁקּוֹרִין לִימָ"א, שֶׁעָשׂוּי חֲרוּצִים חֲרוּצִים וְרוֹדִים בָּהֶם בְּנֵי אָדָם בְּיִסּוּרִים, וּבָהֶם מְחַתְּכִין אֶת קַשֵּׁי הַתְּבוּאָה לַעֲשׂוֹתָן תֶּבֶן:
+**בַּחֲרֻצוֹת הַבַּרְזֶל.** תַּרְגּוּם יוֹנָתָן: בְּמוֹרִיגָא דְפַרְזְלָא, וְהוּא כְּעֵין שׁוֹפִינָ״א שֶׁקּוֹרִין לִימָ״א, שֶׁעָשׂוּי חֲרוּצִים חֲרוּצִים וְרוֹדִים בָּהֶם בְּנֵי אָדָם בְּיִסּוּרִים, וּבָהֶם מְחַתְּכִין אֶת קַשֵּׁי הַתְּבוּאָה לַעֲשׂוֹתָן תֶּבֶן:
 
 
 **with sledges of iron**—*Jonathan* renders: *morigin* of iron. Now that is a sort of file called ‘lime,’ which is made with numerous grooves, and with which they chastise people with tortures, and with them they cut the stubble of the grain to make straw.
@@ -55813,7 +55813,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:2)
 
 
-**וְתוֹמֵךְ שֵׁבֶט.** וְעָבִיד שֻׁלְטָן, כְּמוֹ "לֹא יָסוּר שֵׁבֶט" (בראשית מט:י), עַל שֵׁם שֶׁהַמּוֹשֵׁל רוֹדֶה אֶת הָעָם בְּמַקְלוֹת:
+**וְתוֹמֵךְ שֵׁבֶט.** וְעָבִיד שֻׁלְטָן, כְּמוֹ ״לֹא יָסוּר שֵׁבֶט״ (בראשית מט:י), עַל שֵׁם שֶׁהַמּוֹשֵׁל רוֹדֶה אֶת הָעָם בְּמַקְלוֹת:
 
 
 **and one who holds the scepter**—[*Jonathan* renders:] and one who exercises sovereignty. Cf. (Gen. 49:10) “The scepter shall not turn away from Judah,” since the ruler castigates the people with sticks.
@@ -55824,7 +55824,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:3)
 
 
-**מִבֵּית עֵדֶן.** מָקוֹם:
+**מִבֵּית עֶדֶן.** מָקוֹם:
 
 
 **from Beth-Eden**—A place name.
@@ -55835,7 +55835,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:4](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:5:4)
 
 
-**קִירָה.** מָקוֹם, וְשָׁם הִגְלָם סַנְחֵרִיב בִּימֵי אָחָז, שֶׁנֶּאֱמַר "וַיַּעַל דַּמֶּשֶׂק וַיִּתְפְּשֶׂהָ וַיַּגְלֶה אֶת אֲרָם קִירָה" (מלכים ב טז:ט). כָּל הַפּוּרְעָנוּת שֶׁנִּתְנַבְּאוּ נְבִיאֵי יִשְׂרָאֵל לָבֹא חֶרֶב עַל הָעַכּוּ"ם, נְבִיאִים שֶׁהָיוּ קוֹדֶם סַנְחֵרִיב כְּגוֹן יְשַׁעְיָה וְעָמוֹס נִבְּאוּ עַל חֶרֶב סַנְחֵרִיב, וְיִרְמְיָה וִיחֶזְקֵאל נִבְּאוּ עַל חֶרֶב נְבוּכַדְנֶאצַּר:
+**קִירָה.** מָקוֹם, וְשָׁם הִגְלָם סַנְחֵרִיב בִּימֵי אָחָז, שֶׁנֶּאֱמַר ״וַיַּעַל דַּמֶּשֶׂק וַיִּתְפְּשֶׂהָ וַיַּגְלֶה אֶת אֲרָם קִירָה״ (מלכים ב טז:ט). כָּל הַפּוּרְעָנוּת שֶׁנִּתְנַבְּאוּ נְבִיאֵי יִשְׂרָאֵל לָבֹא חֶרֶב עַל הָעַכּוּ״ם, נְבִיאִים שֶׁהָיוּ קוֹדֶם סַנְחֵרִיב כְּגוֹן יְשַׁעְיָה וְעָמוֹס נִבְּאוּ עַל חֶרֶב סַנְחֵרִיב, וְיִרְמְיָה וִיחֶזְקֵאל נִבְּאוּ עַל חֶרֶב נְבוּכַדְנֶאצַּר:
 
 
 **to Kir**—A place name, where Sennacherib exiled them during the time of Ahaz, as it is stated: “And he went up to Damascus and seized it, and exiled Aram to Kir.” [see II Kings 16:9, where the wording differs.] All the retribution that the prophets of Israel prophesied concerning the nations - the prophets who preceded Sennacherib, e.g. Isaiah and Amos, prophesied concerning the sword of Sennacherib, and Jeremiah and Ezekiel prophesied concerning the sword of Nebuchadnezzar.
@@ -55860,7 +55860,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:6:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:6:2)
 
 
-**גָּלוּת שְׁלֵמָה.** גָּלוּת יִשְׂרָאֵל שֶׁתְּהֵא הַגָּלוּת שְׁלֵמָה שֶׁלֹּא יִמָּלֵט אִישׁ, שֶׁהָיוּ עוֹמְדִים עַל הַדְּרָכִים וְתוֹפְשִׂין הַנִּמְלָטִים וּמַסְגִּירִין אוֹתָם, וְכֵן עָשׂוּ אַנְשֵׁי צוֹר, וְכֵן לְאַרְבַּע רוּחוֹת בְּחוּרְבַּן בַּיִת שֵׁנִי כְּמוֹ שֶׁמְּפוֹרָשׁ בְּאַגָּדַת הַאֲזִינוּ: עַזָּה מִן הַדָּרוֹם, צוֹר מִן הַצָּפוֹן, דַּמֶּשֶׂק מִן הַמִּזְרָח, עֲרָבִיִּים מִן הַמַּעֲרָב, שֶׁנֶּאֱמַר "מַשָּׂא בַּעֲרָב בַּיַּעַר בַּעֲרָב תָּלִינוּ" (ישעיהו כא:יג):
+**גָּלוּת שְׁלֵמָה.** גָּלוּת יִשְׂרָאֵל שֶׁתְּהֵא הַגָּלוּת שְׁלֵמָה שֶׁלֹּא יִמָּלֵט אִישׁ, שֶׁהָיוּ עוֹמְדִים עַל הַדְּרָכִים וְתוֹפְשִׂין הַנִּמְלָטִים וּמַסְגִּירִין אוֹתָם, וְכֵן עָשׂוּ אַנְשֵׁי צוֹר, וְכֵן לְאַרְבַּע רוּחוֹת בְּחוּרְבַּן בַּיִת שֵׁנִי כְּמוֹ שֶׁמְּפוֹרָשׁ בְּאַגָּדַת הַאֲזִינוּ: עַזָּה מִן הַדָּרוֹם, צוֹר מִן הַצָּפוֹן, דַּמֶּשֶׂק מִן הַמִּזְרָח, עֲרָבִיִּים מִן הַמַּעֲרָב, שֶׁנֶּאֱמַר ״מַשָּׂא בַּעֲרָב בַּיַּעַר בַּעֲרָב תָּלִינוּ״ (ישעיהו כא:יג):
 
 
 **a whole captivity**—I.e, the captivity of Israel, that the captivity be complete, that no one should escape, for they would stand on the roads and seize those fleeing and deliver them. And so did the people of Tyre, and so to the four sides during the destruction of the Second Temple, as is delineated in the Aggadah of Ha’azinu (*Sifre* 322), Gaza from the south, Tyre from the north, Damascus from the east, the Arabs from the west, as it is stated: (Isaiah 21: 13) “The harsh prophecy concerning Arabia: In the forest in Arabia did you lodge, on the roads of your cousins.”
@@ -55899,7 +55899,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:9:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:9:1)
 
 
-**וְלֹא זָכְרוּ בְּרִית אַחִים.** אֲשֶׁר הָיָה בֵּין חִירָם וּבֵין שְׁלֹמֹה, שֶׁנֶּאֱמַר "וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם" (מלכים א ה:כו), וְהָיוּ קוֹרִין זֶה לָזֶה אָחִי, שֶׁנֶּאֱמַר "מָה הֶעָרִים אֲשֶׁר נָתַתָּה לִי אָחִי" (מלכים א ט:יג):
+**וְלֹא זָכְרוּ בְּרִית אַחִים.** אֲשֶׁר הָיָה בֵּין חִירָם וּבֵין שְׁלֹמֹה, שֶׁנֶּאֱמַר ״וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם״ (מלכים א ה:כו), וְהָיוּ קוֹרִין זֶה לָזֶה אָחִי, שֶׁנֶּאֱמַר ״מָה הֶעָרִים אֲשֶׁר נָתַתָּה לִי אָחִי״ (מלכים א ט:יג):
 
 
 **and did not remember the brotherly covenant**—which existed between Hiram and Solomon, as it is said: (I Kings 5:26) “And they both made a league together.” And they called each other brothers, as it is said: (ibid. 9:13) “And he said: ‘What are these cities that you have given me, my brother?’”
@@ -55913,7 +55913,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:11:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:11:1)
 
 
-**עַל רָדְפוֹ בַחֶרֶב אָחִיו.** שֶׁנֶּאֱמַר "פֶּן בַּחֶרֶב אֵצֵא לִקְרָאתֶךָ" (במדבר כ:יח), וְגַם עוֹדֶנּוּ טוֹרֵף אַפּוֹ וְשׁוֹמֵר עֶבְרָתוֹ וְלֹא חָזַר בּוֹ:
+**עַל רָדְפוֹ בַחֶרֶב אָחִיו.** שֶׁנֶּאֱמַר ״פֶּן בַּחֶרֶב אֵצֵא לִקְרָאתֶךָ״ (במדבר כ:יח), וְגַם עוֹדֶנּוּ טוֹרֵף אַפּוֹ וְשׁוֹמֵר עֶבְרָתוֹ וְלֹא חָזַר בּוֹ:
 
 
 **for pursuing their brother with a sword**—As it is said: (Num. 20:18) “Lest I go forth against you with the sword.” And he still clings to his anger, keeps his wrath, and has not retracted it.
@@ -55938,7 +55938,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:12:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:12:1)
 
 
-**אַרְמְנוֹת בָּצְרָה.** בֵּין מוֹאָב וּבֵין אֱדוֹם הִיא, וּמֵאֶרֶץ מוֹאָב, וְנִמְשְׁכָה אַחַר אֱדוֹם, וְהִיא הֶעֱמִידָה לוֹ מֶלֶךְ בְּמוֹת מֶלֶךְ הָרִאשׁוֹן, שֶׁנֶּאֱמַר "יוֹבָב בֶּן זֶרַח מִבָּצְרָה" (בראשית לו:לג):
+**אַרְמְנוֹת בָּצְרָה.** בֵּין מוֹאָב וּבֵין אֱדוֹם הִיא, וּמֵאֶרֶץ מוֹאָב, וְנִמְשְׁכָה אַחַר אֱדוֹם, וְהִיא הֶעֱמִידָה לוֹ מֶלֶךְ בְּמוֹת מֶלֶךְ הָרִאשׁוֹן, שֶׁנֶּאֱמַר ״יוֹבָב בֶּן זֶרַח מִבָּצְרָה״ (בראשית לו:לג):
 
 
 **the palaces of Bozrah**—It is between Moab and Edom, and it belonged to the land of Moab, but it was attracted to Edom. And it set up a king for them when the first king died, and it is said: (Gen. 36: 33) “Jobab the son of Zerah from Bozrah.” [from *Gen. Rabbah 83:3]*
@@ -55952,7 +55952,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:13:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/1:13:1)
 
 
-**בִּקְעָם הָרוֹת הַגִּלְעָד.** הִשְׁחִיתוּ אוֹתָהּ וְגַם הָרוֹתֵיהֶם בִּקְּעוּ שֶׁלֹּא יִשָּׁאֵר יוֹרֵשׁ שֶׁיְּעַרְעֵר עַל הַנַּחֲלָה, וְכֵן אוֹמֵר "לִבְנֵי עַמּוֹן כֹּה אָמַר ה' הֲבָנִים אֵין לְיִשְׂרָאֵל אִם יוֹרֵשׁ אֵין לוֹ מַדּוּעַ יָרַשׁ מַלְכָּם" (ירמיהו מט:א):
+**בִּקְעָם הָרוֹת הַגִּלְעָד.** הִשְׁחִיתוּ אוֹתָהּ וְגַם הָרוֹתֵיהֶם בִּקְּעוּ שֶׁלֹּא יִשָּׁאֵר יוֹרֵשׁ שֶׁיְּעַרְעֵר עַל הַנַּחֲלָה, וְכֵן אוֹמֵר ״לִבְנֵי עַמּוֹן כֹּה אָמַר ה׳ הֲבָנִים אֵין לְיִשְׂרָאֵל אִם יוֹרֵשׁ אֵין לוֹ מַדּוּעַ יָרַשׁ מַלְכָּם״ (ירמיהו מט:א):
 
 
 **they ripped up the pregnant woman of Gilead**—They destroyed it and also ripped up their pregnant women so that no heir would remain who would contest the inheritance. And so does Scripture state: (Jer. 49:1) “Concerning the children of Ammon. So said the Lord: Has Israel no sons? Has he no heir? Why has Malcam taken possession of Gad?”
@@ -55969,7 +55969,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:1:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:1:1)
 
 
-**עַל שָׂרְפוֹ עַצְמוֹת וְגוֹ'.** פַּעַם אַחַת נָפַל מֶלֶךְ אֱדוֹם בְּיַד מֶלֶךְ מוֹאָב וְשָׂרְפוּ עַצְמוֹתָיו וּטְחָנוּם בְּקִירוֹת הַבַּיִת, וְתָבַע הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹנָאַת הַמֶּלֶךְ שֶׁנָּהֲגוּ בוֹ בִּזָּיוֹן:
+**עַל שָׂרְפוֹ עַצְמוֹת וְגוֹ׳.** פַּעַם אַחַת נָפַל מֶלֶךְ אֱדוֹם בְּיַד מֶלֶךְ מוֹאָב וְשָׂרְפוּ עַצְמוֹתָיו וּטְחָנוּם בְּקִירוֹת הַבַּיִת, וְתָבַע הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹנָאַת הַמֶּלֶךְ שֶׁנָּהֲגוּ בוֹ בִּזָּיוֹן:
 
 
 **For he burnt the bones etc.**—Once the king of Edom fell into the hands of the king of Moab, and they burned his bones and plastered them on the walls of the house, and the Holy One, blessed be He, requited the injustice inflicted upon the king, for they treated him with disgrace.
@@ -55983,7 +55983,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:2:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:2:1)
 
 
-**קְרִיּוֹת.** שֵׁם מָקוֹם, כְּדִכְתִיב "עַל קְרִיּוֹת וְעַל בָּצְרָה" (ירמיהו מח:כד):
+**קְרִיּוֹת.** שֵׁם מָקוֹם, כְּדִכְתִיב ״עַל קְרִיּוֹת וְעַל בָּצְרָה״ (ירמיהו מח:כד):
 
 
 **Kerioth**—A place name, as it is stated: (Jer. 48:24) “And to Kerioth and to Bozrah.”
@@ -56033,7 +56033,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:7:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:7:1)
 
 
-**הַשֹּׁאֲפִים עַל עֲפַר אֶרֶץ.** עַל עֲפַר אֶרֶץ שֶׁהֵם הוֹלְכִים עֲלֵיהֶם כָּל שְׁאָפָם וְכָל מַחֲשַׁבְתָּם בְּרֹאשׁ דַּלִּים הוּא אֵיךְ יִגְזְלוּ אוֹתָם וְיִטְּלוּ אֶת שֶׁלָּהֶם, שְׁאִיפָה גּוֹלוּשִׁי"ר בְּלַעַ"ז:
+**הַשֹּׁאֲפִים עַל עֲפַר אֶרֶץ.** עַל עֲפַר אֶרֶץ שֶׁהֵם הוֹלְכִים עֲלֵיהֶם כָּל שְׁאָפָם וְכָל מַחֲשַׁבְתָּם בְּרֹאשׁ דַּלִּים הוּא אֵיךְ יִגְזְלוּ אוֹתָם וְיִטְּלוּ אֶת שֶׁלָּהֶם, שְׁאִיפָה גּוֹלוּשִׁי״ר בְּלַעַ״ז:
 
 
 **Who aspire on the dust of the earth**—On the dust of the earth, when they walk on it, all their aspiration and all their thoughts are concerning the head of the poor, how they will rob them and take their property. שְׁאִיפָה is *goloser* in O.F., aspiring.
@@ -56044,7 +56044,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:7:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:7:2)
 
 
-**וְדֶרֶךְ עֲנָוִים יַטּוּ וְגוֹ'.** הַחֲלָשִׁים נוֹטִים מִדַּרְכָּם וְהוֹלְכִין דֶּרֶךְ עֲקַלְתוֹן מִפְּנֵי יִרְאָתָם, כְּמָה דְאַתְּ אָמַר "יַטּוּ אֶבְיוֹנִים מִדָּרֶךְ" (איוב כד:ד):
+**וְדֶרֶךְ עֲנָוִים יַטּוּ וְגוֹ׳.** הַחֲלָשִׁים נוֹטִים מִדַּרְכָּם וְהוֹלְכִין דֶּרֶךְ עֲקַלְתוֹן מִפְּנֵי יִרְאָתָם, כְּמָה דְאַתְּ אָמַר ״יַטּוּ אֶבְיוֹנִים מִדָּרֶךְ״ (איוב כד:ד):
 
 
 **and they pervert the way of the humble etc.**—The weak turn away from their way and go on a tortuous way because of fear of them, as Scripture says: (Job 24:4) “They turn the poor from the way.”
@@ -56069,10 +56069,10 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:1)
 
 
-**וְעַל בְּגָדִים חֲבוּלִים יַטּוּ.** תִּרְגֵּם יוֹנָתָן: עַל מְטַוָּת שַׁוְּיָין דְּמַשְׁכּוֹן מִסְתַּחֲרִין, זוֹקְפִין מִלְוֶה עַל הָעֲנִיִּים וּמְמַשְׁכְּנִים אוֹתָם וְעוֹשִׂים בִּגְדֵיהֶם מַצָּעוֹת וּמְסֻבִּין עֲלֵיהֶם בַּהֲטָיָה בְּעֵת סְעוּדָתָם:
+**וְעַל בְּגָדִים חֲבוּלִים יַטּוּ.** תִּרְגֵּם יוֹנָתָן: עַל מְטַוָּת שַׁוְּיָין דְּמַשְׁכּוֹן מִסְתַּחֲרִין, זוֹקְפִין מִלְוֶה עַל הָעֲנִיִּים וּמְמַשְׁכְּנִים אוֹתָם וְעוֹשִׂים בִּגְדֵיהֶם מַצָּעוֹת וּמְסֻבִּין עֲלֵיהֶם בַּהֲטָיָה בְּעֵת סְעוּדָתָם בְּ**בֵית אֱלֹהֵיהֶם.** בְּבֵית עֲבוֹדָה זָרָה שֶׁהָיְתָה לָהֶם אֵצֶל מִזְבֵּחַ:
 
 
-**And they recline on pledged garments**—*Jonathan* renders: On couches of a pledge they dine. They settle [the charge as] a loan upon the poor. and they take a pledge from them, and make their garments into couches and recline on them at the time of their meal.
+**And they recline on pledged garments**—*Jonathan* renders: On couches of a pledge they dine. They settle [the charge as] a loan upon the poor. and they take a pledge from them, and make their garments into couches and recline on them at the time of their meal **in the house of their god**—In the house of the idol that they had beside the altar.
 
 
 ###### Rashi on Amos 2:8:2
@@ -56080,7 +56080,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:2)
 
 
-**בֵּית אֱלֹהֵיהֶם.** בְּבֵית עֲבוֹדָה זָרָה שֶׁהָיְתָה לָהֶם אֵצֶל מִזְבֵּחַ:
+**יַטּוּ.** לְשׁוֹן מְסִבָּה, שֶׁכָּל מְסִבַּת סְעוּדָה בַּהֲטָיָה הִיא, שֶׁהוּא נִסְמָךְ עַל שְׂמֹאלוֹ:
 
 
 **they recline**—An expression of dining, for all their meals were eaten while leaning, for he would lean on his left side.
@@ -56091,21 +56091,10 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:3)
 
 
-**יַטּוּ.** לְשׁוֹן מְסִבָּה, שֶׁכָּל מְסִבַּת סְעוּדָה בַּהֲטָיָה הִיא, שֶׁהוּא נִסְמָךְ עַל שְׂמֹאלוֹ:
-
-
-**and the wine of the fined ones**—from whom they would exact money for fines and drink wine with it.
-
-
-###### Rashi on Amos 2:8:4
-
-[https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:4](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:8:4)
-
-
 **וְיֵין עֲנוּשִׁים.** שֶׁעוֹנְשִׁים אוֹתָם מָמוֹן וְשׁוֹתִים בּוֹ יַיִן:
 
 
-**in the house of their god**—In the house of the idol that they had beside the altar.
+**and the wine of the fined ones**—from whom they would exact money for fines and drink wine with it.
 
 
 
@@ -56116,7 +56105,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:9:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:9:1)
 
 
-**כָּאַלּוֹנִים.** קֵיישְׁנִ"שׁ בְּלַעַ"ז:
+**כָּאַלּוֹנִים.** קֵיישְׁנִ״שׁ בְּלַעַ״ז:
 
 
 **as oaks** Heb. אַלוֹנִים, kesnes (chenes) in French.
@@ -56188,7 +56177,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:12:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:12:2)
 
 
-**לֹא תִנָּבְאוּ.** לְעָמוֹס צִוָּה כֵּן אֲמַצְיָה כֹּהֵן בֵּית אֵל: "חוֹזֶה בְּרַח לְךָ אֶל אֶרֶץ יְהוּדָה" (לקמן ז:יב):
+**לֹא תִנָּבְאוּ.** לְעָמוֹס צִוָּה כֵּן אֲמַצְיָה כֹּהֵן בֵּית אֵל: ״חוֹזֶה בְּרַח לְךָ אֶל אֶרֶץ יְהוּדָה״ (לקמן ז:יב):
 
 
 **“Do not prophesy.”**—Amaziah the priest of Bethel commanded Amos in this manner: (Amos 7:12) “Seer, go, flee to the land of Judah.”
@@ -56252,7 +56241,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:16:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/2:16:1)
 
 
-**עָרוֹם יָנוּס וְגוֹ'.** עַרְטִילַאי בְּלֹא כְּלִי זַיִן:
+**עָרוֹם יָנוּס וְגוֹ׳.** עַרְטִילַאי בְּלֹא כְּלִי זַיִן:
 
 
 **shall flee naked**—Naked without weapons.
@@ -56269,7 +56258,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:2:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:2:1)
 
 
-**רַק אֶתְכֶם יָדַעְתִּי.** אָהַבְתִּי, וְאַתֶּם פְּשַׁעְתֶּם בִּי, עַל כֵּן וְגוֹ'. וְרַבּוֹתֵינוּ דְּרָשׁוּהוּ לְצַד אַחֵר בְּמַסֶּכֶת עֲבוֹדָה זָרָה:
+**רַק אֶתְכֶם יָדַעְתִּי.** אָהַבְתִּי, וְאַתֶּם פְּשַׁעְתֶּם בִּי, עַל כֵּן וְגוֹ׳. וְרַבּוֹתֵינוּ דְּרָשׁוּהוּ לְצַד אַחֵר בְּמַסֶּכֶת עֲבוֹדָה זָרָה:
 
 
 **Only you did I love** Heb. יָדַעְתִּי, lit., I knew. I loved you, but you rebelled against Me; therefore,... But our Sages expounded on it in a different manner in Tractate *Avodah Zarah* (4a).
@@ -56308,7 +56297,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:4:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:4:1)
 
 
-**הֲיִשְׁאַג אַרְיֵה בַּיַּעַר וְטֶרֶף אֵין לוֹ.** כְּשֶׁאַרְיֵה אוֹחֵז טֶרֶף דַּרְכּוֹ לִשְׁאוֹג, וְאֵינוֹ שׁוֹאֵג אֶלָּא אִם כֵּן לָכַד, וְכֵן הוּא אוֹמֵר "יִשְׁאַג כַּכְּפִירִים וְיִנְהֹם וְיֹאחֵז טֶרֶף" (ישעיהו ה:כט), וְכֵן "כַּאֲשֶׁר יֶהְגֶּה הַכְּפִיר וְהָאַרְיֵה עַל טַרְפּוֹ" (ישעיהו לא:ד):
+**הֲיִשְׁאַג אַרְיֵה בַּיַּעַר וְטֶרֶף אֵין לוֹ.** כְּשֶׁאַרְיֵה אוֹחֵז טֶרֶף דַּרְכּוֹ לִשְׁאוֹג, וְאֵינוֹ שׁוֹאֵג אֶלָּא אִם כֵּן לָכַד, וְכֵן הוּא אוֹמֵר ״יִשְׁאַג כַּכְּפִירִים וְיִנְהֹם וְיֹאחֵז טֶרֶף״ (ישעיהו ה:כט), וְכֵן ״כַּאֲשֶׁר יֶהְגֶּה הַכְּפִיר וְהָאַרְיֵה עַל טַרְפּוֹ״ (ישעיהו לא:ד):
 
 
 **Will a lion roar in the forest if he has no prey**—When a lion lays hold of its prey, it customarily roars, and it does not roar unless it has taken [prey]. Similarly, Scripture states: (Isa. 5:29) “He will roar like the lion cubs, and he will growl and lay hold of prey.” Similarly, (ibid. 31:4) “As a lion or a young lion growls over his prey.”
@@ -56358,7 +56347,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:6:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:6:2)
 
 
-**הֲיִשְׁאַג אַרְיֵה.** הוּא נְבוּכַדְנֶאצַּר. דָּבָר אַחֵר: הַנְּבִיאִים מְדַמִּין אֶת רוּחַ הַקֹּדֶשׁ הַבָּא עֲלֵיהֶם לִשְׁאָגַת אַרְיֵה כְּמוֹ שֶׁאָמְרוּ לְמַטָּה "אַרְיֵה שָׁאָג מִי לֹא יִירָא", וְכָאן זֶה פֵּרוּשׁ הַדּוּגְמָא: הֲיָבֹא רוּחַ הַקֹּדֶשׁ בְּפִי הַנְּבִיאִים לְדַבֵּר דָּבָר מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא לְרָעָה אֶלָּא אִם כֵּן הַפּוּרְעָנוּת נִגְזַר מִלְּפָנָיו, זֶהוּ הַטֶּרֶף. הֲיִתֵּן הַקָּדוֹשׁ בָּרוּךְ הוּא קוֹלוֹ לְדַבֵּר קָשֶׁה בִּלְתִּי אִם לָכַד אֶתְכֶם בְּמוֹקֵשׁ עָוֹן. **הֲתִפֹּל צִפּוֹר עַל פַּח.** וְאֵין הַפַּח מַכְשִׁילָהּ, כְּלוֹמַר וְכִי אֶפְשָׁר שֶׁאַתֶּם עוֹבְרִים עֲבֵרוֹת וְלֹא יִהְיֶה לָכֶם לְמוֹקֵשׁ. **הֲיַעֲלֶה פַּח וְגוֹ'.** כָּךְ הֲיַעֲלֶה עֲוֹנוֹתֵיכֶם לְמַעְלָה וְלֹא יִלְכְּדוּ אֶתְכֶם. **אִם יִתָּקַע שׁוֹפָר בְּעִיר.** כָּךְ הָיָה לָכֶם לִהְיוֹת חֲרֵדִים אֶל דִּבְרֵי הַנְּבִיאִים שֶׁהֵם צוֹפִים לָכֶם לְמַלֵּט אֶתְכֶם מִן הָרָעָה שֶׁלֹּא תָבֹא, וּכְשֶׁתָּבֹא לָכֶם הָרָעָה הֲלֹא תֵּדְעוּ כִּי הַקָּדוֹשׁ בָּרוּךְ הוּא עוֹשֶׂה לָכֶם עַל שֶׁלֹּא נִזְהַרְתֶּם בִּנְבִיאָיו.
+**הֲיִשְׁאַג אַרְיֵה.** הוּא נְבוּכַדְנֶאצַּר. דָּבָר אַחֵר: הַנְּבִיאִים מְדַמִּין אֶת רוּחַ הַקֹּדֶשׁ הַבָּא עֲלֵיהֶם לִשְׁאָגַת אַרְיֵה כְּמוֹ שֶׁאָמְרוּ לְמַטָּה ״אַרְיֵה שָׁאָג מִי לֹא יִירָא״, וְכָאן זֶה פֵּרוּשׁ הַדּוּגְמָא: הֲיָבֹא רוּחַ הַקֹּדֶשׁ בְּפִי הַנְּבִיאִים לְדַבֵּר דָּבָר מֵאֵת הַקָּדוֹשׁ בָּרוּךְ הוּא לְרָעָה אֶלָּא אִם כֵּן הַפּוּרְעָנוּת נִגְזַר מִלְּפָנָיו, זֶהוּ הַטֶּרֶף. הֲיִתֵּן הַקָּדוֹשׁ בָּרוּךְ הוּא קוֹלוֹ לְדַבֵּר קָשֶׁה בִּלְתִּי אִם לָכַד אֶתְכֶם בְּמוֹקֵשׁ עָוֹן. **הֲתִפֹּל צִפּוֹר עַל פַּח.** וְאֵין הַפַּח מַכְשִׁילָהּ, כְּלוֹמַר וְכִי אֶפְשָׁר שֶׁאַתֶּם עוֹבְרִים עֲבֵרוֹת וְלֹא יִהְיֶה לָכֶם לְמוֹקֵשׁ. **הֲיַעֲלֶה פַּח וְגוֹ׳.** כָּךְ הֲיַעֲלֶה עֲוֹנוֹתֵיכֶם לְמַעְלָה וְלֹא יִלְכְּדוּ אֶתְכֶם. **אִם יִתָּקַע שׁוֹפָר בְּעִיר.** כָּךְ הָיָה לָכֶם לִהְיוֹת חֲרֵדִים אֶל דִּבְרֵי הַנְּבִיאִים שֶׁהֵם צוֹפִים לָכֶם לְמַלֵּט אֶתְכֶם מִן הָרָעָה שֶׁלֹּא תָבֹא, וּכְשֶׁתָּבֹא לָכֶם הָרָעָה הֲלֹא תֵּדְעוּ כִּי הַקָּדוֹשׁ בָּרוּךְ הוּא עוֹשֶׂה לָכֶם עַל שֶׁלֹּא נִזְהַרְתֶּם בִּנְבִיאָיו.
 
 
 **[4] Will a lion roar**—That is Nebuchadnezzar. Another explanation: The prophets compare the holy spirit that comes upon them from the roar of a lion, as he states below: (verse 8) “A lion has roared; who will not fear?” And here he explains the allegory. Did the Holy One, blessed be He, bring the holy spirit into the mouths of the prophets to [prophesy] evil unless retribution was decreed by Him? That is the prey. Will the Holy One, blessed be He, let out a cry to speak harshly unless He has taken you with the snare of iniquity? Will a bird fall on a net that the net will not snare it? I.e, is it possible that you commit sins and it will not be a snare to you? Will a net ascend etc.? Similarly, will your iniquities ascend on high and not take you? Will a shophar be sounded in the city?... So should you quake before the words of the prophets who look out for you to deliver you from the evil, that it not come, and when the evil comes to you, should you not know that the Holy One, blessed be He, does it to you because you did not take heed of His prophets?
@@ -56486,7 +56475,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:12:4](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:12:4)
 
 
-**בִּפְאַת מִטָּה וּבְדַמֶּשֶׂק עָרֶשׂ.** תַּרְגּוּם יוֹנָתָן: בִּתְקוֹף שֻׁלְטָן וְעַל דַּמֶּשֶׂק רְחִיצָן. וְאוֹמֵר אֲנִי שֶׁפִּתְרוֹן הַתַּרְגּוּם: לְפִי שֶׁבִּימֵי יְהוֹאָחָז בֶּן יֵהוּא כְּתִיב "כִּי אִבְּדָם מֶלֶךְ אֲרָם" (מלכים ב יג:ז), וְיָרָבְעָם בֶּן בְּנוֹ הוֹשִׁיעָם בְּמִקְצָת, שֶׁנֶּאֱמַר "וְלֹא דִבֶּר ה' לִמְחוֹת אֶת שֵׁם יִשְׂרָאֵל וַיּוֹשִׁיעֵם בְּיַד יָרָבְעָם וְגוֹ'" (מלכים ב יד:כז), "הוּא הֵשִׁיב אֶת גְּבוּל יִשְׂרָאֵל", וְזֶהוּ "בִּפְאַת מִטָּה" פִּנַּת הַבַּיִת הִיא חָזְקוֹ שֶׁל בַּיִת, לָכֵן תִּרְגֵּם "בִּתְקוֹף שֻׁלְטָן" שֶׁל יָרָבְעָם, וְעָמוֹס נִתְנַבֵּא בִּימֵי יָרָבְעָם, וְעוֹד נִבָּא שֶׁסּוֹפָן לְהִסָּמֵךְ עַל מַלְכֵי אֲרָם, וְכֵן עָשׂוּ בִּימֵי פֶּקַח בֶּן רְמַלְיָהוּ שֶׁנִּתְחַבֵּר עִם רְצִין, וְזֶהוּ "וּבְדַמֶּשֶׂק עָרֶשׂ" עִקַּר מְנוּחָתָם וּמִבְטָחָם תְּהִי עַל דַּמֶּשֶׂק. וְרַבּוֹתֵינוּ אָמְרוּ בְּסֵדֶר עוֹלָם: רַבִּי נְהוֹרַאי אוֹמֵר מִשּׁוּם רַבִּי יְהוֹשֻׁעַ, אֵלּוּ עֲשֶׂרֶת הַשְּׁבָטִים שֶׁנִּסְמְכוּ עַל חִזְקִיָּהוּ מֶלֶךְ יְהוּדָה וְעַל יְהוּדָה וּפָלְטוּ עִמָּהֶם:
+**בִּפְאַת מִטָּה וּבְדַמֶּשֶׂק עָרֶשׂ.** תַּרְגּוּם יוֹנָתָן: בִּתְקוֹף שֻׁלְטָן וְעַל דַּמֶּשֶׂק רְחִיצָן. וְאוֹמֵר אֲנִי שֶׁפִּתְרוֹן הַתַּרְגּוּם: לְפִי שֶׁבִּימֵי יְהוֹאָחָז בֶּן יֵהוּא כְּתִיב ״כִּי אִבְּדָם מֶלֶךְ אֲרָם״ (מלכים ב יג:ז), וְיָרָבְעָם בֶּן בְּנוֹ הוֹשִׁיעָם בְּמִקְצָת, שֶׁנֶּאֱמַר ״וְלֹא דִבֶּר ה׳ לִמְחוֹת אֶת שֵׁם יִשְׂרָאֵל וַיּוֹשִׁיעֵם בְּיַד יָרָבְעָם וְגוֹ׳״ (מלכים ב יד:כז), ״הוּא הֵשִׁיב אֶת גְּבוּל יִשְׂרָאֵל״, וְזֶהוּ ״בִּפְאַת מִטָּה״ פִּנַּת הַבַּיִת הִיא חָזְקוֹ שֶׁל בַּיִת, לָכֵן תִּרְגֵּם ״בִּתְקוֹף שֻׁלְטָן״ שֶׁל יָרָבְעָם, וְעָמוֹס נִתְנַבֵּא בִּימֵי יָרָבְעָם, וְעוֹד נִבָּא שֶׁסּוֹפָן לְהִסָּמֵךְ עַל מַלְכֵי אֲרָם, וְכֵן עָשׂוּ בִּימֵי פֶּקַח בֶּן רְמַלְיָהוּ שֶׁנִּתְחַבֵּר עִם רְצִין, וְזֶהוּ ״וּבְדַמֶּשֶׂק עָרֶשׂ״ עִקַּר מְנוּחָתָם וּמִבְטָחָם תְּהִי עַל דַּמֶּשֶׂק. וְרַבּוֹתֵינוּ אָמְרוּ בְּסֵדֶר עוֹלָם: רַבִּי נְהוֹרַאי אוֹמֵר מִשּׁוּם רַבִּי יְהוֹשֻׁעַ, אֵלּוּ עֲשֶׂרֶת הַשְּׁבָטִים שֶׁנִּסְמְכוּ עַל חִזְקִיָּהוּ מֶלֶךְ יְהוּדָה וְעַל יְהוּדָה וּפָלְטוּ עִמָּהֶם:
 
 
 **in the corner of a bed or in the corner of a couch** Heb. בִּפְאַת מִטָּה וּבִדְמֶשֶׁק עֶרֶשׂ. *Jonathan* renders: with the strength of rule and trusting in Damascus. I say that the interpretation of the *Targum* is as follows: Since, in the days of Jehoahaz son of Jehu it is written. (II Kings 13:7) “For the king of Aram had destroyed them,” and Jeroboam his grandson saved them partially, as it is said. (ibid. 14:27) “And the Lord did not speak to eradicate the name of Israel from under the heavens, and He saved them through Jeroboam the son of Joash.” (ibid. verse 25) “He restored the boundary of Israel.” And that is the meaning of ‘in the corner of a bed.’ The corner of a house is the strongest part of the house. Therefore, he translates. ‘with the strength of rule’ of Jeroboam, and Amos prophesied in the days of Jeroboam. He further prophesied that they would eventually rely on the kings of Aram, and so they did in the days of Pekah son of Remaliah. This is the meaning of וּבִדְמֶשֶׁק עֶרֶשׂ, and their couch will be Damascus. Their rest and trust will be on Damascus. And our Sages said in *Seder Olam* (ch. 22) Rabbi Nehorai said in the name of Rabbi Joshua: These are the ten tribes, which relied on Hezekiah, and on Judah, and escaped with them.
@@ -56497,7 +56486,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:12:5](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:12:5)
 
 
-**בִּפְאַת מִטָּה.** מְלַמֵּד שֶׁלֹּא נִשְׁתַּיֵּר מֵהֶם אֶלָּא אֶחָד מִשְּׁמוֹנָה שֶׁבָּהֶם, וּשְׁאָר עֶרֶשׂ הֵיכָן הוּא? בְּדַמֶּשֶׂק, לְקַיֵּם מַה שֶּׁנֶּאֱמַר "וְהִגְלֵיתִי אֶתְכֶם מֵהָלְאָה לְדַמָּשֶׂק" (לקמן ה:כז). וְשָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם זַצַ"ל שֶׁהָיָה מְפָרֵשׁ: זוֹ אַחַת מִשְּׁמוֹנָה, שֶׁלֹּא נֶאֱמַר "פְּאַת" אֶלָּא "בִּפְאַת מִטָּה" בְּמִקְצָתָהּ בְּאַחַת מִשְּׁתֵּי רוּחוֹת שֶׁל פֵּאָה וְהִיא שְׁמִינִית שֶׁל מִטָּה, שֶׁהֲרֵי אַרְבַּע פֵּאוֹת יֵשׁ וּשְׁתֵּי רוּחוֹת לַפֵּאָה. דָּבָר אַחֵר: מָצָאתִי בְּדִבְרֵי רַבִּי מֵאִיר זַצַ"ל, **בִּפְאַת מִטָּה** בַּעֲוֹן אֲחַזְיָה בֶן אַחְאָב שֶׁשָּׁלַח לִדְרשׁ בְּבַעַל זְבוּב אֱלֹהֵי עֶקְרוֹן "הַאֶחְיֶה מֵחָלִי זֶה" (מלכים ב א:ב). **וּבְדַמֶּשֶׂק עָרֶשׂ**, בֶּן הֲדַד מֶלֶךְ אֲרָם שֶׁשָּׁלַח לִדְרשׁ בֵּאלֹהֵי יִשְׂרָאֵל (מלכים ב ח):
+**בִּפְאַת מִטָּה.** מְלַמֵּד שֶׁלֹּא נִשְׁתַּיֵּר מֵהֶם אֶלָּא אֶחָד מִשְּׁמוֹנָה שֶׁבָּהֶם, וּשְׁאָר עֶרֶשׂ הֵיכָן הוּא? בְּדַמֶּשֶׂק, לְקַיֵּם מַה שֶּׁנֶּאֱמַר ״וְהִגְלֵיתִי אֶתְכֶם מֵהָלְאָה לְדַמָּשֶׂק״ (לקמן ה:כז). וְשָׁמַעְתִּי מִשְּׁמוֹ שֶׁל רַבִּי מְנַחֵם זַצַ״ל שֶׁהָיָה מְפָרֵשׁ: זוֹ אַחַת מִשְּׁמוֹנָה, שֶׁלֹּא נֶאֱמַר ״פְּאַת״ אֶלָּא ״בִּפְאַת מִטָּה״ בְּמִקְצָתָהּ בְּאַחַת מִשְּׁתֵּי רוּחוֹת שֶׁל פֵּאָה וְהִיא שְׁמִינִית שֶׁל מִטָּה, שֶׁהֲרֵי אַרְבַּע פֵּאוֹת יֵשׁ וּשְׁתֵּי רוּחוֹת לַפֵּאָה. דָּבָר אַחֵר: מָצָאתִי בְּדִבְרֵי רַבִּי מֵאִיר זַצַ״ל, **בִּפְאַת מִטָּה** בַּעֲוֹן אֲחַזְיָה בֶן אַחְאָב שֶׁשָּׁלַח לִדְרשׁ בְּבַעַל זְבוּב אֱלֹהֵי עֶקְרוֹן ״הַאֶחְיֶה מֵחָלִי זֶה״ (מלכים ב א:ב). **וּבְדַמֶּשֶׂק עָרֶשׂ**, בֶּן הֲדַד מֶלֶךְ אֲרָם שֶׁשָּׁלַח לִדְרשׁ בֵּאלֹהֵי יִשְׂרָאֵל (מלכים ב ח):
 
 
 **in the corner of a bed**—This teaches us that only one eighth of them was left. And the rest of the couch -where was it? In Damascus, to fulfill what is stated: (below 5:27) “And I will exile you beyond Damascus.” And I heard in the name of Rabbi Menahem of blessed memory, that he explained. This is one eighth, since it is not stated. “the corner of;” but “in the corner of a bed,” in part of it, in one of the two ends of a corner. That is an eighth of the bed, for it has four corners, and two ends of each corner. [This is Rabbi Menahem’s explanation of *Seder Olam* ch. 22. This is probably Rabbi Menahem ben Helbo, the author of *Pithronim*.] Another explanation I found in the words of Rabbi Meir of blessed memory, as follows: **In the corner of a bed**—Because of the sin of Ahaziah son of Ahab, who sent to inquire “of Baal-zebub, the god of Ekron, whether I will recover from this illness” (I Kings 1:2). **and in Damascus is the couch**—Ben-hadad, king of Aram, sent to inquire of the God of Israel (ibid. ch. 8).
@@ -56511,7 +56500,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:15:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/3:15:1)
 
 
-**בֵּית הַחֹרֶף עַל בֵּית הַקַּיִץ.** מִתּוֹךְ שֶׁהָיוּ מְעֻנָּגִים הָיוּ בּוֹנִים לָהֶם הָעֲשִׁירִים שְׁתֵּי בָתִּים, אֶחָד לְחֹרֶף וְאֶחָד לְקַיִץ:
+**בֵּית הַחֹרֶף עַל בֵּית הַקָּיִץ.** מִתּוֹךְ שֶׁהָיוּ מְעֻנָּגִים הָיוּ בּוֹנִים לָהֶם הָעֲשִׁירִים שְׁתֵּי בָתִּים, אֶחָד לְחֹרֶף וְאֶחָד לְקַיִץ:
 
 
 **the winter house with the summer house**—Since they were delicate, the wealthy people would build for themselves two houses, one for the winter and one for the summer.
@@ -56564,7 +56553,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:2:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:2:2)
 
 
-**וְאַחֲרִיתְכֶן בְּסִירוֹת דּוּגָה.** וּבְנָתֵיכוֹן בְּדוּגִית צַיָּדִין. הִיא סְפִינָה קְטַנָּה שֶׁל צַיָּדֵי דָגִים, וּלְפִי שֶׁקְּטַנָּה הִיא קוֹרֵא לָהּ סִיר, וְקוֹרֵא לָהּ בִּלְשׁוֹן מִשְׁנָה דּוּגִית בְּבָבָא בַּתְרָא. **וְאַחֲרִיתְכֶן** פֵּרַשׁ דּוֹנָשׁ בֶּן לַבְרַט: מָצִינוּ זַרְעוֹ שֶׁל אָדָם נִקְרָאִים אַחֲרִיתוֹ, כְּמוֹ "וּבְעָמְדוֹ תִּשָּׁבֵר מַלְכוּתוֹ וְתֵחָץ לְד' רוּחוֹת הַשָּׁמַיִם וְלֹא לְאַחֲרִיתוֹ" (דניאל יא:ד), כְּלוֹמַר וְלֹא יַנִּיחַ מַלְכוּתוֹ לִבְנוֹ:
+**וְאַחֲרִיתְכֶן בְּסִירוֹת דּוּגָה.** וּבְנָתֵיכוֹן בְּדוּגִית צַיָּדִין. הִיא סְפִינָה קְטַנָּה שֶׁל צַיָּדֵי דָגִים, וּלְפִי שֶׁקְּטַנָּה הִיא קוֹרֵא לָהּ סִיר, וְקוֹרֵא לָהּ בִּלְשׁוֹן מִשְׁנָה דּוּגִית בְּבָבָא בַּתְרָא. **וְאַחֲרִיתְכֶן** פֵּרַשׁ דּוֹנָשׁ בֶּן לַבְרַט: מָצִינוּ זַרְעוֹ שֶׁל אָדָם נִקְרָאִים אַחֲרִיתוֹ, כְּמוֹ ״וּבְעָמְדוֹ תִּשָּׁבֵר מַלְכוּתוֹ וְתֵחָץ לְד׳ רוּחוֹת הַשָּׁמַיִם וְלֹא לְאַחֲרִיתוֹ״ (דניאל יא:ד), כְּלוֹמַר וְלֹא יַנִּיחַ מַלְכוּתוֹ לִבְנוֹ:
 
 
 **and your posterity in fishing boats** Heb. בְּסִירוֹת דּוּגָה. [*Jonathan* renders:] And your daughters in fishermen’s boats. That is a small boat used by fishermen, and, since it is small, he calls it סִיר, a pot, and in Mishnaic Hebrew, it is called דּוּגִית in *Baba Bathra* 73a. **your posterity** Heb. וְאַחֲרִיתְכֶן, lit., your end. Dunash ben Livrat (*Teshuvoth* p. 50): We find a person’s descendants called ‘his end.’ Cf. (Daniel 11:4) “And when he stands up, his kingdom shall be broken, and it shall be divided to the four winds of the heaven, and not to his posterity (לְאַחֲרִיתוֹ).” I.e, he will not leave over his kingdom to his son.
@@ -56589,7 +56578,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:3:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:3:2)
 
 
-**אִשָּׁה נֶגְדָּהּ.** בַּפִּרְצָה שֶׁתִּמְצָא נֶגְדָּהּ, כְּמוֹ "וַיַּעֲלוּ כָל הָעָם אִישׁ נֶגְדּוֹ" (יהושע ו:כ), שֶׁיִּרְבּוּ פְרָצוֹת בַּחוֹמָה וְלֹא יִהְיוּ צְרִיכוֹת לְבַקֵּשׁ פְּתָחִים:
+**אִשָּׁה נֶגְדָּהּ.** בַּפִּרְצָה שֶׁתִּמְצָא נֶגְדָּהּ, כְּמוֹ ״וַיַּעֲלוּ כָל הָעָם אִישׁ נֶגְדּוֹ״ (יהושע ו:כ), שֶׁיִּרְבּוּ פְרָצוֹת בַּחוֹמָה וְלֹא יִהְיוּ צְרִיכוֹת לְבַקֵּשׁ פְּתָחִים:
 
 
 **each woman straight before her**—In the breach that she will find straight before her. Cf. (Josh. 6:5) “And the people shall go up, every man opposite him (נֶגְדוֹ),” for there will be many breaches, and they will not find it necessary to search for entrances.
@@ -56614,7 +56603,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:4:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:4:1)
 
 
-**בֹּאוּ בֵית אֵל וְגוֹ'.** כְּאָדָם הָאוֹמֵר לְבֶן בְּלִיַּעַל: עֲשֵׂה עֲשֵׂה עַד שֶׁתִּתְמַלֵּא סְאָתְךָ:
+**בֹּאוּ בֵית אֵל וְגוֹ׳.** כְּאָדָם הָאוֹמֵר לְבֶן בְּלִיַּעַל: עֲשֵׂה עֲשֵׂה עַד שֶׁתִּתְמַלֵּא סְאָתְךָ:
 
 
 **Come to Bethel etc.**—Like a man who says to a scoundrel, “Do [as you please] until your measure [of sin] is full.”
@@ -56625,7 +56614,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:4:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:4:2)
 
 
-(ד-ה) **וְהָבִיאוּ לַבֹּקֶר זִבְחֵיכֶם.** זֹאת אוֹמְרִים לָהֶם כּוֹמְרֵי הַבַּעַל: עֲבוֹדָה זָרָה וַתְרָנִית הִיא וְאֵינָהּ מַחְמֶרֶת עֲלֵיכֶם. הַתּוֹרָה אָמְרָה "לֹא יָלִין לַבֹּקֶר" (שמות כג:יח), אֲבָל לַעֲבוֹדָה זָרָה **וְהָבִיאוּ לַבֹּקֶר**. תּוֹרָה אָמְרָה בְּקָדָשִׁים קַלִּים "בְּיוֹם זִבְחֲכֶם יֵאָכֵל וּמִמָּחֳרָת" (ויקרא יט:ו), וַעֲבוֹדָה זָרָה **לְג' יָמִים** מַעְשַׂר בַּהֲמוֹתֵיכֶם. תּוֹרָה אָמְרָה "שְׂאֹר לֹא תַקְטִירוּ" (ויקרא ב:יא), וַעֲבוֹדָה זָרָה **וְקַטֵּר מֵחָמֵץ תּוֹדָה.** תּוֹרָה אָמְרָה "לֹא תְאַחֵר לְשַׁלְּמוֹ" (דברים כג:כב), וַעֲבוֹדָה זָרָה **וְקִרְאוּ נְדָבוֹת הַשְׁמִיעוּ**, הַזְכִּירוּ כָּל מִי שֶׁמִּתְנַדֵּב וְשָׁכַח יִתֵּן אֶל לִבּוֹ וְיִזְכּוֹר. וְיוֹנָתָן תִּרְגֵּם "וְקַטֵּר מֵחָמֵץ" מִן אוֹנֶס, כְּמוֹ "אַשְּׁרוּ חָמוֹץ" (ישעיהו א:יז), "מִכַּף מְעַוֵּל וְחוֹמֵץ" (תהלים עא:ד):
+(ד-ה) **וְהָבִיאוּ לַבֹּקֶר זִבְחֵיכֶם.** זֹאת אוֹמְרִים לָהֶם כּוֹמְרֵי הַבַּעַל: עֲבוֹדָה זָרָה וַתְרָנִית הִיא וְאֵינָהּ מַחְמֶרֶת עֲלֵיכֶם. הַתּוֹרָה אָמְרָה ״לֹא יָלִין לַבֹּקֶר״ (שמות כג:יח), אֲבָל לַעֲבוֹדָה זָרָה **וְהָבִיאוּ לַבֹּקֶר.** תּוֹרָה אָמְרָה בְּקָדָשִׁים קַלִּים ״בְּיוֹם זִבְחֲכֶם יֵאָכֵל וּמִמָּחֳרָת״ (ויקרא יט:ו), וַעֲבוֹדָה זָרָה **לְג׳ יָמִים** מַעְשַׂר בַּהֲמוֹתֵיכֶם. תּוֹרָה אָמְרָה ״שְׂאֹר לֹא תַקְטִירוּ״ (ויקרא ב:יא), וַעֲבוֹדָה זָרָה **וְקַטֵּר מֵחָמֵץ תּוֹדָה.** תּוֹרָה אָמְרָה ״לֹא תְאַחֵר לְשַׁלְּמוֹ״ (דברים כג:כב), וַעֲבוֹדָה זָרָה **וְקִרְאוּ נְדָבוֹת הַשְׁמִיעוּ**, הַזְכִּירוּ כָּל מִי שֶׁמִּתְנַדֵּב וְשָׁכַח יִתֵּן אֶל לִבּוֹ וְיִזְכּוֹר. וְיוֹנָתָן תִּרְגֵּם ״וְקַטֵּר מֵחָמֵץ״ מִן אוֹנֶס, כְּמוֹ ״אַשְּׁרוּ חָמוֹץ״ (ישעיהו א:יז), ״מִכַּף מְעַוֵּל וְחוֹמֵץ״ (תהלים עא:ד):
 
 
 **and bring your sacrifices in the morning**—The priests of Baal say to them, “Idolatry is liberal and does not impose stringent regulations upon you. The Torah states: (Exodus 34:25) ‘Shall not stay overnight,’ but for idolatry, ‘And bring in the morning. ’ The Torah states concerning sacrifices of lesser sanctity: (Lev. 19:6) ‘On the day of your sacrifice, it may be eaten, and on the morrow, ’ but idolatry, ‘after three days your tithes of cattle.’ The Torah states: (Lev. 2: 11) ‘Leaven... you shall not offer up,’ but idolatry, (verse 5) ‘And offer up a thanksgiving offering of leaven. ’ The Torah states: (Deut. 23:22) ‘You shall not delay its payment,’ but idolatry, ‘and proclaim and publish the free will offerings.’ Proclaim: ‘Whoever vowed and forgot, shall give it thought and remember.’” (*Yerushalemi, Avodah Zarah* 1:1) And *Jonathan* renders: And offer up from robbery. Cf. (Isa. 1: 17) “Strengthen the robbed (חָמוֹץ);” (Psalms 71:4) “From the hand of the unrighteous and the robbers (וּמְחַמֵּץ).”
@@ -56653,7 +56642,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:6:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:6:1)
 
 
-**נִקְיוֹן שִׁנַּיִם.** אַקְהָיוּת שִׁנַּיִם. דָּבָר אַחֵר: נִקְיוֹן שִׁנַּיִם זֶהוּ חֹסֶר אֲכִילַת בָּשָׂר שֶׁהוּא נִכְנָס בֵּין הַשִּׁנַּיִם, כְּמוֹ שֶׁנֶּאֱמַר "הַבָּשָׂר עוֹדֶנּוּ בֵּין שִׁנֵּיהֶם" (במדבר יא:לג):
+**נִקְיוֹן שִׁנַּיִם.** אַקְהָיוּת שִׁנַּיִם. דָּבָר אַחֵר: נִקְיוֹן שִׁנַּיִם זֶהוּ חֹסֶר אֲכִילַת בָּשָׂר שֶׁהוּא נִכְנָס בֵּין הַשִּׁנַּיִם, כְּמוֹ שֶׁנֶּאֱמַר ״הַבָּשָׂר עוֹדֶנּוּ בֵּין שִׁנֵּיהֶם״ (במדבר יא:לג):
 
 
 **Cleanness of teeth** Heb. נִקְיוֹן שִׁנַּיִם. Setting your teeth on edge. [I.e, they would have nothing to eat, and their teeth would be set on edge.] Another explanation: cleanness of teeth. This denotes the lack of meat, which goes between the teeth, as it is stated: (Num. 11:33) “The meat was still between their teeth.”
@@ -56667,7 +56656,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:7:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:7:1)
 
 
-**בְּעוֹד שְׁלֹשָׁה חֳדָשִׁים לַקָּצִיר.** עַד הַקָּצִיר, כְּלוֹמַר ג' חֳדָשִׁים לִפְנֵי הַקָּצִיר:
+**בְּעוֹד שְׁלֹשָׁה חֳדָשִׁים לַקָּצִיר.** עַד הַקָּצִיר, כְּלוֹמַר ג׳ חֳדָשִׁים לִפְנֵי הַקָּצִיר:
 
 
 **when there were yet three months before the harvest**—Until the harvest. I.e, three months before the harvest.
@@ -56678,7 +56667,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:7:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:7:2)
 
 
-**חֶלְקָה.** בִּקְעַת שָׂדֶה קַמְפַּנְיָ"א בְּלַעַ"ז:
+**חֶלְקָה.** בִּקְעַת שָׂדֶה קַמְפַּנְיָ״א בְּלַעַ״ז:
 
 
 **field** Heb. חֶלְקָה, a fielded plain, campagne in French.
@@ -56775,7 +56764,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:11:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:11:1)
 
 
-**כְּאוּד.** טִיסוֹ"ן בְּלַעַ"ז, כְּלוֹמַר שְׁחוֹרִים וַחֲשׁוּכִים וְקוֹדְרִים:
+**כְּאוּד.** טִיסוֹ״ן בְּלַעַ״ז, כְּלוֹמַר שְׁחוֹרִים וַחֲשׁוּכִים וְקוֹדְרִים:
 
 
 **like a brand** Heb. כְּאוּד, tison in French, an ember; i.e, black and dark and burnt black.
@@ -56847,7 +56836,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:13:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:13:2)
 
 
-**עוֹשֶׂה שַׁחַר.** לַצַּדִּיקִים כְּאוֹר נוֹגַהּ:
+**עֹשֵׂה שַׁחַר.** לַצַּדִּיקִים כְּאוֹר נוֹגַהּ:
 
 
 **He makes dawn**—for the righteous like a bright light.
@@ -56858,7 +56847,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:13:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/4:13:3)
 
 
-**עֵיפָה.** הוֹפֵךְ נוֹגְהָן שֶׁל רְשָׁעִים לְחֹשֶׁךְ אֲפֵלָה, כְּמוֹ "וְהִנֵּה צָרָה וַחֲשֵׁכָה מְעוּף צוּקָה" (ישעיהו ח:כב), וְכֵן "אֶרֶץ עֵיפָתָה תְּעוּפָה כַּבֹּקֶר תִּהְיֶה" (איוב י:כב), "חָשְׁכְּךָ כַּבֹּקֶר יְהִי מֵאִיר" (איוב יא:יז):
+**עֵיפָה.** הוֹפֵךְ נוֹגְהָן שֶׁל רְשָׁעִים לְחֹשֶׁךְ אֲפֵלָה, כְּמוֹ ״וְהִנֵּה צָרָה וַחֲשֵׁכָה מְעוּף צוּקָה״ (ישעיהו ח:כב), וְכֵן ״אֶרֶץ עֵיפָתָה תְּעוּפָה כַּבֹּקֶר תִּהְיֶה״ (איוב י:כב), ״חָשְׁכְּךָ כַּבֹּקֶר יְהִי מֵאִיר״ (איוב יא:יז):
 
 
 **darkness**—He turns the brightness of the wicked into darkness. Cf. (Isa. 8:22) “And behold, distress and darkness, darkness (מְעוּף) of oppression.” Similarly, (Job 10:22) “Land of darkness (עֵפָתָה)”; (ibid. 11:17) “Darkness (תָּעֻפָה) shall be like morning.” Your darkness shall shine like the morning.
@@ -56939,7 +56928,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:5:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:5:1)
 
 
-**וְאַל תִּדְרְשׁוּ בֵּית אֵל וְגוֹ' וּבְאֵר שֶׁבַע לֹא תַעֲבֹרוּ.** לֹא נֶאֱמַר כָּאן "אַל תָּבוֹאוּ" וְ"אַל תִּדְרְשׁוּ" אֶלָּא "אַל תַּעֲבֹרוּ", לָמַדְנוּ שֶׁלֹּא הָיְתָה שָׁם עֲבוֹדָה זָרָה, אֶלָּא כָּל זְמַן שֶׁהָיָה אֶחָד מִבְּנֵי עֲשֶׂרֶת הַשְּׁבָטִים יוֹצֵא לִדְרֹשׁ וְלֹא עָבַר אֶת בְּאֵר שֶׁבַע עוֹדֶנּוּ יָכוֹל לִפְנוֹת לְבֵית הַמִּקְדָּשׁ לִירוּשָׁלַיִם, וּמִשֶּׁעָבַר אֶת בְּאֵר שֶׁבַע הוּא הַדֶּרֶךְ לָעֵגֶל בֵּית אֵל אוֹ לָעֵגֶל שֶׁבְּדָן. וְכֵן הוּא בְּמָקוֹם אַחֵר (לקמן ח:יד) "חֵי אֱלֹהֶיךָ דָּן וְחֵי וְגוֹ'". וְתֵדַע שֶׁגָּזַר הַכָּתוּב גְּזֵרַת פּוּרְעָנוּת עַל גִּלְגָּל וּבֵית אֵל וְלֹא גָזַר עַל בְּאֵר שֶׁבַע:
+**וְאַל תִּדְרְשׁוּ בֵּית אֵל וְגוֹ׳ וּבְאֵר שֶׁבַע לֹא תַעֲבֹרוּ.** לֹא נֶאֱמַר כָּאן ״אַל תָּבוֹאוּ״ וְ״אַל תִּדְרְשׁוּ״ אֶלָּא ״אַל תַּעֲבֹרוּ״, לָמַדְנוּ שֶׁלֹּא הָיְתָה שָׁם עֲבוֹדָה זָרָה, אֶלָּא כָּל זְמַן שֶׁהָיָה אֶחָד מִבְּנֵי עֲשֶׂרֶת הַשְּׁבָטִים יוֹצֵא לִדְרֹשׁ וְלֹא עָבַר אֶת בְּאֵר שֶׁבַע עוֹדֶנּוּ יָכוֹל לִפְנוֹת לְבֵית הַמִּקְדָּשׁ לִירוּשָׁלַיִם, וּמִשֶּׁעָבַר אֶת בְּאֵר שֶׁבַע הוּא הַדֶּרֶךְ לָעֵגֶל בֵּית אֵל אוֹ לָעֵגֶל שֶׁבְּדָן. וְכֵן הוּא בְּמָקוֹם אַחֵר (לקמן ח:יד) ״חֵי אֱלֹהֶיךָ דָּן וְחֵי וְגוֹ׳״. וְתֵדַע שֶׁגָּזַר הַכָּתוּב גְּזֵרַת פּוּרְעָנוּת עַל גִּלְגָּל וּבֵית אֵל וְלֹא גָזַר עַל בְּאֵר שֶׁבַע:
 
 
 **But seek not Bethel etc. nor pass Beersheba**—Here it does not say, “You shall not come,” or “You shall not seek,” but, “You shall not pass.” This teaches us that there was no idol worship there, but as long as one of the members of the ten tribes would go out to seek and did not yet pass Beersheba, he could still turn to the Temple, to Jerusalem, and once he passed Beersheba, that is the way to the calf in Bethel or to the calf in Dan. And so Scripture states: (infra 8:14) “As your god, O Dan, lives, and as the way of Beersheba lives.” And you should know [that this is so], for Scripture pronounced decrees of retribution on Gilgal and Bethel, and did not decree upon Beersheba.
@@ -56961,7 +56950,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:5:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:5:3)
 
 
-**יִהְיֶה לְאָוֶן.** יְהוֹן לְלַמָּא, וְהוּא תַּרְגּוּם שֶׁל הֶבֶל, וְזֶה דּוּגְמַת "אִם גִּלְעָד אָוֶן אַךְ שָׁוְא הָיוּ" (הושע יב:יב):
+**יִהְיֶה לְאָוֶן.** יְהוֹן לְלַמָּא, וְהוּא תַּרְגּוּם שֶׁל הֶבֶל, וְזֶה דּוּגְמַת ״אִם גִּלְעָד אָוֶן אַךְ שָׁוְא הָיוּ״ (הושע יב:יב):
 
 
 **shall become nought** Heb. לְאָוֶן. [*Jonathan* renders:] לִלְמָא, which is the Aramaic translation of הֶבֶל, vanity, and this is a similarity to (Hosea 12: 12) “If Gilead is nought, it is because they are but futility.”
@@ -57000,7 +56989,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:7:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:7:1)
 
 
-**הַהֹפְכִים לַלַּעֲנָה מִשְׁפָּט.** וְאֵינָם זוֹכְרִין הֲפִיכוֹתַי שֶׁאֲנִי הוֹפֵךְ וְכוּ':
+**הַהֹפְכִים לַלַּעֲנָה מִשְׁפָּט.** וְאֵינָם זוֹכְרִין הֲפִיכוֹתַי שֶׁאֲנִי הוֹפֵךְ וְכוּ׳:
 
 
 **Those who turn justice to wormwood**—and they do not remember My conversions, that I turn etc.
@@ -57047,7 +57036,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:8:4](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:8:4)
 
 
-**ה' שְׁמוֹ.** לוֹ הָיָה לָכֶם לַעֲבֹד וְהוּא הָיָה מַגְבִּיר אֶתְכֶם עַל שׂוֹנְאֵיכֶם:
+**ה׳ שְׁמוֹ.** לוֹ הָיָה לָכֶם לַעֲבֹד וְהוּא הָיָה מַגְבִּיר אֶתְכֶם עַל שׂוֹנְאֵיכֶם:
 
 
 **the Lord is His Name**—They should have worshipped Him, and He would have given them power over their enemies.
@@ -57061,7 +57050,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:9:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:9:1)
 
 
-**הַמַּבְלִיג.** הַמַּגְבִּיר, כְּמוֹ "וְאַבְלִיגָה מְעָט" (איוב י:כ), "מְבַלִּיגִיתִי עֲלֵי יָגוֹן" (ירמיהו ח:יח):
+**הַמַּבְלִיג.** הַמַּגְבִּיר, כְּמוֹ ״וְאַבְלִיגָה מְעָט״ (איוב י:כ), ״מְבַלִּיגִיתִי עֲלֵי יָגוֹן״ (ירמיהו ח:יח):
 
 
 **Who strengthens** Heb. הַמַּבְלִיג, Who strengthens. Like (Job 10:20) “And I will gain strength (וְאַבְלִיגָה) a little while”; (Jer. 8:18) “Were I to suppress (מַבְלִיגִיתִי) my grief.”
@@ -57100,7 +57089,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:11:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:11:1)
 
 
-**בּוֹשַׁסְכֶם.** כְּמוֹ בּוֹסַסְכֶם עַל דַּל, שֶׁאַתֶּם רוֹמְסִין וְרוֹפְסִים עַל רֹאשׁוֹ, כְּמוֹ "בּוֹסְסוּ אֶת חֶלְקָתִי" (ירמיהו יב:י):
+**בּוֹשַׁסְכֶם.** כְּמוֹ בּוֹסַסְכֶם עַל דַּל, שֶׁאַתֶּם רוֹמְסִין וְרוֹפְסִים עַל רֹאשׁוֹ, כְּמוֹ ״בּוֹסְסוּ אֶת חֶלְקָתִי״ (ירמיהו יב:י):
 
 
 **you have trodden** Heb. בּוֹשַׁסְכֶם, like בּוֹסַסְכֶם, you have trodden on the poor, that you trample and tread on his head. Like (Jer. 12:10) “They have trampled (בּוֹסְסוּ) My field.”
@@ -57186,7 +57175,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:14:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:14:1)
 
 
-**וִיהִי כֵן וְגוֹ'.** אִם זֹאת תַּעֲשׂוּ, אָז יְהִי הַמָּקוֹם עִמָּכֶם כַּאֲשֶׁר אֲמַרְתֶּם בִּלְבַבְכֶם שֶׁתִּתְקַיֵּם לָכֶם גְּדֻלַּתְכֶם:
+**וִיהִי כֵן וְגוֹ׳.** אִם זֹאת תַּעֲשׂוּ, אָז יְהִי הַמָּקוֹם עִמָּכֶם כַּאֲשֶׁר אֲמַרְתֶּם בִּלְבַבְכֶם שֶׁתִּתְקַיֵּם לָכֶם גְּדֻלַּתְכֶם:
 
 
 **and so... shall be etc.**—If you do this, the Omnipresent shall be with you as you said in your heart, that you will keep your greatness.
@@ -57236,7 +57225,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:16:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:16:3)
 
 
-**וּמִסְפֵּד אֶל יוֹדְעֵי נֶהִי.** וְעָבִיד מִסְפְּדָא יַעֲרַע בְּדָעֲבִיד אֵילְיָא, וְאֵינוֹ אֶלָּא לָשׁוֹן כָּפוּל כְּמוֹ "מִשְׁפָּטִי וְדִינִי" (תהלים ט:ה):
+**וּמִסְפֵּד אֶל יוֹדְעֵי נֶהִי.** וְעָבִיד מִסְפְּדָא יַעֲרַע בְּדָעֲבִיד אֵילְיָא, וְאֵינוֹ אֶלָּא לָשׁוֹן כָּפוּל כְּמוֹ ״מִשְׁפָּטִי וְדִינִי״ (תהלים ט:ה):
 
 
 **and lamentation with those who know to wail**—[*Jonathan* renders:] And the one who makes a lamentation shall meet one who makes a wailing. And this is only a repetitious expression. Cf. (Ps. 9:5) “My right and my cause (מִשְׁפָּטִי וְדִינִי).”
@@ -57250,7 +57239,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:18:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:18:1)
 
 
-**הוֹי הַמִּתְאַוִּים וְגוֹ'.** הָאוֹמְרִים "יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ" (ישעיהו ה:יט):
+**הוֹי הַמִּתְאַוִּים וְגוֹ׳.** הָאוֹמְרִים ״יְמַהֵר יָחִישָׁה מַעֲשֵׂהוּ״ (ישעיהו ה:יט):
 
 
 **Woe to those who desire etc.**—“Those who say, ‘Let Him hurry; let Him hasten His deed.’” (Isa. 5: 19)
@@ -57261,7 +57250,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:18:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:18:2)
 
 
-**לָמָּה זֶּה לָכֶם וְגוֹ'.** מָשָׁל לְתַרְנְגוֹל וְעֲטַלֵּף שֶׁהָיוּ מְצַפִּין לְאוֹרָה, כִּדְאִיתָא בְּחֵלֶק:
+**לָמָּה זֶּה לָכֶם וְגוֹ׳.** מָשָׁל לְתַרְנְגוֹל וְעֲטַלֵּף שֶׁהָיוּ מְצַפִּין לְאוֹרָה, כִּדְאִיתָא בְּחֵלֶק:
 
 
 **Why would you have etc.**—There is a parable concerning a rooster and a bat that were awaiting the dawn, as appears in the chapter entitled “*Chelek*.”
@@ -57342,7 +57331,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:25:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:25:1)
 
 
-**הַזְּבָחִים וּמִנְחָה.** וְכִי לִזְבָחִים וּמִנְחוֹת רְצוֹנִי? וַהֲלֹא בַּמִּדְבָּר לֹא דִבַּרְתִּי אֶת אֲבוֹתֵיכֶם לְהַקְרִיב לִי זְבָחִים, אֲנִי אָמַרְתִּי "אָדָם כִּי יַקְרִיב" (ויקרא א:ב) כְּשֶׁיִּרְצֶה לְהַקְרִיב, וְאוֹמֵר "וַיַּעֲשׂוּ בְנֵי יִשְׂרָאֵל אֶת הַפֶּסַח בְּמוֹעֲדוֹ" (במדבר ט:ב), מַגִּיד שֶׁלֹּא עָשׂוּ יִשְׂרָאֵל בַּמִּדְבָּר אֶלָּא אוֹתוֹ פֶּסַח לְבַדּוֹ:
+**הַזְּבָחִים וּמִנְחָה.** וְכִי לִזְבָחִים וּמִנְחוֹת רְצוֹנִי? וַהֲלֹא בַּמִּדְבָּר לֹא דִבַּרְתִּי אֶת אֲבוֹתֵיכֶם לְהַקְרִיב לִי זְבָחִים, אֲנִי אָמַרְתִּי ״אָדָם כִּי יַקְרִיב״ (ויקרא א:ב) כְּשֶׁיִּרְצֶה לְהַקְרִיב, וְאוֹמֵר ״וַיַּעֲשׂוּ בְנֵי יִשְׂרָאֵל אֶת הַפֶּסַח בְּמוֹעֲדוֹ״ (במדבר ט:ב), מַגִּיד שֶׁלֹּא עָשׂוּ יִשְׂרָאֵל בַּמִּדְבָּר אֶלָּא אוֹתוֹ פֶּסַח לְבַדּוֹ:
 
 
 **Did... sacrifices and meal offerings**—Is My desire for sacrifices and meal offerings? Is it not so that in the desert I did not speak with your forefathers to offer up sacrifices to Me? I said: (Lev. 1: 2) “Should a man sacrifice,” when he wishes to sacrifice. And Scripture states: (Num. 9:2) “And the children of Israel shall make the Passover sacrifice in its time.” This tells us that Israel made only that Passover sacrifice. [based on *Sifre* to Num. 9:2]
@@ -57356,7 +57345,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:26:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/5:26:1)
 
 
-**וּנְשָׂאתֶם אֶת סִכּוּת מַלְכְּכֶם.** חוֹזֵר לְעִנְיַן הַפּוּרְעָנִיּוֹת שֶׁלְּמַעְלָה: חֹשֶׁךְ לָהֶם יוֹם ה' וְלֹא אוֹר, וּנְשָׂאתֶם בַּגּוֹלָה עִמָּכֶם אֶת גִּלּוּלֵיכֶם, וְיַרְכִּיבוּם הָאוֹיְבִים עַל צַוְּארֵיכֶם לָשֵׂאת עִמָּכֶם בַּגּוֹלָה:
+**וּנְשָׂאתֶם אֵת סִכּוּת מַלְכְּכֶם.** חוֹזֵר לְעִנְיַן הַפּוּרְעָנִיּוֹת שֶׁלְּמַעְלָה: חֹשֶׁךְ לָהֶם יוֹם ה׳ וְלֹא אוֹר, וּנְשָׂאתֶם בַּגּוֹלָה עִמָּכֶם אֶת גִּלּוּלֵיכֶם, וְיַרְכִּיבוּם הָאוֹיְבִים עַל צַוְּארֵיכֶם לָשֵׂאת עִמָּכֶם בַּגּוֹלָה:
 
 
 **And you shall carry Siccuth your king**—He returns to the matter of the retribution [mentioned] above. The day of the Lord is darkness for you, and not light, and you shall carry your idols into exile with you. The enemies shall load them on your necks to carry them with you into exile.
@@ -57398,7 +57387,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:1:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:1:1)
 
 
-**נְקוּבֵי רֵאשִׁית הַגּוֹיִם.** לָכֶם הָיוּ קוֹרְאִים גּוֹי הַמְשׁוּבָּח שֶׁבַּעֲכוּ"ם:
+**נְקוּבֵי רֵאשִׁית הַגּוֹיִם.** לָכֶם הָיוּ קוֹרְאִים גּוֹי הַמְשׁוּבָּח שֶׁבַּעֲכוּ״ם:
 
 
 **those called the first of the nations**—You were called the most praiseworthy of the nations.
@@ -57423,7 +57412,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:2:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:2:1)
 
 
-**עִבְרוּ כַלְנֵה וּרְאוּ.** לָמָּה מְאַסְתֶּם בְּתוֹרָתִי לִדְבֹּק בְּחוּקּוֹת עֲכוּ"ם, עִבְרוּ וּרְאוּ בַּעֲכוּ"ם הַחֲשׁוּבִים אִם טוֹבִים הֵם מִן הַמַּמְלָכוֹת הָאֵלֶּה שֶׁבְּשׁוֹמְרוֹן וְשֶׁבִּירוּשָׁלַיִם:
+**עִבְרוּ כַלְנֵה וּרְאוּ.** לָמָּה מְאַסְתֶּם בְּתוֹרָתִי לִדְבֹּק בְּחוּקּוֹת עֲכוּ״ם, עִבְרוּ וּרְאוּ בַּעֲכוּ״ם הַחֲשׁוּבִים אִם טוֹבִים הֵם מִן הַמַּמְלָכוֹת הָאֵלֶּה שֶׁבְּשׁוֹמְרוֹן וְשֶׁבִּירוּשָׁלַיִם:
 
 
 **Proceed to Calneh and see**—Why have you rejected My Torah to cleave to the ordinances of the nations? Go over and see the prominent nations, whether they are better than these kingdoms which are in Samaria and in Jerusalem.
@@ -57445,7 +57434,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:2:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:2:3)
 
 
-**חֲמָת.** אַנְטוֹכְיָא:
+**חֲמַת.** אַנְטוֹכְיָא:
 
 
 **Hamath**—Antioch.
@@ -57492,7 +57481,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:3:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:3:2)
 
 
-**וַתַּגִּישׁוּן.** עַצְמִיכֶם לָשֶׁבֶת בַּגָּלוּת אֲשֶׁר יַחְמֹס אֶתְכֶם שֶׁנֶּאֱמַר בּוֹ "מֵחֲמַס אָחִיךָ יַעֲקֹב" (עובדיה א:י), זֶה מִדְרָשׁוֹ שֶׁל רַבִּי שִׁמְשׁוֹן זַצַ"ל. דָּבָר אַחֵר: **הַמְנַדִּים לְיוֹם רָע** הַמְבַזִּים עַל נְבוּאַת יְמֵי רָע שֶׁהַנְּבִיאִים מִתְנַבְּאִים לָהֶם. **וַתַּגִּישׁוּן שֶׁבֶת חָמָס** זֶהוּ כְּמוֹ שֶׁאָמַר יְשַׁעְיָה "הוֹי מַגִּיעֵי בַיִת בְּבַיִת" וַתַּגִּישׁוּן שֶׁבֶת בְּתוֹכָם זוֹ אֵצֶל זוֹ עַל יְדֵי חָמָס:
+**וַתַּגִּישׁוּן.** עַצְמִיכֶם לָשֶׁבֶת בַּגָּלוּת אֲשֶׁר יַחְמֹס אֶתְכֶם שֶׁנֶּאֱמַר בּוֹ ״מֵחֲמַס אָחִיךָ יַעֲקֹב״ (עובדיה א:י), זֶה מִדְרָשׁוֹ שֶׁל רַבִּי שִׁמְשׁוֹן זַצַ״ל. דָּבָר אַחֵר: **הַמְנַדִּים לְיוֹם רָע** הַמְבַזִּים עַל נְבוּאַת יְמֵי רָע שֶׁהַנְּבִיאִים מִתְנַבְּאִים לָהֶם. **וַתַּגִּישׁוּן שֶׁבֶת חָמָס** זֶהוּ כְּמוֹ שֶׁאָמַר יְשַׁעְיָה ״הוֹי מַגִּיעֵי בַיִת בְּבַיִת״ וַתַּגִּישׁוּן שֶׁבֶת בְּתוֹכָם זוֹ אֵצֶל זוֹ עַל יְדֵי חָמָס:
 
 
 **and you bring near**—You bring yourselves near to dwell in the exile of Esau your brother who robs you, as it is said: (Obadiah 1:10) “From the violence of your brother Jacob.” This is the midrash of Rabbi Simon of blessed memory. [Note that this is also found in *Lev. Rabbah* 5:3.] Another explanation. **You who despise the day of evil**—You who despise the prophecy of the days of evil, which the prophets prophesy to them. **and you bring near a dwelling of violence**—This is as Isaiah states: (5:8) “Woe to those who join a house to a house.” You bring near dwelling in their midst one beside the other through violence.
@@ -57528,7 +57517,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:4:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:4:3)
 
 
-**מַרְבֵּק.** מְקוֹם כִּנּוּס הָעֲגָלִים, וּבְלַעַ"ז קופל"א:
+**מַרְבֵּק.** מְקוֹם כִּנּוּס הָעֲגָלִים, וּבְלַעַ״ז קופל״א:
 
 
 **out of the stall**—The place where the calves are gathered, and in O.F. *kopled*, a pen.
@@ -57542,7 +57531,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:5:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:5:1)
 
 
-**הַפֹּרְטִים עַל פִּי הַנֵּבֶל.** מְנַחֵם חִבְּרוֹ עִם "וּפֶרֶט כַּרְמְךָ" (ויקרא יט:י), וְרוֹאֶה אֲנִי אֶת דְּבָרָיו שֶׁהַמְשׁוֹרֵר עַל פִּי כְּלִי זֶמֶר מְחַתֵּךְ אֶת הַדִּבּוּר בִּפְרוּטְרוֹט הַכֹּל לְפִי נְעִימוֹת קוֹל הַכְּלִי לְהַגְבִּיהַּ וּלְהַנְמִיךְ:
+**הַפֹּרְטִים עַל פִּי הַנָּבֶל.** מְנַחֵם חִבְּרוֹ עִם ״וּפֶרֶט כַּרְמְךָ״ (ויקרא יט:י), וְרוֹאֶה אֲנִי אֶת דְּבָרָיו שֶׁהַמְשׁוֹרֵר עַל פִּי כְּלִי זֶמֶר מְחַתֵּךְ אֶת הַדִּבּוּר בִּפְרוּטְרוֹט הַכֹּל לְפִי נְעִימוֹת קוֹל הַכְּלִי לְהַגְבִּיהַּ וּלְהַנְמִיךְ:
 
 
 **Who sing according to the tone of the lute**—Menahem (*Machbereth Menahem* p. 145) classifies it with (Lev. 19:10) “And the single grapes (וּפֶרֶט) of your vineyard,” and I approve of his view, for the one who sings with a musical instrument separates the speech individually, everything according to the tone of the instrument, whether to raise [the note] or to lower [it].
@@ -57553,7 +57542,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:5:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:5:2)
 
 
-**כְּדָוִיד חָשְׁבוּ לָהֶם וְגוֹ'.** חָשְׁבוּ כְּלֵי שִׁיר שֶׁלָּהֶם כִּכְלֵי שִׁיר שֶׁל דָּוִד שֶׁהֵם לַשָּׁמַיִם וְאֵלּוּ לְהִתְעַנֵּג:
+**כְּדָוִיד חָשְׁבוּ לָהֶם וְגוֹ׳.** חָשְׁבוּ כְּלֵי שִׁיר שֶׁלָּהֶם כִּכְלֵי שִׁיר שֶׁל דָּוִד שֶׁהֵם לַשָּׁמַיִם וְאֵלּוּ לְהִתְעַנֵּג:
 
 
 **they thought their musical instruments were like [those of] David**—They thought their musical instruments were like the musical instruments of your servant David, which were meant for the sake of Heaven, but these were for enjoyment.
@@ -57614,7 +57603,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:7:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:7:1)
 
 
-**וְסָר מִרְזַח סְרוּחִים.** וִיבַטְּלוּן מִשְׁתָּאוֹת הַמְגוּדָּלִים וְגַסֵּי הָרוּחַ, מִרְזָחוֹת לְשׁוֹן מִשְׁתָּאוֹת. בְּסִפְרֵי בְּפָרָשַׁת "וַיֵּשֶׁב יִשְׂרָאֵל בַּשִּׁטִּים" מָצָאתִי וְחָזְרוּ לַעֲשׂוֹת לָהֶם מִרְזָחִים וְהָיוּ קוֹרְאִים לָהֶם וְאוֹכְלִים:
+**וְסָר מִרְזַח סְרוּחִים.** וִיבַטְּלוּן מִשְׁתָּאוֹת הַמְגוּדָּלִים וְגַסֵּי הָרוּחַ, מִרְזָחוֹת לְשׁוֹן מִשְׁתָּאוֹת. בְּסִפְרֵי בְּפָרָשַׁת ״וַיֵּשֶׁב יִשְׂרָאֵל בַּשִּׁטִּים״ מָצָאתִי וְחָזְרוּ לַעֲשׂוֹת לָהֶם מִרְזָחִים וְהָיוּ קוֹרְאִים לָהֶם וְאוֹכְלִים:
 
 
 **and the banquet of the haughty shall pass away** Heb. וְסָר מִרְזָח סְרוּחִים. And the banquets of the aggrandized and the haughty shall be abolished. מִרְזָח is an expression of banquets. In *Sifre*, in the section commencing: (Num. 25:1) “And Israel sojourned in Shittim,” I found: And they returned to make מִרְזָחִים for them, and they would invite them, and they would eat.
@@ -57639,7 +57628,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:8:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:8:2)
 
 
-**מְתָאֵב.** כְּמוֹ מְתָעֵב, וְכֵן תִּרְגֵּם יוֹנָתָן: מְנַבֵּל אֲנָא יָת בֵּית מַקְדְּשָׁא רַבּוּתֵיהּ דְּיַעֲקֹב, שֶׁהַמִּקְדָּשׁ נִקְרָא גְּאוֹן עוּזָּם שֶׁנֶּאֱמַר "הִנְנִי מְחַלֵּל אֶת מִקְדָּשִׁי גְּאוֹן עֻזְּכֶם" (יחזקאל כד:כא):
+**מְתָאֵב.** כְּמוֹ מְתָעֵב, וְכֵן תִּרְגֵּם יוֹנָתָן: מְנַבֵּל אֲנָא יָת בֵּית מַקְדְּשָׁא רַבּוּתֵיהּ דְּיַעֲקֹב, שֶׁהַמִּקְדָּשׁ נִקְרָא גְּאוֹן עוּזָּם שֶׁנֶּאֱמַר ״הִנְנִי מְחַלֵּל אֶת מִקְדָּשִׁי גְּאוֹן עֻזְּכֶם״ (יחזקאל כד:כא):
 
 
 **abhor** Heb. מְתָאֵב. Like מְתָעֵב And so did *Jonathan* render it: I abhor the Temple, the greatness of Jacob. For the Temple is called the pride of their strength, as is stated: (Ezekiel 24:21) “Behold I profane My Sanctuary, the pride of your strength.”
@@ -57711,7 +57700,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:10:4](https://torahapp.org/share/book/Rashi%20on%20Amos/r/6:10:4)
 
 
-**וְאָמַר אָפֵס.** אֵין חַי אֶלָּא מֵתִים, וְאָמַר זֶה אֵלָיו: הַס אֶת הַפְּגָרִים. וְאָמַר: הַס, הַשְׁלֵךְ וְסַלֵּק הַכֹּל, כִּי זֹאת לָהֶם עַל אֲשֶׁר לֹא רָצוּ לְהַזְכִּיר בְּשֵׁם ה', כֵּן תַּרְגֵּם יוֹנָתָן:
+**וְאָמַר אָפֶס.** אֵין חַי אֶלָּא מֵתִים, וְאָמַר זֶה אֵלָיו: הַס אֶת הַפְּגָרִים. וְאָמַר: הַס, הַשְׁלֵךְ וְסַלֵּק הַכֹּל, כִּי זֹאת לָהֶם עַל אֲשֶׁר לֹא רָצוּ לְהַזְכִּיר בְּשֵׁם ה׳, כֵּן תַּרְגֵּם יוֹנָתָן:
 
 
 **and he shall say, “There is none.”**—There is no living one, only dead. And this one says to him, “Take out the corpses.” הָס, Cast out and eliminate everything. For this comes to them because they did not want to mention the Name of the Lord. In this manner, *Jonathan* rendered it.
@@ -57886,7 +57875,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:2:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:2:3)
 
 
-**וָאֹמַר אֲדֹנָי ה' סְלַח נָא.** וְאַל תַּשְׁחֵת הָאָרֶץ:
+**וָאֹמַר אֲדֹנָי ה׳ סְלַח נָא.** וְאַל תַּשְׁחֵת הָאָרֶץ:
 
 
 **and I said, “O Lord God! Forgive now!”**—and destroy not the land.
@@ -57922,7 +57911,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:3:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:3:1)
 
 
-**נִחַם ה' עַל זֹאת.** נִתְרַצָּה בִּתְפִלָּתוֹ וְנֶעְתַּר לִי:
+**נִחַם ה׳ עַל זֹאת.** נִתְרַצָּה בִּתְפִלָּתוֹ וְנֶעְתַּר לִי:
 
 
 **The Lord relented concerning this**—He acquiesced to my prayer and was entreated of me.
@@ -58011,7 +58000,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:9:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:9:1)
 
 
-**וּמִקְדְּשֵׁי יִשְׂרָאֵל.** הוּא בֵּית אֵל שֶׁנֶּאֱמַר "כִּי מִקְדַּשׁ מֶלֶךְ הוּא":
+**וּמִקְדְּשֵׁי יִשְׂרָאֵל.** הוּא בֵּית אֵל שֶׁנֶּאֱמַר ״כִּי מִקְדַּשׁ מֶלֶךְ הוּא״:
 
 
 **and the sanctuaries of Israel**—That is Bethel, as it is said: (verse 13) “For it is the sanctuary of a king.”
@@ -58050,7 +58039,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:11:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:11:1)
 
 
-**בַּחֶרֶב יָמוּת יָרָבְעָם.** וְהוּא לֹא אָמַר כֵּן אֶלָּא "וְקַמְתִּי עַל בֵּית יָרָבְעָם", וְהוּא בְּנוֹ זְכַרְיָה שֶׁהֲרָגוֹ שַׁלּוּם בֶּן יָבֵשׁ (מלכים ב טו:י):
+**בַּחֶרֶב יָמוּת יָרָבְעָם.** וְהוּא לֹא אָמַר כֵּן אֶלָּא ״וְקַמְתִּי עַל בֵּית יָרָבְעָם״, וְהוּא בְּנוֹ זְכַרְיָה שֶׁהֲרָגוֹ שַׁלּוּם בֶּן יָבֵשׁ (מלכים ב טו:י):
 
 
 **Jeroboam shall die by the sword**—But he did not say that, only, “And I will rise upon the house of Jeroboam,” and that refers to his son, Zechariah, who was assassinated by Shallum son of Jabesh (II Kings 15).
@@ -58150,7 +58139,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:16:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/7:16:1)
 
 
-**וְלֹא תַטִּיף.** לְשׁוֹן נְבוּאָה הוּא, וְהַרְבֵּה יֵשׁ בַּמִּקְרָא "הַטֵּף אֶל דָּרוֹם" (יחזקאל כא:ב):
+**וְלֹא תַטִּיף.** לְשׁוֹן נְבוּאָה הוּא, וְהַרְבֵּה יֵשׁ בַּמִּקְרָא ״הַטֵּף אֶל דָּרוֹם״ (יחזקאל כא:ב):
 
 
 **and do not prophesy** [Heb.. וְלֹאתַטִּיף. It is an expression of prophecy, and there are many in Scripture, e.g. (Ezekiel 21:2) “And prophesy (וְהַטֵּף) to the south.”
@@ -58228,7 +58217,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:4:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:4:2)
 
 
-**וְלַשְׁבִּית.** כְּמוֹ וּלְהַשְׁבִּית, וְדוּגְמָא "לַשְׁמִיד מָעוּזְנֶיהָ" (ישעיהו כג:יא), "לָלֶכֶת לַגִּיד בְּיִזְרְעֶאל" (מלכים ב ט:טו):
+**וְלַשְׁבִּית.** כְּמוֹ וּלְהַשְׁבִּית, וְדוּגְמָא ״לַשְׁמִיד מָעוּזְנֶיהָ״ (ישעיהו כג:יא), ״לָלֶכֶת לַגִּיד בְּיִזְרְעֶאל״ (מלכים ב ט:טו):
 
 
 **and to cut off** Heb. וְלַשְׁבִּית, like וּלְהַשְׁבִּית. And examples [of this are found in Isaiah 23:11:] “To destroy (לַשְׁמִד) its strongholds.” (II Kings 9:15) “To go and tell (לַגִיד) in Jezreel.”
@@ -58242,7 +58231,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:5:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:5:1)
 
 
-**מָתַי יַעֲבֹר הַחֹדֶשׁ.** זוֹ הִיא הַשְּׁאִיפָה, מְצַפִּים עֵת תְּיַקֵּר הַתְּבוּאָה וְיִמְכְּרוּ לַעֲנִיִּים בְּרִבִּית וְיִטְּלוּ שְׂדוֹתֵיהֶם. **יַעֲבֹר הַחֹדֶשׁ** תִּרְגֵּם יוֹנָתָן: מָתַי תִּתְעַבַּר הַשָּׁנָה וְיָבֹא חֹדֶשׁ הָעִבּוּר, וּלְשׁוֹן הַעֲבָרָה הוּא, כְּמוֹ "הֶעֱבִיר הַמּוֹעֵד" (ירמיהו מו:יז), וּלְפִי שֶׁדּוֹחִין אֶת הַקְרָבַת הָעוֹמֶר וְהַשָּׁנָה נִמְשֶׁכֶת וְהַיָּשָׁן מִתְיַקֵּר:
+**מָתַי יַעֲבֹר הַחֹדֶשׁ.** זוֹ הִיא הַשְּׁאִיפָה, מְצַפִּים עֵת תְּיַקֵּר הַתְּבוּאָה וְיִמְכְּרוּ לַעֲנִיִּים בְּרִבִּית וְיִטְּלוּ שְׂדוֹתֵיהֶם. **יַעֲבֹר הַחֹדֶשׁ** תִּרְגֵּם יוֹנָתָן: מָתַי תִּתְעַבַּר הַשָּׁנָה וְיָבֹא חֹדֶשׁ הָעִבּוּר, וּלְשׁוֹן הַעֲבָרָה הוּא, כְּמוֹ ״הֶעֱבִיר הַמּוֹעֵד״ (ירמיהו מו:יז), וּלְפִי שֶׁדּוֹחִין אֶת הַקְרָבַת הָעוֹמֶר וְהַשָּׁנָה נִמְשֶׁכֶת וְהַיָּשָׁן מִתְיַקֵּר:
 
 
 **Saying, “When will the month be delayed”**—This is the swallowing up. They anticipate the time that the grain will be expensive and will be sold to the poor with interest, and they will take their fields. **the month be delayed** Heb. יַעֲבֹר. *Jonathan* renders: When will the year be interpolated and [when] will the month of interpolation come? This is an expression of delay, like (Jer. 46:17) “Has allowed the appointed time to pass by (הֶעֱבִיר).” And because they delay the offering up of the Omer, and the year is extended, and the old grain becomes expensive.
@@ -58278,7 +58267,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:6:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:6:1)
 
 
-**בַּעֲבוּר נְעָלָיִם.** בְּדִיל דְּיַחְסְנוּן:
+**בַּעֲבוּר נַעֲלָיִם.** בְּדִיל דְּיַחְסְנוּן:
 
 
 **in order to inherit them** Heb. בַּעֲבוּר נַעֲלָיִם. [from *Jonathan*]
@@ -58314,7 +58303,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:8:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:8:2)
 
 
-**וְעָלְתָה כָאוֹר כֻּלָּהּ.** וּבְמָקוֹם אַחֵר הוּא אוֹמֵר "וְעָלְתָה כַיְאוֹר כֻּלָּהּ" (לקמן ט), וְיוֹנָתָן תִּרְגֵּם שְׁנֵיהֶם בְּשָׁוֶה: וְיִסַּק עֲלַהּ מַלְכָּא בְּמַשְׁרְיָתֵיהּ דְּסַגִּיאִין כְּמוֹ נַהֲרָא וִיחַפִּינִין כּוּלָּהּ. וְקָשֶׁה בְּעֵינַי לְפָרֵשׁ כָּאוֹר כְּמוֹ כַּיְאוֹר. וְיֵשׁ לְפָרֵשׁ כְּמוֹ "יָפִיץ עָנָן אוֹרוֹ" (איוב לז:יא), "עַל כַּפַּיִם כִּסָּה אוֹר" (שם לו:לב), וְעָלְתָה כַּעֲנַן גֶּשֶׁם כֻּלָּהּ אֲפֵלָה וַחֲשֵׁכָה:
+**וְעָלְתָה כָאוֹר כֻּלָּהּ.** וּבְמָקוֹם אַחֵר הוּא אוֹמֵר ״וְעָלְתָה כַיְאוֹר כֻּלָּהּ״ (לקמן ט), וְיוֹנָתָן תִּרְגֵּם שְׁנֵיהֶם בְּשָׁוֶה: וְיִסַּק עֲלַהּ מַלְכָּא בְּמַשְׁרְיָתֵיהּ דְּסַגִּיאִין כְּמוֹ נַהֲרָא וִיחַפִּינִין כּוּלָּהּ. וְקָשֶׁה בְּעֵינַי לְפָרֵשׁ כָּאוֹר כְּמוֹ כַּיְאוֹר. וְיֵשׁ לְפָרֵשׁ כְּמוֹ ״יָפִיץ עָנָן אוֹרוֹ״ (איוב לז:יא), ״עַל כַּפַּיִם כִּסָּה אוֹר״ (שם לו:לב), וְעָלְתָה כַּעֲנַן גֶּשֶׁם כֻּלָּהּ אֲפֵלָה וַחֲשֵׁכָה:
 
 
 **Yea, it shall rise up wholly like the rain cloud** Heb. כָּאֹר. And in another place (9:5), Scripture says: “And it shall come up wholly like the river (כַיְאֹר),” and *Jonathan* renders them both identically: And a king shall rise upon it with his camp as numerous as the waters of the river, and cover it completely. To me, it seems difficult to define כָאֹר like כַיְאֹר. It can, however be explained like: (Job 36:32) “On the clouds, the rain (אוֹר) is covered. (Job 37:11)” He scatters his rain cloud (אוֹרוֹ) .” And it shall go up wholly like a rain cloud, pitch darkness.
@@ -58325,7 +58314,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:8:3](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:8:3)
 
 
-**וְנִגְרְשָׁה וְנִשְׁקְעָה כִּיאוֹר מִצְרָיִם.** נִילוּס עוֹלֶה אַחַת לְמ' שָׁנָה וּמַשְׁקֶה אֶת הָאָרֶץ, וּכְשֶׁהוּא עוֹלֶה מַעֲלֶה רֶפֶשׁ וְטִיט עַל שְׂפָתוֹ, וּכְשֶׁחוֹזֵר מֵהַשְׁקוֹת חוֹזֵר עַל גְּדוֹתָיו וּמֵימָיו מִצְטַלְּלִין, וְהוּא קָרוּי שִׁקּוּעַ שֶׁהַטִּיט הָעוֹכֵר אֶת מֵימָיו נִשְׁקָע. **וְנִגְרְשָׁה** כְּמוֹ "וַיִּגְרְשׁוּ מֵימָיו רֶפֶשׁ וָטִיט" (ישעיהו כז:כ), אַף הָאָרֶץ תָּקִיא רְשָׁעִים שֶׁבְּתוֹכָהּ וְאַחַר כָּךְ תָּנוּחַ:
+**וְנִגְרְשָׁה וְנִשְׁקְעָה כִּיאוֹר מִצְרָיִם.** נִילוּס עוֹלֶה אַחַת לְמ׳ שָׁנָה וּמַשְׁקֶה אֶת הָאָרֶץ, וּכְשֶׁהוּא עוֹלֶה מַעֲלֶה רֶפֶשׁ וְטִיט עַל שְׂפָתוֹ, וּכְשֶׁחוֹזֵר מֵהַשְׁקוֹת חוֹזֵר עַל גְּדוֹתָיו וּמֵימָיו מִצְטַלְּלִין, וְהוּא קָרוּי שִׁקּוּעַ שֶׁהַטִּיט הָעוֹכֵר אֶת מֵימָיו נִשְׁקָע. **וְנִגְרְשָׁה** כְּמוֹ ״וַיִּגְרְשׁוּ מֵימָיו רֶפֶשׁ וָטִיט״ (ישעיהו כז:כ), אַף הָאָרֶץ תָּקִיא רְשָׁעִים שֶׁבְּתוֹכָהּ וְאַחַר כָּךְ תָּנוּחַ:
 
 
 **and it shall overflow and sink like the river of Egypt**—The Nile overflows once in forty years and waters the land, and when it overflows, it brings up mud and dirt on its banks, and when it returns from watering, it returns over its banks and its water sinks. And that is called sinking, for the dirt that makes the water murky, settles. **and it shall cast up** Heb. וְנִגְרְשָׁה, Like (Isa. 57:20) “And its waters cast up (וַיִּגְרְשׁוּ) mud and dirt.” Also the land will spew out the wicked in its midst, and afterwards it will rest.
@@ -58339,7 +58328,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:9:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:9:1)
 
 
-**וְהֵבֵאתִי הַשֶּׁמֶשׁ בַּצָּהֳרַיִם.** כְּשֶׁיְּהֵא לָהֶם שָׁלוֹם גָּדוֹל תָּבֹא מַפָּלָה פִּתְאוֹם, וְאָמְרוּ רַבּוֹתֵינוּ (מועד קטן כה:) זֶה יוֹמוֹ שֶׁל יֹאשִׁיָּהוּ שֶׁמֵּת בְּחֶרֶב שֶׁל שָׁלוֹם, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ (תענית כב.): אֵין לְךָ חֶרֶב שֶׁל שָׁלוֹם יוֹתֵר מִפַּרְעֹה נְכֹה שֶׁאָמַר לוֹ לְיֹאשִׁיָּהוּ (דברי הימים ב לה:כא): "מַה לִּי וָלָךְ, לֹא עָלֶיךָ אַתָּה הַיּוֹם, לֹא עָלֶיךָ אֲנִי בָּא הַיּוֹם, כִּי אִם לַעֲבֹר דֶּרֶךְ אַרְצְךָ אֶל בֵּית מִלְחַמְתִּי וְגוֹ'":
+**וְהֵבֵאתִי הַשֶּׁמֶשׁ בַּצָּהֳרָיִם.** כְּשֶׁיְּהֵא לָהֶם שָׁלוֹם גָּדוֹל תָּבֹא מַפָּלָה פִּתְאוֹם, וְאָמְרוּ רַבּוֹתֵינוּ (מועד קטן כה:) זֶה יוֹמוֹ שֶׁל יֹאשִׁיָּהוּ שֶׁמֵּת בְּחֶרֶב שֶׁל שָׁלוֹם, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ (תענית כב.): אֵין לְךָ חֶרֶב שֶׁל שָׁלוֹם יוֹתֵר מִפַּרְעֹה נְכֹה שֶׁאָמַר לוֹ לְיֹאשִׁיָּהוּ (דברי הימים ב לה:כא): ״מַה לִּי וָלָךְ, לֹא עָלֶיךָ אַתָּה הַיּוֹם, לֹא עָלֶיךָ אֲנִי בָּא הַיּוֹם, כִּי אִם לַעֲבֹר דֶּרֶךְ אַרְצְךָ אֶל בֵּית מִלְחַמְתִּי וְגוֹ׳״:
 
 
 **I will cause the sun to set at midday**—When there will be exceeding tranquility, a sudden downfall will come and our Rabbis said: This refers to the day of Josiah who died by the “peaceful sword” as our Rabbis said: There was no more peaceful sword than Pharaoh-Neco who said to Josiah, (II Chron. 35:21) “What do I have to do with you, O king of Judah; not upon you yourself today.” Not upon you do I come today, but to pass through your land “to the house against which I wage war etc.” [from *Mo’ed Katan*, *Ta’anith* 22a]
@@ -58350,7 +58339,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:9:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:9:2)
 
 
-**הַשֶּׁמֶשׁ.** מַלְכוּת בֵּית דָּוִד נִמְשְׁלָה כַּשֶּׁמֶשׁ, שֶׁנֶּאֱמַר "וְכִסְאוֹ כַשֶּׁמֶשׁ נֶגְדִּי" (תהלים פט:לז):
+**הַשֶּׁמֶשׁ.** מַלְכוּת בֵּית דָּוִד נִמְשְׁלָה כַּשֶּׁמֶשׁ, שֶׁנֶּאֱמַר ״וְכִסְאוֹ כַשֶּׁמֶשׁ נֶגְדִּי״ (תהלים פט:לז):
 
 
 **the sun**—The kingdom of the house of David is compared to the sun, as it is said: (Psalms 89:37) “And his throne is like the sun opposite Me.”
@@ -58364,7 +58353,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:10:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:10:1)
 
 
-**וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל.** כָּעִנְיָן שֶׁנֶּאֱמַר (דברי הימים ב לה:כד): "וְכָל יְהוּדָה וִירוּשָׁלַיִם מִתְאַבְּלִים עַל יֹאשִׁיָּהוּ":
+**וְהָפַכְתִּי חַגֵּיכֶם לְאֵבֶל.** כָּעִנְיָן שֶׁנֶּאֱמַר (דברי הימים ב לה:כד): ״וְכָל יְהוּדָה וִירוּשָׁלַיִם מִתְאַבְּלִים עַל יֹאשִׁיָּהוּ״:
 
 
 **And I will turn your festivals into mourning**—as the matter is stated: (II Chron 35:24) “And all Judah and Jerusalem mourned for Josiah.”
@@ -58375,7 +58364,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:10:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:10:2)
 
 
-**וְכָל שִׁירֵיכֶם לְקִינָה.** כָּעִנְיָן שֶׁנֶּאֱמַר (שם): "וַיֹּאמְרוּ כָל הַשָּׂרִים וְהַשָּׁרוֹת בְּקִינוֹתֵיהֶם":
+**וְכָל שִׁירֵיכֶם לְקִינָה.** כָּעִנְיָן שֶׁנֶּאֱמַר (שם): ״וַיֹּאמְרוּ כָל הַשָּׂרִים וְהַשָּׁרוֹת בְּקִינוֹתֵיהֶם״:
 
 
 **and all your songs into lamentation**—as the matter is stated: (ibid. verse 25) “And all the singing men and singing women spoke in their lamentations.”
@@ -58414,7 +58403,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:13:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/8:13:1)
 
 
-**תִּתְעַלַּפְנָה.** תִּפְרַח רוּחָם, כְּמוֹ "וַיִּתְעַלָּף" (יונה ד:ח), וְכֵן "עֲצֵי הַשָּׂדֶה עוּלְפוּ" (יחזקאל לא:טו), וְכֵן בִּלְשׁוֹן מִשְׁנָה יִתְעַלְּפָה פשמיי"ר בְּלַעַ"ז:
+**תִּתְעַלַּפְנָה.** תִּפְרַח רוּחָם, כְּמוֹ ״וַיִּתְעַלָּף״ (יונה ד:ח), וְכֵן ״עֲצֵי הַשָּׂדֶה עוּלְפוּ״ (יחזקאל לא:טו), וְכֵן בִּלְשׁוֹן מִשְׁנָה יִתְעַלְּפָה פשמיי״ר בְּלַעַ״ז:
 
 
 **shall faint** Heb. תִּתְעַלַּפְנָה. Their spirit shall fly out. Cf. (Jonah 4:8) “And he fainted (וַיִּתְעַלָּף).” And so, (Ezekiel 31:15) “The trees of the field fainted (עֻלְפֶּה) for him.” And so in the language of the Mishnah (*Chullin* 3b): “He may faint (נִתְעַלְּפָה),” pasmer, (pamer) in French. [from *Dunash* p.84]
@@ -58586,7 +58575,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:5:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:5:1)
 
 
-**הַנּוֹגֵעַ בָּאָרֶץ וַתָּמוֹג.** דְּנָזֵיף בְּאַרְעָא וְזָע, וַתָּמוֹג לְשׁוֹן נוֹעַ, וַה' הוּא הַנּוֹגֵעַ בָּאָרֶץ וַתָּמוֹג, כְּלוֹמַר גְּזֵרָה זֹאת מֵאִתִּי יָצְאָת:
+**הַנּוֹגֵעַ בָּאָרֶץ וַתָּמוֹג.** דְּנָזֵיף בְּאַרְעָא וְזָע, וַתָּמוֹג לְשׁוֹן נוֹעַ, וַה׳ הוּא הַנּוֹגֵעַ בָּאָרֶץ וַתָּמוֹג, כְּלוֹמַר גְּזֵרָה זֹאת מֵאִתִּי יָצְאָת:
 
 
 **Who touches the land and it quakes**—Who rebukes the land and it quakes. וַתָּמוֹג is an expression of motion. And the Lord is He Who touches the land and it quakes. I.e, this decree emanates from Me.
@@ -58625,7 +58614,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:7:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:7:1)
 
 
-**הֲלוֹא כִבְנֵי כֻשִׁיִּים אַתֶּם לִי.** לָמָּה אֶמָּנַע מִלְּהִפָּרַע מִכֶּם אַחֲרֵי אֲשֶׁר אֵינְכֶם שָׁבִים אֵלַי, הֲלֹא מִן בְּנֵי נֹחַ בָּאתֶם כִּשְׁאָר עַכּוּ"ם כַּכּוּשִׁיִּים אֲשֶׁר נִדְמֵיתֶם לָהֶם, כָּעִנְיָן שֶׁנֶּאֱמַר "הֲיַהֲפֹךְ כּוּשִׁי עוֹרוֹ" (ירמיהו יג:כג), כָּךְ אַתֶּם תּוּכְלוּ לְהֵיטִיב:
+**הֲלוֹא כִבְנֵי כֻשִׁיִּים אַתֶּם לִי.** לָמָּה אֶמָּנַע מִלְּהִפָּרַע מִכֶּם אַחֲרֵי אֲשֶׁר אֵינְכֶם שָׁבִים אֵלַי, הֲלֹא מִן בְּנֵי נֹחַ בָּאתֶם כִּשְׁאָר עַכּוּ״ם כַּכּוּשִׁיִּים אֲשֶׁר נִדְמֵיתֶם לָהֶם, כָּעִנְיָן שֶׁנֶּאֱמַר ״הֲיַהֲפֹךְ כּוּשִׁי עוֹרוֹ״ (ירמיהו יג:כג), כָּךְ אַתֶּם תּוּכְלוּ לְהֵיטִיב:
 
 
 **Are you not like the children of the Cushites to Me**—Why should I refrain from exacting retribution upon you since you do not return to Me? Have you not come from the sons of Noah like the other nations? Like the Cushites whom you resemble, as the matter is stated: (Jer. 13:22) “Will a Cushite change his skin…? So will you be able to improve.”
@@ -58636,7 +58625,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:7:2](https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:7:2)
 
 
-**הֲלֹא.** בְּטוֹבָתִי תְּחִלַּת בּוֹחֲרִי בָּכֶם הִיא הוֹצָאָה שֶׁהוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם, וּמַה לִּי בְּכָךְ, אַף פְּלִשְׁתִּים כָּךְ הוֹצֵאתִי מִכַּפְתּוֹר כְּשֶׁבָּאוּ כַפְתּוֹרִים עַל עַוִּים, כָּעִנְיָן שֶׁנֶּאֱמַר (דברים ב:כג): "וְהָעַוִּים הַיּוֹשְׁבִים בַּחֲצֵרִים עַד עַזָּה וְגוֹ'", כָּבְשׁוּ גַּם בְּנֵי עַזָּה וּשְׁאָר סַרְנֵי פְלִשְׁתִּים תַּחְתֵּיהֶם וְהוֹצֵאתִים מִיָּדָם, וְאַף עַל פִּי כֵן לֹא עֲשִׂיתִים לִי לְעָם:
+**הֲלֹא.** בְּטוֹבָתִי תְּחִלַּת בּוֹחֲרִי בָּכֶם הִיא הוֹצָאָה שֶׁהוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרַיִם, וּמַה לִּי בְּכָךְ, אַף פְּלִשְׁתִּים כָּךְ הוֹצֵאתִי מִכַּפְתּוֹר כְּשֶׁבָּאוּ כַפְתּוֹרִים עַל עַוִּים, כָּעִנְיָן שֶׁנֶּאֱמַר (דברים ב:כג): ״וְהָעַוִּים הַיּוֹשְׁבִים בַּחֲצֵרִים עַד עַזָּה וְגוֹ׳״, כָּבְשׁוּ גַּם בְּנֵי עַזָּה וּשְׁאָר סַרְנֵי פְלִשְׁתִּים תַּחְתֵּיהֶם וְהוֹצֵאתִים מִיָּדָם, וְאַף עַל פִּי כֵן לֹא עֲשִׂיתִים לִי לְעָם:
 
 
 **Did I not**—Was it not out of My goodness, the beginning of My choosing you, My taking you out of the land of Egypt? Now what is that to Me? The Philistines, too, I took out of Caphtor in such a manner when the Caphtorites came upon the Avvites, as the matter is stated (Deut. 2:23) “And the Avvites who lived in open towns up to Gaza etc.” They vanquished also the people of Gaza and the remaining lords of the Philistines under them, and I took them out of their hands, and, even so, I did not make them My people.
@@ -58739,7 +58728,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:12:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:12:1)
 
 
-**לְמַעַן יִירְשׁוּ.** יִשְׂרָאֵל **אֶת שְׁאֵרִית וְגוֹ' וְאֶת כָּל הַגּוֹיִם** כִּי נִקְרָא שְׁמִי עֲלֵיהֶם. **אֲשֶׁר** כְּמוֹ כִּי:
+**לְמַעַן יִירְשׁוּ.** יִשְׂרָאֵל **אֶת שְׁאֵרִית וְגוֹ׳ וְאֶת כָּל הַגּוֹיִם** כִּי נִקְרָא שְׁמִי עֲלֵיהֶם. **אֲשֶׁר** כְּמוֹ כִּי:
 
 
 **In order that they inherit**—[I.e, in order that] Israel [inherit] the remnant of Edom etc. **because My Name is called upon them** Heb. אֲשֶׁר, like כִּי, because.
@@ -58753,7 +58742,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:13:1](https://torahapp.org/share/book/Rashi%20on%20Amos/r/9:13:1)
 
 
-**וְנִגַּשׁ חוֹרֵשׁ בַּקּוֹצֵר.** "וְהִשִּׂיג דַּיִשׁ אֶת בָּצִיר וּבָצִיר יַשִּׂיג אֶת זָרַע" (ויקרא כו:ה), לֹא יַסְפִּיקוּ לַחֲרוֹשׁ עַד שֶׁיָּבֹא הַקָּצִיר, וְלֹא יַסְפִּיקוּ לִבְצוֹר עַד שֶׁיָּבֹא עֵת הַזֶּרַע:
+**וְנִגַּשׁ חוֹרֵשׁ בַּקּוֹצֵר.** ״וְהִשִּׂיג דַּיִשׁ אֶת בָּצִיר וּבָצִיר יַשִּׂיג אֶת זָרַע״ (ויקרא כו:ה), לֹא יַסְפִּיקוּ לַחֲרוֹשׁ עַד שֶׁיָּבֹא הַקָּצִיר, וְלֹא יַסְפִּיקוּ לִבְצוֹר עַד שֶׁיָּבֹא עֵת הַזֶּרַע:
 
 
 **that the plowman shall meet the reaper**—(Lev. 26:5) “And your threshing shall overtake the vintage, and the vintage shall overtake the sowing.” They will not finish plowing until the harvest comes, and they will not finish harvesting until the time of sowing comes.
@@ -59535,7 +59524,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/1:1:1](https://torahapp.org/share/book/Rashi%20on%20Micah/r/1:1:1)
 
 
-**דִּבֶּר.** הַמּוֹרַשְׁתִּי מֵעִיר מוֹרָשָׁה:
+**דְּבַר.** הַמּוֹרַשְׁתִּי מֵעִיר מוֹרָשָׁה:
 
 
 **Micah the Morashtite**—From the city Mareshah.
@@ -59771,7 +59760,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/1:11:5](https://torahapp.org/share/book/Rashi%20on%20Micah/r/1:11:5)
 
 
-**מִסְפַּד בֵּית הָאֵצֶל יִקַּח מִכֶּם עֲמָדְתוֹ.** הַמִּסְפֵּד שֶׁגְּרַמְתֶּם לַנִּגְזָלִים שֶׁאַתֶּם גּוֹזְלִים נַחֲלָתוֹ כְּדֵי לְהַגִּישׁ בַּיִת בְּבַיִת שָׂדֶה בְּשָׂדֶה זֶה אֵצֶל זֶה, הוּא יִקַּח מִכֶּם עֲמָדְתוֹ מַעֲמַד הַבִּנְיָנִים שֶׁבְּנִיתֶם וְהֶעֱמַדְתֶּם עַל נַחֲלָתָם, בֵּית הָאֵצֶל איוטמנ״ט בְּלַעַ״ז:
+**מִסְפַּד בֵּית הָאֵצֶל יִקַּח מִכֶּם עֶמְדָּתוֹ.** הַמִּסְפֵּד שֶׁגְּרַמְתֶּם לַנִּגְזָלִים שֶׁאַתֶּם גּוֹזְלִים נַחֲלָתוֹ כְּדֵי לְהַגִּישׁ בַּיִת בְּבַיִת שָׂדֶה בְּשָׂדֶה זֶה אֵצֶל זֶה, הוּא יִקַּח מִכֶּם עֲמָדְתוֹ מַעֲמַד הַבִּנְיָנִים שֶׁבְּנִיתֶם וְהֶעֱמַדְתֶּם עַל נַחֲלָתָם, בֵּית הָאֵצֶל איוטמנ״ט בְּלַעַ״ז:
 
 
 **the lamentation caused by drawing the houses one to the other shall take its stand from you**—The lamentation you caused those who were robbed, whom you robbed of their inheritance in order to draw one house to the other, one field to the other, will take its stand from you - the stand of the houses that you built and erected on their inheritance. **by drawing the houses from one the other** ajoustement in Old French [which means, adding or joining].
@@ -60329,7 +60318,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/3:3:4](https://torahapp.org/share/book/Rashi%20on%20Micah/r/3:3:4)
 
 
-**קַלַּחַת.** קלדיי״רא בְּלַעַ״ז:
+**קַלָּחַת.** קלדיי״רא בְּלַעַ״ז:
 
 
 **a cauldron** Heb. קַלַחַת, *kaldere* in O.F.
@@ -60613,7 +60602,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/4:11:1](https://torahapp.org/share/book/Rashi%20on%20Micah/r/4:11:1)
 
 
-**הָאוֹמְרִים תֶּחֱנַף.** עַתָּה תִּתְחַיֵּב צִיּוֹן בְּחַטֹּאתֶיהָ וְיִפָּקֵד עָלֶיהָ עֲוֹנָהּ:
+**הָאוֹמְרִים תֶּחֱנָף.** עַתָּה תִּתְחַיֵּב צִיּוֹן בְּחַטֹּאתֶיהָ וְיִפָּקֵד עָלֶיהָ עֲוֹנָהּ:
 
 
 **who say, “Let her be guilty”**—Let Zion be guilty of her sins, and let her iniquity be visited upon her.
@@ -61224,7 +61213,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/6:10:1](https://torahapp.org/share/book/Rashi%20on%20Micah/r/6:10:1)
 
 
-**עוֹד הָאֵשׁ בֵּית רָשָׁע אוֹצְרוֹת רֶשַׁע.** הֵ״א הָאֵשׁ נְקוּדָה פַּתָּח לְפִי שֶׁהִיא תֵּמַהּ, וְכֵן פֵּרוּשׁוֹ עוֹד לְשׁוֹן אֹרֶךְ יָמִים הוּא, הָאֵשׁ כְּמוֹ הֲיֵשׁ (וּבְדִבְרֵי הַיָּמִים א׳ ב׳) מָצִינוּ אִישַׁי אֲבִי דָוִד בִּמְקוֹם יִשַׁי אַף כָּאן אֵשׁ בִּמְקוֹם יֵשׁ וְכֵן (בִּשְׁמוּאֵל ב׳ י״ד:י״ט) ״אִם אֵשׁ לְהֵמִין וּלְהַשְׂמִאיל״ אִם יֵשׁ לְהַאֲמִין וּלְהַשְׂמִאיל, וְיוֹנָתָן תִּרְגֵּם כֵּן ״הַאִית״ שֶׁיַּעֲלֶה בִּלְבַבְכֶם שֶׁיִּתְקַיֵּם בֵּית רָשָׁע לְאֹרֶךְ יָמִים וְאוֹצְרוֹת רֶשַׁע.
+**עוֹד הַאִשׁ בֵּית רָשָׁע אוֹצְרוֹת רֶשַׁע.** הֵ״א הָאֵשׁ נְקוּדָה פַּתָּח לְפִי שֶׁהִיא תֵּמַהּ, וְכֵן פֵּרוּשׁוֹ עוֹד לְשׁוֹן אֹרֶךְ יָמִים הוּא, הָאֵשׁ כְּמוֹ הֲיֵשׁ (וּבְדִבְרֵי הַיָּמִים א׳ ב׳) מָצִינוּ אִישַׁי אֲבִי דָוִד בִּמְקוֹם יִשַׁי אַף כָּאן אֵשׁ בִּמְקוֹם יֵשׁ וְכֵן (בִּשְׁמוּאֵל ב׳ י״ד:י״ט) ״אִם אֵשׁ לְהֵמִין וּלְהַשְׂמִאיל״ אִם יֵשׁ לְהַאֲמִין וּלְהַשְׂמִאיל, וְיוֹנָתָן תִּרְגֵּם כֵּן ״הַאִית״ שֶׁיַּעֲלֶה בִּלְבַבְכֶם שֶׁיִּתְקַיֵּם בֵּית רָשָׁע לְאֹרֶךְ יָמִים וְאוֹצְרוֹת רֶשַׁע.
 
 
 **Does the house of the wicked last long, [or do] the treasures of wickedness?**—The “hey” of הַאִשׁ is vowelized with a “pattach” [not a kamatz] because it denotes a question. And this is its meaning: עוֹד is an expression of longevity. הַאִשׁ is like הֲיֵשׁ, is there. In I Chronicles (2:13) we find: “Ishai the father of David,” instead of “Yishai.” Here, too, is אִשׁ instead of יֵשׁ. And so in II Samuel (14:19): “If anyone can (אִשׁ) turn to the right or to the left.” [This is identical to] “If anyone can (יֵשׁ) turn to the right or to the left.” So did *Jonathan* render it: Is there. Will it enter your mind that the house of the wicked will last long, and the treasures of wickedness?
@@ -61712,7 +61701,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Micah/r/7:17:1](https://torahapp.org/share/book/Rashi%20on%20Micah/r/7:17:1)
 
 
-**כְּזוֹחֲלֵי אָרֶץ.** הֵם נְחָשִׁים הַזּוֹחֲלִים עַל גְּחוֹנָם בַּעֲפַר הָאָרֶץ.
+**כְּזוֹחֲלֵי אֶרֶץ.** הֵם נְחָשִׁים הַזּוֹחֲלִים עַל גְּחוֹנָם בַּעֲפַר הָאָרֶץ.
 
 
 **as those who crawl on the earth**—They are snakes, which crawl on their bellies on the dust of the earth.
@@ -61835,7 +61824,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:2:2](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:2:2)
 
 
-**אֵל קַנָּא וְנוֹקֵם ה׳.** מֵאָז שֶׁנִּפְרַע לְיִשְׂרָאֵל מֵאוֹיְבֵיהֶם וְגַם עֲדַיִן עַתָּה נוֹקֵם הוּא וּבַעַל חֵמָה וְעָתִיד הוּא לִהְיוֹת נוֹקֵם לְצָרָיו שֶׁהֶחֱרִיבוּ אֶת אַרְצוֹ וְהִגְלוּ אֶת עַמּוֹ וְנוֹטֵר הוּא אֶת אֵיבָתוֹ לַבַּבְלִיִּים. וְר״שׁ אוֹמֵר שָׁלוֹשׁ נְקִימוֹת הַלָּלוּ כְּנֶגֶד שָׁלוֹשׁ גְלִיּוֹת שֶׁהִגְלָה סַנְחֵרִיב אֶת יִשְׂרָאֵל, כְּמוֹ שֶׁמָּצִינוּ בְּסֵדֶר עוֹלָם.
+**אֵל קַנּוֹא וְנוֹקֵם ה׳.** מֵאָז שֶׁנִּפְרַע לְיִשְׂרָאֵל מֵאוֹיְבֵיהֶם וְגַם עֲדַיִן עַתָּה נוֹקֵם הוּא וּבַעַל חֵמָה וְעָתִיד הוּא לִהְיוֹת נוֹקֵם לְצָרָיו שֶׁהֶחֱרִיבוּ אֶת אַרְצוֹ וְהִגְלוּ אֶת עַמּוֹ וְנוֹטֵר הוּא אֶת אֵיבָתוֹ לַבַּבְלִיִּים. וְר״שׁ אוֹמֵר שָׁלוֹשׁ נְקִימוֹת הַלָּלוּ כְּנֶגֶד שָׁלוֹשׁ גְלִיּוֹת שֶׁהִגְלָה סַנְחֵרִיב אֶת יִשְׂרָאֵל, כְּמוֹ שֶׁמָּצִינוּ בְּסֵדֶר עוֹלָם.
 
 
 **The Lord is a jealous and vengeful God**—from the time He avenged Israel upon their enemies, and now too, He is still vengeful and full of wrath. **He is destined to wreak vengeance upon His adversaries** who destroyed their land and exiled His people. **and he bears a grudge** Heb. וְנוֹטֵר, lit. watches. He lays up His hatred for His enemies. Rabbi Simon says: These three expressions of vengeance correspond to the three exiles to which Sennacherib exiled Israel, as we find in *Seder Olam* (ch. 23).
@@ -61849,7 +61838,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:3:1](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:3:1)
 
 
-**ה׳ אֶרֶךְ אַפַּיִם וּגְדָל כֹּחַ.** גְּדָל כֹּחַ הוּא וְהַיְכֹלֶת בְּיָדוֹ לְהִנָּקֵם וַאֲשֶׁר לֹא מִהֵר נִקְמָתוֹ לְפִי שֶׁאֶרֶךְ אַפַּיִם הוּא וּמִכָּל מָקוֹם **נַקֵּה לֹא יְנַקֶּה**.
+**ה׳ אֶרֶךְ אַפַּיִם וּגְדָל כֹּחַ.** גְּדָל כֹּחַ הוּא וְהַיְכֹלֶת בְּיָדוֹ לְהִנָּקֵם וַאֲשֶׁר לֹא מִהֵר נִקְמָתוֹ לְפִי שֶׁאֶרֶךְ אַפַּיִם הוּא וּמִכָּל מָקוֹם **נַקֵּה לֹא יְנַקֶּה.**
 
 
 **The Lord is slow to anger and great in power**—He is great in power, and He has the ability to wreak vengeance. The reason He did not hasten His revenge is that He is slow to anger, but, in any case, He will not acquit.
@@ -62143,7 +62132,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:13:1](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/1:13:1)
 
 
-**וְעַתָּה אֶשְׁבֹּר מֹטֵהוּ מֵעָלֶיךָ.** שְׁכִינָה אוֹמֶרֶת כֵּן לַנָּבִיא שֶׁהוּא יִשְׂרְאֵלִי: אֶשְׁבֹּר מֹטֵהוּ שֶׁל אַשּׁוּר מֵעָלֶיךָ וּמֵעַמִּי.
+**וְעַתָּה אֶשְׁבֹּר מֹטֵהוּ מֵעָלָיִךְ.** שְׁכִינָה אוֹמֶרֶת כֵּן לַנָּבִיא שֶׁהוּא יִשְׂרְאֵלִי: אֶשְׁבֹּר מֹטֵהוּ שֶׁל אַשּׁוּר מֵעָלֶיךָ וּמֵעַמִּי.
 
 
 **And now I will break off his yoke from you**—The Shechinah says this to the prophet, who is of Israel: I will break off the yoke of Assyria from you and from My people.
@@ -62254,7 +62243,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:2:2](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:2:2)
 
 
-**צְפֵה דֶרֶךְ.** הַבֵּט אַתָּה אִישׁ יְהוּדָה עַל אֵם הַדְּרָכִים וְתִרְאֶה אֶת הַהוֹלְכִים לָצוּר עָלָיו, וְיִתְחַזְּקוּ מָתְנֶיךָ וְאַמֵּץ כֹּחַ מְאֹד.
+**צַפֵּה דֶרֶךְ.** הַבֵּט אַתָּה אִישׁ יְהוּדָה עַל אֵם הַדְּרָכִים וְתִרְאֶה אֶת הַהוֹלְכִים לָצוּר עָלָיו, וְיִתְחַזְּקוּ מָתְנֶיךָ וְאַמֵּץ כֹּחַ מְאֹד.
 
 
 **Watch the way**—You men of Judah, watch the crossroads and see those going to besiege him [Sennacherib] and strengthen your loins and fortify your power mightily.
@@ -62351,7 +62340,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:5:1](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:5:1)
 
 
-**יִתְהוֹלָלוּ.** יִנְהֲגוּ עַצְמָן בְּשִׁגָּעוֹן.
+**יִתְהוֹלְלוּ.** יִנְהֲגוּ עַצְמָן בְּשִׁגָּעוֹן.
 
 
 **shall dash about madly**—They shall behave madly.
@@ -62481,7 +62470,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:8:4](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/2:8:4)
 
 
-**מְתֹפְפֹת עַל לְבָבְהֶן.** תִּרְגֵּם יוֹנָתָן: מַקִּישׁוֹת יְדֵיהֶן עַל לִבָּן כְּהַקִּישׁ בַּתּוּפִים.
+**מְתֹפְפֹת עַל לִבְבֵהֶן.** תִּרְגֵּם יוֹנָתָן: מַקִּישׁוֹת יְדֵיהֶן עַל לִבָּן כְּהַקִּישׁ בַּתּוּפִים.
 
 
 **beating their breasts** Striking their hand on their heart like the beating of a drum.
@@ -62736,7 +62725,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:1:2](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:1:2)
 
 
-**לֹא יָמִישׁ טֶרֶף.** מִתּוֹכָהּ תָּמִיד.
+**לֹא יָמִישׁ טָרֶף.** מִתּוֹכָהּ תָּמִיד.
 
 
 **the prey departs not**—from its [i.e., the city’s] midst, it will never depart.
@@ -62847,7 +62836,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:5:2](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:5:2)
 
 
-**מַעֲרֵךְ.** גִּלּוּיֵךְ, כְּמוֹ (מיכה א:יא) ״עֶרְיָה בֹשֶׁת״.
+**מַעְרֵךְ.** גִּלּוּיֵךְ, כְּמוֹ (מיכה א:יא) ״עֶרְיָה בֹשֶׁת״.
 
 
 **your nakedness** Heb. מַעֲרֵךְ, your exposure, as in (Micah 1:11) “With your private parts exposed (עֶרְיָה).”
@@ -63000,7 +62989,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:12:1](https://torahapp.org/share/book/Rashi%20on%20Nahum/r/3:12:1)
 
 
-**כָּל מִבְצָרֶיךָ תְּאֵנִים עִם בִּכּוּרִים.** כָּל עָרֵי מִבְצָרֶיךָ יִהְיוּ נוֹחִים לִכָּבֵשׁ וְלָבֹז מַה שֶּׁבְּתוֹכָהּ, כְּאִילָנֵי תְאֵנִים, וּכְשֶׁהֵן עִם בִּכּוּרוֹת מְבֻשֶּׁלֶת שֶׁבָּהֶם, שֶׁכְּשֶׁמְּנִיעִים הָאִילָן נוֹפְלִים הַבִּכּוּרִים לְתוֹךְ פִּי הָאוֹכְלִים.
+**כָּל מִבְצָרַיִךְ תְּאֵנִים עִם בִּכּוּרִים.** כָּל עָרֵי מִבְצָרֶיךָ יִהְיוּ נוֹחִים לִכָּבֵשׁ וְלָבֹז מַה שֶּׁבְּתוֹכָהּ, כְּאִילָנֵי תְאֵנִים, וּכְשֶׁהֵן עִם בִּכּוּרוֹת מְבֻשֶּׁלֶת שֶׁבָּהֶם, שֶׁכְּשֶׁמְּנִיעִים הָאִילָן נוֹפְלִים הַבִּכּוּרִים לְתוֹךְ פִּי הָאוֹכְלִים.
 
 
 **All your fortresses**—It shall be easy to conquer all your fortified cities and to ravage all that is in their midst, like the fig trees when they are with their first ripe fruits; when the tree is shaken, the first ripe fruits fall into the mouth of the eaters.
@@ -63517,7 +63506,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:12:1](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:12:1)
 
 
-אָמַר הַנָּבִיא: וְאַתָּה לָמָּה תַחֲרִישׁ לְכָל זֹאת? **הֲלֹא אַתָּה מִקֶּדֶם אֱלֹהַי קְדוֹשִׁי וְכוּ׳**. וְזֶה שֶׁכָּתוּב ״לֹא נָמוּת״ – אֶחָד מִתִּקּוּנֵי סוֹפְרִים שֶׁבַּמִּקְרָא הוּא, שֶׁכִּנָּה הַכָּתוּב. וְכֵן (מלאכי א:יג) ״וְהִפַּחְתֶּם אוֹתוֹ״, וְכֵן הַרְבֵּה הַמְפֹרָשִׁים בְּסִפְרֵי. וּלְפִי תִּיוּן הַסּוֹפְרִים זֶה, פֵּרוּשׁוֹ: הֲלֹא אַתָּה אֱלֹהַי מִקֶּדֶם קְדוֹשִׁי? אַל תִּתְּנֵנִי לָמוּת בְּיָדוֹ.
+אָמַר הַנָּבִיא: וְאַתָּה לָמָּה תַחֲרִישׁ לְכָל זֹאת? **הֲלֹא אַתָּה מִקֶּדֶם אֱלֹהַי קְדוֹשִׁי וְכוּ׳.** וְזֶה שֶׁכָּתוּב ״לֹא נָמוּת״ – אֶחָד מִתִּקּוּנֵי סוֹפְרִים שֶׁבַּמִּקְרָא הוּא, שֶׁכִּנָּה הַכָּתוּב. וְכֵן (מלאכי א:יג) ״וְהִפַּחְתֶּם אוֹתוֹ״, וְכֵן הַרְבֵּה הַמְפֹרָשִׁים בְּסִפְרֵי. וּלְפִי תִּיוּן הַסּוֹפְרִים זֶה, פֵּרוּשׁוֹ: הֲלֹא אַתָּה אֱלֹהַי מִקֶּדֶם קְדוֹשִׁי? אַל תִּתְּנֵנִי לָמוּת בְּיָדוֹ.
 
 
 **Are You not from everlasting, O Lord, my God, my Holy One?** Who shall not die. Now, the reason it is written לֹא נָמוּת we shall not die, is that it is one of the emendations of the scribes in Scripture, by which Scripture euphemizes. Likewise, (Mal. 1:13) “And you sadden it.” And so are many of them [these euphemisms] explained in *Sifre* (Num. 10:35). According to the emendation of the scribes, this is its explanation: Are you not my God from everlasting, my Holy One? Do not deliver us into their hands to die.
@@ -63528,7 +63517,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:12:2](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:12:2)
 
 
-**ה׳ לְמִשְׁפָּט שַׂמְתּוֹ.** יָדַעְתִּי כִּי לֹא הֶעֱמַדְתּוֹ לָזֶה אֶלָּא לִשְׁפּוֹט אֶת הַמּוֹרְדִים בְּךָ, וּמִכָּל מָקוֹם כָּל זֶה לָמָּה יִתְקַיֵּם? הֲלֹא...
+**ה׳ לְמִשְׁפָּט שַׂמְתּוֹ.** יָדַעְתִּי כִּי לֹא הֶעֱמַדְתּוֹ לָזֶה אֶלָּא לִשְׁפּוֹט אֶת הַמּוֹרְדִים בְּךָ, וּמִכָּל מָקוֹם כָּל זֶה לָמָּה יִתְקַיֵּם? הֲלֹא…
 
 
 **O Lord, You have ordained them for judgment** I know that You have set this one [Nebuchadnezzar] up only to judge those who rebel against You. In any case, why should all this come about? Is it not so that...
@@ -63592,7 +63581,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:15:1](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/1:15:1)
 
 
-**כֻּלֹּה בְּחַכָּה הֶעֱלָה.** כָּל הָאָדָם זֶה נְבוּכַדְנֶצַּר הֶעֱלָה בְּחַכָּה שֶׁלּוֹ.
+**כֻּלֹּה בְּחַכָּה הֵעֲלָה.** כָּל הָאָדָם זֶה נְבוּכַדְנֶצַּר הֶעֱלָה בְּחַכָּה שֶׁלּוֹ.
 
 
 **He takes all of them up with the fishhook** This wicked man takes up all people with his fishhook.
@@ -63681,7 +63670,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:1:2](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:1:2)
 
 
-**וּמַה אָשִׁיב.** אֶל הַבָּאִים לְהִתְוַכֵּחַ לְפָנַי.
+**וּמָה אָשִׁיב.** אֶל הַבָּאִים לְהִתְוַכֵּחַ לְפָנַי.
 
 
 **and what I will reply** to those who come to contend with me.
@@ -63706,7 +63695,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:2:1](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:2:1)
 
 
-**וַיַּעֲנֵנִי ה׳ וַיֹּאמֶר כְּתוֹב לְךָ חָזוֹן.** הַנִּגְלֶה לְךָ, וּבָאֲרֵהוּ עַל הַלּוּחוֹת הֵיטֵב, אֲשֶׁר יָרוּץ הַקּוֹרֵא בּוֹ לִקְרוֹתוֹ מַהֵר שֶׁלֹּא יִכָּשֵׁל, וְזֶהוּ הַחָזוֹן אֲשֶׁר תִּכְתֹּב.
+**וַיַּעֲנֵנִי ה׳ וַיֹּאמֶר כְּתֹב לְךָ חָזוֹן.** הַנִּגְלֶה לְךָ, וּבָאֲרֵהוּ עַל הַלּוּחוֹת הֵיטֵב, אֲשֶׁר יָרוּץ הַקּוֹרֵא בּוֹ לִקְרוֹתוֹ מַהֵר שֶׁלֹּא יִכָּשֵׁל, וְזֶהוּ הַחָזוֹן אֲשֶׁר תִּכְתֹּב.
 
 
 **And the Lord answered me and said: Write** for yourself the vision that will be revealed to you, and explain it well on the tablets so that one may read it swiftly. And this is the vision that you shall write.
@@ -63991,7 +63980,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:9:1](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/2:9:1)
 
 
-**הוֹי בֹּצֵעַ בֶּצַע רָע לְבֵיתוֹ.** אוֹנֵס מָמוֹן שֶׁהוּא רַע לוֹ **וּלְבֵיתוֹ** לִבְנוֹת לוֹ בַּיִת.
+**הוֹי בֹּצֵעַ בֶּצַע רָע לְבֵיתוֹ.** אוֹנֵס מָמוֹן שֶׁהוּא רַע לוֹ וּלְבֵיתוֹ לִבְנוֹת לוֹ בַּיִת.
 
 
 **Woe to him who gains evil gains** Who robs money which is harmful to him. **for his house** To build a house for himself
@@ -64800,7 +64789,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:14:2](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:14:2)
 
 
-**רֹאשׁ פְּרָזָיו.** רָאשֵׁי עָרָיו וְטִירוֹתָיו, כְּמוֹ ״פְּרָזוֹת תֵּשֵׁב יְרוּשָׁלַיִם״ (זכריה ב:ח), ״עָרֵי הַפְּרָזִי״ (דברים ג:ה).
+**רֹאשׁ פְּרָזָו.** רָאשֵׁי עָרָיו וְטִירוֹתָיו, כְּמוֹ ״פְּרָזוֹת תֵּשֵׁב יְרוּשָׁלַיִם״ (זכריה ב:ח), ״עָרֵי הַפְּרָזִי״ (דברים ג:ה).
 
 
 **the heads of his villages** The heads of his towns and his castles, as in (Deut. 3:5) “The open towns” and (Zech. 2:8) “Jerusalem shall be inhabited without walls.”
@@ -64861,7 +64850,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:16:2](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:16:2)
 
 
-**לְקוֹל צָלֲלוּ שְׂפָתַי.** לְקוֹל הַשְּׁמוּעָה אֲחָזַנִי רַעַד, עַד שֶׁשְּׂפָתַי נוֹקְשׁוֹת זוֹ לָזוֹ וְקוֹלוֹ נִשְׁמָע.
+**לְקוֹל צָלְלוּ שְׂפָתַי.** לְקוֹל הַשְּׁמוּעָה אֲחָזַנִי רַעַד, עַד שֶׁשְּׂפָתַי נוֹקְשׁוֹת זוֹ לָזוֹ וְקוֹלוֹ נִשְׁמָע.
 
 
 **my lips quivered at the sound** At the sound of the report, trembling took hold of me until my lips knocked one against the other and their sound was heard.
@@ -64872,7 +64861,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:16:3](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:16:3)
 
 
-**צָלֲלוּ.** לְשׁוֹן ״מְצִילּוֹת הַסּוּס״ (זכריה יד:כ), טינטי״ר בְּלַעַ״ז.
+**צָלְלוּ.** לְשׁוֹן ״מְצִילּוֹת הַסּוּס״ (זכריה יד:כ), טינטי״ר בְּלַעַ״ז.
 
 
 **quivered** An expression of (Zech. 14:20) “The bells of the horses.” *Tentir* in O.F., to tinkle.
@@ -64969,7 +64958,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:19:1](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:19:1)
 
 
-**לַמְנַצֵּחַ בִּנְגִינוֹתַי.** לְבֶן לֵוִי הַמְּנַצֵּחַ בַּשִּׁיר בְּבֵית הַמִּקְדָּשׁ, אַנְעִים לוֹ בִּנְגִינוֹתַי, וְהַלֵּוִי יִתֵּן קוֹל כְּנֶגְדּוֹ בִּכְלֵי הַשִּׁיר.
+**לַמְנַצֵּחַ בִּנְגִינוֹתָי.** לְבֶן לֵוִי הַמְּנַצֵּחַ בַּשִּׁיר בְּבֵית הַמִּקְדָּשׁ, אַנְעִים לוֹ בִּנְגִינוֹתַי, וְהַלֵּוִי יִתֵּן קוֹל כְּנֶגְדּוֹ בִּכְלֵי הַשִּׁיר.
 
 
 **To the conductor [to play] with my melodies** To the Levite who conducts the music in the Temple. I will compose for him [the Levites’ conductor] with my melodies, and the Levite[s] will accompany him with musical instruments.
@@ -64991,7 +64980,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:19:3](https://torahapp.org/share/book/Rashi%20on%20Habakkuk/r/3:19:3)
 
 
-**בִּנְגִינוֹתַי.** הוּא לְשׁוֹן נְעִימוֹת קוֹל לְהָרִים וּלְהַשְׁפִּיל, אורגנידור״ש בְּלַעַ״ז.
+**בִּנְגִינוֹתָי.** הוּא לְשׁוֹן נְעִימוֹת קוֹל לְהָרִים וּלְהַשְׁפִּיל, אורגנידור״ש בְּלַעַ״ז.
 
 
 **with my melodies** This is an expression of a vocal melody to raise and lower, *orgenedors* in O.F.
@@ -65209,7 +65198,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/1:11:5](https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/1:11:5)
 
 
-**כִּי נִדְמָה כָּל עַם כְּנָעַן.** תִּרְגֵּם יוֹנָתָן: ״אֲרֵי אֲתַר כָּל עַמָּא דְּדָמֵי עוֹבָדֵיהוֹן לְעוֹבְדֵי עַמָּא דְאַרְעָא דִכְנָעַן״.
+**כִּי נִדְמָה כָּל עַם כְּנַעַן.** תִּרְגֵּם יוֹנָתָן: ״אֲרֵי אֲתַר כָּל עַמָּא דְּדָמֵי עוֹבָדֵיהוֹן לְעוֹבְדֵי עַמָּא דְאַרְעָא דִכְנָעַן״.
 
 
 **for the entire people of Canaan is cut off** *Jonathan* renders: For the entire nation, whose deeds resemble the deeds of the people of the land of Canaan, has been broken.
@@ -65234,7 +65223,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/1:12:1](https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/1:12:1)
 
 
-**אֲחַפֵּשׂ אֶת יְרוּשָׁלַיִם בַּנֵּרוֹת.** אֲדַקְדֵּק בַּעֲוֹנוֹתֵיהֶם.
+**אֲחַפֵּשׂ אֶת יְרוּשָׁלַ͏ִם בַּנֵּרוֹת.** אֲדַקְדֵּק בַּעֲוֹנוֹתֵיהֶם.
 
 
 **I will search Jerusalem with candles** I will judge their iniquities strictly.
@@ -65470,7 +65459,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/2:6:1](https://torahapp.org/share/book/Rashi%20on%20Zephaniah/r/2:6:1)
 
 
-**נְוֹת כְּרֹת רוֹעִים.** נְוֵה עֲרַאי שֶׁיִּכְרוּ בָּהּ הָרוֹעִים לֶחֶם בַּבֹּקֶר. כְּרֹת לְשׁוֹן ״וַיִּכְרֶה לָהֶם כֵּרָה גְדוֹלָה״ (מלכים ב ו:כג).
+**נְוֺת כְּרֹת רוֹעִים.** נְוֵה עֲרַאי שֶׁיִּכְרוּ בָּהּ הָרוֹעִים לֶחֶם בַּבֹּקֶר. כְּרֹת לְשׁוֹן ״וַיִּכְרֶה לָהֶם כֵּרָה גְדוֹלָה״ (מלכים ב ו:כג).
 
 
 **breakfast nooks for shepherds** a temporary dwelling where the shepherds eat bread in the morning. כְּרֹת is an expression related to (II Kings 6:23) “He prepared for them a lavish feast.”
@@ -66878,7 +66867,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/1:13:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/1:13:1)
 
 
-**וַיַּעַן ה׳, אֶת הַמַּלְאָךְ הַדּוֹבֵר בִּי דְּבָרִים טוֹבִים.** לֹא שֶׁשָּׁמַע הַנָּבִיא מַה עָנָה, אַךְ מִמַּה שֶּׁאָמַר הַמַּלְאָךְ לוֹ ״קְרָא לֵאמֹר קִנֵּאתִי וְגוֹ׳״, אֲנִי יוֹדֵעַ שֶׁדְּבָרִים טוֹבִים עָנָהוּ:
+**וַיַּעַן ה׳ אֶת הַמַּלְאָךְ הַדּוֹבֵר בִּי דְּבָרִים טוֹבִים.** לֹא שֶׁשָּׁמַע הַנָּבִיא מַה עָנָה, אַךְ מִמַּה שֶּׁאָמַר הַמַּלְאָךְ לוֹ ״קְרָא לֵאמֹר קִנֵּאתִי וְגוֹ׳״, אֲנִי יוֹדֵעַ שֶׁדְּבָרִים טוֹבִים עָנָהוּ:
 
 
 **And the Lord answered the angel who was speaking to me, good words** Not that the prophet heard what He answered [the angel], but from what the angel said to him, “Proclaim, saying, ‘I am jealous etc.,’” I know that He answered him good words.
@@ -67424,7 +67413,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/3:9:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/3:9:2)
 
 
-**עַל אֶבֶן אַחַת שִׁבְעָה עֵינָיִם.** סוֹפוֹ לְהַרְחִיב עַל אֶחָד **שִׁבְעָה**, וְכֵן תִּרְגֵּם יוֹנָתָן ״עַל אַבְנָא חֲדָא שִׁבְעָה עֵינִין חַזְיָן לָהּ״, וּלְשׁוֹן **עֵינַיִם** לְשׁוֹן מַרְאוֹת. וְלִי נִרְאֶה: **שִׁבְעָה עֵינַיִם** עַל שֵׁם עֵינֵי הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁבְּעֵינָיו וּבְלִבּוֹ לְהוֹסִיף עָלָיו **עַל** אֶחָד **שִׁבְעָה**, לְפִי שֶׁדֻּגְמָתוֹ בִּנְבוּאָה זוֹ ״וְרָאוּ אֶת הָאֶבֶן הַבְּדִיל בְּיַד זְרֻבָּבֶל שִׁבְעָה אֵלֶּה עֵינֵי ה׳ הֵמָּה מְשׁוֹטְטִים וְגוֹ׳״ (זכריה ד:י). אֶלָּא לִמֵּד, שֶׁנָּתַן עֵינָיו לְהַרְבּוֹת כְּבוֹד הַבַּיִת בְּבִנְיָנוֹ:
+**עַל אֶבֶן אַחַת שִׁבְעָה עֵינָיִם.** סוֹפוֹ לְהַרְחִיב עַל אֶחָד **שִׁבְעָה**, וְכֵן תִּרְגֵּם יוֹנָתָן ״עַל אַבְנָא חֲדָא שִׁבְעָה עֵינִין חַזְיָן לָהּ״, וּלְשׁוֹן **עֵינָיִם** לְשׁוֹן מַרְאוֹת. וְלִי נִרְאֶה: **שִׁבְעָה עֵינַיִם** עַל שֵׁם עֵינֵי הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁבְּעֵינָיו וּבְלִבּוֹ לְהוֹסִיף עָלָיו **עַל** אֶחָד **שִׁבְעָה**, לְפִי שֶׁדֻּגְמָתוֹ בִּנְבוּאָה זוֹ ״וְרָאוּ אֶת הָאֶבֶן הַבְּדִיל בְּיַד זְרֻבָּבֶל שִׁבְעָה אֵלֶּה עֵינֵי ה׳ הֵמָּה מְשׁוֹטְטִים וְגוֹ׳״ (זכריה ד:י). אֶלָּא לִמֵּד, שֶׁנָּתַן עֵינָיו לְהַרְבּוֹת כְּבוֹד הַבַּיִת בְּבִנְיָנוֹ:
 
 
 **Seven eyes are directed to one stone** It will eventually be widened seven times as much. And so did *Jonathan* render: On one stone, seven eyes see it. The expression of עֵינַיִם is an expression of appearances. It appears to me that the seven eyes are because of the eyes of the Holy One, blessed be He in Whose eyes and heart it is [planned] to add seven times as much because of the prophecy similar to this one (4:10): “And they shall see the plummet in the hand of Zerubbabel these seven times; the eyes of the Lord they are roving to and fro throughout the land.” This is but to say that He directed His eyes to increase the glory of the Temple in its building.
@@ -67435,7 +67424,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/3:9:3](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/3:9:3)
 
 
-**הִנְנִי מְפַתֵּחַ פְּתוּחָה.** מַתִּיר קִשּׁוּרֶיהָ, מֵפִיר עֲצַת הָאוֹיְבִים אֲשֶׁר כָּתְבוּ שִׂטְנָה לְבַטֵּל הַמְּלָאכָה (עזרא ד:ו):
+**הִנְנִי מְפַתֵּחַ פִּתֻּחָהּ.** מַתִּיר קִשּׁוּרֶיהָ, מֵפִיר עֲצַת הָאוֹיְבִים אֲשֶׁר כָּתְבוּ שִׂטְנָה לְבַטֵּל הַמְּלָאכָה (עזרא ד:ו):
 
 
 **Behold! I untie its knots** I untie its knots I thwart the plot of the enemies who wrote an accusation to stop the work.
@@ -67785,7 +67774,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/5:3:3](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/5:3:3)
 
 
-**כִּי כָל הַגַּנָּב.** עַד עַכְשָׁיו:
+**כִּי כָל הַגֹּנֵב.** עַד עַכְשָׁיו:
 
 
 **for whoever stole** until now.
@@ -68210,7 +68199,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/6:13:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/6:13:2)
 
 
-**וַיֵּשֶׁב.** כֹּהֵן גָּדוֹל עַל כִּסֵּא הַכְּהֻנָּה:
+**וְיָשַׁב.** כֹּהֵן גָּדוֹל עַל כִּסֵּא הַכְּהֻנָּה:
 
 
 **And he shall sit** The High Priest [shall sit] on the throne of the priesthood.
@@ -68500,7 +68489,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/8:9:3](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/8:9:3)
 
 
-**אֶת הַדְּבָרִים הָאֵלֶּה.** שֶׁל נִחוּמִים מִפִּי הַנְּבִיאִים אֲשֶׁר נִבְּאוּ לָהֶם אָז **בְּיוֹם יֻסַּד בֵּית ה׳** בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ (חגי א:טו) אֶת הַדְּבָרִים לְהַתְחִיל בַּמְּלָאכָה. כִּי נִבְחֲנוּ אוֹתָם הַנְּבִיאִים בְּעֵינֵיהֶם בְּדִבְרֵיהֶם, שֶׁהֵם נְבִיאֵי אֱמֶת, וּלְפִיכָךְ כְּדַאי הֵם לִסְמֹךְ עֲלֵיהֶם אַף בְּדִבְרֵי נִחוּמִים שֶׁל עַכְשָׁיו. וּבַמֶּה נִבְחֲנוּהָ? **כִּי לִפְנֵי הַיָּמִים הָהֵם שְׂכַר הָאָדָם וְגוֹמֵר.** וְהֵם נִבְּאוּ לָכֶם שֶׁמִּשֶּׁתַּתְחִילוּ בַּמְּלָאכָה תָּבֹא בְּרָכָה בְּמַעֲשֵׂה יְדֵיכֶם, וְנִתְקַיְּמוּ דִּבְרֵיהֶם, שֶׁהֲרֵי **עַתָּה לֹא כַיָּמִים הָרִאשֹׁנִים**:
+**אֵת הַדְּבָרִים הָאֵלֶּה.** שֶׁל נִחוּמִים מִפִּי הַנְּבִיאִים אֲשֶׁר נִבְּאוּ לָהֶם אָז **בְּיוֹם יֻסַּד בֵּית ה׳** בִּשְׁנַת שְׁתַּיִם לְדָרְיָוֶשׁ (חגי א:טו) אֶת הַדְּבָרִים לְהַתְחִיל בַּמְּלָאכָה. כִּי נִבְחֲנוּ אוֹתָם הַנְּבִיאִים בְּעֵינֵיהֶם בְּדִבְרֵיהֶם, שֶׁהֵם נְבִיאֵי אֱמֶת, וּלְפִיכָךְ כְּדַאי הֵם לִסְמֹךְ עֲלֵיהֶם אַף בְּדִבְרֵי נִחוּמִים שֶׁל עַכְשָׁיו. וּבַמֶּה נִבְחֲנוּהָ? **כִּי לִפְנֵי הַיָּמִים הָהֵם שְׂכַר הָאָדָם וְגוֹמֵר.** וְהֵם נִבְּאוּ לָכֶם שֶׁמִּשֶּׁתַּתְחִילוּ בַּמְּלָאכָה תָּבֹא בְּרָכָה בְּמַעֲשֵׂה יְדֵיכֶם, וְנִתְקַיְּמוּ דִּבְרֵיהֶם, שֶׁהֲרֵי **עַתָּה לֹא כַיָּמִים הָרִאשֹׁנִים**:
 
 
 **these words** of consolations from the mouths of the prophets who prophesied for [the people] - on the day the foundation of the house of the Lord was laid, in the second year of Darius - to begin the work. Those prophets were proven with their words to be true prophets in your eyes; therefore, it is also worthy to rely on them for the words of consolation concerning the present time. And in what way were they proven? **For before those days, there was no hire for man, etc.** They prophesied for you that when you would begin the work, a blessing would come into the work of your hands; and their words were fulfilled, for now it is not like the early days.
@@ -68692,7 +68681,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:3:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:3:2)
 
 
-**וַתִּצְבֹּר כֶּסֶף כֶּעָפָר.** וּמִתְהַלֶּלֶת בְּעָשְׁרָהּ׃
+**וַתִּצְבׇּר כֶּסֶף כֶּעָפָר.** וּמִתְהַלֶּלֶת בְּעָשְׁרָהּ׃
 
 
 **and she gathered silver like dust** and boasts of her wealth.
@@ -69071,7 +69060,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:13:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:13:2)
 
 
-**קֶשֶׁת מִלֵּאתִי אֶפְרָיִם.** מִקְרָא קָצָר הוּא, כְּמוֹ קֶשֶׁת מִלֵּאתִי יַד אֶפְרָיִם, כְּמוֹ ״וְיֵהוּא מִלֵּא יָדוֹ בַקֶּשֶׁת״ (מלכים ב ט:כד). אֶפְרָיִם יִהְיֶה לִי כְּאַשְׁפָּה מְלֵאָה חִצִּים:
+**קֶשֶׁת מִלֵּאתִי אֶפְרַיִם.** מִקְרָא קָצָר הוּא, כְּמוֹ קֶשֶׁת מִלֵּאתִי יַד אֶפְרָיִם, כְּמוֹ ״וְיֵהוּא מִלֵּא יָדוֹ בַקֶּשֶׁת״ (מלכים ב ט:כד). אֶפְרָיִם יִהְיֶה לִי כְּאַשְׁפָּה מְלֵאָה חִצִּים:
 
 
 **a bow; I filled [the hand of] Ephraim** This is an elliptical verse: Like a bow, I filled the hand of Ephraim; as (II Kings 9:24), “And Jehu put all his strength into his bow.” Ephraim shall be as a quiver full of arrows to Me.
@@ -69143,7 +69132,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:15:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/9:15:2)
 
 
-**וְכָבְשׁוּ.** תַּחְתֶּיהָ **אַבְנֵי קָלַע**, הֵם הַיְּוָנִים שֶׁהֵם מְלֻמְּדֵי קֶשֶׁת וְלִקְלֹעַ בָּאֶבֶן:
+**וְכָבְשׁוּ.** תַּחְתֶּיהָ **אַבְנֵי קֶלַע**, הֵם הַיְּוָנִים שֶׁהֵם מְלֻמְּדֵי קֶשֶׁת וְלִקְלֹעַ בָּאֶבֶן:
 
 
 **and they shall tread** under them **sling-stones** They are the Greeks, who are trained to use the bow and to sling stones.
@@ -69531,7 +69520,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/10:10:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/10:10:1)
 
 
-**וְלַבְנוֹן.** זֶה בֵּית הַמִּקְדָּשׁ (יומא לט:):
+**וּלְבָנוֹן.** זֶה בֵּית הַמִּקְדָּשׁ (יומא לט:):
 
 
 **and the Lebanon** This is the Temple.
@@ -69739,7 +69728,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:5:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:5:2)
 
 
-**וָאֶעְשִׁיר.** וַהֲרֵי אֲנִי עָשִׁיר:
+**וַאעְשִׁר.** וַהֲרֵי אֲנִי עָשִׁיר:
 
 
 **for I have become wealthy** And behold! I am wealthy.
@@ -69958,7 +69947,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:13:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:13:1)
 
 
-**וַיֹּאמֶר ה׳ אֵלַי הַשְׁלִיכֵהוּ אֶל הַיּוֹצֵר.** כְּמוֹ אֶל הָאוֹצָר, שׁוֹמֵר הָאוֹצָר. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַנָּבִיא: כְּתֹב וְהַנַּח אֶת אֵלּוּ, הֵם וְצִדְקָתָם, לִהְיוֹת שָׁמוּר לְסוֹף שִׁבְעִים שָׁנָה שֶׁל גָּלוּת בָּבֶל, וְיִבָּנֶה בֵּית הַמִּקְדָּשׁ עַל יְדֵיהֶם. וּמַהוּ הָאוֹצָר? **אֲדַר הַיְקָר** בֵּית מִקְדָּשִׁי, אֲדַר תִּפְאַרְתִּי:
+**וַיֹּאמֶר ה׳ אֵלַי הַשְׁלִיכֵהוּ אֶל הַיּוֹצֵר.** כְּמוֹ אֶל הָאוֹצָר, שׁוֹמֵר הָאוֹצָר. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא לַנָּבִיא: כְּתֹב וְהַנַּח אֶת אֵלּוּ, הֵם וְצִדְקָתָם, לִהְיוֹת שָׁמוּר לְסוֹף שִׁבְעִים שָׁנָה שֶׁל גָּלוּת בָּבֶל, וְיִבָּנֶה בֵּית הַמִּקְדָּשׁ עַל יְדֵיהֶם. וּמַהוּ הָאוֹצָר? **אֶדֶר הַיְקָר** בֵּית מִקְדָּשִׁי, אֲדַר תִּפְאַרְתִּי:
 
 
 **And the Lord said to me: Cast it to the keeper of the treasury** like הָאוֹצֵר, the keeper of the treasury. Said the Holy One, blessed be He, to the prophet: Write, and leave over these and their righteousness to be preserved for the end of the seventy years of the Babylonian exile. The Temple shall be built by them. Now what is the treasury? [Cf. below] **the stronghold of glory** My Temple, the stronghold of My glory.
@@ -70113,7 +70102,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:17:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/11:17:2)
 
 
-**רוֹעֵי הָאֱלִיל.** רוֹעֵי שֶׁל אַיִן, אֱלִיל לְשׁוֹן אַל, אֵינוֹ רוֹעֶה. וְכֵן רֹפְאֵי אֱלִיל (איוב יג:ד). **רוֹעֵי הָאֱלִיל** יוֹ״ד יְתֵרָה בִּמְקוֹם הֵ״א, כְּמוֹ **וְעֹזְבֵי הַצֹּאן** (כאן), ״שֹׁכְנִי סְנֶה״ (דְּבָרִים לג:טז), ״שֹׁכְנִי לְבָדָד״ (מִיכָה ז:יד):
+**רֹעִי הָאֱלִיל.** רוֹעֵי שֶׁל אַיִן, אֱלִיל לְשׁוֹן אַל, אֵינוֹ רוֹעֶה. וְכֵן רֹפְאֵי אֱלִיל (איוב יג:ד). **רֹעִי הָאֱלִיל** יוֹ״ד יְתֵרָה בִּמְקוֹם הֵ״א, כְּמוֹ **עֹזְבִי הַצֹּאן** (כאן), ״שֹׁכְנִי סְנֶה״ (דְּבָרִים לג:טז), ״שֹׁכְנִי לְבָדָד״ (מִיכָה ז:יד):
 
 
 **worthless shepherd** a shepherd of nought. אֶלִיל, is an expression of אַל, naught; he is not a shepherd. [There is also] (in Job 13:4) “worthless physicians.” רֹעִי The “yud” is superfluous; it is instead of a “he,” as “who abandons the flock”; (Deut. 33:16) who dwells (שׁכְנִי) in the bramble”; and (Micha 7:14) “who dwells alone.”
@@ -70241,7 +70230,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/12:5:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/12:5:2)
 
 
-**אַמְצָה לִי יוֹשֵׁב יְרוּשָׁלִַם וְגוֹ׳.** יוֹשְׁבֵי יְרוּשָׁלַיִם שֶׁיּוֹדְעִים שֶׁעַל כָּרְחֵנוּ אָנוּ בָּאִים עֲלֵיהֶם, אִמְּצוּ לְעֶזְרָתִי בִּתְפִלָּתָן בַּה׳ אֱלֹהֵיהֶם:
+**אַמְצָה לִי יֹשְׁבֵי יְרוּשָׁלִַם וְגוֹ׳.** יוֹשְׁבֵי יְרוּשָׁלַיִם שֶׁיּוֹדְעִים שֶׁעַל כָּרְחֵנוּ אָנוּ בָּאִים עֲלֵיהֶם, אִמְּצוּ לְעֶזְרָתִי בִּתְפִלָּתָן בַּה׳ אֱלֹהֵיהֶם:
 
 
 **The inhabitants of Jerusalem were my strength, etc.** The inhabitants of Jerusalem, who know that we came upon them against our will, strengthened my help with their prayer by the Lord, their God.
@@ -70291,7 +70280,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/12:7:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/12:7:1)
 
 
-**וְהוֹשִׁיעַ ה׳ אֶת אָהֳלֵי יְהוּדָה בָּרִאשׁוֹנָה.** בְּטֶרֶם יָבוֹאוּ בְּנֵי יְרוּשָׁלַיִם לָצֵאת מִן הָעִיר, תִּהְיֶה לָהֶם תְּשׁוּעָה לָשׁוּב אֶל אָהֳלֵיהֶם וְאֶל בֵּיתָם. וְאַחַר כָּךְ תָּבֹא תְּשׁוּעָה לִבְנֵי הָעִיר, הִיא הַתְּשׁוּעָה שֶׁנֶּאֱמַר בָּהּ ״וְיָצָא ה׳ וְנִלְחַם״ (זכריה יד:ג):
+**וְהוֹשִׁעַ ה׳ אֶת אָהֳלֵי יְהוּדָה בָּרִאשׁוֹנָה.** בְּטֶרֶם יָבוֹאוּ בְּנֵי יְרוּשָׁלַיִם לָצֵאת מִן הָעִיר, תִּהְיֶה לָהֶם תְּשׁוּעָה לָשׁוּב אֶל אָהֳלֵיהֶם וְאֶל בֵּיתָם. וְאַחַר כָּךְ תָּבֹא תְּשׁוּעָה לִבְנֵי הָעִיר, הִיא הַתְּשׁוּעָה שֶׁנֶּאֱמַר בָּהּ ״וְיָצָא ה׳ וְנִלְחַם״ (זכריה יד:ג):
 
 
 **And the Lord shall first save the tents of Judah** Before the inhabitants of Jerusalem come out of the city, they shall have a salvation - to return to their tents and to their homes - and afterwards the salvation shall come to the inhabitants of the city. That is the salvation concerning which it is stated (14:3): “And the Lord shall go forth and wage war.”
@@ -70516,7 +70505,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/13:1:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/13:1:1)
 
 
-**לְחַטָּאת וּלְנִדָּה.** לְאַדְיוּתָא, וְכֵן תִּרְגֵּם יוֹנָתָן: ״אֶשְׁבּוֹק לְחוֹבֵיהוֹן כְּמָא דְמִדְכָּן בְּמֵי אַדְיוּתָא וּבְקִטְם תּוֹרְתָא דְחַטָּאתָא״ – בְּאֵפֶר חַטָּאת:
+**לְחַטַּאת וּלְנִדָּה.** לְאַדְיוּתָא, וְכֵן תִּרְגֵּם יוֹנָתָן: ״אֶשְׁבּוֹק לְחוֹבֵיהוֹן כְּמָא דְמִדְכָּן בְּמֵי אַדְיוּתָא וּבְקִטְם תּוֹרְתָא דְחַטָּאתָא״ – בְּאֵפֶר חַטָּאת:
 
 
 **for purification and for sprinkling** and for sprinkling. So did Jonathan paraphrase: I will forgive their sins as they become purified with sprinkling water and with the ashes of the cow of purification; i.e., with the ashes of purification.
@@ -70652,7 +70641,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/13:7:5](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/13:7:5)
 
 
-**וַהֲשִׁיבוֹתִי יָדִי.** וְאֶשְׁנֶה מַכּוֹתַי שֵׁנִית:
+**וַהֲשִׁבֹתִי יָדִי.** וְאֶשְׁנֶה מַכּוֹתַי שֵׁנִית:
 
 
 **and I will return My hand** And I will repeat My blows a second time.
@@ -70808,7 +70797,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:5:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:5:1)
 
 
-**וְנִסְתַּם גֵּיא הָרַי.** יוֹנָתָן תִּרְגֵּם: ״וְיִסְתַּתֵּם גֵּיא הָרַי״. לְפִי שֶׁ״יְרוּשָׁלַיִם הָרִים סָבִיב לָהּ״ (תהלים קכה:ב), וְיֵשׁ גַּיְא בֵּין הַר שֶׁבַּצָּפוֹן וּבֵין הַר הַזֵּיתִים, וְכֵן בַּדָּרוֹם. וּכְשֶׁיִּמָּשֵׁךְ חֲצִי הַר הַזֵּיתִים אֵצֶל הַר שֶׁבִּצְפוֹנוֹ, יִסָּתֵם הַגַּיְא שֶׁבֵּינֵיהֶם, וְכֵן בַּדָּרוֹם:
+**וְנַסְתֶּם גֵּיא הָרַי.** יוֹנָתָן תִּרְגֵּם: ״וְיִסְתַּתֵּם גֵּיא הָרַי״. לְפִי שֶׁ״יְרוּשָׁלַיִם הָרִים סָבִיב לָהּ״ (תהלים קכה:ב), וְיֵשׁ גַּיְא בֵּין הַר שֶׁבַּצָּפוֹן וּבֵין הַר הַזֵּיתִים, וְכֵן בַּדָּרוֹם. וּכְשֶׁיִּמָּשֵׁךְ חֲצִי הַר הַזֵּיתִים אֵצֶל הַר שֶׁבִּצְפוֹנוֹ, יִסָּתֵם הַגַּיְא שֶׁבֵּינֵיהֶם, וְכֵן בַּדָּרוֹם:
 
 
 **And you shall flee to the valley of the mountains** Jonathan renders. And the valley of the mountains shall be stopped up. Since Jerusalem is surrounded by mountains, and there is a valley between the mountains in the north and the Mount of Olives, and [this is also] so in the south, when half of the Mount of Olives draws toward the mountain in the north, the valley between them will be stopped up. [This will also be] so in the south.
@@ -70852,7 +70841,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:5:5](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:5:5)
 
 
-**כַּאֲשֶׁר נָסְתַּם מִפְּנֵי הָרַעַשׁ.** (יְשַׁעְיָהוּ ו:ד) ״וַיָּנֻעוּ אַמּוֹת הַסִּפִּים״ בְּיוֹם שֶׁנִּתְנַגַּע עֻזִּיָּהוּ:
+**כַּאֲשֶׁר נַסְתֶּם מִפְּנֵי הָרַעַשׁ.** (יְשַׁעְיָהוּ ו:ד) ״וַיָּנֻעוּ אַמּוֹת הַסִּפִּים״ בְּיוֹם שֶׁנִּתְנַגַּע עֻזִּיָּהוּ:
 
 
 **as you fled because of the earthquake** [Isa. 6:4] “And the doorposts quaked” on the day that Uzziah was stricken with zaraath.
@@ -70960,7 +70949,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:8:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:8:2)
 
 
-**יֵצְאוּ מַיִם חַיִּים מִירוּשָׁלַיִם.** וְיֵלְכוּ לַמִּזְרָח דֶּרֶךְ אוֹתָהּ בְּקִיעָה עַד **הַיָּם הַקַּדְמוֹנִי** שֶׁהוּא לְמִזְרָחוֹ שֶׁל עוֹלָם קֵדְמָה. וְחֶצְיוֹ יִפְנֶה לַמַּעֲרָב אֶל יָם הַמַּעֲרָבִי. הוּא הַמַּעְיָן שֶׁנִּבָּא יוֹאֵל (יואל ד:יח) ״וּמַעְיָן מִבֵּית ה׳ יֵצֵא״, הוּא הַנַּחַל שֶׁנִּבָּא (יחזקאל מז:ד) ״וַיָּמָד אֶלֶף וַיַּעֲבִרֵנִי בַמַּיִם וְגוֹ׳״:
+**יֵצְאוּ מַיִם חַיִּים מִירוּשָׁלַ͏ִם.** וְיֵלְכוּ לַמִּזְרָח דֶּרֶךְ אוֹתָהּ בְּקִיעָה עַד **הַיָּם הַקַּדְמוֹנִי** שֶׁהוּא לְמִזְרָחוֹ שֶׁל עוֹלָם קֵדְמָה. וְחֶצְיוֹ יִפְנֶה לַמַּעֲרָב אֶל יָם הַמַּעֲרָבִי. הוּא הַמַּעְיָן שֶׁנִּבָּא יוֹאֵל (יואל ד:יח) ״וּמַעְיָן מִבֵּית ה׳ יֵצֵא״, הוּא הַנַּחַל שֶׁנִּבָּא (יחזקאל מז:ד) ״וַיָּמָד אֶלֶף וַיַּעֲבִרֵנִי בַמַּיִם וְגוֹ׳״:
 
 
 **spring water shall come forth from Jerusalem** and flow to the east by way of the crevice to... **the eastern sea** which is to the east of the world; and half of it will turn to the west, to the western sea. This is the spring concerning which Joel (4:18) prophesied: “And a spring shall emanate from the house of the Lord.” That is the spring concerning which Ezekiel (47:3) prophesied: “And he measured a thousand cubits and he made me pass through the water.”
@@ -71010,7 +70999,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:10:2](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:10:2)
 
 
-**מִגֶּבַע לְרִמּוֹן נֶגֶב יְרוּשָׁלִָם.** שָׁנִינוּ בְּתוֹסֶפְתָּא דְּסוֹטָה (תוספתא סוטה יא,יד): נֶגֶב יְרוּשָׁלִַם מִישׁוֹר הוּא, וְגֶבַע רִמּוֹן טְרָשִׁין וְקַרְקְשִׁין. וְכֵן פִּתְרוֹנוֹ: **מִגֶּבַע לְרִמּוֹן**, שֶׁהוּא מְקוֹם הָרִים, מִשָּׁם יַתְחִילוּ לִהְיוֹת נֶהְפָּכִין לַעֲרָבָה וּלְמִישׁוֹר, וְיִהְיוּ דוֹמִין לְנֶגֶב **יְרוּשָׁלִַם**, שֶׁהוּא מִישׁוֹר:
+**מִגֶּבַע לְרִמּוֹן נֶגֶב יְרוּשָׁלָ͏ִם.** שָׁנִינוּ בְּתוֹסֶפְתָּא דְּסוֹטָה (תוספתא סוטה יא,יד): נֶגֶב יְרוּשָׁלִַם מִישׁוֹר הוּא, וְגֶבַע רִמּוֹן טְרָשִׁין וְקַרְקְשִׁין. וְכֵן פִּתְרוֹנוֹ: **מִגֶּבַע לְרִמּוֹן**, שֶׁהוּא מְקוֹם הָרִים, מִשָּׁם יַתְחִילוּ לִהְיוֹת נֶהְפָּכִין לַעֲרָבָה וּלְמִישׁוֹר, וְיִהְיוּ דוֹמִין לְנֶגֶב **יְרוּשָׁלִַם**, שֶׁהוּא מִישׁוֹר:
 
 
 **from the hill of Rimmon** We learned in Tosefta of Sotah (11:14): South of Jerusalem is a plain, and the hill of Rimmon is rocks and clods. Rather, so is [the] interpretation [of this phrase]: From the hill of Rimmon, which is a mountainous place from there [the mountains of the world] will begin to be changed, to [be] a plain; and they will be like the south of Jerusalem, which is a plain.
@@ -71032,7 +71021,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:10:4](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:10:4)
 
 
-**וְיָָָשְׁבָה תַּחְתֶּיהָ.** בִּמְקוֹמָהּ:
+**וְיָשְׁבָה תַּחְתֶּיהָ.** בִּמְקוֹמָהּ:
 
 
 **and remain in its old place** in its place
@@ -71135,7 +71124,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:15:1](https://torahapp.org/share/book/Rashi%20on%20Zechariah/r/14:15:1)
 
 
-**כַּמַּגֵּפָה הַזֹּאת.** הַמְפֹרֶשֶׁת לְמַעְלָה **הָמֵק בְּשָׂרוֹ**:
+**כַּמַּגֵּפָה הַזֹּאת.** הַמְפֹרֶשֶׁת לְמַעְלָה ״הָמֵק בְּשָׂרוֹ״:
 
 
 **similar to this plague** which is delineated above, that his flesh shall waste away.
@@ -71375,7 +71364,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Malachi/r/1:4:1](https://torahapp.org/share/book/Rashi%20on%20Malachi/r/1:4:1)
 
 
-**כִּי תֹאמַר אֱדוֹם רֻשַּׁשְׁנוּ.** וְאִם יֹאמְרוּ מַחֲרִיבֵי הַמִּקְדָּשׁ: מִתְּחִלָּתֵנוּ רָשִׁים הָיִינוּ, אֲבָל מֵעַתָּה שֶׁהֶעֱשַׁרְנוּ מִבִּזַּת יְרוּשָׁלַיִם **נָשׁוּב וְנִבְנֶה חֳרָבוֹת** שֶׁלָּנוּ – **כֹּה אָמַר ה׳ וְגוֹ׳**.
+**כִּי תֹאמַר אֱדוֹם רֻשַּׁשְׁנוּ.** וְאִם יֹאמְרוּ מַחֲרִיבֵי הַמִּקְדָּשׁ: מִתְּחִלָּתֵנוּ רָשִׁים הָיִינוּ, אֲבָל מֵעַתָּה שֶׁהֶעֱשַׁרְנוּ מִבִּזַּת יְרוּשָׁלַיִם **נָשׁוּב וְנִבְנֶה חֳרָבוֹת** שֶׁלָּנוּ – **כֹּה אָמַר ה׳ וְגוֹ׳.**
 
 
 **Should Edom say, “We were poor”** And if Edom says, “At first we were poor, but from now on we will be rich from the spoils of Jerusalem.” **but we will return and build the ruins** Our ruins, so said the Lord, etc.
@@ -71681,7 +71670,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Malachi/r/2:3:1](https://torahapp.org/share/book/Rashi%20on%20Malachi/r/2:3:1)
 
 
-**וְזָרִיתִי פֶרֶשׁ.** שֶׁל בְּהֵמוֹת חַגֵּיכֶם עַל פְּנֵיכֶם. כְּלוֹמַר, לֹא תְקַבְּלוּ שָׂכָר מֵאִתִּי כִּי אִם לְרָעָה, לְבֹשֶׁת, וְאֶגְעַר לָכֶם אֶת זֶרַע הַשָּׂדֶה.
+**וְזֵרִיתִי פֶרֶשׁ.** שֶׁל בְּהֵמוֹת חַגֵּיכֶם עַל פְּנֵיכֶם. כְּלוֹמַר, לֹא תְקַבְּלוּ שָׂכָר מֵאִתִּי כִּי אִם לְרָעָה, לְבֹשֶׁת, וְאֶגְעַר לָכֶם אֶת זֶרַע הַשָּׂדֶה.
 
 
 **and I will scatter dung** of the animals of your festive sacrifices; that is to say, you will not receive reward from Me, but [you will receive a curse] for harm and shame. And I will rebuke the seed of the field because of you.
@@ -71978,7 +71967,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Malachi/r/2:17:1](https://torahapp.org/share/book/Rashi%20on%20Malachi/r/2:17:1)
 
 
-**בְּאָמְרְכֶם כָּל עֹשֵׂה רָע וְגוֹ׳: אוֹ אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט.** לְפִי שֶׁאַתֶּם רוֹאִים דֶּרֶךְ רְשָׁעִים צָלֵחָה, וְצַדִּיקִים מְעֻנִּים וְנִכְשָׁלִים, אוֹמְרִים אַתֶּם בִּלְבַבְכֶם אַחַת מִשְּׁתֵּי דְרָכִים הַלָּלוּ: ״כָּל עֹשֵׂה רָע טוֹב בְּעֵינָיו״, אוֹ אֵין דִּין וְאֵין דַּיָּן לִפָּרַע. וְכֵן פִּתְרוֹן לְשׁוֹן הַמִּקְרָא: ״כָּל עֹשֵׂה רָע טוֹב בְּעֵינָיו״ – לְכָךְ הוּא מַצְלִיחַ אוֹתָם. ״אוֹ״ אִם אֵין זֹאת, ״אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט״ שֶׁאֵינוֹ נִפְרָע מֵהֶם.
+**בֶּאֱמׇרְכֶם כָּל עֹשֵׂה רָע וְגוֹ׳. אוֹ אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט.** לְפִי שֶׁאַתֶּם רוֹאִים דֶּרֶךְ רְשָׁעִים צָלֵחָה, וְצַדִּיקִים מְעֻנִּים וְנִכְשָׁלִים, אוֹמְרִים אַתֶּם בִּלְבַבְכֶם אַחַת מִשְּׁתֵּי דְרָכִים הַלָּלוּ: ״כָּל עֹשֵׂה רָע טוֹב בְּעֵינָיו״, אוֹ אֵין דִּין וְאֵין דַּיָּן לִפָּרַע. וְכֵן פִּתְרוֹן לְשׁוֹן הַמִּקְרָא: ״כָּל עֹשֵׂה רָע טוֹב בְּעֵינָיו״ – לְכָךְ הוּא מַצְלִיחַ אוֹתָם. ״אוֹ״ אִם אֵין זֹאת, ״אַיֵּה אֱלֹהֵי הַמִּשְׁפָּט״ שֶׁאֵינוֹ נִפְרָע מֵהֶם.
 
 
 **By your saying, “Every evildoer, etc., or Where is the God of judgment?”** Since you see that the way of the wicked prospers, and the righteous are afflicted and stumble, you say to yourselves, “One of these two ways is true: Either every evildoer is good in His sight, or [else] there is no judgment or judge to requite him. And so is the interpretation of the language of the verse: Every evildoer is good in His sight; therefore, He causes them to prosper. Or, if this is not so, where is the God of judgment, for He does not requite them.
@@ -73406,10 +73395,10 @@ footnotes:
 **שֵׁשׁ שְׂעֹרִים.** אִי אֶפְשַׁר לוֹמַר שֵׁשׁ סְאִין, שֶׁאֵין דַּרְכָּהּ שֶׁל אִשָּׁה לָשֵׂאת כְּמַשּׂאוֹי זֶה, אֶלָּא שֵׁשׁ שְׂעוֹרִים מַמָּשׁ. וְרָמַז לָהּ שֶׁעָתִיד לָצֵאת מִמֶּנָּה בֵּן שֶׁמִּתְבָּרֵךְ בְּשֵׁשׁ בְּרָכוֹת: "רוּחַ חָכְמָה וּבִינָה, עֵצָה וּגְבוּרָה, רוּחַ דַּעַת וְיִרְאַת ה'":
 
 
-**Six measures of barley.** It is impossible to say [that it means] six *se’ah*, because it is not customary for a woman to carry such a [large] load; rather, [it means] literally, six barleycorns; and he hinted to her that there was destined to emerge from her a son who would be blessed with six blessings: “the spirit of wisdom and understanding, counsel and might, the spirit of knowledge and fear of Adonoy.”²⁰ which is one sixth of a *se’ah*, also referred to as a שש and mentioned in Yechezkel 45:13. The Mishnah in Maseches Pe’ah (8:7) states that a poor person who is traveling from place to place must be given not less than a half *kav* of wheat from which to make bread. Bo’az therefore gave Naomi a whole *kav*, one half for Rus and the other half for herself. (Malbim) The six barleycorns may allude to the six righteous men, each blessed with six virtues are destined to descend from this marriage: Dovid, Daniel, Chananya, Mishaeil, Azaryah and Moshiach. (Targum)
+**Six measures of barley.** It is impossible to say [that it means] six *se’ah*, because it is not customary for a woman to carry such a [large] load; rather, [it means] literally, six barleycorns; and he hinted to her that there was destined to emerge from her a son who would be blessed with six blessings: “the spirit of wisdom and understanding, counsel and might, the spirit of knowledge and fear of Adonoy.”²⁰
 
 footnotes:
-²⁰ Yeshaya 11:2. Alternatively, this is the equivalent of a kav
+²⁰ Yeshaya 11:2. Alternatively, this is the equivalent of a kav which is one sixth of a se’ah, also referred to as a שש and mentioned in Yechezkel 45:13. The Mishnah in Maseches Pe’ah (8:7) states that a poor person who is traveling from place to place must be given not less than a half kav of wheat from which to make bread. Bo’az therefore gave Naomi a whole kav, one half for Rus and the other half for herself. (Malbim) The six barleycorns may allude to the six righteous men, each blessed with six virtues are destined to descend from this marriage: Dovid, Daniel, Chananya, Mishaeil, Azaryah and Moshiach. (Targum)
 
 
 
@@ -73675,9 +73664,9 @@ Location: Tanakh/Rishonim on Tanakh/Rashi/Writings
 
 Originally from [Sefaria](https://www.sefaria.org) via [TorahLM.org](https://torahlm.org) — see [licensing](https://torahlm.org/sefaria_license).
 
-Version (He): The Metsudah Five Megillot, Lakewood, N.J., 2001 (Segments: 386, License: CC-BY)
+Version (He): Rashi on Shir HaShirim -- Wikisource (Segments: 386, License: CC-BY-SA)
 
-Version (En): The Metsudah Five Megillot, Lakewood, N.J., 2001 (Segments: 386)
+Version (En): The Metsudah Five Megillot, Lakewood, N.J., 2001; Sefaria Community Translation (Segments: 386)
 
 
 ## Chapter 1
@@ -73726,10 +73715,11 @@ I have seen multiple midrashei aggada (exegetical interpretations): Some organiz
 **שִׁיר הַשִּׁירִים אֲשֶׁר לִשְׁלֹמֹה.** שָׁנוּ רַבּוֹתֵינוּ: "כָּל שְׁלֹמֹה (דְּקָשֶׁה לָהֶם לָמָּה לֹא מְיַחֲסוֹ אַחַר אָבִיו כְּמוֹ בְמִשְׁלֵי וְקֹהֶלֶת) הָאֲמוּרִים בְּשִׁיר הַשִּׁירִים קֹדֶשׁ, מֶלֶךְ שֶׁהַשָּׁלוֹם שֶׁלּוֹ". שִׁיר שֶׁהוּא עַל כָּל הַשִּׁירִים, אֲשֶׁר נֶאֱמַר לְהַקָּדוֹשׁ בָּרוּךְ הוּא מֵאֵת עֲדָתוֹ וְעַמּוֹ, כְּנֶסֶת יִשְׂרָאֵל. אָמַר רַבִּי עֲקִיבָא: "לֹא הָיָה הָעוֹלָם כְּדַאי כַּיּוֹם שֶׁנִּתַּן בּוֹ שִׁיר הַשִּׁירִים לְיִשְׂרָאֵל, שֶׁכָּל הַכְּתוּבִים קֹדֶשׁ וְשִׁיר הַשִּׁירִים קֹדֶשׁ קָדָשִׁים". אָמַר רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה: "לְמָה הַדָּבָר דּוֹמֶה? לְמֶלֶךְ שֶׁנָּטַל סְאָה חִטִּים וּנְתָנָהּ לְנַחְתּוֹם. אָמַר לוֹ: 'הוֹצֵא לִי כָךְ וְכָךְ סֹלֶת, כָּךְ וְכָךְ סֻבִּין, כָּךְ וְכָךְ מֻרְסָן, וְסָלִיתָ לִי מִתּוֹכָהּ גְּלֻסְקִיָּא אַחַת, מְנֻפָּה וּמְעֻלָּה'. כָּךְ, כָּל הַכְּתוּבִים קֹדֶשׁ, וְשִׁיר הַשִּׁירִים קֹדֶשׁ קָדָשִׁים, שֶׁכֻּלּוֹ יִרְאַת שָׁמַיִם וְקִבּוּל עֹל מַלְכוּתוֹ":
 
 
-**The song of songs which is Shlomo’s.** Our Rabbis taught, “Every Shlomo (because they were at a loss to explain why [Scripture] did not mention his father,¹ as it did in Mishlei and Koheles) mentioned in Shir Hashirim is sacred [=refers to God], the King to Whom peace שָׁלוֹם belongs.² It is a song which transcends above all other songs,³ ⁴ which was recited to the Holy One, Blessed Is He, by His assembly and His people, the congregation of Yisroel. Rabbi Akiva said, “The world was never as worthy as on the day that Shir Hashirim was given to Yisroel, for all the Writings are holy, but Shir Hashirim is the holiest of the holies.” Rabbi Elazar son Azaryah said, “To what can this be compared? To a king who took a *se’ah* of wheat and gave it to a baker. He said to him, ‘Extract for me so much fine flour, so much bran, so much coarse bran, and produce enough fine flour from it for one loaf, sifted and superior.’ Similarly, all the Writings are holy, but Shir Hashirim is the holiest of the holies,⁵ for it is all comprised of fear of Heaven and the acceptance of the yoke of His kingdom.”⁶
+**The song of songs which is Shlomo’s.** Our Rabbis taught, “Every Shlomo (because they were at a loss to explain why [Scripture] did not mention his father,¹⁷ as it did in Mishlei and Koheles) mentioned in Shir Hashirim is sacred [=refers to God], the King to Whom peace שָׁלוֹם belongs.² It is a song which transcends above all other songs,³ ⁴ which was recited to the Holy One, Blessed Is He, by His assembly and His people, the congregation of Yisroel. Rabbi Akiva said, “The world was never as worthy as on the day that Shir Hashirim was given to Yisroel, for all the Writings are holy, but Shir Hashirim is the holiest of the holies.” Rabbi Elazar son Azaryah said, “To what can this be compared? To a king who took a *se’ah* of wheat and gave it to a baker. He said to him, ‘Extract for me so much fine flour, so much bran, so much coarse bran, and produce enough fine flour from it for one loaf, sifted and superior.’ Similarly, all the Writings are holy, but Shir Hashirim is the holiest of the holies,⁵ for it is all comprised of fear of Heaven and the acceptance of the yoke of His kingdom.”⁶
 
 footnotes:
 ¹ I.
+⁷ e., King Dovid.
 ² Maseches Shavuos 35b.
 ³ Rashi offers this explanation because he questions why does it not state, “The song which is Shlomo’s,” why is “of songs” necessary? (Sifsei Chachomim)
 ⁴ Alternatively “of songs” refers to the one thousand and five songs attributed to King Shlomo as it is stated, “and his songs were one thousand and five,” in I Melachim 5:12. (Gra)
@@ -73748,11 +73738,11 @@ footnotes:
 **יִשָּׁקֵנִי מִנְּשִׁיקוֹת פִּיהוּ.** זֶה הַשִּׁיר אוֹמֶרֶת בְּפִיהָ בְּגָלוּתָהּ וּבְאַלְמְנוּתָהּ: "מִי יִתֵּן וְיִשָּׁקֵנִי הַמֶּלֶךְ שְׁלֹמֹה מִנְּשִׁיקוֹת פִּיהוּ כְּמוֹ מֵאָז, לְפִי שֶׁיֵּשׁ מְקוֹמוֹת שֶׁנּוֹשְׁקִין עַל גַּב הַיָּד וְעַל הַכָּתֵף, אַךְ אֲנִי מִתְאַוָּה וְשׁוֹקֶקֶת לִהְיוֹתוֹ נוֹהֵג עִמִּי כַמִּנְהָג הָרִאשׁוֹן, כְּחָתָן אֶל כַּלָּה, פֶּה אֶל פֶּה":
 
 
-**Let him kiss me with the kisses of his mouth.** She recites this song with her mouth in her exile and in her widowhood, “If only King Shlomo would kiss me with the kisses of his mouth as of yore,”⁷ because in some places they kiss on the back of the hand or on the shoulder, “but I desire and wish that he behave with me as his original behavior, like a bridegroom with a bride, mouth to mouth.”⁸ as in Bereishis 27:26 and Ibid. 29:11, and in many other places. (Sifsei Chachomim)
+**Let him kiss me with the kisses of his mouth.** She recites this song with her mouth in her exile and in her widowhood, “If only King Shlomo would kiss me with the kisses of his mouth as of yore,”⁷ because in some places they kiss on the back of the hand or on the shoulder, “but I desire and wish that he behave with me as his original behavior, like a bridegroom with a bride, mouth to mouth.”⁸
 
 footnotes:
 ⁷ “With the kisses of his mouth” is obviously superfluous, therefore Rashi explains that it refers to the days of yore. (Sifsei Chachomim)
-⁸ If it were not mouth to mouth the verb נשק [=kiss] would be followed with a lamed
+⁸ If it were not mouth to mouth the verb נשק [=kiss] would be followed with a lamed as in Bereishis 27:26 and Ibid. 29:11, and in many other places. (Sifsei Chachomim)
 
 
 ###### Rashi on Song of Songs 1:2:2
@@ -73782,10 +73772,10 @@ footnotes:
 **לְרֵיחַ שְׁמָנֶיךָ טוֹבִים.** שֵׁם טוֹב נִקְרָא עַל שֵׁם 'שֶׁמֶן טוֹב':
 
 
-**Like the fragrance of good oils.** A good name is referred to as, “good oil.”¹² due to their pleasant fragrance. (Sefer Duda’im)
+**Like the fragrance of good oils.** A good name is referred to as, “good oil.”¹²
 
 footnotes:
-¹² Alternatively, “good oils” symbolize Torah and mitzvos
+¹² Alternatively, “good oils” symbolize Torah and mitzvos due to their pleasant fragrance. (Sefer Duda’im)
 
 
 ###### Rashi on Song of Songs 1:3:2
@@ -74968,10 +74958,10 @@ footnotes:
 **קוּמִי לָכְי.** כְּתִיב יו"ד יְתֵרָה, "קוּמִי לָךְ" לְקַבֵּל עֲשֶׂרֶת הַדִּבְּרוֹת.
 
 
-**Arise [my beloved] go forth.** A superfluous *yud* לָכְי is written, meaning, “rise up to receive the Ten²⁸ is ten. Commandments.”
+**Arise [my beloved] go forth.** A superfluous *yud* לָכְי is written, meaning, “rise up to receive the Ten²⁸ Commandments.”
 
 footnotes:
-²⁸ The numerical value of yud
+²⁸ The numerical value of yud is ten.
 
 
 ###### Rashi on Song of Songs 2:13:14
@@ -75692,13 +75682,13 @@ footnotes:
 **מִבַּעַד.** הוּא לְשׁוֹן מִבִּפְנִים, שֶׁרֹב "בְּעַד" שֶׁבַּמִּקְרָא דָבָר הַמֵּסֵךְ וּמֵגֵן נֶגֶד דָּבָר אַחֵר, כְּמוֹ "וּבְעַד כּוֹכָבִים יַחְתּם", "הָאָרֶץ בְּרִיחֶיהָ בַעֲדִי", "הַבְעַד עֲרָפֶל". וּ"מִבַּעַד" הוּא הַדָּבָר שֶׁהוּא מִבִּפְנִים לְאוֹתוֹ "בְּעַד". לְכָךְ הוּא אוֹמֵר "מִבַּעַד":
 
 
-**From within.** This מִבַּעַד is a term meaning “from within,” for the majority of ‘בְּעַד’ in Scripture refers to something that covers and shields against something else, as in, “and He sealed up וּבְעַד the stars,”⁶ [and as in,] “the earth [closed] its bars against me בַּעֲדִי,”⁷ [and as in,] “Can He judge through הַבְעַד the heavy darkness?”⁸ And ‘מִבַּעַד’⁹ as a prefix. is the thing that is within that ‘בְּעַד’[=covering], therefore, it says ‘מִבַּעַד’[=from within].
+**From within.** This מִבַּעַד is a term meaning “from within,” for the majority of ‘בְּעַד’ in Scripture refers to something that covers and shields against something else, as in, “and He sealed up וּבְעַד the stars,”⁶ [and as in,] “the earth [closed] its bars against me בַּעֲדִי,”⁷ [and as in,] “Can He judge through הַבְעַד the heavy darkness?”⁸ And ‘מִבַּעַד’⁹ is the thing that is within that ‘בְּעַד’[=covering], therefore, it says ‘מִבַּעַד’[=from within].
 
 footnotes:
 ⁶ Iyov 9:7.
 ⁷ Yonah 2:7.
 ⁸ Iyov 22:13.
-⁹ The equivalent of ‘בעד’, with the mem
+⁹ The equivalent of ‘בעד’, with the mem as a prefix.
 
 
 ###### Rashi on Song of Songs 4:1:6
@@ -76319,10 +76309,10 @@ footnotes:
 **שְׁתוּ וְשִׁכְרוּ דּוֹדִים.** אֵלּוּ יִשְׂרָאֵל אוֹכְלֵי בְשַׂר זֶבַח הַשְּׁלָמִים שֶׁהִקְרִיבוּ לַחֲנֻכַּת הַמִּזְבֵּחַ:
 
 
-**Drink and become intoxicated [my] beloved ones.** These are the Israelites⁸ because they are forbidden to drink wine or any intoxicating beverage before performing the divine service. who ate the flesh of the peace offerings that they sacrificed for the dedication of the altar.
+**Drink and become intoxicated [my] beloved ones.** These are the Israelites⁸ who ate the flesh of the peace offerings that they sacrificed for the dedication of the altar.
 
 footnotes:
-⁸ It does not refer to the kohanim
+⁸ It does not refer to the kohanim because they are forbidden to drink wine or any intoxicating beverage before performing the divine service.
 
 
 
@@ -77271,10 +77261,10 @@ footnotes:
 **מְמֻלָּאִים בַּתַּרְשִׁישׁ.** שֶׁכָּלַל בַּעֲשֶׂרֶת הַדִּבְּרוֹת תַּרְיַ"ג מִצְוֹת:
 
 
-**Studded with precious gems.** For He included in the Ten Commandments the six hundred and thirteen commandments.⁶⁵ to the Ten Commandments.
+**Studded with precious gems.** For He included in the Ten Commandments the six hundred and thirteen commandments.⁶⁵
 
 footnotes:
-⁶⁵ See Rashi in Shemos 24:12. There he quotes Rav Sa’adia Gaon’s Sefer Hamitzvos wherein he connects the 613 mitzvos
+⁶⁵ See Rashi in Shemos 24:12. There he quotes Rav Sa’adia Gaon’s Sefer Hamitzvos wherein he connects the 613 mitzvos to the Ten Commandments.
 
 
 ###### Rashi on Song of Songs 5:16:20
@@ -78416,11 +78406,11 @@ footnotes:
 **מִי יִתֶּנְךָ כְּאָח לִי.** שֶׁתָּבֹא לְנַחֲמֵנִי כְּדֶרֶךְ שֶׁעָשָׂה יוֹסֵף לְאֶחָיו שֶׁגְּמָלוּהוּ רָעָה, וְנֶאֱמַר בּוֹ "וַיְנַחֵם אוֹתָם":
 
 
-**If only you were a brother to me.** That you would come to comfort me in the manner that Yoseif did to his brothers,¹ who did evil to him, and it is stated concerning him, “and he comforted them.”² incorporated into the Oral Law. Mount Sinai was suspended over Bnei Yisroel’s heads “like an apple” in order to arouse them to accept the Oral Law of the Torah. (Yosef Beor)
+**If only you were a brother to me.** That you would come to comfort me in the manner that Yoseif did to his brothers,¹ who did evil to him, and it is stated concerning him, “and he comforted them.”²
 
 footnotes:
 ¹ Alternatively, if only my desire that my relationship with God, i.e., to be near Him and to pursue His holiness were out of love, as one’s relatioship is with his brother. (Sforno)
-² The Gemara in Bechoros 8a states, that from the time of an apple tree’s blossoming until its fruits are ripened, a period of sixty days elapse. Accordingly, an apple represents the sixty masechtos
+² The Gemara in Bechoros 8a states, that from the time of an apple tree’s blossoming until its fruits are ripened, a period of sixty days elapse. Accordingly, an apple represents the sixty masechtos incorporated into the Oral Law. Mount Sinai was suspended over Bnei Yisroel’s heads “like an apple” in order to arouse them to accept the Oral Law of the Torah. (Yosef Beor)
 
 
 ###### Rashi on Song of Songs 8:1:2
@@ -79105,7 +79095,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/1:1:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/1:1:2)
 
 
-**אַשְׁרֵי הָאִישׁ.** (לישפלישמנ״ץ בלע״ז) אִשּׁוּרָיו שֶׁל אִישׁ וּתְהִלּוֹתָיו שֶׁל אָדָם אֵלּוּ הֵם **אֲשֶׁר לֹא הָלַךְ**, כִּי מִתּוֹךְ שֶׁלֹּא הָלַךְ **לֹא עָמַד**, וּמִתּוֹךְ שֶׁלֹּא עָמַד **לֹא יָשָׁב**:
+**אַשְׁרֵי הָאִישׁ.** (לישפלישמנ״ץ בלע״ז) אִשּׁוּרָיו שֶׁל אִישׁ וּתְהִלּוֹתָיו שֶׁל אָדָם אֵלּוּ הֵם **אֲשֶׁר לֹא הָלַךְ**, כִּי מִתּוֹךְ שֶׁלֹּא הָלַךְ **לֹא עָמָד**, וּמִתּוֹךְ שֶׁלֹּא עָמַד **לֹא יָשָׁב**:
 
 
 **The praises of a man** Heb. אשרי les felicements(?) in Old French. The praises of a man, and these are the praises of a man: that he did not follow, because since he did not follow, he did not stand, and since he did not stand, he did not sit.
@@ -79258,7 +79248,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:1:1)
 
 
-**לָמָּה רָגְשׁוּ גוֹיִם.** רַבּוֹתֵינוּ (ברכות ז:) דָּרְשׁוּ אֶת הָעִנְיָן עַל מֶלֶךְ הַמָּשִׁיחַ, וּלְפִי מַשְׁמָעוֹ יִהְיֶה נָכוֹן לְפוֹתְרוֹ עַל דָּוִד עַצְמוֹ, כְּעֵין שֶׁנֶּאֱמַר ״וַיִּשְׁמְעוּ פְלִשְׁתִּים כִּי מָשְׁחוּ יִשְׂרָאֵל אֶת דָּוִד לְמֶלֶךְ עֲלֵיהֶם וַיִּקָּבְצוּ פְלִשְׁתִּים אֶת מַחֲנֵיהֶם״ (שמואל ב ה:יז), וְנָפְלוּ בְיָדוֹ, וַעֲלֵיהֶם אָמַר **לָמָּה רָגְשׁוּ גוֹיִם** וְנִתְקַבְּצוּ כֻּלָּם:
+**לָמָּה רָגְשׁוּ גוֹיִם.** רַבּוֹתֵינוּ (ברכות ז:) דָּרְשׁוּ אֶת הָעִנְיָן עַל מֶלֶךְ הַמָּשִׁיחַ, וּלְפִי מַשְׁמָעוֹ וּלִתְשׁוּבַת הַמִּינִים יִהְיֶה נָכוֹן לְפוֹתְרוֹ עַל דָּוִד עַצְמוֹ, כְּעֵין שֶׁנֶּאֱמַר ״וַיִּשְׁמְעוּ פְלִשְׁתִּים כִּי מָשְׁחוּ יִשְׂרָאֵל אֶת דָּוִד לְמֶלֶךְ עֲלֵיהֶם וַיִּקָּבְצוּ פְלִשְׁתִּים אֶת מַחֲנֵיהֶם״ (שמואל ב ה:יז), וְנָפְלוּ בְיָדוֹ, וַעֲלֵיהֶם אָמַר **לָמָּה רָגְשׁוּ גוֹיִם** וְנִתְקַבְּצוּ כֻּלָּם:
 
 
 **Why have nations gathered** Our Sages (Ber. 7b) expounded the passage as referring to the King Messiah, but according to its apparent meaning, it is proper to interpret it as referring to David himself, as the matter is stated (II Sam. 5:17): “And the Philistines heard that they had anointed David as king over Israel, and all the Philistines went up to seek, etc.,” and they fell into his hands. Concerning them, he says, “Why have nations gathered,” and they all gathered.
@@ -79344,7 +79334,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:4:1)
 
 
-**יִשְׂחָק יִלְעַג יְדַבֵּר.** לְשׁוֹן הֹוֶה הֵם מְשַׁמְּשִׁין:
+**יִשְׂחָק, יִלְעַג, יְדַבֵּר.** לְשׁוֹן הֹוֶה הֵם מְשַׁמְּשִׁין:
 
 
 **laughs...mocks...speaks** They are meant as the present tense.
@@ -79458,7 +79448,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:9:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/2:9:1)
 
 
-**תִּרְעֵם.** תְּרוֹצְצֵם:
+**תְּרֹעֵם.** תְּרוֹצְצֵם:
 
 
 **You shall break them** Heb. תרעם [like] תרוצצם.
@@ -79636,7 +79626,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/3:6:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/3:6:2)
 
 
-**הֱקִיצוֹתִי.** מִדְּאָגָתִי, כִּי בָטַחְתִּי **כִּי יְהוָה יִסְמְכֵנִי**:
+**הֱקִיצוֹתִי.** מִדְּאָגָתִי, כִּי בָטַחְתִּי **כִּי ה׳ יִסְמְכֵנִי**:
 
 
 **I awoke** from my worry, because I trusted that the Lord would support me.
@@ -80004,7 +79994,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:8:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:8:1)
 
 
-**וַאֲנִי אָבוֹא בֵיתְךָ.** לְהוֹדוֹת לְךָ **בְּרֹב חַסְדְּךָ** שֶׁהִפְלֵאתָ עָלֵינוּ, לְהַרְאוֹתֵנוּ נְקָמָה מֵהֶם:
+**וַאֲנִי אָבוֹא בֵיתֶךָ.** לְהוֹדוֹת לְךָ **בְּרֹב חַסְדְּךָ** שֶׁהִפְלֵאתָ עָלֵינוּ, לְהַרְאוֹתֵנוּ נְקָמָה מֵהֶם:
 
 
 **I...shall enter Your House** to thank You for Your great loving-kindness that You have wondrously bestowed upon us, to grant us revenge upon them.
@@ -80104,7 +80094,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:12:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:12:2)
 
 
-**וְיַעַלְצוּ בְךָ.** כְּשֶׁיִּרְאוּ שֶׁאַתָּה תְּבָרֵךְ רֵעֶיךָ וְאוֹהֲבֶיךָ:
+**וְיַעְלְצוּ בְךָ.** כְּשֶׁיִּרְאוּ שֶׁאַתָּה תְּבָרֵךְ רֵעֶיךָ וְאוֹהֲבֶיךָ:
 
 
 **exult in You** when they see that You bless the righteous man, Jacob, and his seed.
@@ -80140,7 +80130,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:13:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/5:13:3)
 
 
-**תְּעַטְּרֶנּוּ.** תְּסוֹבְבֶנּוּ, כְּמוֹ (שמואל א כג:כו) ״וְשָׁאוּל וַאֲנָשָׁיו עוֹטְרִים אֶל דָּוִד וְאֶל אֲנָשָׁיו״:
+**תַּעְטְרֶנּוּ.** תְּסוֹבְבֶנּוּ, כְּמוֹ (שמואל א כג:כו) ״וְשָׁאוּל וַאֲנָשָׁיו עוֹטְרִים אֶל דָּוִד וְאֶל אֲנָשָׁיו״:
 
 
 **You shall encompass him** תעטרנו, You shall encompass him (in Sam. 23:26): “but Saul and his men were encircling (עוטרים) David and his men.”
@@ -80171,7 +80161,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/6:3:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/6:3:1)
 
 
-**אֻמְלָל.** נִשְׁחַת וְדַל כֹּחַ (קונפונדו״ץ בלע״ז), כְּמוֹ ״הַיְּהוּדִים הָאֲמֵלָלִים״ דְּעֶזְרָא (נחמיה ג:לד):
+**אֻמְלַל.** נִשְׁחַת וְדַל כֹּחַ (קונפונדו״ץ בלע״ז), כְּמוֹ ״הַיְּהוּדִים הָאֲמֵלָלִים״ דְּעֶזְרָא (נחמיה ג:לד):
 
 
 **languish** אמלל, devastated, and poor in strength, konfondouc in Old French, confounded, perplexed as “these feeble Jews (האמללים),” of Ezra (Neh. 3:34).
@@ -80588,7 +80578,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/7:15:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/7:15:1)
 
 
-**יְחַבֵּל.** לְשׁוֹן הֵרָיוֹן וְלֵידָה, כְּמוֹ ״שָׁמָּה חִבְּלַתְךָ אִמֶּךָ״ (שיר השירים ח:ה):
+**יְחַבֶּל.** לְשׁוֹן הֵרָיוֹן וְלֵידָה, כְּמוֹ ״שָׁמָּה חִבְּלַתְךָ אִמֶּךָ״ (שיר השירים ח:ה):
 
 
 **Behold, he travails** Heb. יחבל an expression of conception and birth, as (in Song 8:5): “there your mother was in travail with you (חבלתך).”
@@ -80719,7 +80709,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/8:8:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/8:8:1)
 
 
-**צֹנֶה וַאֲלָפִים**. צֹאן וּבָקָר, כְּמוֹ (דברים ז:יג) ״שְׁגַר אֲלָפֶיךָ״. צֹנֶה לְשׁוֹן פְּעֻלָּה הוּא, כְּמוֹ ״וּגְדֵרֹת לְצֹנַאֲכֶם״ (במדבר לב:כד), אוביילדי״ץ בְּלַעַ״ז. יֵשׁ מִדְרְשֵׁי אַגָּדָה וְאֵינָם מִתְיַשְּׁבִין לְפִי הַמִּקְרָאוֹת:
+**צֹנֶה וַאֲלָפִים.** צֹאן וּבָקָר, כְּמוֹ (דברים ז:יג) ״שְׁגַר אֲלָפֶיךָ״. צֹנֶה לְשׁוֹן פְּעֻלָּה הוּא, כְּמוֹ ״וּגְדֵרֹת לְצֹנַאֲכֶם״ (במדבר לב:כד), אוביילדי״ץ בְּלַעַ״ז. יֵשׁ מִדְרְשֵׁי אַגָּדָה וְאֵינָם מִתְיַשְּׁבִין לְפִי הַמִּקְרָאוֹת:
 
 
 **Flocks and cattle** Heb. צנה ואלפים [equivalent to] צאן ובקר, like (Deut. 7:13), “the young of your cattle (אלפך).” צנה is an expression of industry, as (in Num. 32:24), “and enclosures for your flocks (לצנאכם)”; oveyledic in Old French, enclosures to pen the small livestock. There are many Aggadic midrashim, but they do not fit the verses.
@@ -80939,7 +80929,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/9:13:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/9:13:1)
 
 
-**אוֹתָם זָכַר.** אֶת הַדָּמִים שֶׁנִּשְׁפְּכוּ בְּיִשְׂרָאֵל:
+**אוֹתָם זָכָר.** אֶת הַדָּמִים שֶׁנִּשְׁפְּכוּ בְּיִשְׂרָאֵל:
 
 
 **remembers them** The blood that was shed in Israel.
@@ -81403,7 +81393,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/10:14:4](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/10:14:4)
 
 
-**עָלֶיךָ יַעֲזֹב חֵלְכָה.** יִשְׂרָאֵל עַמְּךָ, שֶׁהֵם חֵילְךָ, הֵם עוֹזְבִים עָלֶיךָ אֶת הַמַּשָּׂא שֶׁתַּעֲשֶׂה דִּין בָּרְשָׁעִים. וּמְנַחֵם פֵּתַר יַעֲזֹב לְשׁוֹן עֶזְרָה כְּמוֹ ״עָזֹב תַּעֲזֹב עִמּוֹ״ (שמות כג:ה), וּמְנַחֵם פֵּתַר חֵלְכָה לְשׁוֹן דַּל וְחֵלֶךְ וְכ׳ יְסוֹד בַּתֵּיבָה:
+**עָלֶיךָ יַעֲזֹב חֵלֵכָה.** יִשְׂרָאֵל עַמְּךָ, שֶׁהֵם חֵילְךָ, הֵם עוֹזְבִים עָלֶיךָ אֶת הַמַּשָּׂא שֶׁתַּעֲשֶׂה דִּין בָּרְשָׁעִים. וּמְנַחֵם פֵּתַר יַעֲזֹב לְשׁוֹן עֶזְרָה כְּמוֹ ״עָזֹב תַּעֲזֹב עִמּוֹ״ (שמות כג:ה), וּמְנַחֵם פֵּתַר חֵלְכָה לְשׁוֹן דַּל וְחֵלֶךְ וְכ׳ יְסוֹד בַּתֵּיבָה:
 
 
 **upon You Your army leaves** Your people Israel, who are Your army, leave the burden upon You that You should execute justice upon the wicked. Menachem (p. 132) interprets יעזב as an expression of help, as (in Exod. 23:5): “you shall help (עזב תעזב) with him.” He interprets חלכה as an expression of “poor and weak (חלך),” the “chaf” being a radical.
@@ -81611,7 +81601,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/11:3:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/11:3:2)
 
 
-**צַדִּיק מַה פָּעַל.** דָּוִד, שֶׁלֹּא חָטָא, מַה פָּעַל בְּכָל זֹאת? אַתֶּם תִּשְׂאוּ עָוֹן, וְלֹא אֲנִי:
+**צַדִּיק מַה פָּעָל.** דָּוִד, שֶׁלֹּא חָטָא, מַה פָּעַל בְּכָל זֹאת? אַתֶּם תִּשְׂאוּ עָוֹן, וְלֹא אֲנִי:
 
 
 **what did the righteous man do** David, who did not sin, what did he do in this entire matter? [He said to Doeg,] You shall bear the iniquity, not I.
@@ -81753,7 +81743,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/12:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/12:2:2)
 
 
-**פָּסּוּ.** פֵיילִירִינְ״ט בְּלַעַ״ז, כְּמוֹ אָפְסוּ, וְכֵן פָּתַר מְנַחֵם:
+**פַסּוּ.** פֵיילִירִינְ״ט בְּלַעַ״ז, כְּמוֹ אָפְסוּ, וְכֵן פָּתַר מְנַחֵם:
 
 
 **have vanished** Heb. פסו, faylirt in Old French, to lack, fail.
@@ -82201,7 +82191,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/15:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/15:5:1)
 
 
-**וְשֹׁחַד לֹא לָקַח.** עַל עָנִי לְהַרְשִׁיעוֹ בַּדִּין, לְהַטּוֹת מִשְׁפָּטוֹ. וְעוֹד פֵּרְשׁוּהוּ רַבּוֹתֵינוּ (ספרי דברים קמד): **לֹא לָקַח שֹׁחַד עַל נָקִי** לְנַקּוֹתוֹ בְּדִינוֹ, קַל וָחֹמֶר שֶׁאֵינוֹ לוֹקֵחַ שֹׁחַד לְהַטּוֹת הַמִּשְׁפָּט:
+**וְשֹׁחַד לֹא לָקָח.** עַל עָנִי לְהַרְשִׁיעוֹ בַּדִּין, לְהַטּוֹת מִשְׁפָּטוֹ. וְעוֹד פֵּרְשׁוּהוּ רַבּוֹתֵינוּ (ספרי דברים קמד): **לֹא לָקַח שֹׁחַד עַל נָקִי** לְנַקּוֹתוֹ בְּדִינוֹ, קַל וָחֹמֶר שֶׁאֵינוֹ לוֹקֵחַ שֹׁחַד לְהַטּוֹת הַמִּשְׁפָּט:
 
 
 **nor did he accept a bribe, etc.** against a poor man, to condemn him in judgment by judging perversely. Our Sages explained it further to mean that he would not accept a bribe to exonerate him in judgment, and he certainly will not take a bribe to pervert the judgment.
@@ -82254,7 +82244,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/16:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/16:2:1)
 
 
-**אָמַרְתְּ לַה׳ אֲדֹנָי אַתָּה וְגוֹ׳.** לִכְנֶסֶת יִשְׂרָאֵל אָמַר דָּוִד: יֵשׁ עָלַיִךְ לוֹמַר לַה׳: אָדוֹן אַתָּה, וְיָדְךָ עַל הָעֶלְיוֹנָה לְכָל הַבָּא עָלַי. דָּבָר אַחֵר: **אָמַרְתְּ לַה׳ אֲדֹנָי אַתָּה**, לְנַפְשׁוֹ הָיָה אוֹמֵר. וְכֵן מָצִינוּ דֻגְמָתוֹ: ״וַתְּכַל דָּוִד״ (שמואל ב יד:לט), וּפִתְרוֹנוֹ: ׳וַתְּכַל נֶפֶשׁ דָּוִד׳; אַף כָּאן: אָמַרְתְּ נַפְשִׁי לַה׳ – אַתְּ, נַפְשִׁי, יֵשׁ עָלַיִךְ לוֹמַר כֵּן לְהַקָּדוֹשׁ בָּרוּךְ הוּא (ס״א אינו):
+**אָמַרְתְּ לַה׳ אֲדֹנָי אָתָּה וְגוֹ׳.** לִכְנֶסֶת יִשְׂרָאֵל אָמַר דָּוִד: יֵשׁ עָלַיִךְ לוֹמַר לַה׳: אָדוֹן אַתָּה, וְיָדְךָ עַל הָעֶלְיוֹנָה לְכָל הַבָּא עָלַי. דָּבָר אַחֵר: **אָמַרְתְּ לַה׳ אֲדֹנָי אָתָּה**, לְנַפְשׁוֹ הָיָה אוֹמֵר. וְכֵן מָצִינוּ דֻגְמָתוֹ: ״וַתְּכַל דָּוִד״ (שמואל ב יד:לט), וּפִתְרוֹנוֹ: ׳וַתְּכַל נֶפֶשׁ דָּוִד׳; אַף כָּאן: אָמַרְתְּ נַפְשִׁי לַה׳ – אַתְּ, נַפְשִׁי, יֵשׁ עָלַיִךְ לוֹמַר כֵּן לְהַקָּדוֹשׁ בָּרוּךְ הוּא (ס״א אינו):
 
 
 **You should say to the Lord, “You are my Master, etc.”** David addresses the Congregation of Israel. “It is your duty to say to the Lord, ‘You are the Master, and You have the upper hand in all that befalls me.’” Another explanation: You should say to the Lord, “You are my Master.” He [David] was saying this to his soul. Similarly, we find on this order (in II Sam. 13:39): “And David longed,” which means: And the soul of David longed. Here too, “You, my soul, have said to the Lord,” you my soul, should say to the Holy One, blessed be He. (The second interpretation appears in very few early editions.)
@@ -82404,7 +82394,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/16:8:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/16:8:1)
 
 
-**שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד.** בְּכָל מַעֲשַׂי שַׂמְתִּי מוֹרָאוֹ לְנֶגֶד עֵינַי, וְלָמָּה? **כִּי מִימִינִי** הוּא תָּמִיד לְעָזְרֵנִי לְ**בַל אֶמּוֹט**. דָּבָר אַחֵר: **שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד.** סֵפֶר תּוֹרָה הָיָה עִמּוֹ לִקְרוֹת בּוֹ כָּל יְמֵי חַיָּיו (דברים יז:יט), וְזֶה שֶׁאָמַר: **מִימִינִי בַּל אֶמּוֹט.** עַל שֵׁם הַתּוֹרָה שֶׁנִּתְּנָה בִּימִינוֹ, שֶׁאֲנִי עוֹסֵק בָּהּ וּלְפִיכָךְ בַּל אֶמּוֹט (סנהדרין כב.) (ס״א אינו):
+**שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד.** בְּכָל מַעֲשַׂי שַׂמְתִּי מוֹרָאוֹ לְנֶגֶד עֵינַי, וְלָמָּה? **כִּי מִימִינִי** הוּא תָּמִיד לְעָזְרֵנִי לְ**בַל אֶמּוֹט.** דָּבָר אַחֵר: **שִׁוִּיתִי ה׳ לְנֶגְדִּי תָמִיד.** סֵפֶר תּוֹרָה הָיָה עִמּוֹ לִקְרוֹת בּוֹ כָּל יְמֵי חַיָּיו (דברים יז:יט), וְזֶה שֶׁאָמַר: **מִימִינִי בַּל אֶמּוֹט.** עַל שֵׁם הַתּוֹרָה שֶׁנִּתְּנָה בִּימִינוֹ, שֶׁאֲנִי עוֹסֵק בָּהּ וּלְפִיכָךְ בַּל אֶמּוֹט (סנהדרין כב.) (ס״א אינו):
 
 
 **I have placed the Lord before me constantly** In all my deeds, I have placed His fear before my eyes. Why? Because He is always at my right hand to help me so that I should not falter. Another explanation: I have placed the Lord before me constantly. [This alludes to] the sefer Torah [that] was with him [for him] to read all the days of his life [as in Deut. 17:19]. This is what he states: “from my right hand I will not falter,” meaning that because of the Torah in which I am engaged, which was given with His right hand, I will not falter. (This interpretation does not appear in any manuscript. It does, however, appear in several early printed editions.) Rashi to Sanhedrin explains that the “right hand” alludes to the Torah scroll that the king would carry suspended from his arm. David is confident that in the merit of that scroll, he will not falter.
@@ -82540,7 +82530,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/17:3:5](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/17:3:5)
 
 
-**זִמּוֹתִי בַּל יַעֲבָר פִּי.** אִם תַּעֲלֶה עוֹד בְּמַחֲשַׁבְתִּי לִיבָּחֵן לְפָנֶיךָ, בַּל יַעֲבָר פִּי לוֹמַר עוֹד בְּחָנֵנִי וְנַסֵּנִי, כְּמוֹ שֶׁאָמַרְתִּי כְּבָר כְּמוֹ שֶׁנֶּאֱמַר ״בְּחָנֵנִי ה׳ וְנַסֵּנִי״ (תהלים כו:ב). שֶׁאָמַר דָּוִד לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא: מִפְּנֵי מָה אוֹמְרִים אֱלֹהֵי אַבְרָהָם וְאֵין אוֹמְרִים אֱלֹהֵי דָוִד? אָמַר לוֹ: אֲנִי בְּחַנְתִּיו בְּעֶשֶׂר נִסְיוֹנוֹת וְנִמְצָא שָׁלֵם. אָמַר בְּחָנֵנִי וְנַסֵּנִי, כִּדְאִיתָא בְּמַסֶּכֶת שַׁבָּת (שבת קנג:):
+**זַמֹּתִי בַּל יַעֲבָר פִּי.** אִם תַּעֲלֶה עוֹד בְּמַחֲשַׁבְתִּי לִיבָּחֵן לְפָנֶיךָ, בַּל יַעֲבָר פִּי לוֹמַר עוֹד בְּחָנֵנִי וְנַסֵּנִי, כְּמוֹ שֶׁאָמַרְתִּי כְּבָר כְּמוֹ שֶׁנֶּאֱמַר ״בְּחָנֵנִי ה׳ וְנַסֵּנִי״ (תהלים כו:ב). שֶׁאָמַר דָּוִד לִפְנֵי הַקָּדוֹשׁ בָּרוּךְ הוּא: מִפְּנֵי מָה אוֹמְרִים אֱלֹהֵי אַבְרָהָם וְאֵין אוֹמְרִים אֱלֹהֵי דָוִד? אָמַר לוֹ: אֲנִי בְּחַנְתִּיו בְּעֶשֶׂר נִסְיוֹנוֹת וְנִמְצָא שָׁלֵם. אָמַר בְּחָנֵנִי וְנַסֵּנִי, כִּדְאִיתָא בְּמַסֶּכֶת שַׁבָּת (שבת קנג:):
 
 
 **If I think, let it not pass my mouth** If it enters my thoughts again to be tried before You, let it not pass my mouth to say again, “Try me, O Lord, and test me,” as I have already said, as is written (26:2) “Try me, O Lord, and test me,” for David asked the Holy One, blessed be He, “Why do they say, ‘the God of Abraham,’ yet they do not say, ‘the God of David’?” He replied, “I tested him with ten tests, and he was found perfect.” He [David] said, “Try me and test me,” as appears in tractate Shabbath (?).
@@ -82888,7 +82878,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:4:1)
 
 
-**מְהֻלָּל אֶקְרָא ה׳.** בְּהִלּוּלִים אֶקְרָא וְאֶתְפַּלֵּל לְפָנָיו תָּמִיד, כְּלוֹמַר אַף לִפְנֵי הַתְּשׁוּעָה אֲנִי מְהַלְּלוֹ, לְפִי שֶׁבָּטוּחַ אֲנִי שֶׁ**אִוָּשַׁע** מֵאוֹיְבַי:
+**מְהֻלָּל אֶקְרָא ה׳.** בְּהִלּוּלִים אֶקְרָא וְאֶתְפַּלֵּל לְפָנָיו תָּמִיד, כְּלוֹמַר אַף לִפְנֵי הַתְּשׁוּעָה אֲנִי מְהַלְּלוֹ, לְפִי שֶׁבָּטוּחַ אֲנִי שֶׁ**אִוָּשֵׁעַ** מֵאוֹיְבַי:
 
 
 **With praise I call to the lord** With praises I call Him and pray before Him constantly, i.e., even before the salvation I praise Him, because I am confident that I will be saved from my enemies.
@@ -83097,7 +83087,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:17:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:17:2)
 
 
-**יִמְשֵׁנִי.** לְשׁוֹן הוֹצָאָה, כְּמוֹ ״כִּי מִן הַמַּיִם מְשִׁיתִהוּ״ (שמות ב:י):
+**יַמְשֵׁנִי.** לְשׁוֹן הוֹצָאָה, כְּמוֹ ״כִּי מִן הַמַּיִם מְשִׁיתִהוּ״ (שמות ב:י):
 
 
 **He drew me out** Heb. ימשני, an expression of drawing out, as (in Exod. 2:10), “I drew him out (משיתהו) of the water.”
@@ -83111,7 +83101,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:19:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:19:1)
 
 
-**יְקַדְּמוּנִי.** אוֹיְבַי הָיוּ מְמַהֲרִין וּמַקְדִּימִין לָבֹא עָלַי <b>בְיוֹם אֵידִי וַיְהִי ה׳ וְגוֹמֵר״:
+**יְקַדְּמוּנִי.** אוֹיְבַי הָיוּ מְמַהֲרִין וּמַקְדִּימִין לָבֹא עָלַי **בְיוֹם אֵידִי וַיְהִי ה׳** וְגוֹמֵר:
 
 
 **They confronted me** My enemies would hasten and attack me early on the day of my calamity, but the Lord was, etc.
@@ -83175,7 +83165,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:26:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:26:1)
 
 
-**עִם חָסִיד תִּתְחַסָּד.** כְּלוֹמַר: לְפִי שֶׁכֵּן דְּרָכָיו, לִגְמוֹל מִדָּה כְּנֶגֶד מִדָּה. **חָסִיד**, תָּמִים, **נָבָר** – כְּנֶגֶד שְׁלֹשָׁה אָבוֹת:
+**עִם חָסִיד תִּתְחַסָּד.** כְּלוֹמַר: לְפִי שֶׁכֵּן דְּרָכָיו, לִגְמוֹל מִדָּה כְּנֶגֶד מִדָּה. **חָסִיד**, **תָּמִים**, **נָבָר** – כְּנֶגֶד שְׁלֹשָׁה אָבוֹת:
 
 
 **With a kind one, You show Yourself kind** Because so are His ways, to pay a measure for a measure. Kind...sincere...pure, corresponding to the three patriarchs.
@@ -83309,7 +83299,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:36:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:36:1)
 
 
-**וְעַנְוָתְךָ תַרְבֵּנִי.** הִרְבֵּיתָה מִדַּת עֲנָוְתְךָ לְהִתְנַהֵג בָּהּ עִמִּי:
+**וְעַנְוַתְךָ תַרְבֵּנִי.** הִרְבֵּיתָה מִדַּת עֲנָוְתְךָ לְהִתְנַהֵג בָּהּ עִמִּי:
 
 
 **and You have treated me with great humility** You have dealt with me with great humility.
@@ -83545,7 +83535,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:48:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/18:48:2)
 
 
-**וַיְדַבֵּר.** וְיַהֲרֹג, לְשׁוֹן דֶּבֶר. לָשׁוֹן אַחֵר: כְּמוֹ ״וַיִּנְהַג״ (שמות ג:א), דִּמְתַרְגְּמִינַן: ״וּדְבַר״. וְכֵן חִבְּרוֹ מְנַחֵם, וְגַם כֵּן חִבֵּר ״יַדְבֵּר עַמִּים תַּחְתֵּינוּ״ (תהלים מז:ד):
+**וַיַּדְבֵּר.** וְיַהֲרֹג, לְשׁוֹן דֶּבֶר. לָשׁוֹן אַחֵר: כְּמוֹ ״וַיִּנְהַג״ (שמות ג:א), דִּמְתַרְגְּמִינַן: ״וּדְבַר״. וְכֵן חִבְּרוֹ מְנַחֵם, וְגַם כֵּן חִבֵּר ״יַדְבֵּר עַמִּים תַּחְתֵּינוּ״ (תהלים מז:ד):
 
 
 **and destroys** Heb. וידבר, and He slew, an expression of דבר, pestilence. Another explanation: as (in Exod. 3:1): “and he led (וינהג),” which is translated into Aramaic as וּדְבַר. Menachem (p. 61) too associated it in this manner. Likewise, he associated (below 47:4), “He leads (יַדְבֵּר) peoples under us.”
@@ -83573,7 +83563,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/19:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/19:2:1)
 
 
-**הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד אֵל.** הַמְשׁוֹרֵר עַצְמוֹ פֵּרַשׁ אֶת הַדָּבָר: **אֵין אֹמֶר וְאֵין דְּבָרִים**. אֵינָן מְדַבְּרִים עִם הַבְּרִיּוֹת, אֶלָּא מִתּוֹךְ שֶׁ**בְּכָל הָאָרֶץ יָצָא קַוָּם** וּמְאִירִים לַבְּרִיּוֹת, מִתּוֹךְ כָּךְ מְסַפְּרִים הַבְּרִיּוֹת כְּבוֹד אֵל וּמוֹדִים וּמְבָרְכִין עַל הַמְּאוֹרוֹת:
+**הַשָּׁמַיִם מְסַפְּרִים כְּבוֹד אֵל.** הַמְשׁוֹרֵר עַצְמוֹ פֵּרַשׁ אֶת הַדָּבָר: **אֵין אֹמֶר וְאֵין דְּבָרִים.** אֵינָן מְדַבְּרִים עִם הַבְּרִיּוֹת, אֶלָּא מִתּוֹךְ שֶׁ**בְּכָל הָאָרֶץ יָצָא קַוָּם** וּמְאִירִים לַבְּרִיּוֹת, מִתּוֹךְ כָּךְ מְסַפְּרִים הַבְּרִיּוֹת כְּבוֹד אֵל וּמוֹדִים וּמְבָרְכִין עַל הַמְּאוֹרוֹת:
 
 
 **The heavens recite the glory of God** The Psalmist himself explains the matter: There is neither speech nor words. They do not speak with people but since “their line goes forth throughout the earth” and they give light to the people, thereby the creatures recite the glory of God and give thanks and bless [Him] for the luminaries.
@@ -83893,7 +83883,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/20:4:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/20:4:2)
 
 
-**יְדַשְּׁנֶהָ סֶלָה.** לְשׁוֹן שׁוּמָן, כְּמוֹ (דברים לא:כ) ״וְאָכַל וְשָׂבַע וְדָשֵׁן״, כְּלוֹמַר: יְקַבְּלֵם בְּרָצוֹן כְּעוֹלוֹת מְחִים:
+**יְדַשְּׁנֶה סֶלָה.** לְשׁוֹן שׁוּמָן, כְּמוֹ (דברים לא:כ) ״וְאָכַל וְשָׂבַע וְדָשֵׁן״, כְּלוֹמַר: יְקַבְּלֵם בְּרָצוֹן כְּעוֹלוֹת מְחִים:
 
 
 **fat** Heb. ידשנה, an expression of fat, as (in Deut. 31:20): “and it will eat and be satisfied, and it will become obese (ודשן),” i.e., He will accept them [the prayers] willingly like fat burnt offering.
@@ -83918,7 +83908,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/20:6:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/20:6:2)
 
 
-**וּבִשְׁמוֹ נִדְגֹּל.** נִתְאַסֵּף וְנַעֲשֶׂה חַיִל (תהלים ס:יד):
+וּבִשְׁמוֹ **נִדְגֹּל.** נִתְאַסֵּף וְנַעֲשֶׂה חַיִל (תהלים ס:יד):
 
 
 **and let us assemble in the name of our God** Heb. נדגל, let us assemble and become strong.
@@ -84183,7 +84173,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/21:12:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/21:12:2)
 
 
-**בַּל יוּכְלוּ.** לַעֲשׂוֹתָהּ:
+**בַּל יוּכָלוּ.** לַעֲשׂוֹתָהּ:
 
 
 **that they cannot** execute.
@@ -84331,7 +84321,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/22:8:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/22:8:1)
 
 
-**יִפְטִירוּ.** יִפְתְּחוּ, כְּמוֹ פֶּטֶר רֶחֶם וּפֶטֶר חֲמוֹר (שמות יג:יב), ״פּוֹטֵר מַיִם״ (משלי יז:יד):
+**יַפְטִירוּ.** יִפְתְּחוּ, כְּמוֹ פֶּטֶר רֶחֶם וּפֶטֶר חֲמוֹר (שמות יג:יב), ״פּוֹטֵר מַיִם״ (משלי יז:יד):
 
 
 **they will open** Heb. יפטירו, they open, as (in Exod. 13:12, 13): “all that open (פטר) the womb,...and firstling (ופטר) of a donkey.” [Also] (in Prov. 17: 14): “like letting out (פוטר) water.”
@@ -84579,7 +84569,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/22:23:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/22:23:1)
 
 
-**אֲסַפְּרָה שִׁמְךָ לְאֶחָי.** בְּהִתְאַסֵּף כָּל כְּנֵסִיּוֹתַי, וְכֵן אוֹמֵר לָהֶם: **יִרְאֵי ה׳ הַלְלוּהוּ**. אֵלּוּ הַגֵּרִים (תהלים כב:כט), וְכָל זֶרַע יַעֲקֹב:
+**אֲסַפְּרָה שִׁמְךָ לְאֶחָי.** בְּהִתְאַסֵּף כָּל כְּנֵסִיּוֹתַי, וְכֵן אוֹמֵר לָהֶם: **יִרְאֵי ה׳ הַלְלוּהוּ.** אֵלּוּ הַגֵּרִים (תהלים כב:כט), וְכָל זֶרַע יַעֲקֹב:
 
 
 **I will tell Your name to my brothers** when any of my assemblies gathers, and so I will say to them, “You who fear the Lord, praise Him.” This refers to the proselytes, and “all the seed of Jacob.”
@@ -84774,7 +84764,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/23:1:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/23:1:2)
 
 
-**ה׳ רוֹעִי.** בַּמִּדְבָּר הַזֶּה שֶׁאֲנִי הוֹלֵךְ בּוֹ בָּטוּחַ אֲנִי, שֶׁ**לֹּא אֶחְסַר** כְּלוּם:
+**ה׳ רוֹעִי.** בַּמִּדְבָּר הַזֶּה שֶׁאֲנִי הוֹלֵךְ בּוֹ בָּטוּחַ אֲנִי, שֶׁ**לֹּא אֶחְסָר** כְּלוּם:
 
 
 **The Lord is my shepherd** In this desert where I am going, [therefore] I am confident that I will lack nothing.
@@ -84947,7 +84937,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/24:6:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/24:6:1)
 
 
-**זֶה.** שֶׁכָּךְ מַעֲשָׂיו, הוּא **דּוֹר דֹּרְשָׁיו**:
+**זֶה.** שֶׁכָּךְ מַעֲשָׂיו, הוּא **דּוֹר דֹּרְשָׁו**:
 
 
 **This** [generation,] whose deeds are such - this is the generation of those who seek him.
@@ -85098,7 +85088,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/25:11:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/25:11:1)
 
 
-**לְמַעַן שִׁמְךָ.** הָרַב סְלַח </b>לַעֲוֹנִי</b>:
+**לְמַעַן שִׁמְךָ.** הָרַב סְלַח **לַעֲוֹנִי**:
 
 
 **For Your name’s sake** [For the sake of Your] great [name], forgive my iniquity...
@@ -85263,7 +85253,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/26:7:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/26:7:1)
 
 
-**לִשְׁמֹעַ.** כְּמוֹ לְהַשְׁמִיעַ:
+**לַשְׁמִעַ.** כְּמוֹ לְהַשְׁמִיעַ:
 
 
 **To proclaim** Heb. לַשְׁמִעַ, like לְהַשְׁמִיעַ.
@@ -85461,7 +85451,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/27:12:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/27:12:2)
 
 
-**וְיָפֵחַ חָמָס.** דּוֹבְרֵי רָעָה. לָשׁוֹן אַחֵר: לְשׁוֹן מוֹקֵשׁ (ס״א אינו):
+**וִיפֵחַ חָמָס.** דּוֹבְרֵי רָעָה. לָשׁוֹן אַחֵר: לְשׁוֹן מוֹקֵשׁ (ס״א אינו):
 
 
 **and speakers of evil** Heb. ויפח חמס, speakers of evil. Another explanation: An expression of a trap (פח).
@@ -85765,7 +85755,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/29:10:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/29:10:1)
 
 
-**ה׳ לַמַּבּוּל יָשָׁב.** בִּגְדֻלָּתוֹ יְחִידִי, וְגַם עַתָּה **וַיֵּשֶׁב ה׳ לְבַדּוֹ מֶלֶךְ לְעוֹלָם**, ״וְהָאֱלִילִים כָּלִיל יַחֲלֹף״ (ישעיה ב:יח), אֲבָל לְעַמּוֹ יִתֵּן עֹז וּבִרְכַּת שָׁלוֹם. וְרַבּוֹתֵינוּ דְּרָשׁוּהוּ בְּמַתַּן תּוֹרָה (מדרש תהלים כט:ב) שֶׁנִּתְפַּחֲדוּ וְנִתְבַּהֲלוּ הָאֻמּוֹת וּבָאוּ לָהֶם אֵצֶל בִּלְעָם וְאָמְרוּ לוֹ: מַה קּוֹל הֶהָמוֹן שֶׁשָּׁמַעְנוּ? שֶׁמָּא מַבּוּל הוּא בָּא לְהָבִיא לָעוֹלָם? אָמַר לָהֶם: כְּבָר נִשְׁבַּע שֶׁלֹּא יָבִיא מַבּוּל, אֶלָּא קוֹל הֶהָמוֹן שֶׁשְּׁמַעְתֶּם, הַקָּדוֹשׁ בָּרוּךְ הוּא נוֹתֵן תּוֹרָה לְעַמּוֹ:
+**ה׳ לַמַּבּוּל יָשָׁב.** בִּגְדֻלָּתוֹ יְחִידִי, וְגַם עַתָּה וַיֵּשֶׁב ה׳ לְבַדּוֹ מֶלֶךְ לְעוֹלָם, ״וְהָאֱלִילִים כָּלִיל יַחֲלֹף״ (ישעיה ב:יח), אֲבָל לְעַמּוֹ יִתֵּן עֹז וּבִרְכַּת שָׁלוֹם. וְרַבּוֹתֵינוּ דְּרָשׁוּהוּ בְּמַתַּן תּוֹרָה (מדרש תהלים כט:ב) שֶׁנִּתְפַּחֲדוּ וְנִתְבַּהֲלוּ הָאֻמּוֹת וּבָאוּ לָהֶם אֵצֶל בִּלְעָם וְאָמְרוּ לוֹ: מַה קּוֹל הֶהָמוֹן שֶׁשָּׁמַעְנוּ? שֶׁמָּא מַבּוּל הוּא בָּא לְהָבִיא לָעוֹלָם? אָמַר לָהֶם: כְּבָר נִשְׁבַּע שֶׁלֹּא יָבִיא מַבּוּל, אֶלָּא קוֹל הֶהָמוֹן שֶׁשְּׁמַעְתֶּם, הַקָּדוֹשׁ בָּרוּךְ הוּא נוֹתֵן תּוֹרָה לְעַמּוֹ:
 
 
 **The Lord sat [enthroned] at the flood** alone in His greatness, and now also, the Lord sits alone forever, “but the idols will completely pass away,” (as in Isa. 2:18), yet to His people He will give strength and a blessing of peace. Our Sages, however, expounded upon it in Midrash Psalms (29:2) that the nations became frightened and startled, and they came to Balaam and said to him, “What is the sound of the stirring that we heard? Is He going to bring a flood upon the world?” He replied to them, “He already swore that He would not bring a flood. Rather, the sound of the stirring that you heard is that the Holy One, blessed be He, is giving a Torah to His people.”
@@ -85835,7 +85825,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/30:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/30:4:1)
 
 
-**מִיָּרְדֵי בוֹר.** כְּמוֹ מִירִידָתִי לַבּוֹר, שֶׁלֹּא אֵרֵד לַגֵּיהִנֹּם:
+**מִיׇּרְדִי בוֹר.** כְּמוֹ מִירִידָתִי לַבּוֹר, שֶׁלֹּא אֵרֵד לַגֵּיהִנֹּם:
 
 
 **from my descent into the Pit, etc.** Heb. מירדי, like מִיְרִדָתִי, from my descent into the Pit, that I should not descend into Gehinnom.
@@ -85958,7 +85948,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/31:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/31:4:1)
 
 
-**תְּנַחֲנִי.** מוֹנַארַאשְׁמוֹ״י בְּלַעַ״ז, כְּמוֹ ״לֵךְ נְחֵה אֶת הָעָם וְגוֹ׳״ (שמות לב:לד):
+**תַּנְחֵנִי.** מוֹנַארַאשְׁמוֹ״י בְּלַעַ״ז, כְּמוֹ ״לֵךְ נְחֵה אֶת הָעָם וְגוֹ׳״ (שמות לב:לד):
 
 
 **You shall lead me** Heb. תנחני, mene moi in French, lead me, as (in Exod. 32:34): “go lead (נחה) the people.”
@@ -86053,7 +86043,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/31:12:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/31:12:2)
 
 
-**וְלִשְׁכֵנַי.** אֲנִי חֶרְפָּה **מְאֹד וּפַחַד לִמְיֻדָּעַי.** אֵמִישְׁקְטִיֵישְׁנ״ץ. מִתְפַּחֲדִים עַל קוֹרוֹתַי:
+**וְלִשְׁכֵנַי.** אֲנִי חֶרְפָּה **מְאֹד וּפַחַד לִמְיֻדָּעָי.** אֵמִישְׁקְטִיֵישְׁנ״ץ. מִתְפַּחֲדִים עַל קוֹרוֹתַי:
 
 
 **to my neighbors** I am very much a reproach. **and fright to my acquaintances** A mes connaissances in French, to my acquaintances. They are frightened by what happens to me.
@@ -86334,7 +86324,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:1:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:1:3)
 
 
-**נָשׂוּי.** אַנְפוֹרְדוֹנִי״ץ בְּלַעַ״ז:
+**נְשׂוּי.** אַנְפוֹרְדוֹנִי״ץ בְּלַעַ״ז:
 
 
 (נשוי is anpardone in Old French, pardoned. The implication is forgiveness, because the forgiveness of iniquity represents [the sin] being lifted up and withdrawn from upon a person.)
@@ -86348,7 +86338,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:2:1)
 
 
-**וְלֹא יַחְשֹׁב לוֹ עָוֹן.** וּבִלְבַד שֶׁלֹּא תִּהְיֶה בְּרוּחוֹ רְמִיָּה לִהְיוֹת בְּדַעְתּוֹ לָשׁוּב אֶל קִיאוֹ (משלי כו:יא):
+**וְלֹא יַחְשֹׁב לוֹ עָוֺן.** וּבִלְבַד שֶׁלֹּא תִּהְיֶה בְּרוּחוֹ רְמִיָּה לִהְיוֹת בְּדַעְתּוֹ לָשׁוּב אֶל קִיאוֹ (משלי כו:יא):
 
 
 **to whom the Lord ascribes no iniquity** provided that in his spirit there is no guile, thinking to revert to his “vomit.”
@@ -86423,7 +86413,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/32:5:1)
 
 
-**חַטָּאתִי אוֹדִיעֲךָ.** תָּמִיד וּלְשׁוֹן הֹוֶה הוּא, כִּי אָמַרְתִּי: טוֹב שֶׁאוֹדֶה עֲלֵי פְשָׁעַי לַה׳. וְעַתָּה כְּשֶׁהוֹדֵיתִי וְאָמַרְתִּי לְנָתָן הַנָּבִיא ״חָטָאתִי״ (שמואל ב יב:יג), **נָשָׂאתָ עֲוֹן חַטָּאתִי**, כְּעִנְיָן שֶׁנֶּאֱמַר (שם): ״גַּם ה׳ הֶעֱבִיר חַטָּאתְךָ וְגוֹ׳״:
+**חַטָּאתִי אוֹדִיעֲךָ.** תָּמִיד וּלְשׁוֹן הֹוֶה הוּא, כִּי אָמַרְתִּי: טוֹב שֶׁאוֹדֶה עֲלֵי פְשָׁעַי לַה׳. וְעַתָּה כְּשֶׁהוֹדֵיתִי וְאָמַרְתִּי לְנָתָן הַנָּבִיא ״חָטָאתִי״ (שמואל ב יב:יג), **נָשָׂאתָ עֲוֺן חַטָּאתִי**, כְּעִנְיָן שֶׁנֶּאֱמַר (שם): ״גַּם ה׳ הֶעֱבִיר חַטָּאתְךָ וְגוֹ׳״:
 
 
 **I would inform You of my sin** always. This is a present tense. For I said, It is good that I should confess my transgressions to the Lord, and now that I confessed and said to Nathan the prophet, “I have sinned,” (as in II Samuel 12:13)...**You forgave the iniquity of my sin** as the matter that is stated there (verse 13): “Also the Lord has removed your sin, etc.”
@@ -86919,7 +86909,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:1:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:1:2)
 
 
-**לְחַם.** לְשׁוֹן מִלְחָמָה, וְכֵן **לוֹחֲמַי**: הִלָּחֵם עִם הַנִּלְחָמִים עִמִּי:
+**לְחַם.** לְשׁוֹן מִלְחָמָה, וְכֵן **לֹחֲמָי**: הִלָּחֵם עִם הַנִּלְחָמִים עִמִּי:
 
 
 **battle** Heb. לחם an expression of war (מלחמה), and so לחמי, battle those who battle with me.
@@ -87089,7 +87079,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:14:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:14:2)
 
 
-**כְּאָבֶל.** אִם כְּבֵן הַמִּתְאַבֵּל עַל אִמּוֹ, אוֹ כְּאֵם הַמִּתְאַבֶּלֶת עַל בְּנָהּ:
+**כַּאֲבֶל.** אִם כְּבֵן הַמִּתְאַבֵּל עַל אִמּוֹ, אוֹ כְּאֵם הַמִּתְאַבֶּלֶת עַל בְּנָהּ:
 
 
 **as the mourning of a mother** As a son who mourns for his mother or as a mother who mourns for her son.
@@ -87222,7 +87212,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:19:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/35:19:1)
 
 
-**אוֹיְבֵי שֶׁקֶר.** שֶׁשּׂוֹנְאִין אוֹתִי עַל דְּבַר שֶׁקֶר, שֶׁמְּעִידִין עָלַי מַה שֶּׁלֹּא עָלָה בְמַחֲשַׁבְתִּי מֵעוֹלָם. **אַל יִשְׂמְחוּ** בִּמְפַלְתִּי:
+**אֹיְבַי שֶׁקֶר.** שֶׁשּׂוֹנְאִין אוֹתִי עַל דְּבַר שֶׁקֶר, שֶׁמְּעִידִין עָלַי מַה שֶּׁלֹּא עָלָה בְמַחֲשַׁבְתִּי מֵעוֹלָם. **אַל יִשְׂמְחוּ** בִּמְפַלְתִּי:
 
 
 **those who are my enemies for an unjust cause** who hate me because of a false matter, that they testify against me what never entered my mind. Let them not rejoice at my downfall.
@@ -87314,7 +87304,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/36:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/36:2:2)
 
 
-**וּבְקֶרֶב לִבִּי.** כְּאָדָם שֶׁאוֹמֵר: כִּמְדֻמֶּה אֲנִי:
+וּ**בְּקֶרֶב לִבִּי.** כְּאָדָם שֶׁאוֹמֵר: כִּמְדֻמֶּה אֲנִי:
 
 
 **in the midst of my heart** Like a person who says, “It seems to me.”
@@ -87821,7 +87811,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/37:23:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/37:23:1)
 
 
-**מִצְעֲדֵי גָבֶר.** מִי שֶׁהוּא גִּבּוֹר בְּיִרְאַת הַקָּדוֹשׁ בָּרוּךְ הוּא, לִישׁ פָּאשׁ דוּפוֹרְט בְּלַעַ״ז:
+**מִצְעֲדֵי גֶבֶר.** מִי שֶׁהוּא גִּבּוֹר בְּיִרְאַת הַקָּדוֹשׁ בָּרוּךְ הוּא, לִישׁ פָּאשׁ דוּפוֹרְט בְּלַעַ״ז:
 
 
 **a mighty man’s steps** He who is mighty in the fear of the Holy One, blessed be He; les pas du fort in French, the steps of the strong one.
@@ -87974,7 +87964,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/37:37:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/37:37:1)
 
 
-**שְׁמֹר תָּם.** הִסְתַּכְּלוּ בְּדַרְכֵי הַתְּמִימִים, לִלְמֹד מִמַּעֲשֵׂיהֶם:
+**שְׁמׇר תָּם.** הִסְתַּכְּלוּ בְּדַרְכֵי הַתְּמִימִים, לִלְמֹד מִמַּעֲשֵׂיהֶם:
 
 
 **Observe the innocent** Scrutinize the ways of the innocent to learn from their deeds.
@@ -88016,7 +88006,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:3:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:3:1)
 
 
-**נָחֲתוּ.** נִזְרְקוּ. לְשׁוֹן נַחַת נוֹפֵל בִּנְטִיַּת קֶשֶׁת, וּלְפִי שֶׁעַל יְדֵי דְּרִיכַת הַקֶּשֶׁת נִזְרָקִים הַחִצִּים, כְּתִיב **נָחֲתוּ בִי**, וְכֵן (שמות טו:ט) ״אָרִיק חַרְבִּי״, הָיָה לוֹ לִכְתֹּב אָרִיק תַּעְרִי, אֶלָּא לְפִי שֶׁכְּשֶׁמּוֹצִיאִין חֶרֶב מִתַּעְרָהּ הַתַּעַר רֵיק מִמֶּנָּה, לְכָךְ תּוֹלֶה הָרֵיקוּת בַּחֶרֶב, וְכֵן (תהלים יח:לה) ״וְנִחֲתָה קֶשֶׁת נְחוּשָׁה״. וְאֵין הַנּוּ״ן שֹׁרֶשׁ בַּתֵּבָה, שֶׁאִם הָיְתָה שֹׁרֶשׁ הָיָה לוֹ לוֹמַר נִנְחֲתוּ בִי, אֲבָל נוּ״ן שֶׁל נָחֲתוּ וְכֵן שֶׁל וַתִּנְחַת אֵינָהּ שֹׁרֶשׁ וְנוֹפֶלֶת לִפְרָקִים כְּמוֹ וְנוּ״ן שֶׁל נָגַף, נָשַׁךְ, נָדַר, נָקַם, כְּשֶׁמִּתְפַּעֵל יֹאמַר נִגַּף נִשַּׁךְ נִדַּר נִקַּם כְּמוֹ נִנְגַף נִנְשַׁךְ נִנְדַר נִנְקַם שֶׁהַדָּגֵשׁ בָּא בַתֵּבָה בִּמְקוֹם נוּ״ן, וְכֵן (ויקרא כו:לו) ״עָלֶה נִדָּף״, (איכה ג:מט) ״עֵינִי נִגְּרָה״, כְּמוֹ נִנְדַּף נִנְגְּרָה, כֵּן יֹאמַר נָחֲתוּ כְּמוֹ נִנְחֲתוּ, וְכֵן (תהלים יח:לה) ״וְנִחֲתָה קֶשֶׁת נְחוּשָׁה״ כְּמוֹ וְנִנְחֲתָה, שֶׁדֶּרֶךְ הַחֵי״ת לְהִתְנַהֵג כְּמִנְהַג דַּגְשׁוּת בְּרֹב מְקוֹמוֹת, כְּגוֹן (מלכים א יג:יח) ״כִּחֵשׁ לוֹ״, וּמִמִּשְׁקַל דָּגוּשׁ כְּמוֹ דִּבֵּר מִגִּזְרַת וַיְדַבֵּר, כָּךְ כִּחֵשׁ מִגִּזְרַת (בראשית יח:טו) ״וַתְּכַחֵשׁ שָׂרָה״, וְלֹא יֹאמַר כֵּחַשׁ כַּאֲשֶׁר יֹאמַר מִן הַמְבָרֵךְ בֵּרַךְ וְלֹא יֹאמַר בִּרֵךְ כַּאֲשֶׁר יֹאמַר דִּבֵּר, לְפִי שֶׁאֵין דַּגְשׁוּת נִכָּר בְּרֵי״שׁ, אֲבָל בְּחֵי״ת נִכָּר דַּגְשׁוּת, וְכֵן (דברים לב:ה) ״שִׁחֵת,״ כְּמוֹ כִּפֵּר דִּבֵּר. אַף כָּאן יֹאמַר נָחֲתוּ כְּמוֹ נִגְּשׁוּ נִתְּנוּ מִגְּזַר נָחַת נָתַן נָגַשׁ, וְהַנּוּ״ן יְסוֹד נוֹפֵל לִכָּנֵס דָּגֵשׁ בִּמְקוֹמָהּ כְּשֶׁהִיא מִתְפַּעֵל, וְכֵן (שמואל א ב:ד) ״קֶשֶׁת גִּבֹּרִים חַתִּים״ מִגִּזְרַת נָחַת וְחָתַת, כַּאֲשֶׁר יֹאמַר מִן נָסַב סָבַב, מִן נָשַׁם שָׁמַם, (ויקרא כו:לב) ״וְנָשַׁמּוּ דַרְכֵיכֶם״, (שם) ״וְשָׁמְמוּ עָלֶיהָ״, וְכֵן בָּלַל נָבַל (בראשית יא:ט) ״כִּי שָׁם בָּלַל ה׳״, (בראשית יא:ז) ״וְנָבְלָה שָׁם שְׂפָתָם״, כֵּן יֹאמַר נָחַת וְחָתַת בִּלְשׁוֹן פָּעַל:
+**נִחֲתוּ.** נִזְרְקוּ. לְשׁוֹן נַחַת נוֹפֵל בִּנְטִיַּת קֶשֶׁת, וּלְפִי שֶׁעַל יְדֵי דְּרִיכַת הַקֶּשֶׁת נִזְרָקִים הַחִצִּים, כְּתִיב **נִחֲתוּ בִי**, וְכֵן (שמות טו:ט) ״אָרִיק חַרְבִּי״, הָיָה לוֹ לִכְתֹּב אָרִיק תַּעְרִי, אֶלָּא לְפִי שֶׁכְּשֶׁמּוֹצִיאִין חֶרֶב מִתַּעְרָהּ הַתַּעַר רֵיק מִמֶּנָּה, לְכָךְ תּוֹלֶה הָרֵיקוּת בַּחֶרֶב, וְכֵן (תהלים יח:לה) ״וְנִחֲתָה קֶשֶׁת נְחוּשָׁה״. וְאֵין הַנּוּ״ן שֹׁרֶשׁ בַּתֵּבָה, שֶׁאִם הָיְתָה שֹׁרֶשׁ הָיָה לוֹ לוֹמַר נִנְחֲתוּ בִי, אֲבָל נוּ״ן שֶׁל נָחֲתוּ וְכֵן שֶׁל וַתִּנְחַת אֵינָהּ שֹׁרֶשׁ וְנוֹפֶלֶת לִפְרָקִים כְּמוֹ וְנוּ״ן שֶׁל נָגַף, נָשַׁךְ, נָדַר, נָקַם, כְּשֶׁמִּתְפַּעֵל יֹאמַר נִגַּף נִשַּׁךְ נִדַּר נִקַּם כְּמוֹ נִנְגַף נִנְשַׁךְ נִנְדַר נִנְקַם שֶׁהַדָּגֵשׁ בָּא בַתֵּבָה בִּמְקוֹם נוּ״ן, וְכֵן (ויקרא כו:לו) ״עָלֶה נִדָּף״, (איכה ג:מט) ״עֵינִי נִגְּרָה״, כְּמוֹ נִנְדַּף נִנְגְּרָה, כֵּן יֹאמַר נָחֲתוּ כְּמוֹ נִנְחֲתוּ, וְכֵן (תהלים יח:לה) ״וְנִחֲתָה קֶשֶׁת נְחוּשָׁה״ כְּמוֹ וְנִנְחֲתָה, שֶׁדֶּרֶךְ הַחֵי״ת לְהִתְנַהֵג כְּמִנְהַג דַּגְשׁוּת בְּרֹב מְקוֹמוֹת, כְּגוֹן (מלכים א יג:יח) ״כִּחֵשׁ לוֹ״, וּמִמִּשְׁקַל דָּגוּשׁ כְּמוֹ דִּבֵּר מִגִּזְרַת וַיְדַבֵּר, כָּךְ כִּחֵשׁ מִגִּזְרַת (בראשית יח:טו) ״וַתְּכַחֵשׁ שָׂרָה״, וְלֹא יֹאמַר כֵּחַשׁ כַּאֲשֶׁר יֹאמַר מִן הַמְבָרֵךְ בֵּרַךְ וְלֹא יֹאמַר בִּרֵךְ כַּאֲשֶׁר יֹאמַר דִּבֵּר, לְפִי שֶׁאֵין דַּגְשׁוּת נִכָּר בְּרֵי״שׁ, אֲבָל בְּחֵי״ת נִכָּר דַּגְשׁוּת, וְכֵן (דברים לב:ה) ״שִׁחֵת,״ כְּמוֹ כִּפֵּר דִּבֵּר. אַף כָּאן יֹאמַר נָחֲתוּ כְּמוֹ נִגְּשׁוּ נִתְּנוּ מִגְּזַר נָחַת נָתַן נָגַשׁ, וְהַנּוּ״ן יְסוֹד נוֹפֵל לִכָּנֵס דָּגֵשׁ בִּמְקוֹמָהּ כְּשֶׁהִיא מִתְפַּעֵל, וְכֵן (שמואל א ב:ד) ״קֶשֶׁת גִּבֹּרִים חַתִּים״ מִגִּזְרַת נָחַת וְחָתַת, כַּאֲשֶׁר יֹאמַר מִן נָסַב סָבַב, מִן נָשַׁם שָׁמַם, (ויקרא כו:לב) ״וְנָשַׁמּוּ דַרְכֵיכֶם״, (שם) ״וְשָׁמְמוּ עָלֶיהָ״, וְכֵן בָּלַל נָבַל (בראשית יא:ט) ״כִּי שָׁם בָּלַל ה׳״, (בראשית יא:ז) ״וְנָבְלָה שָׁם שְׂפָתָם״, כֵּן יֹאמַר נָחַת וְחָתַת בִּלְשׁוֹן פָּעַל:
 
 
 **have been shot** Heb. נחתו, have been cast. The expression of נחת applies to the bending of a bow, and since the arrows are shot by bending the bow, he wrote נחתו בי [literally] “were bent in me.” Similarly, (in Exod. 15:9): “I will unsheath my sword (אריק חרבי),” [lit. I emptied my sword.] The Torah should have written: אריק תערי, I will empty my sheath, but because when they draw the sword from its sheath, the sheath is emptied of it, he therefore relates the emptying to the sword. Similarly, (above 18:35): “a copper bow was bent (ונחתה).” The “nun” is not a radical, because, if it were a radical, it would have to be ננחתו, but the “nun” of נחתו, and so ותנחת, is not a radical but is sometimes dropped, like the “nun” of נגף, to smite; נשך, to bite; נדר, to vow; נקם, to avenge. And when it is passive we say: נִגַּף, smitten; נִשַׁךְ, bitten; נִדַּר, vowed; נִקַּם, avenged, like נִנְקַם, נִנְדַּר, נִנְשַׁךְ, נִנְגַּף. The “dagesh” in the word replaces the “nun.” Similarly (in Lev. 26:36), a rattling (נִדַף) leaf,” (in Lam. 3:49), “My eyes stream (נִגְרָה),” like נִנְגְּרָה. So does he say נִחֲתוּ like נִנְחֲתוּ, and so (above 18:35): “and a copper bow was bent (וְנִּחֲתָה),” like וְנִנְחֲתָה. It was customary for the “cheth” to be treated like the letters that do accept a “dagesh” in most places, e.g. (in I Kings 13:18): “He lied (כִּחֶשׁ) to him,” in the form that is punctuated by a “dagesh,” [i.e., the pi’el conjugation,] like דִבֶּר spoke, from the same conjugation as וַיְדַבֶּר, כִּחֶשׁ from the same conjugation as (Gen. 18: 15): “And Sarah lied (וַתְּכַחֵשׁ),” and we do not say כֵּחַשׁ as we say from הַמְבָרֵךְ, בֵּרַךְ and we do not say בִּרֵךְ as we say דִּבֵּר, because the power of the “dagesh”; is not recognizable in the “resh,” but in the “cheth” the power of the “dagesh” is recognizable, and so (in Deut. 32:5): “Have they injured (שִׁחֵת) Him?” like כִּפֵר, atoned, דִּבֵּר, spoke. Here, too, he says, נִחֲתוּ like נִגְּשׁוּ they approached, נִתְּנוּ, they were given, from the roots נחת, נגש, נתן, the “nun” being a defective radical, replaced by a “dagesh” in the passive voice. So is (I Sam. 2: 4): “The bows of the mighty are broken (חתים),” from the root נחת and חתת as you say from נסב, סבב, from נשם, שמם ; (Lev. 26:22), “and your ways shall become desolate (וְנָשַׁמוּ),” (ibid. verse 32), “shall wonder (וְשָׁמְמוּ) over it.” Similarly, בָּלַל, נָבֹל, (Gen. 11:9) “for there the Lord confused בָּלַל” (ibid. verse 7) “and let us confuse (וְנָבְלָה) their language there.” So does he say נחת and חתת in the active voice.
@@ -88139,7 +88129,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:12:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:12:1)
 
 
-**מִנֶּגֶד נִגְעִי יַעֲמֹדוּ.** אוֹתָם נִרְאִין לִי כְּאוֹהֲבִים בִּשְׁעַת הֲנָאָתָן, וּכְשֶׁרוֹאִין שֶׁהַנֶּגַע בָּא עָלַי אֵין עוֹמְדִין לִי בִּשְׁעַת דָּחְקִי, אֶלָּא **מִנֶּגְדִּי יַעֲמֹדוּ** וְאֵינָם עוֹזְרִים לִי:
+**מִנֶּגֶד נִגְעִי יַעֲמֹדוּ.** אוֹתָם נִרְאִין לִי כְּאוֹהֲבִים בִּשְׁעַת הֲנָאָתָן, וּכְשֶׁרוֹאִין שֶׁהַנֶּגַע בָּא עָלַי אֵין עוֹמְדִין לִי בִּשְׁעַת דָּחְקִי, אֶלָּא מִנֶּגְדִּי יַעֲמֹדוּ וְאֵינָם עוֹזְרִים לִי:
 
 
 **stand aloof from my affliction** Those who appear to me as lovers in time of their pleasure, and when they see that the affliction comes upon me, they do not stand up for me in the time of my strait, but stand aloof and do not aid me.
@@ -88253,7 +88243,7 @@ Version (En): The Judaica Press complete Tanach with Rashi, translated by A. J. 
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:20:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/38:20:1)
 
 
-**חַיִּים עָצְמוּ.** מַעֲצִימִים חַיִּים בְּשָׁלוֹם וּבְטוֹבָה:
+**חַיִּים עָצֵמוּ.** מַעֲצִימִים חַיִּים בְּשָׁלוֹם וּבְטוֹבָה:
 
 
 **are in the vigor of life** They are in the vigor of life with tranquility and goodness.
@@ -88526,7 +88516,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/40:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/40:2:1)
 
 
-**קַוֹּה קִוִּיתִי ה׳.** בְּמִצְרַיִם, וּמִזְמוֹר זֶה גַּם הוּא כְּנֶגֶד כָּל יִשְׂרָאֵל:
+**קַוֺּה קִוִּיתִי ה׳.** בְּמִצְרַיִם, וּמִזְמוֹר זֶה גַּם הוּא כְּנֶגֶד כָּל יִשְׂרָאֵל:
 
 
 **I have greatly hoped for the Lord** in Egypt, and this psalm is meant for all Israel.
@@ -88868,7 +88858,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/41:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/41:2:1)
 
 
-**אֶל דַּל.** חוֹלֶה, לְבַקְּרוֹ; כְּעִנְיָן שֶׁנֶּאֱמַר ״מַדּוּעַ אַתָּה כָּכָה דַּל״ (שמואל ב יג:ד) דְּאַמְנוֹן:
+**אֶל דָּל.** חוֹלֶה, לְבַקְּרוֹ; כְּעִנְיָן שֶׁנֶּאֱמַר ״מַדּוּעַ אַתָּה כָּכָה דַּל״ (שמואל ב יג:ד) דְּאַמְנוֹן:
 
 
 **the poor** Heb. דל, the ill, to visit him, as the matter that is stated (in II Sam. 13:4): “Why are you so poor (דל)...?” mentioned in reference to Amnon.
@@ -89133,7 +89123,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/42:5:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/42:5:3)
 
 
-**אֲדַדֵּם.** אֶדְדֶּה עִמָּהֶם, כְּמוֹ ״וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלוֹם״ (בראשית לז:ד) – דַּבֵּר עִמּוֹ בְּשָׁלוֹם:
+**אֶדַּדֵּם.** אֶדְדֶּה עִמָּהֶם, כְּמוֹ ״וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלוֹם״ (בראשית לז:ד) – דַּבֵּר עִמּוֹ בְּשָׁלוֹם:
 
 
 **I would walk with them**, as (Gen. 37:4): “And they could not speak with him in peace,” [equivalent to] לדבר עמו בשלום.
@@ -89255,7 +89245,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/42:9:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/42:9:3)
 
 
-**שִׁירָה עִמִּי.** תְּהֵא חֲנִיָּתוֹ בְּתוֹכֵנוּ, שִׁירָה לְשׁוֹן חֲנִיָּה, כְּדִמְתַרְגְּמִינָן ״וַיִּחַן״ (שמות יט:ב) ״וּשְׁרָא״. זוֹ לָמַדְתִּי מִתּוֹךְ מָסֹרֶת הַגְּדוֹלָה שֶׁחִבֵּר אֶת זֶה עִם ״וַיְהִי שִׁירוֹ חֲמִשָּׁה וָאָלֶף״ (מלכים א ה:יב), בְּאַלְפָ״א בֵּיתָ״א שֶׁל שְׁתֵּי תֵיבוֹת הַחֲלוּקִים בְּפִתְרוֹנָן, לִמֵּד שֶׁאֵין זֶה לְשׁוֹן שִׁיר. וּמִדְרַשׁ הָאַגָּדָה פּוֹתְרוֹ לְשׁוֹן שִׁיר, וְכָךְ הוּא פּוֹתְרוֹ: שֶׁכָּךְ יִשְׂרָאֵל אוֹמְרִים לְהַקָּדוֹשׁ בָּרוּךְ הוּא, זָכְרֵנוּ מַה שֶּׁעָשִׂיתָ לָנוּ בְּמִצְרַיִם, מִצְוָה אַחַת שֶׁצִּוִּיתָנוּ בַּיּוֹם בְּעֶרֶב פֶּסַח וּשְׁמַרְנוּהָ, **וּבַלַּיְלָה** גְּאַלְתָּנוּ וְשַׁרְנוּ לְפָנֶיךָ אֶת הַהַלֵּל, וְעַכְשָׁיו הַרְבֵּה מִצְווֹת אֲנִי שׁוֹמֶרֶת, וְעַל זֹאת **אוֹמְרָה לְאֵל סַלְעִי לָמָּה שְׁכַחְתָּנִי וְגוֹ׳**:
+**שִׁירֹה עִמִּי.** תְּהֵא חֲנִיָּתוֹ בְּתוֹכֵנוּ, שִׁירָה לְשׁוֹן חֲנִיָּה, כְּדִמְתַרְגְּמִינָן ״וַיִּחַן״ (שמות יט:ב) ״וּשְׁרָא״. זוֹ לָמַדְתִּי מִתּוֹךְ מָסֹרֶת הַגְּדוֹלָה שֶׁחִבֵּר אֶת זֶה עִם ״וַיְהִי שִׁירוֹ חֲמִשָּׁה וָאָלֶף״ (מלכים א ה:יב), בְּאַלְפָ״א בֵּיתָ״א שֶׁל שְׁתֵּי תֵיבוֹת הַחֲלוּקִים בְּפִתְרוֹנָן, לִמֵּד שֶׁאֵין זֶה לְשׁוֹן שִׁיר. וּמִדְרַשׁ הָאַגָּדָה פּוֹתְרוֹ לְשׁוֹן שִׁיר, וְכָךְ הוּא פּוֹתְרוֹ: שֶׁכָּךְ יִשְׂרָאֵל אוֹמְרִים לְהַקָּדוֹשׁ בָּרוּךְ הוּא, זָכְרֵנוּ מַה שֶּׁעָשִׂיתָ לָנוּ בְּמִצְרַיִם, מִצְוָה אַחַת שֶׁצִּוִּיתָנוּ בַּיּוֹם בְּעֶרֶב פֶּסַח וּשְׁמַרְנוּהָ, **וּבַלַּיְלָה** גְּאַלְתָּנוּ וְשַׁרְנוּ לְפָנֶיךָ אֶת הַהַלֵּל, וְעַכְשָׁיו הַרְבֵּה מִצְווֹת אֲנִי שׁוֹמֶרֶת, וְעַל זֹאת **אוֹמְרָה לְאֵל סַלְעִי לָמָּה שְׁכַחְתָּנִי וְגוֹ׳**:
 
 
 **may His resting place be with me** Heb. שירה. May His resting place be in our midst. שּׁירה is an expression of camping, as we translate (II Sam. 17:26): “And Israel encamped,” וּשְּׁרָא. I learned this from the Great Masorah, which associates this [word] with (I Kings 5:12): “And his songs (שירו) were a thousand and five,” in the “aleph-beth” of two words with different meanings (homonyms). This taught [me] that this is not an expression of song, but the Midrash Aggadah does interpret it as an expression of song, interpreting in this manner: Israel says to the Holy One, blessed be He: “We remember what You did for us in Egypt. You commanded us one commandment by day on the eve of the Passover, and we observed it, and at night, You redeemed us and we sang Hallel before You. But now we keep many commandments, yet You do not redeem us. Because of this, I will say to God, my Rock, ‘Why have You forgotten me?’ “
@@ -89618,7 +89608,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/45:2:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/45:2:3)
 
 
-**אוֹמֵר אֲנִי מַעֲשַׂי לַמֶּלֶךְ.** הַשִּׁיר הַזֶּה שֶׁיִּסַּדְתִּי וְעָשִׂיתִי, אֲנִי אוֹמְרוֹ לַמֶּלֶךְ, שֶׁנֶּאֱמַר (משלי ח:טו) ״בִּי מְלָכִים יִמְלֹכוּ״:
+**אוֹמֵר אָנִי מַעֲשַׂי לַמֶּלֶךְ.** הַשִּׁיר הַזֶּה שֶׁיִּסַּדְתִּי וְעָשִׂיתִי, אֲנִי אוֹמְרוֹ לַמֶּלֶךְ, שֶׁנֶּאֱמַר (משלי ח:טו) ״בִּי מְלָכִים יִמְלֹכוּ״:
 
 
 **I say, “My works are for a king”** This song, which I have founded and composed, I say to one who is fit to be a king, as it is stated (Prov. 8:15): “Kings reign with me.”
@@ -89629,7 +89619,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/45:2:4](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/45:2:4)
 
 
-**לְשׁוֹנִי.** צַח בְּשִׁירִים כְּעֵט **סוֹפֵר מָהִיר**. רָאִיתִי בִּיסוֹדוֹ שֶׁל רַבִּי מֹשֶׁה הַדַּרְשָׁן: **מָהִיר** בִּלְשׁוֹן עֲרָבִי בָּקִי:
+**לְשׁוֹנִי.** צַח בְּשִׁירִים כְּעֵט **סוֹפֵר מָהִיר.** רָאִיתִי בִּיסוֹדוֹ שֶׁל רַבִּי מֹשֶׁה הַדַּרְשָׁן: **מָהִיר** בִּלְשׁוֹן עֲרָבִי בָּקִי:
 
 
 **my tongue is** as poetic as the pen of an expert scribe. I saw in the commentary of Rabbi Moses the Preacher: מָהִיר in Arabic means expert.
@@ -90670,7 +90660,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/49:5:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/49:5:2)
 
 
-**אֶפְתַּח.** לָכֶם **חִידָתִי** זֹאת **בְּכִנּוֹר**, וְזוֹ הִיא הַחִידָה: **לָמָּה** אֲנִי צָרִיךְ לִירָא **בִּימֵי רָע** בְּיוֹם פְּקֻדַּת עָוֹן? לְפִי שֶׁ**עֲוֹן עֲקֵבַי יְסוּבֵּנִי**. עֲוֹנוֹת שֶׁאֲנִי דָּשׁ בֶּעָקֵב, שֶׁאֲנִי מְזַלְזֵל בָּהֶם, שֶׁהֵם בְּעֵינַי עֲבֵרוֹת קַלּוֹת – הֵם מַרְשִׁיעוֹת אוֹתִי בַּדִּין. וְכָל שֶׁכֵּן הָעֲשִׁירִים:
+**אֶפְתַּח.** לָכֶם **חִידָתִי** זֹאת **בְּכִנּוֹר**, וְזוֹ הִיא הַחִידָה: **לָמָּה** אֲנִי צָרִיךְ לִירָא **בִּימֵי רָע** בְּיוֹם פְּקֻדַּת עָוֹן? לְפִי שֶׁ**עֲוֹן עֲקֵבַי יְסוּבֵּנִי.** עֲוֹנוֹת שֶׁאֲנִי דָּשׁ בֶּעָקֵב, שֶׁאֲנִי מְזַלְזֵל בָּהֶם, שֶׁהֵם בְּעֵינַי עֲבֵרוֹת קַלּוֹת – הֵם מַרְשִׁיעוֹת אוֹתִי בַּדִּין. וְכָל שֶׁכֵּן הָעֲשִׁירִים:
 
 
 **I will solve** this my riddle for you with a lyre. And this is the riddle: Why must I fear in days of misfortune, on the day of the visitation for iniquity? Because the iniquity of my heels surrounds me. The iniquities that I tread with my heels, that I treat lightly, that I view as minor sinsthey condemn me in judgment, and surely the wealthy.
@@ -92127,7 +92117,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/55:16:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/55:16:1)
 
 
-**יִשַּׁי מָוֶת עָלֵימוֹ.** יַשִּׁיא הַקָּדוֹשׁ בָּרוּךְ הוּא עֲלֵיהֶם אֶת מַלְאַךְ הַמָּוֶת, **יִשַּׁי** יְסַכְסֵךְ וְיָסִית לְשׁוֹן ״הַנָּחָשׁ הִשִּׁיאַנִי וָאֹכַל״ (בראשית ג:יג), וּמְנַחֵם פָּתַר **יִשַּׁי** לְשׁוֹן יֵשׁ כְּמוֹ ״אִם יֶשְׁכֶם עוֹשִׂים״ (בראשית כד:מט) ״אֲשֶׁר יֶשְׁנוֹ פֹּה״ (דברים כט:יד):
+**יַשִּׁי מָוֶת עָלֵימוֹ.** יַשִּׁיא הַקָּדוֹשׁ בָּרוּךְ הוּא עֲלֵיהֶם אֶת מַלְאַךְ הַמָּוֶת, **יַשִּׁי** יְסַכְסֵךְ וְיָסִית לְשׁוֹן ״הַנָּחָשׁ הִשִּׁיאַנִי וָאֹכַל״ (בראשית ג:יג), וּמְנַחֵם פָּתַר **יַשִּׁי** לְשׁוֹן יֵשׁ כְּמוֹ ״אִם יֶשְׁכֶם עוֹשִׂים״ (בראשית כד:מט) ״אֲשֶׁר יֶשְׁנוֹ פֹּה״ (דברים כט:יד):
 
 
 **May He incite Death upon them** May the Holy One, blessed be He, incite the Angel of Death upon them. Heb. יַשִּׁיא, incite and entice, an expression of (Gen. 3:13): “The serpent enticed me and I ate.” Menachem (p. 101) interpreted יַשִּׁיא, as an expression of יש, there is, as (Gen. 24:49): “If you wish (ישכם) to do kindness”; (Deut. 29:14), “who is (ישנו) here.”
@@ -92263,7 +92253,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/55:22:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/55:22:1)
 
 
-</b>חָלְקוּ.</b> לְשׁוֹן **חֲלַקְלַקּוֹת**:
+**חָלְקוּ.** לְשׁוֹן חֲלַקְלַקּוֹת:
 
 
 **Smooth were** Heb. חלקו, an expression of (above 35:6): “and slippery (וחלקלקות).”
@@ -92761,7 +92751,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/58:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/58:2:2)
 
 
-**הַאֻמְנָם אֵלֶם צֶדֶק תְּדַבֵּרוּן וְגוֹ׳.** מִזְמוֹר זֶה אָמַר עַל שֶׁבָּא אֶל הַמַּעְגָּל אֲשֶׁר שָׁאוּל שׁוֹכֵב שָׁם, וְלָקַח אֶת הַחֲנִית וְאֶת הַצַּפַּחַת וְהָלַךְ לוֹ, וְקָרָא: ״הֲלֹא תַעֲנֶה אַבְנֵר״ (שמואל א כו:יד), כְּלוֹמַר: הֲלֹא יֵשׁ לְךָ עַתָּה לְהוֹכִיחַ לְשָׁאוּל וּלְהַרְאוֹתוֹ, שֶׁעַל חִנָּם הוּא רוֹדְפֵנִי; שֶׁאִלּוּ רָצִיתִי הֲרַגְתִּיו. וְכָךְ אָמַר בְּשִׁירוֹ: הַאֻמְנָם נֶאֱלַם מִפִּיכֶם הַצֶּדֶק שֶׁהָיָה לָכֶם לְדַבֵּר, וְהַמֵּישָׁרִים שֶׁהָיָה לָכֶם לִשְׁפֹּט **הַצֶּדֶק אֲשֶׁר תְּדַבֵּרוּן**:
+**הַאֻמְנָם אֵלֶם צֶדֶק תְּדַבֵּרוּן וְגוֹ׳.** מִזְמוֹר זֶה אָמַר עַל שֶׁבָּא אֶל הַמַּעְגָּל אֲשֶׁר שָׁאוּל שׁוֹכֵב שָׁם, וְלָקַח אֶת הַחֲנִית וְאֶת הַצַּפַּחַת וְהָלַךְ לוֹ, וְקָרָא: ״הֲלֹא תַעֲנֶה אַבְנֵר״ (שמואל א כו:יד), כְּלוֹמַר: הֲלֹא יֵשׁ לְךָ עַתָּה לְהוֹכִיחַ לְשָׁאוּל וּלְהַרְאוֹתוֹ, שֶׁעַל חִנָּם הוּא רוֹדְפֵנִי; שֶׁאִלּוּ רָצִיתִי הֲרַגְתִּיו. וְכָךְ אָמַר בְּשִׁירוֹ: הַאֻמְנָם נֶאֱלַם מִפִּיכֶם הַצֶּדֶק שֶׁהָיָה לָכֶם לְדַבֵּר, וְהַמֵּישָׁרִים שֶׁהָיָה לָכֶם לִשְׁפֹּט הַ**צֶּדֶק** אֲשֶׁר **תְּדַבֵּרוּן**:
 
 
 **Is it true that you were silent about the righteousness that you should have spoken, etc.** He recited this psalm concerning [the incident] when he entered the barricade where Saul was lying, took the spear and the jug, went away, and called, “Will you not answer, Abner?” (I Sam. 26:14). That is to say, “Shouldn’t you now prove to Saul and show him that he pursues me for no reason? For had I wished, I would have killed him.” And so did he say in his song: Is it true that the righteousness that you should have said and the equities with which you should have judged have been silenced from your mouth? The righteousness that you should have spoken.
@@ -92911,7 +92901,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/58:8:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/58:8:2)
 
 
-**יִדְרֹךְ חִצָּיו.** הַקָּדוֹשׁ בָּרוּךְ הוּא לְנֶגְדָּם, כְּדֵי שֶׁיִּתְמוֹלְלוּ. יִתְמוֹלְלוּ שיאנ״ט פרוייאיי״ץ בְּלַעַ״ז:
+**יִדְרֹךְ חִצָּו.** הַקָּדוֹשׁ בָּרוּךְ הוּא לְנֶגְדָּם, כְּדֵי שֶׁיִּתְמוֹלְלוּ. יִתְמוֹלְלוּ שיאנ״ט פרוייאיי״ץ בְּלַעַ״ז:
 
 
 **He will aim His arrows** i.e., the Holy One, blessed be He, so that they will be cut off. יתמֹללוּ is soyent preciz, let them be cut off.
@@ -93064,7 +93054,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/59:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/59:5:1)
 
 
-**בְּלִי עָוֹן.** לֹא חָטָאתִי לָהֶם:
+**בְּלִי עָוֺן.** לֹא חָטָאתִי לָהֶם:
 
 
 **Without iniquity** I did not sin against them.
@@ -94172,7 +94162,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/63:11:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/63:11:1)
 
 
-**יְגִירוּהוּ עַל יְדֵי חָרֶב.** יָבוֹאוּ עַל רוֹדְפֵי אוֹיְבִים, וִיגִירוּהוּ כָּל אֶחָד מֵהֶם עַל יְדֵי חֶרֶב שֶׁיָּמִיתוּ אוֹתוֹ. וּמִקְרָא קָצָר הוּא זֶה שֶׁלֹּא פֵּירֵשׁ מִי יְגִירוּהוּ. **יְגִירוּהוּ** לְשׁוֹן גְּרִירָה, כְּמוֹ ״מוֹגָרִים בַּמּוֹרָד״ (מיכה א:ד), ״פָּרַץ נַחַל מֵעִם גָּר״ (איוב כח:ד):
+**יַגִּירֻהוּ עַל יְדֵי חָרֶב.** יָבוֹאוּ עַל רוֹדְפֵי אוֹיְבִים, וִיגִירוּהוּ כָּל אֶחָד מֵהֶם עַל יְדֵי חֶרֶב שֶׁיָּמִיתוּ אוֹתוֹ. וּמִקְרָא קָצָר הוּא זֶה שֶׁלֹּא פֵּירֵשׁ מִי יְגִירוּהוּ. **יַגִּירֻהוּ** לְשׁוֹן גְּרִירָה, כְּמוֹ ״מוֹגָרִים בַּמּוֹרָד״ (מיכה א:ד), ״פָּרַץ נַחַל מֵעִם גָּר״ (איוב כח:ד):
 
 
 **May he be dragged by the sword** May enemies come upon my pursuers and drag each one of them with a sword, killing him. This is an elliptical verse, since it does not explain who will drag him. יגירהוּ is an expression of dragging, as (Micah 1:4): “as water poured down (המוגרים) a steep place”; (Job. 28:4), “A stream bursts forth from the place of its flow (גר).”
@@ -94328,7 +94318,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/64:7:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/64:7:2)
 
 
-**טָמְנוּ.** בְּלִבָּם וְלֹא גִלּוּ דַּעְתָּם אֶת חֵפֶשׂ הָעֲלִילָה הַמְחֻפָּשׂ עַל יָדָם, **וְקֶרֶב** מַחְשְׁבוֹתָם עֹמֶק לִבָּם:
+**תַּמְנוּ.** בְּלִבָּם וְלֹא גִלּוּ דַּעְתָּם אֶת חֵפֶשׂ הָעֲלִילָה הַמְחֻפָּשׂ עַל יָדָם, **וְקֶרֶב** מַחְשְׁבוֹתָם עֹמֶק לִבָּם:
 
 
 **they hid** Heb. טמנו. They hid their thoughts in their heart and did not reveal the search for a pretext, which was searched out through them, and the midst of their thoughts and the depth of their heart.
@@ -94378,7 +94368,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/64:9:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/64:9:2)
 
 
-**יִתְנוֹדֲדוּ.** בְּרֹאשָׁם, לְהָנִיעַ רֹאשׁ וְלִשְׂחוֹק עֲלֵיהֶם **כָּל רֹאֵה בָם**:
+**יִתְנֹדְדוּ.** בְּרֹאשָׁם, לְהָנִיעַ רֹאשׁ וְלִשְׂחוֹק עֲלֵיהֶם **כָּל רֹאֵה בָם**:
 
 
 **will shake their heads** Heb. יתנודדו, will shake their head; all who see them should nod their head and laugh about them.
@@ -94445,7 +94435,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/65:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/65:4:1)
 
 
-**דִּבְרֵי עֲוֹנוֹת גָּבְרוּ מֶנִּי.** וְאֵין אָנוּ יְכוֹלִים לְהַסְפִּיק לְסַדֵּר כֻּלָּם לְפָנֶיךָ, לְפִי שֶׁהֵם רַב, אֶלָּא בִּכְלָל אֶחָד אָנוּ מִתְפַּלְּלִים לְפָנֶיךָ, שֶׁ**פְּשָׁעֵינוּ אַתָּה תְכַפְּרֵם**:
+**דִּבְרֵי עֲוֺנֹת גָּבְרוּ מֶנִּי.** וְאֵין אָנוּ יְכוֹלִים לְהַסְפִּיק לְסַדֵּר כֻּלָּם לְפָנֶיךָ, לְפִי שֶׁהֵם רַב, אֶלָּא בִּכְלָל אֶחָד אָנוּ מִתְפַּלְּלִים לְפָנֶיךָ, שֶׁ**פְּשָׁעֵינוּ אַתָּה תְכַפְּרֵם**:
 
 
 **Words of iniquities have overcome me** and we cannot manage to arrange them all before You because they are many. However, we offer a general prayer before You that You atone for our transgressions.
@@ -94531,7 +94521,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/65:7:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/65:7:2)
 
 
-**נֶאֱזָר בִּגְבוּרָה.** לְפִי שֶׁבָּא לְהַזְכִּיר גְּבוּרַת גְּשָׁמִים, אָמַר: נֶאֱזָר בִּגְבוּרָה:
+**נֶאְזָר בִּגְבוּרָה.** לְפִי שֶׁבָּא לְהַזְכִּיר גְּבוּרַת גְּשָׁמִים, אָמַר: נֶאֱזָר בִּגְבוּרָה:
 
 
 **Who is girded with might** Because he wishes to mention the mighty deeds of the rains, he says, “Who is girded with might.”
@@ -94895,7 +94885,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/66:12:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/66:12:1)
 
 
-**הִרְכַּבְתָּ אֱנוֹשׁ לְרֹאשֵׁינוּ.** מַלְכֵי כָּל אוּמָּה וְאוּמָּה (פסיקתא רבתי ה:ב):
+**הִרְכַּבְתָּ אֱנוֹשׁ לְרֹאשֵׁנוּ.** מַלְכֵי כָּל אוּמָּה וְאוּמָּה (פסיקתא רבתי ה:ב):
 
 
 **You caused man to ride at our head** The kings of all the heathen nations.
@@ -94962,7 +94952,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/66:17:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/66:17:2)
 
 
-**וְרוֹמָם.** כְּמוֹ וְנִתְרוֹמֵם. מָצָאתִי בְּפִי קָרָאתִי אֵלָיו **וְרוֹמַם** שֵׁם מִלָּה: רוֹמְמוּת שֶׁלּוֹ מוּכָן **תַּחַת לְשׁוֹנִי**, לְהוֹצִיאוֹ בַּפֶּה, כְּמוֹ ״יַכְחִידֶנָּה תַּחַת לְשׁוֹנוֹ״ (איוב כ:יב):
+**וְרוֹמַם.** כְּמוֹ וְנִתְרוֹמֵם. מָצָאתִי בְּפִי קָרָאתִי אֵלָיו **וְרוֹמַם** שֵׁם מִלָּה: רוֹמְמוּת שֶׁלּוֹ מוּכָן **תַּחַת לְשׁוֹנִי**, לְהוֹצִיאוֹ בַּפֶּה, כְּמוֹ ״יַכְחִידֶנָּה תַּחַת לְשׁוֹנוֹ״ (איוב כ:יב):
 
 
 **and He was exalted** Heb. ורומם, like ונתרומם, and He was exalted. I found: With my mouth, I called out to Him. ורומם is a noun. His exaltation is ready under my tongue to be let out of my mouth, as (Job 20:12): “though he hide it under his tongue.”
@@ -95355,7 +95345,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/68:12:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/68:12:1)
 
 
-**אֲדֹנָי יִתֵּן אֹמֶר הַמְבַשְּׂרוֹת וְגוֹ׳. אֹמֶר** מַאֲמָר; עוֹד הוּא יִשְׁאַג בְּקוֹל לְהַשְׁמִיעַ צִבְאוֹת הַגּוֹיִם הָרַבִּים, וּמַהוּ הָאֹמֶר?
+**אֲדֹנָי יִתֶּן אֹמֶר הַמְבַשְּׂרוֹת וְגוֹ׳. אֹמֶר** מַאֲמָר; עוֹד הוּא יִשְׁאַג בְּקוֹל לְהַשְׁמִיעַ צִבְאוֹת הַגּוֹיִם הָרַבִּים, וּמַהוּ הָאֹמֶר?
 
 
 **The Lord will give out a word; they will announce it to a great multitude** Heb. אמר, [like] מאמר, statement. He will yet roar with [His] voice to allow the hosts of the great nations to hear it. Now what is the word?
@@ -95466,7 +95456,7 @@ Heb. חמודו means his flesh, which is his desire (חמדתו).
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/68:16:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/68:16:3)
 
 
-**גִּבְנֻנִּים.** לְשׁוֹן הָרִים, עַל שֵׁם גָּבְהָם, כְּמוֹ ״וַתִּבְנִי לָךְ גָּב״ (יחזקאל טז:כד). כָּל דָּבָר גָּבוֹהַּ קָרוּי גַּב:
+**גַּבְנֻנִּים.** לְשׁוֹן הָרִים, עַל שֵׁם גָּבְהָם, כְּמוֹ ״וַתִּבְנִי לָךְ גָּב״ (יחזקאל טז:כד). כָּל דָּבָר גָּבוֹהַּ קָרוּי גַּב:
 
 
 **peaks** Heb. גבננים, an expression of mountains, because of their height, as (Ezek. 16:24): “and you built for yourself a platform (גב).” Any high thing is called גַב.
@@ -95901,7 +95891,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:4:1)
 
 
-**נָחַר.** יָבֵשׁ, כְּמוֹ ״חָרָה מִנִּי חֹרֶב״ (איוב ל:ל):
+**נִחַר.** יָבֵשׁ, כְּמוֹ ״חָרָה מִנִּי חֹרֶב״ (איוב ל:ל):
 
 
 **has become parched** Heb. נחר, dry, as (Job 30:30): “are burned (חרה) with heat.”
@@ -95926,7 +95916,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:5:1)
 
 
-**אוֹיְבֵי שֶׁקֶר.** שׂוֹנְאִים אוֹתִי עַל שֶׁקֶר, שֶׁאֵין אֲנִי רוֹדֵף אַחַר שֶׁקֶר שֶׁלָּהֶם לִתְפֹּשׂ טָעוּתָם:
+**אֹיְבַי שֶׁקֶר.** שׂוֹנְאִים אוֹתִי עַל שֶׁקֶר, שֶׁאֵין אֲנִי רוֹדֵף אַחַר שֶׁקֶר שֶׁלָּהֶם לִתְפֹּשׂ טָעוּתָם:
 
 
 **who are my enemies because of lies** They hate me because of a lie, because I do not pursue their lies to adopt their error.
@@ -96046,7 +96036,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:16:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:16:1)
 
 
-**וְאַל תֶּאֱטַר.** וְאַל תִּסְגֹּר עָלַי:
+**וְאַל תֶּאְטַר.** וְאַל תִּסְגֹּר עָלַי:
 
 
 **and let not...close** And let it not close over me.
@@ -96068,7 +96058,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:16:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:16:3)
 
 
-**תֵּאָטֵר.** כְּמוֹ ״אִטֵּר יַד יְמִינוֹ״ (שופטים ג:טו) – סָגוּר יַד יְמִינוֹ, שֶׁאֵינוֹ מִשְׁתַּמֵּשׁ בָּהּ:
+**תֶּאְטַר.** כְּמוֹ ״אִטֵּר יַד יְמִינוֹ״ (שופטים ג:טו) – סָגוּר יַד יְמִינוֹ, שֶׁאֵינוֹ מִשְׁתַּמֵּשׁ בָּהּ:
 
 
 **close** Heb. תאטר, as (Jud. 3:15): “with a shriveled (אטר) right hand” that he does not use it.
@@ -96093,7 +96083,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:19:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:19:2)
 
 
-**גָּאֳלָהּ.** גְּאוֹל אוֹתָהּ:
+**גְאָלָהּ.** גְּאוֹל אוֹתָהּ:
 
 
 **redeem it** Heb. גאלה, [equivalent to] גְאוֹל אוֹתָה.
@@ -96132,7 +96122,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:22:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/69:22:1)
 
 
-**בְּבָרוּתִי.** בִּסְעוּדָתִי, כְּמוֹ ״תָּבֹא נָא תָמָר אֲחוֹתִי... וְאֶבְרֶה מִיָּדָהּ״ (שמואל ב יג:ו):
+**בְּבָרוּתִי.** בִּסְעוּדָתִי, כְּמוֹ ״תָּבֹא נָא תָמָר אֲחוֹתִי… וְאֶבְרֶה מִיָּדָהּ״ (שמואל ב יג:ו):
 
 
 **into my food** Heb. בברותי, into my food, as (II Sam. 13:6): “Let my sister Tamar come now, etc., that I may eat (ואברה) from her hand.”
@@ -96997,7 +96987,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:2:2)
 
 
-**כִּמְעַט נָטְיוּ רַגְלָי וְשֻׁפְּכוּ אֲשֻׁרַי.** לִנְטוֹת מֵאַחֲרֵי הַמָּקוֹם:
+**כִּמְעַט נָטָיוּ רַגְלָי** וְ**שֻׁפְּכוּ אֲשֻׁרַי.** לִנְטוֹת מֵאַחֲרֵי הַמָּקוֹם:
 
 
 **my feet had almost turned away** and my steps swept away to turn away from following the Omnipresent.
@@ -97061,7 +97051,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:6:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:6:2)
 
 
-**יַעֲטֹף שִׁית חָמָס לָמוֹ.** הֶחָמָס שֶׁעוֹשִׂין, עוֹשֶׂה אוֹתָם שְׁמֵנִים וְעוֹטֵף אֶת שְׁתוֹתֵיהֶם וַעֲגָבוֹתֵיהֶם בְּעֹבִי שׁוּמָן וּבָשָׂר:
+**יַעֲטָף שִׁית חָמָס לָמוֹ.** הֶחָמָס שֶׁעוֹשִׂין, עוֹשֶׂה אוֹתָם שְׁמֵנִים וְעוֹטֵף אֶת שְׁתוֹתֵיהֶם וַעֲגָבוֹתֵיהֶם בְּעֹבִי שׁוּמָן וּבָשָׂר:
 
 
 **the robbery that they commit envelopes their hips** The robbery they commit makes them fat, enveloping their buttocks and hips with thickness of fat and flesh.
@@ -97286,7 +97276,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:16:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/73:16:2)
 
 
-**לָדַעַת זֹאת.** מַה הִיא מִדָּתוֹ שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא. כֵּן **הוּא עָמָל בְּעֵינַי.** נִרְאֵית הָיְתָה מִדָּה זֹאת לִי עָמָל וְלֹא מִשְׁפָּט:
+**לָדַעַת זֹאת.** מַה הִיא מִדָּתוֹ שֶׁל הַקָּדוֹשׁ בָּרוּךְ הוּא. כֵּן **הוּא עָמָל בְעֵינָי.** נִרְאֵית הָיְתָה מִדָּה זֹאת לִי עָמָל וְלֹא מִשְׁפָּט:
 
 
 **to know this** what the manner of the Holy One, blessed be He, is. **So it is iniquity in my eyes**. This manner appeared to me as iniquity and not justice.
@@ -97515,7 +97505,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:1:1)
 
 
-**יֶעְשַׁן אַפֶּךָ.** כָּל הַכּוֹעֵס, נְחִירָיו מוֹצִיאִין עָשָׁן:
+**יֶעְשַׁן אַפְּךָ.** כָּל הַכּוֹעֵס, נְחִירָיו מוֹצִיאִין עָשָׁן:
 
 
 **is Your wrath kindled** lit. do Your nostrils smoke. Whenever one is angry, the nostrils emit smoke.
@@ -97604,7 +97594,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:5:1)
 
 
-**יוֹדַע כְּמֵבִיא לְמַעְלָה בִּסְבָךְ עֵץ קַרְדֻּמּוֹת.** יִוָּדַע הָאוֹיֵב, כְּשֶׁהָיָה מַכֶּה בְּשַׁעֲרֵי פִּתְחֵי הַמִּקְדָּשׁ, שֶׁהוּא כְּמֵבִיא מַכּוֹתָיו לְמַעְלָה בָּרָקִיעַ. וּמִנַּיִן הָיָה יוֹדֵעַ? שֶׁהֲרֵי הָיָה רוֹאֶה שֶׁהָיָה הָעֵץ מְסַבֵּךְ וְאוֹחֵז אֶת הַקַּרְדֻּמּוֹת וּבוֹלְעָן, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ (סנהדרין צו:): כּוּלְּהוּ בְּלַעְתִּינְהוּ חַד תַּרְעָא דִּירוּשָׁלַיִם:
+**יִוָּדַע כְּמֵבִיא לְמַעְלָה בִּסְבָךְ עֵץ קַרְדֻּמּוֹת.** יוֹדֵעַ הָאוֹיֵב, כְּשֶׁהָיָה מַכֶּה בְּשַׁעֲרֵי פִּתְחֵי הַמִּקְדָּשׁ, שֶׁהוּא כְּמֵבִיא מַכּוֹתָיו לְמַעְלָה בָּרָקִיעַ. וּמִנַּיִן הָיָה יוֹדֵעַ? שֶׁהֲרֵי הָיָה רוֹאֶה שֶׁהָיָה הָעֵץ מְסַבֵּךְ וְאוֹחֵז אֶת הַקַּרְדֻּמּוֹת וּבוֹלְעָן, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ (סנהדרין צו:): כּוּלְּהוּ בְּלַעְתִּינְהוּ חַד תַּרְעָא דִּירוּשָׁלַיִם:
 
 
 **May he be known as though bringing on high; the hatchets were in the thicket of the trees** The enemy knows that when he strikes the gates of the entrances of the Sanctuary, it was as though he was bringing his blows on high, even into the sky. Now how did he know it? For he would see that the trees would entangle, grasp, and swallow up the hatchets, as our Rabbis said (Sanh. 96b): One gate of Jerusalem swallowed them all up.
@@ -97615,7 +97605,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:5:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:5:2)
 
 
-**בְּסֹבֶךְ עֵץ קַרְדֻּמּוֹת.** לְשׁוֹן ״נֶאֱחַז בַּסְּבַךְ״ (בראשית כב:יג), הָעֵץ סוֹבֵךְ אוֹתָם וְהֵם נִסְבָּכִין בּוֹ:
+**בִּסְבׇךְ עֵץ קַרְדֻּמּוֹת.** לְשׁוֹן ״נֶאֱחַז בַּסְּבַךְ״ (בראשית כב:יג), הָעֵץ סוֹבֵךְ אוֹתָם וְהֵם נִסְבָּכִין בּוֹ:
 
 
 **the hatchets were in the thicket of the trees** Heb. בסבך-עץ, an expression of (Gen. 22:13): “caught in the thicket (בסבך).” The tree entangles them, and they become entangled in it.
@@ -97868,7 +97858,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:18:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/74:18:1)
 
 
-**זְכֹר זֹאת אוֹיֵב וְגוֹ׳.** וְאַחֲרֵי שֶׁכָּל תְּשׁוּעָתֵנוּ בְּךָ, זְכֹר זֹאת, אֲשֶׁר הָאוֹיֵב חֵרֵף אוֹתְךָ בְּהַשְׁמִידוֹ אוֹתָנוּ:
+**זְכׇר זֹאת אוֹיֵב וְגוֹ׳.** וְאַחֲרֵי שֶׁכָּל תְּשׁוּעָתֵנוּ בְּךָ, זְכׇר זֹאת, אֲשֶׁר הָאוֹיֵב חֵרֵף אוֹתְךָ בְּהַשְׁמִידוֹ אוֹתָנוּ:
 
 
 **Remember how the enemy, etc.** And since all our salvation is through You, remember how the enemy reviled You by destroying us.
@@ -98319,7 +98309,7 @@ you, the leader of His people, Moses the son of Amram **ascended** on high and t
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/76:9:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/76:9:1)
 
 
-**מִשָּׁמַיִם הִשְׁמַעְתָּ דִּין.** כְּשֶׁנִּתְנַבֵּא יְשַׁעְיָה עַל פּוּרְעָנוּתוֹ שֶׁל סַנְחֵרִיב, וְנִתְקַיֵּם בּוֹ: אֶרֶץ יִשְׂרָאֵל, שֶׁיָּרְאָה מִמֶּנּוּ וּמֵאוּכְלוּסָיו, אָז **שָׁקְטָה**:
+**מִשָּׁמַיִם הִשְׁמַעְתָּ דִּין.** כְּשֶׁנִּתְנַבֵּא יְשַׁעְיָה עַל פּוּרְעָנוּתוֹ שֶׁל סַנְחֵרִיב, וְנִתְקַיֵּם בּוֹ: אֶרֶץ יִשְׂרָאֵל, שֶׁיָּרְאָה מִמֶּנּוּ וּמֵאוּכְלוּסָיו, אָז **שָׁקָטָה**:
 
 
 **From heaven, You let judgment be heard** When Isaiah prophesied concerning the retribution of Sennacherib and it was fulfilled in him, then Eretz Israel, which feared him and his hosts, became calm.
@@ -99557,7 +99547,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/80:3:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/80:3:1)
 
 
-**לִפְנֵי אֶפְרַיִם וּבִנְיָמִן וּמְנַשֶּׁה.** כְּשֶׁיִּהְיוּ צְרִיכִים לִתְשׁוּעָתְךָ, אַף עַל פִּי שֶׁהֵם רְשָׁעִים וְאֵינָם כְּדַי, **עוֹרְרָה גְבוּרָתְךָ** לָהֶם. וְלָמָּה? כִּי **לְכָה לִישׁוּעָתָה לָּנוּ**, לְךָ נָאֶה וְעָלֶיךָ לְהוֹשִׁיעַ, בֵּין חַיָּבִים וּבֵין זַכָּאִים. כְּמוֹ שֶׁנֶּאֱמַר לְמֹשֶׁה בְּמִצְרַיִם: (שמות ג:ז) ״רָאֹה רָאִיתִי אֶת עֳנִי עַמִּי״. שְׁתֵּי רְאִיּוֹת הַלָּלוּ לָמָּה? רוֹאֶה אֲנִי שֶׁהֵם עֲתִידִים לְהַכְעִיסֵנִי, וְאַף עַל פִּי כֵן רָאִיתִי אֶת עָנְיָם, מִפְּנֵי הַשְּׁבוּעָה שֶׁנִּשְׁבַּעְתִּי לְאַבְרָהָם (תנחומא, שמות כ):
+**לִפְנֵי אֶפְרַיִם וּבִנְיָמִן וּמְנַשֶּׁה.** כְּשֶׁיִּהְיוּ צְרִיכִים לִתְשׁוּעָתְךָ, אַף עַל פִּי שֶׁהֵם רְשָׁעִים וְאֵינָם כְּדַי, **עוֹרְרָה גְּבוּרָתֶךָ** לָהֶם. וְלָמָּה? כִּי **לְכָה לִישׁוּעָתָה לָּנוּ**, לְךָ נָאֶה וְעָלֶיךָ לְהוֹשִׁיעַ, בֵּין חַיָּבִים וּבֵין זַכָּאִים. כְּמוֹ שֶׁנֶּאֱמַר לְמֹשֶׁה בְּמִצְרַיִם: (שמות ג:ז) ״רָאֹה רָאִיתִי אֶת עֳנִי עַמִּי״. שְׁתֵּי רְאִיּוֹת הַלָּלוּ לָמָּה? רוֹאֶה אֲנִי שֶׁהֵם עֲתִידִים לְהַכְעִיסֵנִי, וְאַף עַל פִּי כֵן רָאִיתִי אֶת עָנְיָם, מִפְּנֵי הַשְּׁבוּעָה שֶׁנִּשְׁבַּעְתִּי לְאַבְרָהָם (תנחומא, שמות כ):
 
 
 **Before Ephraim, Benjamin, and Manasseh** when they need Your salvation. Although they are wicked and undeserving, arouse Your might for them. But why? Because it is for You to save us. It is fitting for You and it is incumbent upon You to save, whether guilty or innocent, as it was said to Moses in Egypt (Exod. 3:7): “I have seen the affliction of My people.” Why is the word for seeing repeated? I see that they are destined to provoke Me. Nevertheless, I have seen their affliction, because of the oath that I swore to Abraham, Isaac, and Jacob.
@@ -100361,7 +100351,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/82:7:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/82:7:2)
 
 
-**וּכְאַחַד הַשָּׂרִים.** הָרִאשׁוֹנִים שֶׁמֵּתוּ, כֵּן **תִּפֹּלוּ**. וּמִדְרַשׁ אַגָּדָה : כְּאַחַד הַשָּׂרִים שֶׁל מַעְלָה, שֶׁנֶּאֱמַר (ישעיהו כד:כא): ״יִפְקֹד ה׳ עַל צְבָא הַמָּרוֹם בַּמָּרוֹם״:
+**וּכְאַחַד הַשָּׂרִים.** הָרִאשׁוֹנִים שֶׁמֵּתוּ, כֵּן **תִּפֹּלוּ.** וּמִדְרַשׁ אַגָּדָה : כְּאַחַד הַשָּׂרִים שֶׁל מַעְלָה, שֶׁנֶּאֱמַר (ישעיהו כד:כא): ״יִפְקֹד ה׳ עַל צְבָא הַמָּרוֹם בַּמָּרוֹם״:
 
 
 **and as one of the princes** the first [princes], who died, so will you fall. The Midrash Aggadah (Mid. Ps. 82:3) [explains]: As one of the celestial princes, for it is said (Isa. 24:21): “the Lord will visit punishment upon the host of heaven on high.”
@@ -100481,7 +100471,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/83:11:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/83:11:1)
 
 
-**נִשְׁמְדוּ בְעֵין דֹּאַר.** אֵינִי יוֹדֵעַ אֵיזוֹ מִן הַמִּלְחָמוֹת הָיְתָה בְּעֵין דֹּאַר, שֶׁל גִּדְעוֹן (שופטים ז:א) אוֹ שֶׁל בָּרָק (שופטים ה:יט):
+**נִשְׁמְדוּ בְעֵין דֹּאר.** אֵינִי יוֹדֵעַ אֵיזוֹ מִן הַמִּלְחָמוֹת הָיְתָה בְּעֵין דֹּאר, שֶׁל גִּדְעוֹן (שופטים ז:א) אוֹ שֶׁל בָּרָק (שופטים ה:יט):
 
 
 **They were destroyed in En-Dor** I do not know which of the wars took place in En-Dor, that of Gideon or that of Barak.
@@ -100517,7 +100507,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/83:13:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/83:13:2)
 
 
-**נִירֲשָׁה לָּנוּ אֵת נְאוֹת אֱלֹהִים.** אֶת נְוֵה בֵּית אֱלֹהִים:
+**נִירְשָׁה לָּנוּ אֵת נְאוֹת אֱלֹהִים.** אֶת נְוֵה בֵּית אֱלֹהִים:
 
 
 **“Let us inherit for ourselves the dwellings of God”** The dwelling of the house of God.
@@ -100706,7 +100696,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/84:7:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/84:7:3)
 
 
-**גַּם בְּרָכוֹת יַעֲטֶה מוֹרֶה.** מְבָרְכִים וּמוֹדִים לִשְׁמוֹ, וְאוֹמְרִים: יָפֶה דָּן אוֹתָנוּ וֶאֱמֶת דִּינוֹ, וּבְרָכוֹת יַעֲטֶה לָנוּ הַמּוֹרִים אוֹתָנוּ לָלֶכֶת בְּדֶרֶךְ הַטּוֹב, וְלֹא שָׁמַעְנוּ לוֹ:
+**גַּם בְּרָכוֹת יַעְטֶה מוֹרֶה.** מְבָרְכִים וּמוֹדִים לִשְׁמוֹ, וְאוֹמְרִים: יָפֶה דָּן אוֹתָנוּ וֶאֱמֶת דִּינוֹ, וּבְרָכוֹת יַעֲטֶה לָנוּ הַמּוֹרִים אוֹתָנוּ לָלֶכֶת בְּדֶרֶךְ הַטּוֹב, וְלֹא שָׁמַעְנוּ לוֹ:
 
 
 **also with blessings they enwrap [their] Teacher** They bless and thank His name and say, “He judged us fairly, and His judgment is true.” (Another explanation: Shem Ephraim) And the one who taught us to follow the good way enwraps us with blessings, but we did not obey him.
@@ -100837,7 +100827,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/85:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/85:2:1)
 
 
-**רָצִיתָ ה׳ אַרְצְךָ וְגוֹ׳.** אִם שַׁבְתָּ שְׁבוּת יַעֲקֹב וְנָשָׂאתָ אֶת עֲוֹנָם וְכִסִּיתָ חַטָּאתָם, וְאָסַפְתָּ עֶבְרָתְךָ מֵהֶם וַהֲשִׁיבוֹתָ עַצְמְךָ מֵחֲרוֹן אַפֶּךָ, אָז **רָצִיתָ אַרְצֶךָ** וְעוֹלָמְךָ מִתְרַצֶּה. וְכָל זְמַן שֶׁלֹּא תַּעֲשֶׂה זֹאת, אֵין אַרְצְךָ וְעוֹלָמְךָ מִתְרַצֶּה:
+**רָצִיתָ ה׳ אַרְצֶךָ וְגוֹ׳.** אִם שַׁבְתָּ שְׁבוּת יַעֲקֹב וְנָשָׂאתָ אֶת עֲוֹנָם וְכִסִּיתָ חַטָּאתָם, וְאָסַפְתָּ עֶבְרָתְךָ מֵהֶם וַהֲשִׁיבוֹתָ עַצְמְךָ מֵחֲרוֹן אַפֶּךָ, אָז **רָצִיתָ אַרְצֶךָ** וְעוֹלָמְךָ מִתְרַצֶּה. וְכָל זְמַן שֶׁלֹּא תַּעֲשֶׂה זֹאת, אֵין אַרְצְךָ וְעוֹלָמְךָ מִתְרַצֶּה:
 
 
 **O Lord, You have appeased Your land, etc.** If You have returned the captivity of Jacob and forgiven their iniquity, and have concealed their sin and withdrawn Your wrath from them and retreated from Your fierce anger, then You have appeased Your land, and Your world will be appeased. But as long as You do not do this, Your land and Your world will not be appeased.
@@ -101030,7 +101020,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/86:10:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/86:10:1)
 
 
-**וְעֹשֶׂה נִפְלָאוֹת אַתָּה אֱלֹהִים לְבַדֶּךָ.** עַד שֶׁלֹּא נִבְרְאוּ הַמַּלְאָכִים נִבְרְאוּ הַשָּׁמַיִם וְהָאָרֶץ (שו״ט פו, ג). לְפִיכָךְ יְכַבְּדוּ כָל הַגּוֹיִם לִשְׁמֶךָ:
+**וְעֹשֵׂה נִפְלָאוֹת אַתָּה אֱלֹהִים לְבַדֶּךָ.** עַד שֶׁלֹּא נִבְרְאוּ הַמַּלְאָכִים נִבְרְאוּ הַשָּׁמַיִם וְהָאָרֶץ (שו״ט פו, ג). לְפִיכָךְ יְכַבְּדוּ כָל הַגּוֹיִם לִשְׁמֶךָ:
 
 
 **and perform wonders, You, O God, alone** Before the angels were created, heaven and earth were created. Therefore, all the nations will glorify Your name.
@@ -101353,7 +101343,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/88:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/88:5:1)
 
 
-**אֵין אַיִל.** אֵין כֹּחַ, כְּמוֹ ״אֱיָלוּתִי לְעֶזְרָתִי חוּשָׁה״ (תהלים כב:כ):
+**אֵין אֱיָל.** אֵין כֹּחַ, כְּמוֹ ״אֱיָלוּתִי לְעֶזְרָתִי חוּשָׁה״ (תהלים כב:כ):
 
 
 **without strength** Heb. איל, as (above 22:20): “My strength (אילותי), hasten to my assistance.”
@@ -101495,7 +101485,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/88:16:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/88:16:1)
 
 
-**וְגוֹעֵעַ מִנֹּעַר.** מֵת מִתּוֹךְ תִּשְׁנוֹק מִיתָה חֲטוּפָה, כְּמוֹ (שמות יד:כז) ״וַיְנַעֵר ה׳״. וַיְנַעֵר פֵּרֵשׁ מְנַחֵם לְשׁוֹן חֲבִיטָה, כְּמוֹ ״נוֹעֵר כַּפָּיו מִתְּמֹךְ בַּשֹּׁחַד״ (ישעיהו לג:טו), ״הִתְנַעֲרִי מֵעָפָר קוּמִי שְׁבִי״ (ישעיהו נב:ב), ״וְהָיָה הֶחָסֹן לִנְעֹרֶת״ (ישעיהו א:לא), ״וְיִנָּעֲרוּ רְשָׁעִים מִמֶּנָּה״ (איוב לח:יג), ״כָּכָה יְהֵא נָעוּר וָרִיק״ (נחמיה ה:יג):
+**וְגֹוֵעַ מִנֹּעַר.** מֵת מִתּוֹךְ תִּשְׁנוֹק מִיתָה חֲטוּפָה, כְּמוֹ (שמות יד:כז) ״וַיְנַעֵר ה׳״. וַיְנַעֵר פֵּרֵשׁ מְנַחֵם לְשׁוֹן חֲבִיטָה, כְּמוֹ ״נוֹעֵר כַּפָּיו מִתְּמֹךְ בַּשֹּׁחַד״ (ישעיהו לג:טו), ״הִתְנַעֲרִי מֵעָפָר קוּמִי שְׁבִי״ (ישעיהו נב:ב), ״וְהָיָה הֶחָסֹן לִנְעֹרֶת״ (ישעיהו א:לא), ״וְיִנָּעֲרוּ רְשָׁעִים מִמֶּנָּה״ (איוב לח:יג), ״כָּכָה יְהֵא נָעוּר וָרִיק״ (נחמיה ה:יג):
 
 
 **and close to sudden death** Heb. וגוע מנער, dying from the strangulation of sudden death, as (Exod. 14:27): “and the Lord strangled (וינער).” Menachem (p. 123) defines וינער as an expression of beating, as (Isa. 33:15): “who shakes (נוער) his hands from taking hold of bribe”; (Isa. 52:2), “Shake yourself (התנערי) from the dust, arise”; (Isa. 1:31), “And the[ir] strength will become as tow (לנערת)”; (Job 38: 13), “so that the wicked will be shaken (וינערו) from it”; (Neh. 5:13), “even thus may he be shaken out (נעור) and emptied.”
@@ -101710,7 +101700,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/89:20:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/89:20:2)
 
 
-**שִׁוִּיתִי עֵזֶר.** עַל דָּוִד, לַעֲזוֹר לוֹ **תָּמִיד**:
+**שִׁוִּיתִי עֵזֶר.** עַל דָּוִד, לַעֲזוֹר לוֹ תָּמִיד:
 
 
 **“I placed help”** on David, to help him constantly.
@@ -101897,7 +101887,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/89:48:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/89:48:1)
 
 
-**זְכֹר אֲנִי מֶה חָלֶד.** מַה זִּקְנָה יֵשׁ לִי? הֲלֹא מְעַט יָמַי, וְדַי לְךָ שֶׁאַתָּה נִפְרָע מִמֶּנִּי בְּמוֹתִי קְצַר יָמִים:
+**זְכׇר אֲנִי מֶה חָלֶד.** מַה זִּקְנָה יֵשׁ לִי? הֲלֹא מְעַט יָמַי, וְדַי לְךָ שֶׁאַתָּה נִפְרָע מִמֶּנִּי בְּמוֹתִי קְצַר יָמִים:
 
 
 **I am mindful what my old age is** Heb. חלד. What old age do I have? Are not my days few? It should suffice You to punish me with my premature death.
@@ -102120,7 +102110,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/90:8:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/90:8:1)
 
 
-**שַׁתָּה עֲוֹנוֹתֵינוּ לְנֶגְדֶּךָ,** וְאֶת **עֲלֻמֵנוּ** – אֶת חַטֹּאת נְעוּרֵינוּ, שַׂמְתָּ **לִמְאוֹר פָּנֶיךָ**:
+**שַׁתָּה עֲוֺנֹתֵינוּ לְנֶגְדֶּךָ,** וְאֶת **עֲלֻמֵנוּ** – אֶת חַטֹּאת נְעוּרֵינוּ, שַׂמְתָּ **לִמְאוֹר פָּנֶיךָ**:
 
 
 **You have placed our iniquities before You** and our youth, the sins of our youth, You have placed before the light of Your countenance.
@@ -102359,7 +102349,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:1:1)
 
 
-**יוֹשֵׁב בְּסֵתֶר עֶלְיוֹן.** מִי שֶׁהוּא חוֹסֶה בְּסֵתֶר כַּנְפֵי הַשְּׁכִינָה, הוּא <b>יִתְלוֹנָן בְּצִלּוֹ, שֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא מֵגִין עָלָיו. הֲרֵי מֹשֶׁה רַבֵּינוּ זֶה מַשִּׂיא אֶת בְּנֵי הָאָדָם לַחֲסוֹת בְּכַנְפֵי הַשְּׁכִינָה:
+**יוֹשֵׁב בְּסֵתֶר עֶלְיוֹן.** מִי שֶׁהוּא חוֹסֶה בְּסֵתֶר כַּנְפֵי הַשְּׁכִינָה, הוּא **יִתְלוֹנָן** בְּצִלּוֹ, שֶׁהַקָּדוֹשׁ בָּרוּךְ הוּא מֵגִין עָלָיו. הֲרֵי מֹשֶׁה רַבֵּינוּ זֶה מַשִּׂיא אֶת בְּנֵי הָאָדָם לַחֲסוֹת בְּכַנְפֵי הַשְּׁכִינָה:
 
 
 **He who dwells in the covert of the Most High** He who takes shelter in the covert of the wings of the Shechinah.
@@ -102489,7 +102479,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:6:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:6:1)
 
 
-**מִדֶּבֶר, וּמִקֶּטֶב.** שֵׁמוֹת שֵׁדִים הֵם, זֶה מַזִּיק בַּלַּיְלָה וְזֶה מַזִּיק בַּצָּהֳרַיִם (פסחים קיא:):
+**מִדֶּבֶר** וּ**מִקֶּטֶב.** שֵׁמוֹת שֵׁדִים הֵם, זֶה מַזִּיק בַּלַּיְלָה וְזֶה מַזִּיק בַּצָּהֳרַיִם (פסחים קיא:):
 
 
 **Pestilence, etc., destruction** These are names of demons; one destroys at night, and one destroys at noon.
@@ -102525,7 +102515,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:7:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/91:7:2)
 
 
-**מִצִּדְּךָ.** מִשְּׂמֹאלְךָ יַחֲנוּ **אֶלֶף** שֵׁדִים, **וְאֵלֶיךָ לֹא יִגַּשׁ** לְהַזִּיק:
+**מִצִּדְּךָ.** מִשְּׂמֹאלְךָ יַחֲנוּ **אֶלֶף** שֵׁדִים, **וְאֵלֶיךָ לֹא יִגָּשׁ** לְהַזִּיק:
 
 
 **at your side** At your left a thousand demons will be stationed, and they will not approach you to harm [you].
@@ -102754,7 +102744,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/92:13:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/92:13:1)
 
 
-**צַדִּיק כַּתָּמָר יִפְרָח וְגוֹ׳.** כַּתָּמָר – לַעֲשׂוֹת פֵּרוֹת, וּ<b>כְאֶרֶז בַּלְּבָנוֹן<b> – לְהַחֲלִיף גִּזְעוֹ:
+**צַדִּיק כַּתָּמָר יִפְרָח וְגוֹ׳.** כַּתָּמָר – לַעֲשׂוֹת פֵּרוֹת, וּ**כְאֶרֶז בַּלְּבָנוֹן** – לְהַחֲלִיף גִּזְעוֹ:
 
 
 **The righteous one flourishes like the palm, etc.** Like the palm that produces fruit, and like the cedar insofar as its trunk renews itself.
@@ -102849,7 +102839,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:4:1)
 
 
-**מִקֹּלוֹת מַיִם רַבִּים וְגוֹ׳.** יָדַעְתִּי אֲנִי, כִּי יוֹתֵר מִקּוֹלוֹת הַמַּיִם הָרַבִּים אֲשֶׁר יֶהֱמָיוּן עָלֵינוּ (ישעיה יז:יב), וּמֵאַדִּירֵי **מִשְׁבְּרֵי הַיָּם** הַזֶּה, **אַתָּה אַדִּיר בַּמָּרוֹם ה׳**, וְיָדְךָ תַּקִּיפָה עֲלֵיהֶם:
+**מִקֹּלוֹת מַיִם רַבִּים וְגוֹ׳.** יָדַעְתִּי אֲנִי, כִּי יוֹתֵר מִקּוֹלוֹת הַמַּיִם הָרַבִּים אֲשֶׁר יֶהֱמָיוּן עָלֵינוּ (ישעיה יז:יב), וּמֵאַדִּירֵי **מִשְׁבְּרֵי הַיָּם** הַזֶּה, אַתָּה **אַדִּיר בַּמָּרוֹם ה׳**, וְיָדְךָ תַּקִּיפָה עֲלֵיהֶם:
 
 
 **More than the voices of great waters, etc.** I know that more than the voices of great waters, which roar over us, and more than the mightiest breakers of this sea, You are mighty, O Lord, and Your hand is powerful over them.
@@ -102863,7 +102853,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:5:1)
 
 
-**עֵדֹתֶיךָ.** שֶׁהֵעִידוּ וְהִבְטִיחוּ נְבִיאֶיךָ **לְבֵיתְךָ**, שֶׁהוּא **נָאוָה קֹדֶשׁ**:
+**עֵדֹתֶיךָ.** שֶׁהֵעִידוּ וְהִבְטִיחוּ נְבִיאֶיךָ **לְבֵיתְךָ**, שֶׁהוּא **נַאֲוָה קֹדֶשׁ**:
 
 
 **Your testimonies** which Your prophets prophesied and promised concerning Your house, which is the dwelling of holiness.
@@ -102885,7 +102875,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:5:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/93:5:3)
 
 
-**נָאֲוָה.** כְּמוֹ ״נְאוֹת אֱלֹהִים״ (תהלים פג:יג), לְשׁוֹן נָוֶה. וְתֵדַע שֶׁכָּל נָאוֶה שֶׁבַּמִּקְרָא אֵינָן מְפִיקִין אָלֶ״ף, לְפִי שֶׁהֵם לְשׁוֹן נוֹי, וְזֶה מֵפִיק אָלֶ״ף:
+**נַאֲוָה.** כְּמוֹ ״נְאוֹת אֱלֹהִים״ (תהלים פג:יג), לְשׁוֹן נָוֶה. וְתֵדַע שֶׁכָּל נָאוֶה שֶׁבַּמִּקְרָא אֵינָן מְפִיקִין אָלֶ״ף, לְפִי שֶׁהֵם לְשׁוֹן נוֹי, וְזֶה מֵפִיק אָלֶ״ף:
 
 
 **dwelling** Heb. נאוה, like (83:13): “the dwellings נְאוֹת of God,” an expression of נָוֶה. You should know [that this is so] because no instance of נָאוָה has a pronounced “aleph,” for they are an expression of נוֹי beauty, but this one has an “aleph” which is pronounced.
@@ -102944,7 +102934,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/94:9:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/94:9:1)
 
 
-**הֲנוֹטֵעַ אֹזֶן.** שֶׁמָּא הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁנָּטַע אֹזֶן, **לֹא יִשְׁמַע** צַעֲקַת עַמּוֹ וְעָנְיוֹ?
+**הֲנֹטַע אֹזֶן.** שֶׁמָּא הַקָּדוֹשׁ בָּרוּךְ הוּא, שֶׁנָּטַע אֹזֶן, **לֹא יִשְׁמָע** צַעֲקַת עַמּוֹ וְעָנְיוֹ?
 
 
 **Will He Who implants the ear** Is it possible that the Holy One, blessed be He, Who implanted the ear, should not hear the cry of His people and their affliction?
@@ -102972,7 +102962,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/94:11:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/94:11:1)
 
 
-**ה׳ יוֹדֵעַ.** מַחְשְׁבוֹתֵיכֶם שֶׁאַתֶּם סְבוּרִין לְהִתְגָּאוֹת בְּנֵזֶר הַמְּלוּכָה, וְתֵדְעוּ **כִּי הֶבֶל הֵם**:
+**ה׳ יוֹדֵעַ.** מַחְשְׁבוֹתֵיכֶם שֶׁאַתֶּם סְבוּרִין לְהִתְגָּאוֹת בְּנֵזֶר הַמְּלוּכָה, וְתֵדְעוּ כִּי הֶבֶל הֵם:
 
 
 **The Lord knows** your thoughts, that you are thinking to be haughty with the crown of the kingdom, and you should know that they [your thoughts] are vanity.
@@ -103218,7 +103208,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/96:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/96:1:1)
 
 
-**שִׁיר חָדָשׁ.** מִזְמוֹר זֶה עַל הֶעָתִיד, וְסוֹפוֹ מוֹכִיחַ **כִּי בָא לִשְׁפֹּט אֶת הָאָרֶץ**. בְּכָל מָקוֹם **שִׁיר חָדָשׁ** עַל הֶעָתִיד:
+**שִׁיר חָדָשׁ.** מִזְמוֹר זֶה עַל הֶעָתִיד, וְסוֹפוֹ מוֹכִיחַ **כִּי בָא לִשְׁפֹּט אֶת הָאָרֶץ.** בְּכָל מָקוֹם **שִׁיר חָדָשׁ** עַל הֶעָתִיד:
 
 
 **a new song** This song deals with the future, as is proven by the final verse, “for He has come to judge the earth.” Any reference to a “new song” deals with the future.
@@ -103692,7 +103682,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/100:5:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/100:5:1)
 
 
-**וְעַד דֹּר וָדֹר.** קַיֶּמֶת **אֱמוּנָתוֹ**. כָּל לְשׁוֹן אֱמֶת וֶאֱמוּנָה, אֲמָנַת הַבְטָחָה, שֶׁמַּאֲמִין וּמַבְטִיחַ הַבְטָחָתוֹ:
+**וְעַד דֹּר וָדֹר.** קַיֶּמֶת **אֱמוּנָתוֹ.** כָּל לְשׁוֹן אֱמֶת וֶאֱמוּנָה, אֲמָנַת הַבְטָחָה, שֶׁמַּאֲמִין וּמַבְטִיחַ הַבְטָחָתוֹ:
 
 
 **and until generation after generation** His faith will endure. Every expression of truth (אמת) and faith (אמונה) means the realization of a promise, that He makes true and assures His promise.
@@ -103734,7 +103724,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/101:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/101:2:2)
 
 
-**מָתַי תָּבוֹא אֵלַי.** הַדֶּרֶךְ הַיְשָׁרָה לְהִתְהַלֵּךְ בָּהּ, **וְאֶתְהַלֵּךְ בְּתָם לְבָבִי אַף בְּקֶרֶב בֵּיתִי.** בְּהַצְנֵעַ כְּמוֹ בְּפַרְהֶסְיָא:
+**מָתַי תָּבוֹא אֵלָי.** הַדֶּרֶךְ הַיְשָׁרָה לְהִתְהַלֵּךְ בָּהּ, **וְאֶתְהַלֵּךְ בְּתָם לְבָבִי אַף בְּקֶרֶב בֵּיתִי.** בְּהַצְנֵעַ כְּמוֹ בְּפַרְהֶסְיָא:
 
 
 **When will it come to me** The straight path, to walk upon it, and I shall walk with the integrity of my heart even within my house, in private as well as in public.
@@ -103762,7 +103752,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/101:4:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/101:4:1)
 
 
-**רַע לֹא אֵדָע.** לֹא אֹהַב, לֹא אַכִּיר בְּדָבָר רָע:
+**רָע לֹא אֵדָע.** לֹא אֹהַב, לֹא אַכִּיר בְּדָבָר רָע:
 
 
 **I know no evil** I love no [evil] (Another explanation: [Shem Ephraim]) I recognize no evil thing.
@@ -104002,7 +103992,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:15:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:15:1)
 
 
-**כִּי רָצוּ.** אָהֲבוּ אַף **אֶת אֲבָנֶיהָ וְאֶת עֲפָרָהּ**. וּמִדְרַשׁ אַגָּדָה: כְּשֶׁיָּצָא יְכָנְיָה וְגָלוּתוֹ, נָשְׂאוּ עִמָּהֶם מֵאַבְנֵי יְרוּשָׁלַיִם וַעֲפָרָהּ לִבְנוֹת לָהֶם בְּבָבֶל בֵּית הַכְּנֶסֶת:
+**כִּי רָצוּ.** אָהֲבוּ אַף **אֶת אֲבָנֶיהָ וְאֶת עֲפָרָהּ.** וּמִדְרַשׁ אַגָּדָה: כְּשֶׁיָּצָא יְכָנְיָה וְגָלוּתוֹ, נָשְׂאוּ עִמָּהֶם מֵאַבְנֵי יְרוּשָׁלַיִם וַעֲפָרָהּ לִבְנוֹת לָהֶם בְּבָבֶל בֵּית הַכְּנֶסֶת:
 
 
 **For Your servants desired** They loved even its stones and its earth. [According to] Midrash Aggadah, when Jeconiah and his exile left, they carried with them some of the stones and the earth of Jerusalem to build a synagogue for themselves there in Babylon.
@@ -104030,7 +104020,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:18:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:18:1)
 
 
-**הֶעָרְעָר.** הַצּוֹעֵק, כְּמוֹ (ישעיהו טו:ה) ״זַעֲקַת שֶׁבֶר יְעֹעֵרוּ״. דָּבָר אַחֵר: עַרְעָר, הָרוּס וְנִשְׁחָת, כְּמוֹ (תהלים קלז:ז) ״עָרוּ עָרוּ״:
+**הָעַרְעָר.** הַצּוֹעֵק, כְּמוֹ (ישעיהו טו:ה) ״זַעֲקַת שֶׁבֶר יְעֹעֵרוּ״. דָּבָר אַחֵר: עַרְעָר, הָרוּס וְנִשְׁחָת, כְּמוֹ (תהלים קלז:ז) ״עָרוּ עָרוּ״:
 
 
 **He has turned to the prayer of those who cried out** Heb. הערער, who cries out, as (Isa. 15:5): “a cry of destruction they will raise (יעוערו).” Another explanation: ערער means devastated and destroyed, as (below 137:7) “who say, ‘Raze it, raze it.’ “
@@ -104044,7 +104034,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:19:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:19:1)
 
 
-**תִּכָּתֵב זֹאת.** כָּךְ יֹאמְרוּ רוֹאֵי הַיְשׁוּעָה: תִּכָּתֵב הַיְשׁוּעָה הַזֹּאת לְסַפֵּר אוֹתָהּ **לְדוֹר אַחֲרוֹן**:
+**תִּכָּתֶב זֹאת.** כָּךְ יֹאמְרוּ רוֹאֵי הַיְשׁוּעָה: תִּכָּתֵב הַיְשׁוּעָה הַזֹּאת לְסַפֵּר אוֹתָהּ **לְדוֹר אַחֲרוֹן**:
 
 
 **Let this be inscribed** So will those who see the salvation say, “let this salvation be inscribed for the latest generation.”
@@ -104122,7 +104112,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:25:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/102:25:2)
 
 
-**אַל תַּעֲלֵנִי בַּחֲצִי יָמַי.** אַל תְּסַלֵּק אוֹתָנוּ לְהַשְׁמִידֵנוּ מִן הָאֲדָמָה בְּיַד אוֹיְבֵינוּ בַּחֲצִי יָמֵינוּ. וּמַה הֵם יָמֵינוּ? כָּל יְמוֹת **דוֹר דּוֹרִים שְׁנוֹתֶיךָ**, הִבְטַחְתָּ לְקַיְּמֵנוּ לְפָנֶיךָ, כְּמוֹ שֶׁאָמַר בְּסוֹף הַמִּזְמוֹר **וּשְׁנוֹתֶיךָ לֹא יִתָּמּוּ**, וְזֶרַע עֲבָדֶיךָ **לְפָנֶיךָ יִכּוֹן**:
+**אַל תַּעֲלֵנִי בַּחֲצִי יָמָי.** אַל תְּסַלֵּק אוֹתָנוּ לְהַשְׁמִידֵנוּ מִן הָאֲדָמָה בְּיַד אוֹיְבֵינוּ בַּחֲצִי יָמֵינוּ. וּמַה הֵם יָמֵינוּ? כָּל יְמוֹת **דוֹר דּוֹרִים שְׁנוֹתֶיךָ**, הִבְטַחְתָּ לְקַיְּמֵנוּ לְפָנֶיךָ, כְּמוֹ שֶׁאָמַר בְּסוֹף הַמִּזְמוֹר **וּשְׁנוֹתֶיךָ לֹא יִתָּמּוּ**, וְזֶרַע עֲבָדֶיךָ **לְפָנֶיךָ יִכּוֹן**:
 
 
 **do not take me away in the middle of my days** Do not take us away to destroy us from the earth in the hands of our enemies in the middle of our days. And what are our days? All the days of all generations, of Your years, You promised to keep us alive before You, as he says at the end of the psalm, “and Your years do not end...and their seed will be established before You.”
@@ -104181,7 +104171,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:1:1)
 
 
-**בָּרֲכִי נַפְשִׁי.** חֲמִשָּׁה בָּרֲכִי נַפְשִׁי יֵשׁ כָּאן, כְּנֶגֶד חֲמִשָּׁה עוֹלָמוֹת שֶׁאָדָם דָּר בָּהֶם, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ בְּמַסֶּכֶת בְּרָכוֹת (ברכות י.): דָּר בִּמְעֵי אִמּוֹ, יָנַק מִשְּׁדֵי אִמּוֹ, וְכֵן כֻּלָּם:
+**בָּרְכִי נַפְשִׁי.** חֲמִשָּׁה בָּרֲכִי נַפְשִׁי יֵשׁ כָּאן, כְּנֶגֶד חֲמִשָּׁה עוֹלָמוֹת שֶׁאָדָם דָּר בָּהֶם, כְּמוֹ שֶׁאָמְרוּ רַבּוֹתֵינוּ בְּמַסֶּכֶת בְּרָכוֹת (ברכות י.): דָּר בִּמְעֵי אִמּוֹ, יָנַק מִשְּׁדֵי אִמּוֹ, וְכֵן כֻּלָּם:
 
 
 **My soul, bless** There are five mentions of “My soul, bless” here, corresponding to the five worlds in which man lives, as our Sages said in Tractate Berachoth (10a): “He lived in his mother’s womb, he sucked his mother’s breasts, and so all of them.”
@@ -104223,7 +104213,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:14:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:14:1)
 
 
-**זָכוּר כִּי עָפָר אֲנַחְנוּ.** זָכוּר הוּא וְלֹא שָׁכַח שֶׁאֲנַחְנוּ עָפָר, וְיוֹדֵעַ שֶׁ**אֱנוֹשׁ כֶּחָצִיר יָמָיו וְגוֹ׳**:
+**זָכוּר כִּי עָפָר אֲנָחְנוּ.** זָכוּר הוּא וְלֹא שָׁכַח שֶׁאֲנַחְנוּ עָפָר, וְיוֹדֵעַ שֶׁ**אֱנוֹשׁ כֶּחָצִיר יָמָיו וְגוֹ׳**:
 
 
 **He remembers that we are dust** He remembers and has not forgotten that we are dust and He knows that: “As for manhis days, etc.”
@@ -104262,7 +104252,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:22:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/103:22:1)
 
 
-**בָּרֲכוּ ה׳ כָּל מַעֲשָׂיו.** אֲשֶׁר הֵם בְּכָל מְקוֹמוֹת שֶׁמֶּמְשַׁלְתּוֹ שָׁם:
+**בָּרְכוּ ה׳ כָּל מַעֲשָׂיו.** אֲשֶׁר הֵם בְּכָל מְקוֹמוֹת שֶׁמֶּמְשַׁלְתּוֹ שָׁם:
 
 
 **Bless the Lord, all His works** who are in all the places of His dominion.
@@ -104832,7 +104822,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/105:22:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/105:22:1)
 
 
-**לֶאֱסֹר שָׂרָיו בְּנַפְשׁוֹ.** לְשׁוֹן חִבָּה הוּא זֶה, כְּמוֹ ״וְנֶפֶשׁ יְהוֹנָתָן נִקְשְׁרָה בְּנֶפֶשׁ דָּוִד״ (שמואל א יח:א). כְּשֶׁפָּתַר הַחֲלוֹם חִבְּבוּהוּ כֻּלָּם. אָמַר רַבִּי אִידִי: שָׂרוֹ כְּתִיב, זֶה הָיָה פּוֹטִיפַר:
+**לֶאְסֹר שָׂרָיו בְּנַפְשׁוֹ.** לְשׁוֹן חִבָּה הוּא זֶה, כְּמוֹ ״וְנֶפֶשׁ יְהוֹנָתָן נִקְשְׁרָה בְּנֶפֶשׁ דָּוִד״ (שמואל א יח:א). כְּשֶׁפָּתַר הַחֲלוֹם חִבְּבוּהוּ כֻּלָּם. אָמַר רַבִּי אִידִי: שָׂרוֹ כְּתִיב, זֶה הָיָה פּוֹטִיפַר:
 
 
 **To bind up his princes with his soul** This is an expression of endearment, as (I Sam. 18:1): “that Jonathan’s soul had become attached to David’s soul.” When he interpreted the dream, they all loved him. Said Rabbi Idi: It is written שָׂרוֹ, his prince. This was Potiphar.
@@ -104888,7 +104878,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/105:40:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/105:40:1)
 
 
-**שָׁאַל וַיָּבֵא שְׂלָיו.** שָׁאַל יִשְׂרָאֵל בָּשָׂר, וַיָּבֵא לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא שְׂלָוִים:
+**שָׁאַל וַיָּבֵא שְׂלָו.** שָׁאַל יִשְׂרָאֵל בָּשָׂר, וַיָּבֵא לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא שְׂלָוִים:
 
 
 **They asked, and He brought quails** Israel asked for meat, and the Holy One, blessed be He, brought them quails.
@@ -105251,7 +105241,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/106:45:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/106:45:2)
 
 
-**וַיִּנָּחֵם כְּרֹב חֲסָדָיו.** מִתּוֹךְ הַקֵּץ בְּשָׁמְעוֹ **הוֹשִׁיעֵנוּ וְגוֹ׳**. אַף מֹשֶׁה כְּלָלָם בְּפָסוּק אֶחָד ״בַּצַּר לְךָ וּמְצָאוּךָ וְגוֹ׳״ (דברים ד:ל):
+**וַיִּנָּחֵם כְּרֹב חֲסָדָו.** מִתּוֹךְ הַקֵּץ בְּשָׁמְעוֹ **הוֹשִׁיעֵנוּ וְגוֹ׳.** אַף מֹשֶׁה כְּלָלָם בְּפָסוּק אֶחָד ״בַּצַּר לְךָ וּמְצָאוּךָ וְגוֹ׳״ (דברים ד:ל):
 
 
 **and He relented in accordance with His abundant kindness** On account of the end, when He heard, “Save us, etc.” Moses, too, included them in one verse (Deut. 4:30): “In this distress that will befall you etc.”
@@ -105433,7 +105423,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/107:30:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/107:30:2)
 
 
-**וַיְנַחֵם.** וַיְנַהֲגֵם:
+**וַיַּנְחֵם.** וַיְנַהֲגֵם:
 
 
 ###### Rashi on Psalms 107:30:3
@@ -105807,7 +105797,7 @@ Another explanation: לא זרוּ מתאותם They were not distanced from the
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/109:10:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/109:10:1)
 
 
-**וְשָׁאֲלוּ וְדָרְשׁוּ מֵחָרְבוֹתֵיהֶם.** הַכֹּל יִשְׁאֲלוּ עֲלֵיהֶם: מַה נִּהְיְתָה בִּפְלוֹנִי וּפְלוֹנִי? מִתּוֹךְ קוֹל חוּרְבָּה שֶׁיָּצָא עֲלֵיהֶם:
+**וְשִׁאֵלוּ וְדָרְשׁוּ מֵחָרְבוֹתֵיהֶם.** הַכֹּל יִשְׁאֲלוּ עֲלֵיהֶם: מַה נִּהְיְתָה בִּפְלוֹנִי וּפְלוֹנִי? מִתּוֹךְ קוֹל חוּרְבָּה שֶׁיָּצָא עֲלֵיהֶם:
 
 
 **and [people] should ask and search from their ruins** Everyone will ask about them, what happened to So-and-so and So-and-so, because of the rumor of ruin that emerged about them.
@@ -105860,7 +105850,7 @@ And “search” (וְדָרְשוּ) means from others, because it is vowelized
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/109:14:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/109:14:1)
 
 
-**עֲוֹן אֲבוֹתָיו.** עָוֹן שֶׁהֶעֱוָה עַל אֲבוֹתָיו, לְאַבְרָהָם שֶׁגָּרַע חָמֵשׁ שָׁנִים מֵחַיָּיו (בראשית רבה סג,יב), וּלְאָבִיו גָּרַם כִּהְיוֹן עֵינַיִם (בראשית רבה סה,ד-ה):
+**עֲוֺן אֲבוֹתָיו.** עָוֹן שֶׁהֶעֱוָה עַל אֲבוֹתָיו, לְאַבְרָהָם שֶׁגָּרַע חָמֵשׁ שָׁנִים מֵחַיָּיו (בראשית רבה סג,יב), וּלְאָבִיו גָּרַם כִּהְיוֹן עֵינַיִם (בראשית רבה סה,ד-ה):
 
 
 **the iniquity against his forefathers** The iniquity that he sinned against his forebears, to Abraham, whose life he shortened by five years, and to his father he caused blindness.
@@ -107085,7 +107075,7 @@ And “search” (וְדָרְשוּ) means from others, because it is vowelized
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:8:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:8:2)
 
 
-**מִבְטָח.** דָּבָר בָּרִיא וְסֶמֶךְ חָזָק, וְאַף עַל פִּי כֵן **לַחֲסוֹת בַּה׳ טוֹב** מֵהַבְטָחַת בְּנֵי אָדָם:
+**מִבְּטֹחַ.** דָּבָר בָּרִיא וְסֶמֶךְ חָזָק, וְאַף עַל פִּי כֵן **לַחֲסוֹת בַּה׳ טוֹב** מֵהַבְטָחַת בְּנֵי אָדָם:
 
 
 Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in the Lord is better than the promises of human beings.
@@ -107124,7 +107114,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:12:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:12:1)
 
 
-**דָּעֲכוּ כְּאֵשׁ קוֹצִים.** כָּל לְשׁוֹן דְּעִיכָה נוֹפֵל עַל לְשׁוֹן קְפִיצָה וְנִתּוּר: מְמַהֵר לִהְיוֹת נִתָּר וְנִתָּק מִמְּקוֹמוֹ. עַל כֵּן הוּא נוֹפֵל עַל לְשׁוֹן אֵשׁ וְעַל לְשׁוֹן מַיִם, כְּמוֹ ״נִדְעֲכוּ מִמְּקוֹמָם״ (איוב ו:יז), וְכֵן ״יָמַי נִדְעָכוּ״ (איוב יז:א), וְכֵן ״נֵרוֹ עָלָיו יִדְעָךְ״ (איוב יח:ו), כְּדֶרֶךְ שַׁלְהֶבֶת הַנִּתֶּקֶת מִן הַפְּתִילָה וְעוֹלָה לְמַעְלָה כְּשֶׁהִיא כָּבָה:
+**דֹּעֲכוּ כְּאֵשׁ קוֹצִים.** כָּל לְשׁוֹן דְּעִיכָה נוֹפֵל עַל לְשׁוֹן קְפִיצָה וְנִתּוּר: מְמַהֵר לִהְיוֹת נִתָּר וְנִתָּק מִמְּקוֹמוֹ. עַל כֵּן הוּא נוֹפֵל עַל לְשׁוֹן אֵשׁ וְעַל לְשׁוֹן מַיִם, כְּמוֹ ״נִדְעֲכוּ מִמְּקוֹמָם״ (איוב ו:יז), וְכֵן ״יָמַי נִדְעָכוּ״ (איוב יז:א), וְכֵן ״נֵרוֹ עָלָיו יִדְעָךְ״ (איוב יח:ו), כְּדֶרֶךְ שַׁלְהֶבֶת הַנִּתֶּקֶת מִן הַפְּתִילָה וְעוֹלָה לְמַעְלָה כְּשֶׁהִיא כָּבָה:
 
 
 **they were extinguished like a thorn fire** Every expression of דעיכה coincides with an expression of springing and skipping. It hastens to spring and skip from its place. Therefore, it fits with an expression of fire or with an expression of water, like (Job 6:17): “they jump (נדעכו) from their place.” Similarly (Job 17:1), “my days flicker (נדעכו)”; similarly (Job 18:6), “and his candle that is over him shall go out (ידעך),” in the way that the flame springs from the wick and ascends upward when it is extinguished.
@@ -107138,7 +107128,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:13:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:13:1)
 
 
-**דָּחֹה דְחִיתַנִי לִנְפֹּל.** אַתָּה, אוֹיְבִי:
+**דַּחֹה דְחִיתַנִי לִנְפֹּל.** אַתָּה, אוֹיְבִי:
 
 
 **You pushed me to fall** You, my enemy.
@@ -107303,7 +107293,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:27:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/118:27:1)
 
 
-**אִסְרוּ חַג בַּעֲבוֹתִים.** הַזְּבָחִים וְהַחֲגִיגוֹת שֶׁהָיוּ נְקִיִּים וּבְדוּקִין מִמּוּם קוֹשְׁרִין בְּכַרְעֵי מִטּוֹתֵיהֶם, עַד שֶׁיְּבִיאוּם לָעֲזָרָה בְּ**קַרְנוֹת הַמִּזְבֵּחַ**. וְיֵשׁ לִפְתּוֹר כָּל סוֹף הַמִּזְמוֹר הַזֶּה מִ**לֹּא אָמוּת כִּי אֶחְיֶה** בְּדָוִד עַצְמוֹ:
+**אִסְרוּ חַג בַּעֲבוֹתִים.** הַזְּבָחִים וְהַחֲגִיגוֹת שֶׁהָיוּ נְקִיִּים וּבְדוּקִין מִמּוּם קוֹשְׁרִין בְּכַרְעֵי מִטּוֹתֵיהֶם, עַד שֶׁיְּבִיאוּם לָעֲזָרָה בְּ**קַרְנוֹת הַמִּזְבֵּחַ.** וְיֵשׁ לִפְתּוֹר כָּל סוֹף הַמִּזְמוֹר הַזֶּה מִ**לֹּא אָמוּת כִּי אֶחְיֶה** בְּדָוִד עַצְמוֹ:
 
 
 **Bind the sacrifice with ropes** The sacrifices and the festival offerings, which were clean and examined for a blemish, they would bind to the feet of their beds until they brought them to the Temple court at the corners of the altar. It is also possible to interpret the entire end of this psalm from (verse 17), “I shall not die but I shall live,” as referring to David himself:
@@ -107590,7 +107580,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:30:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:30:1)
 
 
-**מִשְׁפָּטֶיךָ שִׁוִּיתִי.** שַׂמְתִּי עַצְמִי לְמִשְׁפָּטֶיךָ וְדָבַקְתִּי בְּעֵדוֹתֶיךָ, לִבְחוֹר בְּ**דֶרֶךְ אֱמוּנָה**. לְךָ אֲנִי שׁוֹאֵל: **דֶּרֶךְ שֶׁקֶר הָסֵר מִמֶּנִּי**:
+**מִשְׁפָּטֶיךָ שִׁוִּיתִי.** שַׂמְתִּי עַצְמִי לְמִשְׁפָּטֶיךָ וְדָבַקְתִּי בְּעֵדוֹתֶיךָ, לִבְחוֹר בְּ**דֶרֶךְ אֱמוּנָה.** לְךָ אֲנִי שׁוֹאֵל: **דֶּרֶךְ שֶׁקֶר הָסֵר מִמֶּנִּי**:
 
 
 **Your judgments I have set** I applied myself to your judgments and I clung to your testimony, to choose the way of faith. Therefore, I ask, “Remove from me the way of falsehood.”
@@ -107668,7 +107658,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:41:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:41:1)
 
 
-**וְיִבֹאֻנִי.** תְּשׁוּעָתְךָ תָּבֹא אֵלַי **כְּאִמְרָתֶךָ** שֶׁהִבְטַחְתַּנִי:
+**וִיבֹאֻנִי.** תְּשׁוּעָתְךָ תָּבֹא אֵלַי **כְּאִמְרָתֶךָ** שֶׁהִבְטַחְתַּנִי:
 
 
 **And may...befall me** May Your salvation befall me according to Your word which You promised me.
@@ -107860,7 +107850,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:67:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:67:2)
 
 
-**אֶעֱנֶה.** לְשׁוֹן שׁוֹנֶה וְהוֹגֶה בְּבֵית הַמִּדְרָשׁ הוּא, כְּמוֹ **תַּעַן לְשׁוֹנִי אִמְרָתֶךָ**. וְכֵן ״יַכְרֵת ה׳ לָאִישׁ אֲשֶׁר יַעֲשֶׂנָּה עֵר וְעֹנֶה מֵאָהֳלֵי יַעֲקֹב״ (מלאכי ב:יב), עֵר בַּחֲכָמִים וְעוֹנֶה בַּתַּלְמִידִים:
+**אֶעֱנֶה.** לְשׁוֹן שׁוֹנֶה וְהוֹגֶה בְּבֵית הַמִּדְרָשׁ הוּא, כְּמוֹ **תַּעַן לְשׁוֹנִי אִמְרָתֶךָ.** וְכֵן ״יַכְרֵת ה׳ לָאִישׁ אֲשֶׁר יַעֲשֶׂנָּה עֵר וְעֹנֶה מֵאָהֳלֵי יַעֲקֹב״ (מלאכי ב:יב), עֵר בַּחֲכָמִים וְעוֹנֶה בַּתַּלְמִידִים:
 
 
 **I recited** Heb. אענה, an expression of studying and reciting in the study hall, like (verse 172): “My tongue will utter (תען) Your word.” Similarly (Mal. 2:12): “From the man who commits it, the Lord shall cut off one of acuity or erudition (ועונה) from the tents of Jacob.” An ingenious one among the sages, and one who can answer among the students.
@@ -108028,7 +108018,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:86:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:86:1)
 
 
-**כָּל מִצְוֹתֶיךָ אֱמוּנָה.** מוֹאָבִי וְלֹא מוֹאָבִית (יבמות עז.), וְהֵם עַל שֶׁקֶר רָדְפוּ לְאָסְרֵנִי:
+**כָּל מִצְוֺתֶיךָ אֱמוּנָה.** מוֹאָבִי וְלֹא מוֹאָבִית (יבמות עז.), וְהֵם עַל שֶׁקֶר רָדְפוּ לְאָסְרֵנִי:
 
 
 **All Your commandments are faithful** A Moabite and not a Moabitess; but they pursue [me] to prohibit me [from entering the congregation of the Lord].
@@ -108092,7 +108082,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:98:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:98:1)
 
 
-**מֵאוֹיְבַי תְּחַכְּמֵנִי מִצְוֹתֶיךָ.** עַל דּוֹאֵג וַאֲחִיתֹפֶל אָמְרוּ, דְּלָא אָתְיָא לְהוּ שְׁמַעְתָּא אֲלִיבָּא דְהִלְכְתָא (סוטה כא.). לְעוֹלָם סוֹד הַתּוֹרָה בְּיָדִי, שֶׁכֵּן **מִכָּל מְלַמְּדַי הִשְׂכַּלְתִּי.** מִזֶּה לָמַדְתִּי קְצָת וּמִזֶּה לָמַדְתִּי קְצָת (לְאַחַר שֶׁלָּמַדְתִּי מֵרַבִּי מֻבְהָק):
+**מֵאוֹיְבַי תְּחַכְּמֵנִי מִצְוֺתֶךָ.** עַל דּוֹאֵג וַאֲחִיתֹפֶל אָמְרוּ, דְּלָא אָתְיָא לְהוּ שְׁמַעְתָּא אֲלִיבָּא דְהִלְכְתָא (סוטה כא.). לְעוֹלָם סוֹד הַתּוֹרָה בְּיָדִי, שֶׁכֵּן **מִכָּל מְלַמְּדַי הִשְׂכַּלְתִּי.** מִזֶּה לָמַדְתִּי קְצָת וּמִזֶּה לָמַדְתִּי קְצָת (לְאַחַר שֶׁלָּמַדְתִּי מֵרַבִּי מֻבְהָק):
 
 
 **Each of Your commandments makes me wiser than my enemies** Concerning Doeg and Ahithophel they [the Rabbis] said that their final conclusions did not agree with adopted practice. The secret of the Torah is in my hands forever, for I gained understanding from all my teachers; I learned a little from this one and I learned a little from that one (after I learned from my distinguished teacher).
@@ -108360,7 +108350,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:128:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:128:2)
 
 
-**יִשַּׁרְתִּי.** יָשְׁרוּ בְּעֵינַי, וְאָמַרְתִּי עֲלֵיהֶם: יָשְׁרוּ. כָּל זֶה כְּדַאי אֲנִי שֶׁתִּמְחוֹל וְתִרְצֶה לִי:
+**יִשָּׁרְתִּי.** יָשְׁרוּ בְּעֵינַי, וְאָמַרְתִּי עֲלֵיהֶם: יָשְׁרוּ. כָּל זֶה כְּדַאי אֲנִי שֶׁתִּמְחוֹל וְתִרְצֶה לִי:
 
 
 **I considered upright** Heb. ישרתי. They were upright in my eyes, and I said about them that they are upright. Because of this, I deserve that You forgive me and favor me.
@@ -108466,7 +108456,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:141:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:141:1)
 
 
-**צָעִיר אָנֹכִי וְנִבְזֶה.** כְּמָה דְאַתְּ אָמַר ״וְדָוִד הוּא הַקָּטָן״ (שמואל א יז:יד), נִבְזֶה אֲנִי לְהַקְטִין עַצְמִי אֵצֶל עוֹסְקֵי תוֹרָה לְהִתְלַמֵּד, כִּי **פִּקֻּדֶיךָ לֹא שָׁכַחְתִּי** מִלְּסַלְסֵל וּמִלְּפַלְפֵּל בָּהֶם בְּצִדְקָתְךָ שֶׁבְּתוֹכָן צֶדֶק וֶאֱמֶת עוֹלָמִית, וְאַף כִּי מְצָאוּנִי צָרוֹת הָיוּ הֵם עִסְקִי, וּלְעוֹלָם הֲבִינֵנִי צִדְקָם וְאֶחְיֶה בָהֶם ״כִּי הִיא חַיֶּיךָ וְגוֹמֵר״ (דברים ל:כ):
+**צָעִיר אָנֹכִי וְנִבְזֶה.** כְּמָה דְאַתְּ אָמַר ״וְדָוִד הוּא הַקָּטָן״ (שמואל א יז:יד), נִבְזֶה אֲנִי לְהַקְטִין עַצְמִי אֵצֶל עוֹסְקֵי תוֹרָה לְהִתְלַמֵּד, כִּי **פִּקֻּדֶיךָ לֹא שָׁכָחְתִּי** מִלְּסַלְסֵל וּמִלְּפַלְפֵּל בָּהֶם בְּצִדְקָתְךָ שֶׁבְּתוֹכָן צֶדֶק וֶאֱמֶת עוֹלָמִית, וְאַף כִּי מְצָאוּנִי צָרוֹת הָיוּ הֵם עִסְקִי, וּלְעוֹלָם הֲבִינֵנִי צִדְקָם וְאֶחְיֶה בָהֶם ״כִּי הִיא חַיֶּיךָ וְגוֹמֵר״ (דברים ל:כ):
 
 
 **I am young and despised** As it is stated (I Sam. 17:14): “And David was the youngest.” I am despised to the extent that I humble myself beside those who engage in the Torah, to learn, for I have not forgotten Your precepts; [nor have I refrained] from searching and debating with them about Your righteousness that is within them [the precepts], which is righteousness and truth to eternity; and even though troubles have befallen me, they were my occupation. And forever enable me to understand their righteousness and I shall live by them (Deut. 30:20): “for it [the Torah] is your life and the length of your days.”
@@ -108480,7 +108470,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:146:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:146:1)
 
 
-(הַסִּימָן שֶׁל **עֵדְֹתֶיךָ** דָּמָה בֶּן פֶּרֶ״ץ, הַוָּי״ו חוֹלָם, אֲבָל מִשְּׁאָר עֵדֹתֶיךָ הַדָּלֶ״ת חוֹלָם):
+(הַסִּימָן שֶׁל **עֵדֹתֶיךָ** דָּמָה בֶּן פֶּרֶ״ץ, הַוָּי״ו חוֹלָם, אֲבָל מִשְּׁאָר עֵדֹתֶיךָ הַדָּלֶ״ת חוֹלָם):
 
 
 **and I shall keep** (The acronym of, עֵדְוֹתֶיךָ is דמה בן פֶרֶץ ; the “vav” is vowelized with a “holam,” but in the other instances, it is עֵדֹתֶיךָ ; the “daleth” is vowelized with a “holam.”)
@@ -108639,7 +108629,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:169:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/119:169:1)
 
 
-**כְּדִבָרְךָ הֲבִינֵנִי.** דִּבְרֵי תוֹרָתְךָ כְּהִלְכָתָן וְכַהֲוָיָתָן:
+**כִּדְבָרְךָ הֲבִינֵנִי.** דִּבְרֵי תוֹרָתְךָ כְּהִלְכָתָן וְכַהֲוָיָתָן:
 
 
 **according to Your word, enable me to understand** the words of Your Torah; according to their law and in the order in which they stand.
@@ -108846,7 +108836,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:2:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:2:1)
 
 
-**עוֹמְדוֹת הָיוּ רַגְלֵינוּ.** בַּמִּלְחָמָה בְּכָל מָקוֹם בִּשְׁבִיל **שְׁעָרַיִךְ יְרוּשָׁלַיִם**, שֶׁעוֹסְקִין בָּהֶן בַּתּוֹרָה (מכות י.):
+**עוֹמְדוֹת הָיוּ רַגְלֵינוּ.** בַּמִּלְחָמָה בְּכָל מָקוֹם בִּשְׁבִיל **שְׁעָרַיִךְ יְרוּשָׁלָ͏ִם**, שֶׁעוֹסְקִין בָּהֶן בַּתּוֹרָה (מכות י.):
 
 
 **Our feet were standing** in battle everywhere because of the gates of Jerusalem, where they were engaged in Torah.
@@ -108860,7 +108850,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:3:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:3:1)
 
 
-**יְרוּשָׁלַיִם הַבְּנוּיָה.** כְּשֶׁיִּבְנֶה שְׁלֹמֹה בְּנִי בֵּית הַמִּקְדָּשׁ בְּתוֹכָהּ, תְּהֵא בְּנוּיָה בִּשְׁכִינָה וּמִקְדָּשׁ וְאָרוֹן וּמִזְבֵּחַ:
+**יְרוּשָׁלַ͏ִם הַבְּנוּיָה.** כְּשֶׁיִּבְנֶה שְׁלֹמֹה בְּנִי בֵּית הַמִּקְדָּשׁ בְּתוֹכָהּ, תְּהֵא בְּנוּיָה בִּשְׁכִינָה וּמִקְדָּשׁ וְאָרוֹן וּמִזְבֵּחַ:
 
 
 **The built-up Jerusalem** When my son Solomon builds the Temple within it [Jerusalem], it will be built with the Shechinah, the Temple, the Ark, and the altar.
@@ -108896,7 +108886,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:4:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/122:4:2)
 
 
-**שִׁבְטֵי יָהּ.** שֶׁהוּא **עֵדוּת לְיִשְׂרָאֵל**. לְפִי שֶׁהָיוּ הָאֻמּוֹת מֵלִיזִין אַחֲרֵיהֶם כְּשֶׁיָּצְאוּ מִמִּצְרַיִם וְאוֹמְרִים עֲלֵיהֶם שֶׁהֵם מַמְזֵרִים, אִם בְּגוּפָם הָיוּ שׁוֹלְטִין הַמִּצְרִים בִּנְשׁוֹתֵיהֶם לֹא כָּל שֶׁכֵּן. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: אֲנִי מֵעִיד עֲלֵיהֶם שֶׁהֵם בְּנֵי אֲבוֹתֵיהֶם. הֵטִיל שְׁמוֹ עֲלֵיהֶם: הָרְאוּבֵנִי הַשִּׁמְעוֹנִי (במדבר כו:ז,יד), הוֹסִיף עֲלֵיהֶם אוֹתִיּוֹת הַשֵּׁם אַחַת מִכָּאן וְאַחַת מִכָּאן. נִמְצָא הַשֵּׁם הַזֶּה יָהּ עֵדוּת לְיִשְׂרָאֵל:
+**שִׁבְטֵי יָהּ.** שֶׁהוּא **עֵדוּת לְיִשְׂרָאֵל.** לְפִי שֶׁהָיוּ הָאֻמּוֹת מֵלִיזִין אַחֲרֵיהֶם כְּשֶׁיָּצְאוּ מִמִּצְרַיִם וְאוֹמְרִים עֲלֵיהֶם שֶׁהֵם מַמְזֵרִים, אִם בְּגוּפָם הָיוּ שׁוֹלְטִין הַמִּצְרִים בִּנְשׁוֹתֵיהֶם לֹא כָּל שֶׁכֵּן. אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: אֲנִי מֵעִיד עֲלֵיהֶם שֶׁהֵם בְּנֵי אֲבוֹתֵיהֶם. הֵטִיל שְׁמוֹ עֲלֵיהֶם: הָרְאוּבֵנִי הַשִּׁמְעוֹנִי (במדבר כו:ז,יד), הוֹסִיף עֲלֵיהֶם אוֹתִיּוֹת הַשֵּׁם אַחַת מִכָּאן וְאַחַת מִכָּאן. נִמְצָא הַשֵּׁם הַזֶּה יָהּ עֵדוּת לְיִשְׂרָאֵל:
 
 
 **the tribes of God** Heb. יָ-הּ, which is testimony to Israel, for the heathens were talking about them when they left Egypt, and they would say about them that they were the offspring of adulterous unions. If the Egyptians ruled over their own bodies, surely [they ruled] over their wives. Said the Holy One, blessed be He, “I attest that they are the sons of their fathers.” He bestowed His name upon them: the Reubenites (הראובני), the Simeonites (השמעוני) (Num. 26). He added the letters of the name, one on this side and one on that side. The result is that this name יָ-הּ is testimony to Israel.
@@ -109047,7 +109037,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/124:7:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/124:7:1)
 
 
-**נַפְשֵׁינוּ [כְּצִפּוֹר] נִמְלְטָה.** מֵהֶם כְּצִפּוֹר אֲשֶׁר נִמְלְטָה **מִפַּח יוֹקְשִׁים**:
+**נַפְשֵׁנוּ [כְּצִפּוֹר] נִמְלְטָה.** מֵהֶם כְּצִפּוֹר אֲשֶׁר נִמְלְטָה **מִפַּח יוֹקְשִׁים**:
 
 
 **Our soul escaped like a bird** [It escaped] from them like a bird that escaped from the hunter’s snare.
@@ -109064,7 +109054,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/125:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/125:1:1)
 
 
-**שִׁיר הַמַּעֲלוֹת הַבֹּטְחִים בַּה׳.** לֹא יִמּוֹטוּ **כְּהַר צִיּוֹן אֲשֶׁר לֹא יִמּוֹט**, כִּי כַּאֲשֶׁר יְרוּשָׁלַיִם הָרִים סָבִיב לָהּ, כֵּן הַקָּדוֹשׁ בָּרוּךְ הוּא סָבִיב לְעַמּוֹ:
+**שִׁיר הַמַּעֲלוֹת הַבֹּטְחִים בַּה׳.** לֹא יִמּוֹטוּ כְּהַר צִיּוֹן אֲשֶׁר לֹא יִמּוֹט, כִּי כַּאֲשֶׁר יְרוּשָׁלַיִם הָרִים סָבִיב לָהּ, כֵּן הַקָּדוֹשׁ בָּרוּךְ הוּא סָבִיב לְעַמּוֹ:
 
 
 **Those who trust in the Lord** will not falter, like Mount Zion, which will not falter, for just as Jerusalem is surrounded by mountains, so is the Holy One, blessed be He, around His people.
@@ -109237,7 +109227,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/127:3:3](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/127:3:3)
 
 
-**שְׂכַר פְּרִי הַבָּטֶן.** שְׂכַר פְּרִי הַתּוֹרָה שֶׁבַּלֵּב, שֶׁנֶּאֱמַר: ״כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ״ (משלי כב:יח):
+**שָׂכָר פְּרִי הַבָּטֶן.** שְׂכַר פְּרִי הַתּוֹרָה שֶׁבַּלֵּב, שֶׁנֶּאֱמַר: ״כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ״ (משלי כב:יח):
 
 
 **the reward is the fruit of the innards** The reward is the fruit of the Torah that is in his heart as it is said (Prov. 22:18): “For it is pleasant that you guard them in your innards.”
@@ -109393,7 +109383,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/128:6:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/128:6:1)
 
 
-**וּרְאֵה בָנִים לְבָנֶיךָ.** וְלֹא יָבוֹאוּ לִקְטָטָה עֲבוּר חֲלִיצָה, וְאָז **שָׁלוֹם עַל יִשְׂרָאֵל**. תּוֹסְפוֹת:
+**וּרְאֵה בָנִים לְבָנֶיךָ.** וְלֹא יָבוֹאוּ לִקְטָטָה עֲבוּר חֲלִיצָה, וְאָז **שָׁלוֹם עַל יִשְׂרָאֵל.** תּוֹסְפוֹת:
 
 
 **And may you see children [born] to your children** and they shall not come to quarrel about halitzah, [since that is performed only if there are no children,] and then there will be peace upon Israel (addendum).
@@ -109421,7 +109411,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/129:3:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/129:3:1)
 
 
-**חָרְשִׁים הֶאֱרִיכוּ לְמַעֲנִיתָם.** הוּא תֶּלֶם הַמַּחֲרֵשָׁה, ״כַּבַּחֲצִי מַעֲנָה צֶמֶד שָׂדֶה״ (שמואל א יד:יד):
+**חֹרְשִׁים הֶאֱרִיכוּ לְמַעֲנִיתָם.** הוּא תֶּלֶם הַמַּחֲרֵשָׁה, ״כַּבַּחֲצִי מַעֲנָה צֶמֶד שָׂדֶה״ (שמואל א יד:יד):
 
 
 **the plowmen...they lengthened their furrow** That is the hill of the plowshare, as (I Sam. 13: 14): “about half a furrow (מענה) [which] a yoke [of oxen plow in] a field.”
@@ -109575,7 +109565,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/132:1:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/132:1:1)
 
 
-**שִׁיר הַמַּעֲלוֹת זְכוֹר ה׳ לְדָוִד אֶת כָּל עֻנּוֹתוֹ.** עִנּוּי נַפְשׁוֹ אֲשֶׁר טָרַח וְעָמַל לִמְצֹא לְךָ מָקוֹם (תנחומא, נשא יג):
+**שִׁיר הַמַּעֲלוֹת זְכוֹר ה׳ לְדָוִד אֵת כָּל עֻנּוֹתוֹ.** עִנּוּי נַפְשׁוֹ אֲשֶׁר טָרַח וְעָמַל לִמְצֹא לְךָ מָקוֹם (תנחומא, נשא יג):
 
 
 **A song of ascents. Remember, O Lord, onto David all his affliction** The affliction of his soul, how he worked and toiled to find a place for You.
@@ -109737,7 +109727,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/133:2:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/133:2:2)
 
 
-**שֶׁיּוֹרֵד.** מֵרֹאשׁוֹ אֶל זְקָנוֹ אֶל פִּי רֹאשׁ הַכֻּתֹּנֶת שֶׁלּוֹ, שֶׁהַזָּקָן שׁוֹכֵב עַל פִּי הַכֻּתֹּנֶת. כֵּן נָעִים **טַל חֶרְמוֹן** שֶׁגָּבוֹהַּ **עַל הַרְרֵי צִיּוֹן**, וְהַטַּל יוֹרֵד מֵחֶרְמוֹן לְהַרְרֵי צִיּוֹן. כְּשֵׁם שֶׁשֶּׁמֶן הַמִּשְׁחָה לִגְדֻלָּה, כָּךְ הַר צִיּוֹן לְתִפְאֶרֶת וּלְכָבוֹד לְיִשְׂרָאֵל. **כַּשֶּׁמֶן הַטּוֹב** כֵּן **טַל חֶרְמוֹן**. כָּזֶה כֵּן זֶה, כְּמוֹ ״וְהָיָה כָעָם כַּכֹּהֵן״ (הושע ד:ט). וְרַבּוֹתֵינוּ דָּרְשׁוּ **שֶׁבֶת אַחִים**, מֹשֶׁה וְאַהֲרֹן לְעִנְיַן מְעִילָה בְּשֶׁמֶן הַמִּשְׁחָה בְּמַסֶּכֶת הוֹרָיוֹת (הוריות יב.) כָּל הַמִּזְמוֹר. אֲבָל יֵשׁ בְּדִבְרֵי תוֹרָה וְקַבָּלָה מָשָׁל וּמְלִיצָה וְדִבְרֵי חֲכָמִים וְחִידוֹתָם, וְעִקַּר שִׁיר הַמַּעֲלוֹת עַל בֵּית הַמִּקְדָּשׁ נֶאֱמַר:
+**שֶׁיּוֹרֵד.** מֵרֹאשׁוֹ אֶל זְקָנוֹ אֶל פִּי רֹאשׁ הַכֻּתֹּנֶת שֶׁלּוֹ, שֶׁהַזָּקָן שׁוֹכֵב עַל פִּי הַכֻּתֹּנֶת. כֵּן נָעִים **טַל חֶרְמוֹן** שֶׁגָּבוֹהַּ **עַל הַרְרֵי צִיּוֹן**, וְהַטַּל יוֹרֵד מֵחֶרְמוֹן לְהַרְרֵי צִיּוֹן. כְּשֵׁם שֶׁשֶּׁמֶן הַמִּשְׁחָה לִגְדֻלָּה, כָּךְ הַר צִיּוֹן לְתִפְאֶרֶת וּלְכָבוֹד לְיִשְׂרָאֵל. **כַּשֶּׁמֶן הַטּוֹב** כֵּן **טַל חֶרְמוֹן.** כָּזֶה כֵּן זֶה, כְּמוֹ ״וְהָיָה כָעָם כַּכֹּהֵן״ (הושע ד:ט). וְרַבּוֹתֵינוּ דָּרְשׁוּ **שֶׁבֶת אַחִים**, מֹשֶׁה וְאַהֲרֹן לְעִנְיַן מְעִילָה בְּשֶׁמֶן הַמִּשְׁחָה בְּמַסֶּכֶת הוֹרָיוֹת (הוריות יב.) כָּל הַמִּזְמוֹר. אֲבָל יֵשׁ בְּדִבְרֵי תוֹרָה וְקַבָּלָה מָשָׁל וּמְלִיצָה וְדִבְרֵי חֲכָמִים וְחִידוֹתָם, וְעִקַּר שִׁיר הַמַּעֲלוֹת עַל בֵּית הַמִּקְדָּשׁ נֶאֱמַר:
 
 
 **which runs down** from his head to his beard, to the mouth of his tunic, for the beard rests on the mouth of the tunic. So is the dew of Hermon, which is high, pleasant on the mountains of Zion. Just as the anointing oil is for greatness, so is the dew of Zion for glory and distinction for Israel. Just as the good oil is so, so is the dew of Hermon. Like this, so is that, like (Isa. 24:2): “as with the people, so with the priest.” Our Rabbis explained “for brothers to dwell” as concerning Moses and Aaron, regarding unlawful use of the anointment oil, in tractate Horioth (12a) the entire psalm. But [there is], in words of Torah and post- Mosaic Scriptures, an allegory and a figure, and [in the] words of the wise and their riddles, but the primary meaning of the song of ascents is that it was said regarding the Temple.
@@ -110132,7 +110122,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/138:6:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/138:6:1)
 
 
-**יֵידָע.** יְיַסֵּר, כְּמוֹ ״וַיּוֹדַע בָּהֶם אֶת אַנְשֵׁי סֻכּוֹת״ (שופטים ח:טז):
+**יְיֵדָע.** יְיַסֵּר, כְּמוֹ ״וַיּוֹדַע בָּהֶם אֶת אַנְשֵׁי סֻכּוֹת״ (שופטים ח:טז):
 
 
 **He chastises** Heb. יידע, chastises, like (Jud. 8:16): “and with them he broke (ויודע) the men of Succoth.”
@@ -110366,7 +110356,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/139:15:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/139:15:1)
 
 
-**עֲשִׂיתִי בַסֵּתֶר.** בְּתַשְׁמִישׁ:
+**עֻשֵּׂיתִי בַסֵּתֶר.** בְּתַשְׁמִישׁ:
 
 
 **I was made in secret** In sexual intercourse.
@@ -111756,7 +111746,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/147:18:2](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/147:18:2)
 
 
-**יָשֵּׁב רוּחוֹ.** רוּחַ מַעֲרָבִי לְהַשְׁבִּית הַקֶּרַח, וְ**יִזְּלוּ מָיִם**:
+**יַשֵּׁב רוּחוֹ.** רוּחַ מַעֲרָבִי לְהַשְׁבִּית הַקֶּרַח, וְ**יִזְּלוּ מָיִם**:
 
 
 **He blows His wind** The west wind, to get rid of the ice, and water runs.
@@ -111787,7 +111777,7 @@ Trust (מבטח) is a stout and strong support. Nevertheless, to take shelter in
 [https://torahapp.org/share/book/Rashi%20on%20Psalms/r/148:6:1](https://torahapp.org/share/book/Rashi%20on%20Psalms/r/148:6:1)
 
 
-**חֹק נָתַן.** בָּהֶם, זֶה יְשַׁמֵּשׁ בַּיּוֹם וְזֶה יְשַׁמֵּשׁ בַּלַּיְלָה **וְלֹא יַעֲבוֹר** אוֹתוֹ חֹק:
+**חׇק נָתַן.** בָּהֶם, זֶה יְשַׁמֵּשׁ בַּיּוֹם וְזֶה יְשַׁמֵּשׁ בַּלַּיְלָה **וְלֹא יַעֲבוֹר** אוֹתוֹ חֹק:
 
 
 **He issued a decree** to them, that this one should serve by day and that one should serve by night. **which will not change** That decree.
